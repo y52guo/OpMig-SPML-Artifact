@@ -1,0 +1,37 @@
+{
+  "github_url": "https://github.com/arkavo/poissonCUDA",
+  "commit": "482b317bcc2d9443df214502590c622a8921edb6",
+  "repo_id": "06_poissonCUDA",
+  "zip": "06_poissonCUDA.zip",
+  "zip_sha256": "db309ade48710a21fa2845f10b601efdb274050fe7df99e3cd4803a89182ae3d",
+  "tests": [
+    {
+      "name": "pCUDA_1_10_10_10",
+      "target": "pCUDA",
+      "arguments": [
+        "1",
+        "10",
+        "10",
+        "10"
+      ],
+      "output_file": "data.csv",
+      "timeout_seconds": 300
+    },
+    {
+      "name": "df_order_1",
+      "target": "df",
+      "arguments": [
+        "1"
+      ],
+      "stdout_contains": "Order = 1",
+      "timeout_seconds": 120
+    },
+    {
+      "name": "break_default",
+      "target": "break",
+      "arguments": [],
+      "stdout_contains": "(512,512,512)",
+      "timeout_seconds": 120
+    }
+  ]
+}

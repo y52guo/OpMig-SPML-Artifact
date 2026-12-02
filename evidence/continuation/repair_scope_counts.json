@@ -1,0 +1,9 @@
+{
+  "controlled pass": 10,
+  "controlled fail": 12,
+  "controlled recovered": 7,
+  "lifecycle NO_COMPILER_EXECUTION": 9,
+  "lifecycle NO_INITIAL_EVENT": 3,
+  "lifecycle FAIL": 5,
+  "lifecycle recovered": 3
+}

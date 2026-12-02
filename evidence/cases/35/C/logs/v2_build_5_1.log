@@ -1,0 +1,580 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/SMFFT/SMFFT_Stockham_C2C
+command=["make", "-j1", "-B", "HIPCC=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/hipcc-h419", "HIP_TOOLCHAIN_ROOT=/public/software/compiler/dtk/dtk-25.04.3"]
+rm -f *.o *.~ FFT.exe
+g++ -c FFT.c -O3 -Wall -Wextra -D__HIP_PLATFORM_AMD__ 
+FFT.c: In function 'int main(int, char**)':
+FFT.c:148:23: warning: ignoring returned value of type 'hipError_t', declared with attribute 'nodiscard' [-Wunused-result]
+  148 | [source excerpt withheld]
+      | [source excerpt withheld]
+In file included from /public/software/compiler/dtk/dtk-25.04.3/include/hip/hip_runtime.h:113,
+                 from FFT.c:7:
+/public/software/compiler/dtk/dtk-25.04.3/include/hip/hip_runtime_api.h:1456:12: note: in call to 'hipError_t hipDeviceReset()', declared here
+ 1456 | [source excerpt withheld]
+      |            ^~~~~~~~~~~~~~
+In file included from /public/software/compiler/dtk/dtk-25.04.3/include/hip/hip_runtime_api.h:38,
+                 from /public/software/compiler/dtk/dtk-25.04.3/include/hip/hip_runtime.h:113,
+                 from FFT.c:7:
+/public/software/compiler/dtk/dtk-25.04.3/include/hip/hip_runtime_defines.h:477:3: note: 'hipError_t' declared here
+  477 | [source excerpt withheld]
+      |   ^~~~~~~~~~
+FFT.c:144:18: warning: 'void operator delete [](void*)' called on pointer returned from a mismatched allocation function [-Wmismatched-new-delete]
+  144 | [source excerpt withheld]
+      |                  ^~~~~~~
+FFT.c:109:50: note: returned from 'void* malloc(size_t)'
+  109 | [source excerpt withheld]
+      | [source excerpt withheld]
+FFT.c:145:18: warning: 'void operator delete [](void*)' called on pointer returned from a mismatched allocation function [-Wmismatched-new-delete]
+  145 | [source excerpt withheld]
+      |                  ^~~~~~~~~~~~~~
+FFT.c:110:50: note: returned from 'void* malloc(size_t)'
+  110 | [source excerpt withheld]
+      | [source excerpt withheld]
+FFT.c:146:18: warning: 'void operator delete [](void*)' called on pointer returned from a mismatched allocation function [-Wmismatched-new-delete]
+  146 | [source excerpt withheld]
+      |                  ^~~~~~~~~~~~~~
+FFT.c:111:50: note: returned from 'void* malloc(size_t)'
+  111 | [source excerpt withheld]
+      | [source excerpt withheld]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/hipcc-h419 -x hip -c FFT-GPU-32bit-Stockham.cu -O2 -ffast-math -Wall -Wextra -g  --rocm-path=/public/software/compiler/dtk/dtk-25.04.3 --offload-arch=gfx906
+dcc: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/usr/lib64: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/lib64: 'linker' input unused [-Wunused-command-line-argument]
+In file included from FFT-GPU-32bit-Stockham.cu:7:
+./timer.hIn file included from :FFT-GPU-32bit-Stockham.cu13::75:
+:./timer.h :warning: 13ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventCreate(&start);
+    ^~~~~~~~~~~~~~ ~~~~~~
+    hipEventCreate(&start);
+    ^~~~~~~~~~~~~~ ~~~~~~
+./timer.h:14:./timer.h5::14 :warning: 5ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+ warning:     hipEventCreate(&stop);ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    ^~~~~~~~~~~~~~ ~~~~~
+    hipEventCreate(&stop);
+    ^~~~~~~~~~~~~~ ~~~~~
+./timer.h./timer.h::1919::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventDestroy(start);
+    hipEventDestroy(start);    ^~~~~~~~~~~~~~~ ~~~~~
+
+    ^~~~~~~~~~~~~~~ ~~~~~
+./timer.h./timer.h::2020::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventDestroy(stop);    hipEventDestroy(stop);
+
+    ^~~~~~~~~~~~~~~ ~~~~    ^~~~~~~~~~~~~~~ ~~~~
+
+./timer.h./timer.h::2525::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventRecord(start, 0);    hipEventRecord(start, 0);
+
+    ^~~~~~~~~~~~~~ ~~~~~~~~    ^~~~~~~~~~~~~~ ~~~~~~~~
+
+./timer.h./timer.h::2626::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+./timer.h./timer.h::3030::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventRecord(stop, 0);    hipEventRecord(stop, 0);
+
+    ^~~~~~~~~~~~~~ ~~~~~~~    ^~~~~~~~~~~~~~ ~~~~~~~
+
+./timer.h./timer.h::3131::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+./timer.h./timer.h::3636::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventSynchronize(stop);    hipEventSynchronize(stop);
+
+    ^~~~~~~~~~~~~~~~~~~ ~~~~    ^~~~~~~~~~~~~~~~~~~ ~~~~
+
+./timer.h./timer.h::3737::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventElapsedTime(&elapsed, start, stop);    hipEventElapsedTime(&elapsed, start, stop);
+
+    ^~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~    ^~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~
+
+FFT-GPU-32bit-Stockham.cu:25:9FFT-GPU-32bit-Stockham.cu:: 25warning: :'checkCudaErrors' macro redefined [-Wmacro-redefined]9
+: warning: #define checkCudaErrors(expr) boundx_hip_check((expr), #expr, __FILE__, __LINE__)'checkCudaErrors' macro redefined [-Wmacro-redefined]
+
+        ^
+#define checkCudaErrors(expr) boundx_hip_check((expr), #expr, __FILE__, __LINE__)
+./utils_cuda.h        ^:
+10:./utils_cuda.h9::10 :note: 9previous definition is here:
+ note: #define checkCudaErrors(val) check( (val), #val, __FILE__, __LINE__)previous definition is here
+
+        ^
+#define checkCudaErrors(val) check( (val), #val, __FILE__, __LINE__)
+        ^
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::311311::22::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipMemGetInfo(&free_mem,&total_mem);        hipMemGetInfo(&free_mem,&total_mem);
+
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::302302::5252::  warning: warning: unused parameter 'nFFTs' [-Wunused-parameter]unused parameter 'nFFTs' [-Wunused-parameter]
+
+int Max_columns_in_memory_shared(int FFT_size, int nFFTs) {int Max_columns_in_memory_shared(int FFT_size, int nFFTs) {
+
+                                                   ^                                                   ^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::322322::22::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipDeviceSetCacheConfig(hipFuncCachePreferShared);        hipDeviceSetCacheConfig(hipFuncCachePreferShared);
+
+        ^~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~        ^~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::323323::22::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipDeviceSetSharedMemConfig(hipSharedMemBankSizeEightByte);        hipDeviceSetSharedMemConfig(hipSharedMemBankSizeEightByte);
+
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~        ^~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::324324::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+FFT-GPU-32bit-Stockham.cu:FFT-GPU-32bit-Stockham.cu366::3661::1 :warning:  void function is missing a return statement [-Wreturn-type]warning: 
+void function is missing a return statement [-Wreturn-type]}
+
+}^
+
+^
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::405405::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::418418::22::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipMemGetInfo(&free_mem,&total_mem);        hipMemGetInfo(&free_mem,&total_mem);
+
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::462462::22::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipDeviceSynchronize();        hipDeviceSynchronize();
+
+        ^~~~~~~~~~~~~~~~~~~~        ^~~~~~~~~~~~~~~~~~~~
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::410410::7979::  warning: warning: unused parameter 'nRuns' [-Wunused-parameter]unused parameter 'nRuns' [-Wunused-parameter]
+
+int GPU_cuFFT(float2 *h_input, float2 *h_output, int FFT_size, int nFFTs, int nRuns, double *single_ex_time){
+int GPU_cuFFT(float2 *h_input, float2 *h_output, int FFT_size, int nFFTs, int nRuns, double *single_ex_time){                                                                              ^
+
+                                                                              ^FFT-GPU-32bit-Stockham.cu
+:FFT-GPU-32bit-Stockham.cu410::41094::94 :warning:  unused parameter 'single_ex_time' [-Wunused-parameter]warning: 
+unused parameter 'single_ex_time' [-Wunused-parameter]
+int GPU_cuFFT(float2 *h_input, float2 *h_output, int FFT_size, int nFFTs, int nRuns, double *single_ex_time){
+int GPU_cuFFT(float2 *h_input, float2 *h_output, int FFT_size, int nFFTs, int nRuns, double *single_ex_time){                                                                                             ^
+
+                                                                                             ^
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::486486::22::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipMemGetInfo(&free_mem,&total_mem);        hipMemGetInfo(&free_mem,&total_mem);
+
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::279279::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::340340::44::  note: note: in instantiation of function template specialization 'FFT_GPU_external<FFT_256>' requested herein instantiation of function template specialization 'FFT_GPU_external<FFT_256>' requested here
+
+                        FFT_GPU_external<FFT_256><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);                        FFT_GPU_external<FFT_256><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+
+                        ^                        ^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::261261::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::273273::22::  note: note: in instantiation of function template specialization 'do_FFT_Stockham_mk6<FFT_256>' requested herein instantiation of function template specialization 'do_FFT_Stockham_mk6<FFT_256>' requested here
+
+        do_FFT_Stockham_mk6<const_params>(s_input);
+        do_FFT_Stockham_mk6<const_params>(s_input);        ^
+
+        ^FFT-GPU-32bit-Stockham.cu
+:FFT-GPU-32bit-Stockham.cu340::3404::4 :note:  in instantiation of function template specialization 'FFT_GPU_external<FFT_256>' requested herenote: 
+in instantiation of function template specialization 'FFT_GPU_external<FFT_256>' requested here
+                        FFT_GPU_external<FFT_256><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        FFT_GPU_external<FFT_256><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);                        ^
+
+                        ^
+FFT-GPU-32bit-Stockham.cu:FFT-GPU-32bit-Stockham.cu279::2791::1 :warning:  void function is missing a return statement [-Wreturn-type]warning: 
+void function is missing a return statement [-Wreturn-type]}
+
+}^
+
+^FFT-GPU-32bit-Stockham.cu
+:FFT-GPU-32bit-Stockham.cu344::3444::4 :note:  in instantiation of function template specialization 'FFT_GPU_external<FFT_512>' requested herenote: 
+in instantiation of function template specialization 'FFT_GPU_external<FFT_512>' requested here
+                        FFT_GPU_external<FFT_512><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        FFT_GPU_external<FFT_512><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);                        ^
+
+                        ^
+FFT-GPU-32bit-Stockham.cu:FFT-GPU-32bit-Stockham.cu261::2611::1 :warning:  warning: void function is missing a return statement [-Wreturn-type]
+void function is missing a return statement [-Wreturn-type]}
+
+}^
+
+^FFT-GPU-32bit-Stockham.cu
+:FFT-GPU-32bit-Stockham.cu273::2732::2 :note:  in instantiation of function template specialization 'do_FFT_Stockham_mk6<FFT_512>' requested herenote: 
+in instantiation of function template specialization 'do_FFT_Stockham_mk6<FFT_512>' requested here
+        do_FFT_Stockham_mk6<const_params>(s_input);
+        do_FFT_Stockham_mk6<const_params>(s_input);        ^
+
+        ^FFT-GPU-32bit-Stockham.cu
+:FFT-GPU-32bit-Stockham.cu344::3444::4 :note:  in instantiation of function template specialization 'FFT_GPU_external<FFT_512>' requested herenote: 
+in instantiation of function template specialization 'FFT_GPU_external<FFT_512>' requested here
+                        FFT_GPU_external<FFT_512><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        FFT_GPU_external<FFT_512><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);                        ^
+
+                        ^
+FFT-GPU-32bit-Stockham.cu:279:1:FFT-GPU-32bit-Stockham.cu :warning: 279void function is missing a return statement [-Wreturn-type]:
+1}:
+ ^warning: 
+void function is missing a return statement [-Wreturn-type]FFT-GPU-32bit-Stockham.cu
+:}348
+:^4
+:FFT-GPU-32bit-Stockham.cu :note: 348in instantiation of function template specialization 'FFT_GPU_external<FFT_1024>' requested here:
+4:                        FFT_GPU_external<FFT_1024><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output); 
+note:                         ^in instantiation of function template specialization 'FFT_GPU_external<FFT_1024>' requested here
+
+                        FFT_GPU_external<FFT_1024><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:261:1FFT-GPU-32bit-Stockham.cu:: 261warning: :void function is missing a return statement [-Wreturn-type]1
+:} 
+warning: ^void function is missing a return statement [-Wreturn-type]
+
+FFT-GPU-32bit-Stockham.cu}:
+273^:
+2FFT-GPU-32bit-Stockham.cu:: 273note: :in instantiation of function template specialization 'do_FFT_Stockham_mk6<FFT_1024>' requested here2
+:         do_FFT_Stockham_mk6<const_params>(s_input);note: 
+in instantiation of function template specialization 'do_FFT_Stockham_mk6<FFT_1024>' requested here        ^
+
+        do_FFT_Stockham_mk6<const_params>(s_input);FFT-GPU-32bit-Stockham.cu
+:        ^348
+:FFT-GPU-32bit-Stockham.cu4::348 :note: 4in instantiation of function template specialization 'FFT_GPU_external<FFT_1024>' requested here:
+ note: in instantiation of function template specialization 'FFT_GPU_external<FFT_1024>' requested here                        FFT_GPU_external<FFT_1024><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+
+                        ^
+                        FFT_GPU_external<FFT_1024><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:279FFT-GPU-32bit-Stockham.cu::1279:: 1warning: :void function is missing a return statement [-Wreturn-type] 
+warning: }void function is missing a return statement [-Wreturn-type]
+
+^}
+
+FFT-GPU-32bit-Stockham.cu^:
+352FFT-GPU-32bit-Stockham.cu::4352:: 4note: :in instantiation of function template specialization 'FFT_GPU_external<FFT_2048>' requested here 
+note: in instantiation of function template specialization 'FFT_GPU_external<FFT_2048>' requested here
+                        FFT_GPU_external<FFT_2048><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        FFT_GPU_external<FFT_2048><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);                        ^
+
+                        ^
+FFT-GPU-32bit-Stockham.cu:261FFT-GPU-32bit-Stockham.cu::1261:: 1warning: :void function is missing a return statement [-Wreturn-type] 
+warning: }void function is missing a return statement [-Wreturn-type]
+
+^}
+
+FFT-GPU-32bit-Stockham.cu^:
+273FFT-GPU-32bit-Stockham.cu::2273:: 2note: :in instantiation of function template specialization 'do_FFT_Stockham_mk6<FFT_2048>' requested here 
+note: in instantiation of function template specialization 'do_FFT_Stockham_mk6<FFT_2048>' requested here        do_FFT_Stockham_mk6<const_params>(s_input);
+
+        ^        do_FFT_Stockham_mk6<const_params>(s_input);
+
+FFT-GPU-32bit-Stockham.cu        ^:
+352FFT-GPU-32bit-Stockham.cu::4352:: 4note: :in instantiation of function template specialization 'FFT_GPU_external<FFT_2048>' requested here 
+note: in instantiation of function template specialization 'FFT_GPU_external<FFT_2048>' requested here
+                        FFT_GPU_external<FFT_2048><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        FFT_GPU_external<FFT_2048><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);                        ^
+
+                        ^
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::279279::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::356356::44::  note: note: in instantiation of function template specialization 'FFT_GPU_external<FFT_4096>' requested herein instantiation of function template specialization 'FFT_GPU_external<FFT_4096>' requested here
+
+                        FFT_GPU_external<FFT_4096><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        FFT_GPU_external<FFT_4096><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);                        ^
+
+                        ^
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::261261::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::273273::22::  note: note: in instantiation of function template specialization 'do_FFT_Stockham_mk6<FFT_4096>' requested herein instantiation of function template specialization 'do_FFT_Stockham_mk6<FFT_4096>' requested here
+
+        do_FFT_Stockham_mk6<const_params>(s_input);        do_FFT_Stockham_mk6<const_params>(s_input);
+
+        ^        ^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::356356::44::  note: note: in instantiation of function template specialization 'FFT_GPU_external<FFT_4096>' requested herein instantiation of function template specialization 'FFT_GPU_external<FFT_4096>' requested here
+
+                        FFT_GPU_external<FFT_4096><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);                        FFT_GPU_external<FFT_4096><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+
+                        ^                        ^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::299299::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::379379::44::  note: note: in instantiation of function template specialization 'FFT_GPU_multiple<FFT_256>' requested herein instantiation of function template specialization 'FFT_GPU_multiple<FFT_256>' requested here
+
+                        FFT_GPU_multiple<FFT_256><<<gridSize_multiple, blockSize, FFT_size*8>>>(d_input, d_output);                        FFT_GPU_multiple<FFT_256><<<gridSize_multiple, blockSize, FFT_size*8>>>(d_input, d_output);
+
+                        ^                        ^
+
+FFT-GPU-32bit-Stockham.cu:299:FFT-GPU-32bit-Stockham.cu1::299 :warning: 1void function is missing a return statement [-Wreturn-type]:
+ }warning: 
+void function is missing a return statement [-Wreturn-type]^
+
+}FFT-GPU-32bit-Stockham.cu
+:^383
+:FFT-GPU-32bit-Stockham.cu4::383 :note: 4in instantiation of function template specialization 'FFT_GPU_multiple<FFT_512>' requested here:
+ note:                         FFT_GPU_multiple<FFT_512><<<gridSize_multiple, blockSize, FFT_size*8>>>(d_input, d_output);in instantiation of function template specialization 'FFT_GPU_multiple<FFT_512>' requested here
+
+                        ^
+                        FFT_GPU_multiple<FFT_512><<<gridSize_multiple, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:299:1FFT-GPU-32bit-Stockham.cu:: 299warning: :void function is missing a return statement [-Wreturn-type]1
+:} 
+warning: ^void function is missing a return statement [-Wreturn-type]
+
+FFT-GPU-32bit-Stockham.cu}:
+387^:
+4FFT-GPU-32bit-Stockham.cu:: 387note: :in instantiation of function template specialization 'FFT_GPU_multiple<FFT_1024>' requested here4
+: note:                         FFT_GPU_multiple<FFT_1024><<<gridSize_multiple, blockSize, FFT_size*8>>>(d_input, d_output);in instantiation of function template specialization 'FFT_GPU_multiple<FFT_1024>' requested here
+
+                        ^
+                        FFT_GPU_multiple<FFT_1024><<<gridSize_multiple, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:299:1FFT-GPU-32bit-Stockham.cu:: 299warning: :void function is missing a return statement [-Wreturn-type]1
+:} 
+warning: ^void function is missing a return statement [-Wreturn-type]
+
+FFT-GPU-32bit-Stockham.cu}:
+391^:
+4FFT-GPU-32bit-Stockham.cu:: 391note: :in instantiation of function template specialization 'FFT_GPU_multiple<FFT_2048>' requested here4
+: note:                         FFT_GPU_multiple<FFT_2048><<<gridSize_multiple, blockSize, FFT_size*8>>>(d_input, d_output);in instantiation of function template specialization 'FFT_GPU_multiple<FFT_2048>' requested here
+
+                        ^
+                        FFT_GPU_multiple<FFT_2048><<<gridSize_multiple, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:299:1: FFT-GPU-32bit-Stockham.cuwarning: :void function is missing a return statement [-Wreturn-type]299
+:}1
+:^ 
+warning: FFT-GPU-32bit-Stockham.cuvoid function is missing a return statement [-Wreturn-type]:
+395}:
+4^:
+ FFT-GPU-32bit-Stockham.cunote: :395:4: note: in instantiation of function template specialization 'FFT_GPU_multiple<FFT_4096>' requested here
+in instantiation of function template specialization 'FFT_GPU_multiple<FFT_4096>' requested here                        FFT_GPU_multiple<FFT_4096><<<gridSize_multiple, blockSize, FFT_size*8>>>(d_input, d_output);
+
+                        ^
+                        FFT_GPU_multiple<FFT_4096><<<gridSize_multiple, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+38 warnings generated when compiling for gfx906.
+38 warnings generated when compiling for gfx926.
+In file included from FFT-GPU-32bit-Stockham.cu:7:
+./timer.h:13:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventCreate(&start);
+    ^~~~~~~~~~~~~~ ~~~~~~
+./timer.h:14:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventCreate(&stop);
+    ^~~~~~~~~~~~~~ ~~~~~
+./timer.h:19:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventDestroy(start);
+    ^~~~~~~~~~~~~~~ ~~~~~
+./timer.h:20:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventDestroy(stop);
+    ^~~~~~~~~~~~~~~ ~~~~
+./timer.h:25:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventRecord(start, 0);
+    ^~~~~~~~~~~~~~ ~~~~~~~~
+./timer.h:26:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+./timer.h:30:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventRecord(stop, 0);
+    ^~~~~~~~~~~~~~ ~~~~~~~
+./timer.h:31:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+./timer.h:36:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventSynchronize(stop);
+    ^~~~~~~~~~~~~~~~~~~ ~~~~
+./timer.h:37:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventElapsedTime(&elapsed, start, stop);
+    ^~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cu:25:9: warning: 'checkCudaErrors' macro redefined [-Wmacro-redefined]
+#define checkCudaErrors(expr) boundx_hip_check((expr), #expr, __FILE__, __LINE__)
+        ^
+./utils_cuda.h:10:9: note: previous definition is here
+#define checkCudaErrors(val) check( (val), #val, __FILE__, __LINE__)
+        ^
+FFT-GPU-32bit-Stockham.cu:311:2: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMemGetInfo(&free_mem,&total_mem);
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cu:302:52: warning: unused parameter 'nFFTs' [-Wunused-parameter]
+int Max_columns_in_memory_shared(int FFT_size, int nFFTs) {
+                                                   ^
+FFT-GPU-32bit-Stockham.cu:322:2: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSetCacheConfig(hipFuncCachePreferShared);
+        ^~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cu:323:2: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSetSharedMemConfig(hipSharedMemBankSizeEightByte);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cu:324:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:366:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:405:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:418:2: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMemGetInfo(&free_mem,&total_mem);
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cu:462:2: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cu:410:79: warning: unused parameter 'nRuns' [-Wunused-parameter]
+int GPU_cuFFT(float2 *h_input, float2 *h_output, int FFT_size, int nFFTs, int nRuns, double *single_ex_time){
+                                                                              ^
+FFT-GPU-32bit-Stockham.cu:410:94: warning: unused parameter 'single_ex_time' [-Wunused-parameter]
+int GPU_cuFFT(float2 *h_input, float2 *h_output, int FFT_size, int nFFTs, int nRuns, double *single_ex_time){
+                                                                                             ^
+FFT-GPU-32bit-Stockham.cu:486:2: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMemGetInfo(&free_mem,&total_mem);
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cu:279:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:340:4: note: in instantiation of function template specialization 'FFT_GPU_external<FFT_256>' requested here
+                        FFT_GPU_external<FFT_256><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:261:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:273:2: note: in instantiation of function template specialization 'do_FFT_Stockham_mk6<FFT_256>' requested here
+        do_FFT_Stockham_mk6<const_params>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:340:4: note: in instantiation of function template specialization 'FFT_GPU_external<FFT_256>' requested here
+                        FFT_GPU_external<FFT_256><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:279:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:344:4: note: in instantiation of function template specialization 'FFT_GPU_external<FFT_512>' requested here
+                        FFT_GPU_external<FFT_512><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:261:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:273:2: note: in instantiation of function template specialization 'do_FFT_Stockham_mk6<FFT_512>' requested here
+        do_FFT_Stockham_mk6<const_params>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:344:4: note: in instantiation of function template specialization 'FFT_GPU_external<FFT_512>' requested here
+                        FFT_GPU_external<FFT_512><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:279:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:348:4: note: in instantiation of function template specialization 'FFT_GPU_external<FFT_1024>' requested here
+                        FFT_GPU_external<FFT_1024><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:261:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:273:2: note: in instantiation of function template specialization 'do_FFT_Stockham_mk6<FFT_1024>' requested here
+        do_FFT_Stockham_mk6<const_params>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:348:4: note: in instantiation of function template specialization 'FFT_GPU_external<FFT_1024>' requested here
+                        FFT_GPU_external<FFT_1024><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:279:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:352:4: note: in instantiation of function template specialization 'FFT_GPU_external<FFT_2048>' requested here
+                        FFT_GPU_external<FFT_2048><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:261:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:273:2: note: in instantiation of function template specialization 'do_FFT_Stockham_mk6<FFT_2048>' requested here
+        do_FFT_Stockham_mk6<const_params>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:352:4: note: in instantiation of function template specialization 'FFT_GPU_external<FFT_2048>' requested here
+                        FFT_GPU_external<FFT_2048><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:279:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:356:4: note: in instantiation of function template specialization 'FFT_GPU_external<FFT_4096>' requested here
+                        FFT_GPU_external<FFT_4096><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:261:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:273:2: note: in instantiation of function template specialization 'do_FFT_Stockham_mk6<FFT_4096>' requested here
+        do_FFT_Stockham_mk6<const_params>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:356:4: note: in instantiation of function template specialization 'FFT_GPU_external<FFT_4096>' requested here
+                        FFT_GPU_external<FFT_4096><<<gridSize, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:299:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:379:4: note: in instantiation of function template specialization 'FFT_GPU_multiple<FFT_256>' requested here
+                        FFT_GPU_multiple<FFT_256><<<gridSize_multiple, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:299:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:383:4: note: in instantiation of function template specialization 'FFT_GPU_multiple<FFT_512>' requested here
+                        FFT_GPU_multiple<FFT_512><<<gridSize_multiple, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:299:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:387:4: note: in instantiation of function template specialization 'FFT_GPU_multiple<FFT_1024>' requested here
+                        FFT_GPU_multiple<FFT_1024><<<gridSize_multiple, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:299:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:391:4: note: in instantiation of function template specialization 'FFT_GPU_multiple<FFT_2048>' requested here
+                        FFT_GPU_multiple<FFT_2048><<<gridSize_multiple, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:299:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:395:4: note: in instantiation of function template specialization 'FFT_GPU_multiple<FFT_4096>' requested here
+                        FFT_GPU_multiple<FFT_4096><<<gridSize_multiple, blockSize, FFT_size*8>>>(d_input, d_output);
+                        ^
+38 warnings generated when compiling for host.
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/hipcc-h419 -o FFT.exe FFT-GPU-32bit-Stockham.o FFT.o -lhipfft --rocm-path=/public/software/compiler/dtk/dtk-25.04.3 --offload-arch=gfx906
+dcc: warning: argument unused during compilation: '-nostdinc++' [-Wunused-command-line-argument]

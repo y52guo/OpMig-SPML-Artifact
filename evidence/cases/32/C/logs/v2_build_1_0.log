@@ -1,0 +1,597 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60
+command=["bash", "-x", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/boundx-build.sh"]
++ set -euo pipefail
++++ dirname -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/boundx-build.sh
+++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60
+++ pwd
++ BOUNDX_ROOT=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60
++ HIPCC=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/hipcc-h419
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/Fat-Clouds
++ rm -f -- run_fluid
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/hipcc-h419 -x hip fluid.cu -std=c++11 -o run_fluid --rocm-path=/public/software/compiler/dtk/dtk-25.04.3 --offload-arch=gfx906
+fluid.cufluid.cu::7070::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+fluid.cufluid.cu::152152::2525::  error: error: invalid operands to binary expression ('dim3' and 'dim3')invalid operands to binary expression ('dim3' and 'dim3')
+
+        sp = sp + blkDim*blkIdx - 1;        sp = sp + blkDim*blkIdx - 1;
+
+                  ~~~~~~^~~~~~~                  ~~~~~~^~~~~~~
+
+fluid.cufluid.cu::7373::2424::  note: note: candidate function not viable: no known conversion from 'dim3' to 'const uint3' (aka 'const HIP_vector_type<unsigned int, 3>') for 2nd argumentcandidate function not viable: no known conversion from 'dim3' to 'const uint3' (aka 'const HIP_vector_type<unsigned int, 3>') for 2nd argument
+
+inline __device__ int3 operator*(const dim3 a, const uint3 b) {
+inline __device__ int3 operator*(const dim3 a, const uint3 b) {                       ^
+
+                       ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h:/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h355::35515::15 :note:  candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_GridDim>::__X' for 1st argumentnote: 
+candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_GridDim>::__X' for 1st argument
+std::uint32_t operator*(__HIP_Coordinates<__HIP_GridDim>::__X,
+std::uint32_t operator*(__HIP_Coordinates<__HIP_GridDim>::__X,              ^
+
+              ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h:/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h361::36115::15 :note:  candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_BlockDim>::__X' for 1st argumentnote: 
+candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_BlockDim>::__X' for 1st argument
+std::uint32_t operator*(__HIP_Coordinates<__HIP_BlockDim>::__X,
+std::uint32_t operator*(__HIP_Coordinates<__HIP_BlockDim>::__X,              ^
+
+              ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h:/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h367::36715::15 :note:  candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_GridDim>::__Y' for 1st argumentnote: 
+candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_GridDim>::__Y' for 1st argument
+std::uint32_t operator*(__HIP_Coordinates<__HIP_GridDim>::__Y,
+std::uint32_t operator*(__HIP_Coordinates<__HIP_GridDim>::__Y,              ^
+
+              ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h:/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h373::37315::15 :note:  candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_BlockDim>::__Y' for 1st argumentnote: 
+candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_BlockDim>::__Y' for 1st argument
+std::uint32_t operator*(__HIP_Coordinates<__HIP_BlockDim>::__Y,std::uint32_t operator*(__HIP_Coordinates<__HIP_BlockDim>::__Y,
+
+              ^              ^
+
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h::379379::1515::  note: note: candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_GridDim>::__Z' for 1st argumentcandidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_GridDim>::__Z' for 1st argument
+
+std::uint32_t operator*(__HIP_Coordinates<__HIP_GridDim>::__Z,std::uint32_t operator*(__HIP_Coordinates<__HIP_GridDim>::__Z,
+
+              ^              ^
+
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h::385385::1515::  note: note: candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_BlockDim>::__Z' for 1st argumentcandidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_BlockDim>::__Z' for 1st argument
+
+std::uint32_t operator*(__HIP_Coordinates<__HIP_BlockDim>::__Z,std::uint32_t operator*(__HIP_Coordinates<__HIP_BlockDim>::__Z,
+
+              ^              ^
+
+./cutil_math.h./cutil_math.h::102102::3333::  note: note: candidate function not viable: no known conversion from 'dim3' to 'int2' (aka 'HIP_vector_type<int, 2>') for 1st argumentcandidate function not viable: no known conversion from 'dim3' to 'int2' (aka 'HIP_vector_type<int, 2>') for 1st argument
+
+inline __host__ __device__ int2 operator*(int2 a, int2 b)inline __host__ __device__ int2 operator*(int2 a, int2 b)
+
+                                ^                                ^
+
+./cutil_math.h./cutil_math.h::106106::3333::  note: note: candidate function not viable: no known conversion from 'dim3' to 'int2' (aka 'HIP_vector_type<int, 2>') for 1st argumentcandidate function not viable: no known conversion from 'dim3' to 'int2' (aka 'HIP_vector_type<int, 2>') for 1st argument
+
+inline __host__ __device__ int2 operator*(int2 a, int s)
+inline __host__ __device__ int2 operator*(int2 a, int s)                                ^
+
+                                ^./cutil_math.h
+:110./cutil_math.h::33110:: 33note: :candidate function not viable: no known conversion from 'dim3' to 'int' for 1st argument 
+note: candidate function not viable: no known conversion from 'dim3' to 'int' for 1st argumentinline __host__ __device__ int2 operator*(int s, int2 a)
+
+                                ^inline __host__ __device__ int2 operator*(int s, int2 a)
+
+                                ^./cutil_math.h
+:159./cutil_math.h:35: note: candidate function not viable: no known conversion from 'dim3' to 'float2' (aka 'HIP_vector_type<float, 2>') for 1st argument
+:inline __host__ __device__ float2 operator*(float2 a, float2 b)159
+:                                  ^35
+: ./cutil_math.hnote: :candidate function not viable: no known conversion from 'dim3' to 'float2' (aka 'HIP_vector_type<float, 2>') for 1st argument163
+:35inline __host__ __device__ float2 operator*(float2 a, float2 b):
+                                   ^note: 
+candidate function not viable: no known conversion from 'dim3' to 'float2' (aka 'HIP_vector_type<float, 2>') for 1st argument
+./cutil_math.h:inline __host__ __device__ float2 operator*(float2 a, float s)163
+:                                  ^35
+:./cutil_math.h :note: 167candidate function not viable: no known conversion from 'dim3' to 'float2' (aka 'HIP_vector_type<float, 2>') for 1st argument:
+35:inline __host__ __device__ float2 operator*(float2 a, float s) 
+note:                                   ^candidate function not viable: no known conversion from 'dim3' to 'float' for 1st argument
+
+./cutil_math.h:inline __host__ __device__ float2 operator*(float s, float2 a)167
+:                                  ^35
+: ./cutil_math.hnote: :candidate function not viable: no known conversion from 'dim3' to 'float' for 1st argument323
+:35inline __host__ __device__ float2 operator*(float s, float2 a):
+                                   ^note: 
+candidate function not viable: no known conversion from 'dim3' to 'float3' (aka 'HIP_vector_type<float, 3>') for 1st argument
+./cutil_math.h:inline __host__ __device__ float3 operator*(float3 a, float3 b)323
+:                                  ^35
+: ./cutil_math.hnote: :candidate function not viable: no known conversion from 'dim3' to 'float3' (aka 'HIP_vector_type<float, 3>') for 1st argument327
+:35inline __host__ __device__ float3 operator*(float3 a, float3 b):
+                                   ^note: 
+candidate function not viable: no known conversion from 'dim3' to 'float3' (aka 'HIP_vector_type<float, 3>') for 1st argument
+./cutil_math.h:inline __host__ __device__ float3 operator*(float3 a, float s)327
+:                                  ^35
+:./cutil_math.h :note: 331candidate function not viable: no known conversion from 'dim3' to 'float3' (aka 'HIP_vector_type<float, 3>') for 1st argument:
+35:inline __host__ __device__ float3 operator*(float3 a, float s) 
+note:                                   ^candidate function not viable: no known conversion from 'dim3' to 'float' for 1st argument
+
+./cutil_math.h:inline __host__ __device__ float3 operator*(float s, float3 a)331
+:                                  ^35
+: ./cutil_math.hnote: :candidate function not viable: no known conversion from 'dim3' to 'float' for 1st argument481
+:35inline __host__ __device__ float3 operator*(float s, float3 a):
+                                   ^note: 
+candidate function not viable: no known conversion from 'dim3' to 'float4' (aka 'HIP_vector_type<float, 4>') for 1st argument
+./cutil_math.h:inline __host__ __device__ float4 operator*(float4 a, float s)481
+:                                  ^35
+:./cutil_math.h :note: 485candidate function not viable: no known conversion from 'dim3' to 'float4' (aka 'HIP_vector_type<float, 4>') for 1st argument:
+35:inline __host__ __device__ float4 operator*(float4 a, float s) 
+note:                                   ^candidate function not viable: no known conversion from 'dim3' to 'float' for 1st argument
+
+./cutil_math.h:inline __host__ __device__ float4 operator*(float s, float4 a)485
+:                                  ^35
+: ./cutil_math.hnote: :candidate function not viable: no known conversion from 'dim3' to 'float' for 1st argument621
+:33inline __host__ __device__ float4 operator*(float s, float4 a):
+                                   ^note: 
+candidate function not viable: no known conversion from 'dim3' to 'int3' (aka 'HIP_vector_type<int, 3>') for 1st argument
+./cutil_math.h:inline __host__ __device__ int3 operator*(int3 a, int3 b)621
+:                                ^33
+: ./cutil_math.hnote: :candidate function not viable: no known conversion from 'dim3' to 'int3' (aka 'HIP_vector_type<int, 3>') for 1st argument625
+:33inline __host__ __device__ int3 operator*(int3 a, int3 b):
+                                 ^note: 
+candidate function not viable: no known conversion from 'dim3' to 'int3' (aka 'HIP_vector_type<int, 3>') for 1st argument
+./cutil_math.h:inline __host__ __device__ int3 operator*(int3 a, int s)625
+:                                ^33
+:./cutil_math.h :note: 629candidate function not viable: no known conversion from 'dim3' to 'int3' (aka 'HIP_vector_type<int, 3>') for 1st argument:
+33:inline __host__ __device__ int3 operator*(int3 a, int s) 
+note:                                 ^candidate function not viable: no known conversion from 'dim3' to 'int' for 1st argument
+
+./cutil_math.h:inline __host__ __device__ int3 operator*(int s, int3 a)629
+:                                ^33
+: ./cutil_math.hnote: :candidate function not viable: no known conversion from 'dim3' to 'int' for 1st argument720
+:34inline __host__ __device__ int3 operator*(int s, int3 a):
+                                 ^note: 
+candidate function not viable: no known conversion from 'dim3' to 'uint3' (aka 'HIP_vector_type<unsigned int, 3>') for 1st argument
+./cutil_math.h:inline __host__ __device__ uint3 operator*(uint3 a, uint3 b)720
+:                                 ^34
+: ./cutil_math.hnote: :candidate function not viable: no known conversion from 'dim3' to 'uint3' (aka 'HIP_vector_type<unsigned int, 3>') for 1st argument724
+:34inline __host__ __device__ uint3 operator*(uint3 a, uint3 b):
+                                  ^note: 
+candidate function not viable: no known conversion from 'dim3' to 'uint3' (aka 'HIP_vector_type<unsigned int, 3>') for 1st argument
+./cutil_math.h:inline __host__ __device__ uint3 operator*(uint3 a, uint s)724
+:                                 ^34
+:./cutil_math.h :note: 728candidate function not viable: no known conversion from 'dim3' to 'uint3' (aka 'HIP_vector_type<unsigned int, 3>') for 1st argument:
+34:inline __host__ __device__ uint3 operator*(uint3 a, uint s) 
+note:                                  ^candidate function not viable: no known conversion from 'dim3' to 'uint' (aka 'unsigned int') for 1st argument
+
+./cutil_math.h:inline __host__ __device__ uint3 operator*(uint s, uint3 a)728
+:                                 ^34
+: note: candidate function not viable: no known conversion from 'dim3' to 'uint' (aka 'unsigned int') for 1st argument
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.hinline __host__ __device__ uint3 operator*(uint s, uint3 a):
+786                                 ^:
+27: note: candidate template ignored: could not match 'HIP_vector_type<T, n>' against 'dim3'/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h
+:786    HIP_vector_type<T, n> operator*(:
+27                          ^:
+ note: /public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.hcandidate template ignored: could not match 'HIP_vector_type<T, n>' against 'dim3':
+795:    HIP_vector_type<T, n> operator*(27
+:                          ^ 
+note: candidate template ignored: could not match 'HIP_vector_type<T, n>' against 'dim3'
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h    HIP_vector_type<T, n> operator*(:
+795                          ^:
+27: note: candidate template ignored: could not match 'HIP_vector_type<T, n>' against 'dim3'
+    HIP_vector_type<T, n> operator*(
+                          ^
+fluid.cu:155:25: error: invalid operands to binary expression ('dim3' and 'dim3')
+fluid.cu        sp = sp + blkDim*blkIdx - 1;:
+155                  ~~~~~~^~~~~~~:
+25: fluid.cuerror: :invalid operands to binary expression ('dim3' and 'dim3')73
+:24        sp = sp + blkDim*blkIdx - 1;:
+                   ~~~~~~^~~~~~~note: 
+candidate function not viable: no known conversion from 'dim3' to 'const uint3' (aka 'const HIP_vector_type<unsigned int, 3>') for 2nd argument
+fluid.cuinline __device__ int3 operator*(const dim3 a, const uint3 b) {:
+73                       ^:
+24:/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h :note: 355candidate function not viable: no known conversion from 'dim3' to 'const uint3' (aka 'const HIP_vector_type<unsigned int, 3>') for 2nd argument:
+15:inline __device__ int3 operator*(const dim3 a, const uint3 b) { 
+note:                        ^candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_GridDim>::__X' for 1st argument
+
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h:std::uint32_t operator*(__HIP_Coordinates<__HIP_GridDim>::__X,355
+:              ^15
+: /public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.hnote: :candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_GridDim>::__X' for 1st argument361
+:15std::uint32_t operator*(__HIP_Coordinates<__HIP_GridDim>::__X,:
+               ^note: 
+candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_BlockDim>::__X' for 1st argument
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h:std::uint32_t operator*(__HIP_Coordinates<__HIP_BlockDim>::__X,361
+:              ^15
+: /public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.hnote: :candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_BlockDim>::__X' for 1st argument367
+:15std::uint32_t operator*(__HIP_Coordinates<__HIP_BlockDim>::__X,:
+               ^note: 
+candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_GridDim>::__Y' for 1st argument
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h:std::uint32_t operator*(__HIP_Coordinates<__HIP_GridDim>::__Y,367
+:              ^15
+:/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h :note: 373candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_GridDim>::__Y' for 1st argument:
+15:std::uint32_t operator*(__HIP_Coordinates<__HIP_GridDim>::__Y, 
+note:               ^candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_BlockDim>::__Y' for 1st argument
+
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.hstd::uint32_t operator*(__HIP_Coordinates<__HIP_BlockDim>::__Y,:
+373              ^:
+15:/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h :note: 379candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_BlockDim>::__Y' for 1st argument:
+15:std::uint32_t operator*(__HIP_Coordinates<__HIP_BlockDim>::__Y, 
+note:               ^candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_GridDim>::__Z' for 1st argument
+
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.hstd::uint32_t operator*(__HIP_Coordinates<__HIP_GridDim>::__Z,:
+379              ^:
+15:/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.h :note: 385candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_GridDim>::__Z' for 1st argument:
+15:std::uint32_t operator*(__HIP_Coordinates<__HIP_GridDim>::__Z, 
+note:               ^candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_BlockDim>::__Z' for 1st argument
+
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_runtime.hstd::uint32_t operator*(__HIP_Coordinates<__HIP_BlockDim>::__Z,:
+385              ^:
+15:./cutil_math.h :note: 102candidate function not viable: no known conversion from 'dim3' to '__HIP_Coordinates<__HIP_BlockDim>::__Z' for 1st argument:
+33:std::uint32_t operator*(__HIP_Coordinates<__HIP_BlockDim>::__Z, 
+note:               ^candidate function not viable: no known conversion from 'dim3' to 'int2' (aka 'HIP_vector_type<int, 2>') for 1st argument
+
+./cutil_math.hinline __host__ __device__ int2 operator*(int2 a, int2 b):
+102                                ^:
+33:./cutil_math.h :note: 106candidate function not viable: no known conversion from 'dim3' to 'int2' (aka 'HIP_vector_type<int, 2>') for 1st argument:
+33:inline __host__ __device__ int2 operator*(int2 a, int2 b) 
+note:                                 ^candidate function not viable: no known conversion from 'dim3' to 'int2' (aka 'HIP_vector_type<int, 2>') for 1st argument
+
+inline __host__ __device__ int2 operator*(int2 a, int s)./cutil_math.h
+:                                ^106
+:33./cutil_math.h:: 110note: :candidate function not viable: no known conversion from 'dim3' to 'int2' (aka 'HIP_vector_type<int, 2>') for 1st argument33
+: inline __host__ __device__ int2 operator*(int2 a, int s)note: 
+candidate function not viable: no known conversion from 'dim3' to 'int' for 1st argument                                ^
+
+inline __host__ __device__ int2 operator*(int s, int2 a)./cutil_math.h
+:                                ^110
+:33./cutil_math.h:: 159note: :candidate function not viable: no known conversion from 'dim3' to 'int' for 1st argument35
+: inline __host__ __device__ int2 operator*(int s, int2 a)note: 
+candidate function not viable: no known conversion from 'dim3' to 'float2' (aka 'HIP_vector_type<float, 2>') for 1st argument                                ^
+
+inline __host__ __device__ float2 operator*(float2 a, float2 b)./cutil_math.h
+:                                  ^159
+:./cutil_math.h35::163 :note: 35candidate function not viable: no known conversion from 'dim3' to 'float2' (aka 'HIP_vector_type<float, 2>') for 1st argument:
+ note: inline __host__ __device__ float2 operator*(float2 a, float2 b)candidate function not viable: no known conversion from 'dim3' to 'float2' (aka 'HIP_vector_type<float, 2>') for 1st argument
+
+                                  ^
+inline __host__ __device__ float2 operator*(float2 a, float s)
+./cutil_math.h                                  ^:
+163./cutil_math.h::35167:: 35note: :candidate function not viable: no known conversion from 'dim3' to 'float2' (aka 'HIP_vector_type<float, 2>') for 1st argument 
+note: candidate function not viable: no known conversion from 'dim3' to 'float' for 1st argumentinline __host__ __device__ float2 operator*(float2 a, float s)
+
+                                  ^inline __host__ __device__ float2 operator*(float s, float2 a)
+
+                                  ^./cutil_math.h
+:167./cutil_math.h::35323:: 35note: :candidate function not viable: no known conversion from 'dim3' to 'float' for 1st argument 
+note: candidate function not viable: no known conversion from 'dim3' to 'float3' (aka 'HIP_vector_type<float, 3>') for 1st argumentinline __host__ __device__ float2 operator*(float s, float2 a)
+
+                                  ^inline __host__ __device__ float3 operator*(float3 a, float3 b)
+
+                                  ^./cutil_math.h
+:323./cutil_math.h::35327:: 35note: :candidate function not viable: no known conversion from 'dim3' to 'float3' (aka 'HIP_vector_type<float, 3>') for 1st argument 
+note: candidate function not viable: no known conversion from 'dim3' to 'float3' (aka 'HIP_vector_type<float, 3>') for 1st argumentinline __host__ __device__ float3 operator*(float3 a, float3 b)
+
+                                  ^inline __host__ __device__ float3 operator*(float3 a, float s)
+
+                                  ^./cutil_math.h
+:./cutil_math.h327::33135::35 :note:  candidate function not viable: no known conversion from 'dim3' to 'float3' (aka 'HIP_vector_type<float, 3>') for 1st argumentnote: 
+candidate function not viable: no known conversion from 'dim3' to 'float' for 1st argument
+inline __host__ __device__ float3 operator*(float3 a, float s)
+inline __host__ __device__ float3 operator*(float s, float3 a)                                  ^
+
+                                  ^./cutil_math.h
+:331./cutil_math.h::35481:: 35note: :candidate function not viable: no known conversion from 'dim3' to 'float' for 1st argument 
+note: candidate function not viable: no known conversion from 'dim3' to 'float4' (aka 'HIP_vector_type<float, 4>') for 1st argumentinline __host__ __device__ float3 operator*(float s, float3 a)
+
+                                  ^inline __host__ __device__ float4 operator*(float4 a, float s)
+
+                                  ^./cutil_math.h
+:./cutil_math.h481::48535::35 :note:  candidate function not viable: no known conversion from 'dim3' to 'float4' (aka 'HIP_vector_type<float, 4>') for 1st argumentnote: 
+candidate function not viable: no known conversion from 'dim3' to 'float' for 1st argument
+inline __host__ __device__ float4 operator*(float4 a, float s)
+inline __host__ __device__ float4 operator*(float s, float4 a)                                  ^
+
+                                  ^
+./cutil_math.h:./cutil_math.h485::62135::33 :note:  candidate function not viable: no known conversion from 'dim3' to 'float' for 1st argumentnote: 
+candidate function not viable: no known conversion from 'dim3' to 'int3' (aka 'HIP_vector_type<int, 3>') for 1st argument
+inline __host__ __device__ float4 operator*(float s, float4 a)
+inline __host__ __device__ int3 operator*(int3 a, int3 b)                                  ^
+
+                                ^
+./cutil_math.h:./cutil_math.h621::62533::33 :note:  candidate function not viable: no known conversion from 'dim3' to 'int3' (aka 'HIP_vector_type<int, 3>') for 1st argumentnote: 
+candidate function not viable: no known conversion from 'dim3' to 'int3' (aka 'HIP_vector_type<int, 3>') for 1st argument
+inline __host__ __device__ int3 operator*(int3 a, int3 b)
+inline __host__ __device__ int3 operator*(int3 a, int s)                                ^
+
+                                ^./cutil_math.h
+:./cutil_math.h625::62933::33 :note:  candidate function not viable: no known conversion from 'dim3' to 'int3' (aka 'HIP_vector_type<int, 3>') for 1st argumentnote: 
+candidate function not viable: no known conversion from 'dim3' to 'int' for 1st argument
+inline __host__ __device__ int3 operator*(int3 a, int s)
+inline __host__ __device__ int3 operator*(int s, int3 a)                                ^
+
+                                ^./cutil_math.h
+:629./cutil_math.h::33720:: 34note: :candidate function not viable: no known conversion from 'dim3' to 'int' for 1st argument 
+note: candidate function not viable: no known conversion from 'dim3' to 'uint3' (aka 'HIP_vector_type<unsigned int, 3>') for 1st argumentinline __host__ __device__ int3 operator*(int s, int3 a)
+
+                                ^inline __host__ __device__ uint3 operator*(uint3 a, uint3 b)
+
+                                 ^./cutil_math.h
+:720./cutil_math.h::34724:: 34note: :candidate function not viable: no known conversion from 'dim3' to 'uint3' (aka 'HIP_vector_type<unsigned int, 3>') for 1st argument 
+note: candidate function not viable: no known conversion from 'dim3' to 'uint3' (aka 'HIP_vector_type<unsigned int, 3>') for 1st argumentinline __host__ __device__ uint3 operator*(uint3 a, uint3 b)
+
+                                 ^inline __host__ __device__ uint3 operator*(uint3 a, uint s)
+
+                                 ^./cutil_math.h
+:724./cutil_math.h::34728:: 34note: :candidate function not viable: no known conversion from 'dim3' to 'uint3' (aka 'HIP_vector_type<unsigned int, 3>') for 1st argument 
+note: candidate function not viable: no known conversion from 'dim3' to 'uint' (aka 'unsigned int') for 1st argument
+inline __host__ __device__ uint3 operator*(uint3 a, uint s)inline __host__ __device__ uint3 operator*(uint s, uint3 a)
+
+                                 ^                                 ^
+
+./cutil_math.h/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h::728786::3427::  note: note: candidate function not viable: no known conversion from 'dim3' to 'uint' (aka 'unsigned int') for 1st argumentcandidate template ignored: could not match 'HIP_vector_type<T, n>' against 'dim3'
+
+inline __host__ __device__ uint3 operator*(uint s, uint3 a)    HIP_vector_type<T, n> operator*(
+
+                                 ^                          ^
+
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h::786795::2727::  note: note: candidate template ignored: could not match 'HIP_vector_type<T, n>' against 'dim3'candidate template ignored: could not match 'HIP_vector_type<T, n>' against 'dim3'
+
+    HIP_vector_type<T, n> operator*(    HIP_vector_type<T, n> operator*(
+
+                          ^                          ^
+
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:795:27: note: candidate template ignored: could not match 'HIP_vector_type<T, n>' against 'dim3'
+    HIP_vector_type<T, n> operator*(
+                          ^
+fluid.cufluid.cu::493493::1313::  error: error: use of overloaded operator '+=' is ambiguous (with operand types 'float3' (aka 'HIP_vector_type<float, 3>') and 'float3')use of overloaded operator '+=' is ambiguous (with operand types 'float3' (aka 'HIP_vector_type<float, 3>') and 'float3')
+
+    ray_pos += v_center;
+    ray_pos += v_center;    ~~~~~~~ ^  ~~~~~~~~
+
+    ~~~~~~~ ^  ~~~~~~~~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h520::52026::26 :note:  candidate functionnote: 
+candidate function
+        HIP_vector_type& operator+=(const HIP_vector_type& x) noexcept
+        HIP_vector_type& operator+=(const HIP_vector_type& x) noexcept                         ^
+
+                         ^./cutil_math.h
+:./cutil_math.h303::30333::33 :note:  candidate functionnote: 
+candidate function
+inline __host__ __device__ void operator+=(float3 &a, float3 b)
+inline __host__ __device__ void operator+=(float3 &a, float3 b)                                ^
+
+                                ^
+fluid.cufluid.cu::509509::1717::  error: error: use of overloaded operator '+=' is ambiguous (with operand types 'float3' (aka 'HIP_vector_type<float, 3>') and 'float3')use of overloaded operator '+=' is ambiguous (with operand types 'float3' (aka 'HIP_vector_type<float, 3>') and 'float3')
+
+        ray_pos += ray_dir*step_size;        ray_pos += ray_dir*step_size;
+
+        ~~~~~~~ ^  ~~~~~~~~~~~~~~~~~        ~~~~~~~ ^  ~~~~~~~~~~~~~~~~~
+
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h::520520::2626::  note: note: candidate functioncandidate function
+
+        HIP_vector_type& operator+=(const HIP_vector_type& x) noexcept        HIP_vector_type& operator+=(const HIP_vector_type& x) noexcept
+
+                         ^                         ^
+
+./cutil_math.h./cutil_math.h::303303::3333::  note: note: candidate functioncandidate function
+
+inline __host__ __device__ void operator+=(float3 &a, float3 b)inline __host__ __device__ void operator+=(float3 &a, float3 b)
+
+                                ^                                ^
+
+fluid.cufluid.cu::516516::2121::  error: error: use of overloaded operator '+=' is ambiguous (with operand types 'float3' (aka 'HIP_vector_type<float, 3>') and 'float3')use of overloaded operator '+=' is ambiguous (with operand types 'float3' (aka 'HIP_vector_type<float, 3>') and 'float3')
+
+            occ_pos += dir_to_light*step_size;            occ_pos += dir_to_light*step_size;
+
+            ~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~            ~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~
+
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h::520520::2626::  note: note: candidate functioncandidate function
+
+        HIP_vector_type& operator+=(const HIP_vector_type& x) noexcept        HIP_vector_type& operator+=(const HIP_vector_type& x) noexcept
+
+                         ^                         ^
+
+./cutil_math.h./cutil_math.h::303303::3333::  note: note: candidate functioncandidate function
+
+inline __host__ __device__ void operator+=(float3 &a, float3 b)inline __host__ __device__ void operator+=(float3 &a, float3 b)
+
+                                ^                                ^
+
+fluid.cu:fluid.cu119::11921::21 :error:  use of overloaded operator '+=' is ambiguous (with operand types 'HIP_vector_type<float, 3>' and 'float3' (aka 'HIP_vector_type<float, 3>'))error: 
+use of overloaded operator '+=' is ambiguous (with operand types 'HIP_vector_type<float, 3>' and 'float3' (aka 'HIP_vector_type<float, 3>'))
+                sum += abs(float(1-a)-dif.x) *
+                sum += abs(float(1-a)-dif.x) *                ~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~
+
+                ~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~
+fluid.cufluid.cu::271271::50:50 :note:  in instantiation of function template specialization 'get_cellF<HIP_vector_type<float, 3>>' requested herenote: 
+in instantiation of function template specialization 'get_cellF<HIP_vector_type<float, 3>>' requested here
+    dest[ get_voxel(x,y,z, vd) ] = dissipation * get_cellF(np, vd, source);    dest[ get_voxel(x,y,z, vd) ] = dissipation * get_cellF(np, vd, source);
+
+                                                 ^                                                 ^
+
+fluid.cufluid.cu::380380::55::  note: note: in instantiation of function template specialization 'advection<HIP_vector_type<float, 3>, HIP_vector_type<float, 3>>' requested herein instantiation of function template specialization 'advection<HIP_vector_type<float, 3>, HIP_vector_type<float, 3>>' requested here
+
+    advection<<<grid,block>>>(    advection<<<grid,block>>>(
+
+    ^    ^
+
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h::520520::2626::  note: note: candidate functioncandidate function
+
+        HIP_vector_type& operator+=(const HIP_vector_type& x) noexcept        HIP_vector_type& operator+=(const HIP_vector_type& x) noexcept
+
+                         ^                         ^
+
+./cutil_math.h./cutil_math.h::303303::3333::  note: note: candidate functioncandidate function
+
+inline __host__ __device__ void operator+=(float3 &a, float3 b)inline __host__ __device__ void operator+=(float3 &a, float3 b)
+
+                                ^                                ^
+
+fluid.cufluid.cu::205205::55::  error: error: no matching function for call to 'load_shared'no matching function for call to 'load_shared'
+
+    load_shared(    load_shared(
+
+    ^~~~~~~~~~~    ^~~~~~~~~~~
+
+fluid.cufluid.cu::425425::55::  note: note: in instantiation of function template specialization 'divergence<HIP_vector_type<float, 3>, float>' requested herein instantiation of function template specialization 'divergence<HIP_vector_type<float, 3>, float>' requested here
+
+    divergence<<<grid,block>>>(    divergence<<<grid,block>>>(
+
+    ^    ^
+
+fluid.cufluid.cu::143143::1717::  note: note: candidate function template not viable: no known conversion from 'const __hip_builtin_blockDim_t' to 'dim3' for 1st argumentcandidate function template not viable: no known conversion from 'const __hip_builtin_blockDim_t' to 'dim3' for 1st argument
+
+__device__ void load_shared(dim3 blkDim, dim3 blkIdx, __device__ void load_shared(dim3 blkDim, dim3 blkIdx, 
+
+                ^                ^
+
+fluid.cufluid.cu::212212::1010::  error: error: no matching function for call to 'read_shared'no matching function for call to 'read_shared'
+
+         read_shared(loc, threadIdx, s_dims, padding,  1,  0,  0).x;         read_shared(loc, threadIdx, s_dims, padding,  1,  0,  0).x;
+
+         ^~~~~~~~~~~         ^~~~~~~~~~~
+
+fluid.cufluid.cu::136136::2121::  note: note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentcandidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+
+inline __device__ T read_shared(T *mem, dim3 c, 
+inline __device__ T read_shared(T *mem, dim3 c,                     ^
+
+                    ^
+fluid.cu:fluid.cu213::21310::10 :error:  no matching function for call to 'read_shared'error: 
+no matching function for call to 'read_shared'
+    d -= read_shared(loc, threadIdx, s_dims, padding, -1,  0,  0).x;
+    d -= read_shared(loc, threadIdx, s_dims, padding, -1,  0,  0).x;         ^~~~~~~~~~~
+
+         ^~~~~~~~~~~
+fluid.cu:fluid.cu136::13621::21 :note:  candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentnote: 
+candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+inline __device__ T read_shared(T *mem, dim3 c, 
+inline __device__ T read_shared(T *mem, dim3 c,                     ^
+
+                    ^
+fluid.cu:fluid.cu214::21410::10 :error:  no matching function for call to 'read_shared'error: 
+no matching function for call to 'read_shared'
+    d += read_shared(loc, threadIdx, s_dims, padding,  0,  1,  0).y;
+    d += read_shared(loc, threadIdx, s_dims, padding,  0,  1,  0).y;         ^~~~~~~~~~~
+
+         ^~~~~~~~~~~
+fluid.cu:fluid.cu136::13621::21 :note:  candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentnote: 
+candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+inline __device__ T read_shared(T *mem, dim3 c, 
+inline __device__ T read_shared(T *mem, dim3 c,                     ^
+
+                    ^
+fluid.cufluid.cu::215215::1010::  error: error: no matching function for call to 'read_shared'no matching function for call to 'read_shared'
+
+    d -= read_shared(loc, threadIdx, s_dims, padding,  0, -1,  0).y;    d -= read_shared(loc, threadIdx, s_dims, padding,  0, -1,  0).y;
+
+         ^~~~~~~~~~~         ^~~~~~~~~~~
+
+fluid.cufluid.cu::136136::2121::  note: note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentcandidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+
+inline __device__ T read_shared(T *mem, dim3 c, inline __device__ T read_shared(T *mem, dim3 c, 
+
+                    ^                    ^
+
+fluid.cufluid.cu::216216::10: error: no matching function for call to 'read_shared'
+10    d += read_shared(loc, threadIdx, s_dims, padding,  0,  0,  1).z;:
+          ^~~~~~~~~~~error: 
+no matching function for call to 'read_shared'
+fluid.cu:    d += read_shared(loc, threadIdx, s_dims, padding,  0,  0,  1).z;136
+:         ^~~~~~~~~~~21
+: fluid.cunote: :candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument136
+:21inline __device__ T read_shared(T *mem, dim3 c, :
+                     ^note: 
+candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+inline __device__ T read_shared(T *mem, dim3 c, 
+                    ^fluid.cu
+:217:10: error: no matching function for call to 'read_shared'fluid.cu
+:217    d -= read_shared(loc, threadIdx, s_dims, padding,  0,  0, -1).z;:
+10         ^~~~~~~~~~~:
+ error: fluid.cuno matching function for call to 'read_shared':
+136:    d -= read_shared(loc, threadIdx, s_dims, padding,  0,  0, -1).z;21
+:         ^~~~~~~~~~~ 
+note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentfluid.cu
+:136inline __device__ T read_shared(T *mem, dim3 c, :
+21                    ^:
+ note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+inline __device__ T read_shared(T *mem, dim3 c, 
+                    ^
+fluid.cu:173:5: error: fluid.cuno matching function for call to 'load_shared':
+173    load_shared(:
+5    ^~~~~~~~~~~:
+ fluid.cuerror: :no matching function for call to 'load_shared'437
+:    load_shared(9
+:    ^~~~~~~~~~~ 
+note: fluid.cuin instantiation of function template specialization 'pressure_solve<float>' requested here:
+437:        pressure_solve<<<grid,block>>>( 9
+:        ^ 
+note: in instantiation of function template specialization 'pressure_solve<float>' requested herefluid.cu
+:143        pressure_solve<<<grid,block>>>( :
+17        ^:
+ note: fluid.cucandidate function template not viable: no known conversion from 'const __hip_builtin_blockDim_t' to 'dim3' for 1st argument:
+143:__device__ void load_shared(dim3 blkDim, dim3 blkIdx, 17
+:                ^ 
+note: candidate function template not viable: no known conversion from 'const __hip_builtin_blockDim_t' to 'dim3' for 1st argument
+__device__ void load_shared(dim3 blkDim, dim3 blkIdx, 
+                ^
+fluid.cu:182:14: fluid.cuerror: :no matching function for call to 'read_shared'182
+:14             read_shared(loc, threadIdx, s_dims, padding, -1,  0,  0);:
+              ^~~~~~~~~~~error: 
+no matching function for call to 'read_shared'
+fluid.cu:             read_shared(loc, threadIdx, s_dims, padding, -1,  0,  0);136
+:             ^~~~~~~~~~~21
+: fluid.cunote: :candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument136
+:21inline __device__ T read_shared(T *mem, dim3 c, :
+                     ^note: 
+candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+inline __device__ T read_shared(T *mem, dim3 c, 
+                    ^
+fluid.cu:183:14:fluid.cu :error: 183no matching function for call to 'read_shared'
+:    p_sum += read_shared(loc, threadIdx, s_dims, padding,  1,  0,  0);14
+:             ^~~~~~~~~~~ 
+error: no matching function for call to 'read_shared'fluid.cu
+:136:    p_sum += read_shared(loc, threadIdx, s_dims, padding,  1,  0,  0);21
+:             ^~~~~~~~~~~ 
+note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentfluid.cu
+:136inline __device__ T read_shared(T *mem, dim3 c, :
+21                    ^:
+ note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+inline __device__ T read_shared(T *mem, dim3 c, fluid.cu
+:                    ^184
+:14: error: no matching function for call to 'read_shared'
+fluid.cu    p_sum += read_shared(loc, threadIdx, s_dims, padding,  0, -1,  0);:
+184             ^~~~~~~~~~~:
+14:fluid.cu :error: 136no matching function for call to 'read_shared':
+21:     p_sum += read_shared(loc, threadIdx, s_dims, padding,  0, -1,  0);note: 
+candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument             ^~~~~~~~~~~
+
+inline __device__ T read_shared(T *mem, dim3 c, fluid.cu
+:                    ^136
+:21: note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+fluid.cuinline __device__ T read_shared(T *mem, dim3 c, :
+185                    ^:
+14: error: no matching function for call to 'read_shared'
+fluid.cu    p_sum += read_shared(loc, threadIdx, s_dims, padding,  0,  1,  0);:
+185             ^~~~~~~~~~~:
+14:fluid.cu :error: 136no matching function for call to 'read_shared':
+21:     p_sum += read_shared(loc, threadIdx, s_dims, padding,  0,  1,  0);note: 
+candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument             ^~~~~~~~~~~
+
+inline __device__ T read_shared(T *mem, dim3 c, 
+fluid.cu                    ^:
+136:21: note: fluid.cucandidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument:
+186:inline __device__ T read_shared(T *mem, dim3 c, 14
+:                    ^ 
+error: no matching function for call to 'read_shared'
+    p_sum += read_shared(loc, threadIdx, s_dims, padding,  0,  0, -1);fluid.cu
+:             ^~~~~~~~~~~186
+:14fluid.cu:: 136error: :no matching function for call to 'read_shared'21
+:     p_sum += read_shared(loc, threadIdx, s_dims, padding,  0,  0, -1);note: 
+candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument             ^~~~~~~~~~~
+
+inline __device__ T read_shared(T *mem, dim3 c, fluid.cu
+:                    ^136
+:21: note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+inline __device__ T read_shared(T *mem, dim3 c, fatal error: 
+too many errors emitted, stopping now [-ferror-limit=]                    ^
+
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+1 warning and 20 errors generated when compiling for gfx906.
+1 warning and 20 errors generated when compiling for gfx926.

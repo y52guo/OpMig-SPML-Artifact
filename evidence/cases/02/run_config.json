@@ -1,0 +1,96 @@
+{
+  "run_id": "pilot02-smoke-01",
+  "created_at": "2026-10-12T02:00:39+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 16000,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 2,
+    "max_pair_attempts": 3
+  },
+  "repository": {
+    "repo_id": "02_CUDA_FDTD_2D_acoustic_wave_propagation",
+    "zip_sha256": "e230c89fb56643e76f5f6938cd899736bd7818701a878c33714624a11fca90a2",
+    "manifest_sha256": "0ce474b95bdc39f30cd0d9699e45bdf5db3ee2c07c57907a6794e16221e9003f",
+    "inventory_sha256": "d8957a65043c8b0edcf8a870a73115f0b3aa1ef70927c888d102fa2e0d945a1d",
+    "file_count": 7,
+    "cuda_files": [
+      "cuwaveprop2d.cu"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "cuwaveprop2d",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "cuwaveprop2d.cu"
+          ],
+          "executable": "cuwaveprop2d",
+          "cuda_argv": [
+            "nvcc",
+            "-O3",
+            "-use_fast_math",
+            "cuwaveprop2d.cu",
+            "-o",
+            "cuwaveprop2d"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-O3",
+            "-ffast-math",
+            "cuwaveprop2d.cu",
+            "-o",
+            "cuwaveprop2d"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: README build command, unchanged for CUDA. The HIP command is stated explicitly because '-use_fast_math' is an nvcc option that clang-based hipcc does not accept; it is replaced by its clang counterpart '-ffast-math'. Same source, same -O3, same output."
+          ]
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [],
+      "sha256": "c777f6dd06dc7e09acf204a88acc9c7c5e12e240101204f2f057ae618b0d397a"
+    },
+    "tests": [
+      {
+        "name": "run_default",
+        "target": "cuwaveprop2d",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": 120
+      }
+    ],
+    "tests_sha256": "1b83f1d744e3ed7222976eeb0d24708558fc6289a6980aad9addddb8027fabc9"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

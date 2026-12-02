@@ -1,0 +1,36 @@
+{
+  "github_url": "https://github.com/mshadkhah/CLIP",
+  "commit": "111e1969388b6430350a30fa0551a7a9aefa8731",
+  "repo_id": "reuse006_CLIP",
+  "zip": "reuse006_original_cuda.zip",
+  "zip_sha256": "da9e18ddc7127cd098263fd6db5f351c15d3bb655f8068739b3bd135af4088c9",
+  "tests": [
+    {
+      "name": "clip_two_step_gpu",
+      "target": "clip_physics",
+      "arguments": [],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "CLIP_ORIGINAL_GPU_TWO_STEPS_FINITE_VTS_PASS"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/clip_verify.cu",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse006_20261026T161101/assets/clip_verify.cu",
+      "sha256": "a4c6887850d4704c52f5e3ecd5ba26019dadeddef7604dcc9ceb21d0012aa2a6"
+    },
+    {
+      "path": ".boundx_paper/harness/clip_case/config.txt",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse006_20261026T161101/assets/config.txt",
+      "sha256": "910decee3c0517910afc5c2226ba6698c18f6fd522ee4b4ffe648320cab7189d"
+    }
+  ],
+  "adaptations": [
+    "Complete original static-library and executable source graph; default upstream 2D, double-precision configuration.",
+    "All original CUDA headers, including includes.h, included in the migration inventory.",
+    "Same existing C finite two-timestep configuration; protected wrapper checks actual finite ASCII VTS output and GPU synchronization; original algorithm unchanged.",
+    "Protected finite-run input is placed below the required .boundx_paper/harness prefix; same config bytes and original algorithm.",
+    "Use the protocol CUDA-surface detector's exact migration inventory; all original host-only CUDA-extension files remain byte-identical and are compiled in the complete mandatory source graph."
+  ]
+}

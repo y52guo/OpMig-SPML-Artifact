@@ -1,0 +1,109 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "bench29-throughput-v1-20261023T170227-e36ea7",
+  "sample_id": "29_lbvh",
+  "repo_id": "29_lbvh",
+  "condition": "rag-repair",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "b934717f05ee57a87ed4d604f41d4d9ef75e463666e4670616f6eee50b81c906",
+  "manifest_sha256": "2317b011da24b65af9bce2c8dc382134b41a5a93af88262b9bba59986fc53ce1",
+  "inventory_sha256": "d77b3d16e4515ff85263de41784509d9979358e4e5b94b9fa5cbf59138ad718e",
+  "plan_sha256": "89a96aae39f77009781cd5c170c4e3da670775dc0133469cc88a577599d4eb11",
+  "tests_sha256": "8f772bfdfe7695d5873bfe345caa21d9bce252ed8774f650acf21de0343a2cd8",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": "deepseek-v4-pro-0813",
+  "temperature": 0.1,
+  "max_tokens": 65536,
+  "prompt_template_sha256": "e137f1eb0f7fb72cfece3ee8be6aa02ffdad00f9e169b0da863cd77a8d05cd87",
+  "hipify_methods": [],
+  "cuda_files": [
+    "lbvh/aabb.cuh",
+    "lbvh/bvh.cuh",
+    "lbvh/morton_code.cuh",
+    "lbvh/predicator.cuh",
+    "lbvh/query.cuh",
+    "lbvh/utility.cuh",
+    "main.cu"
+  ],
+  "targets": [
+    {
+      "target": "lbvh",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 2,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "bench29-throughput-v1-20261023T170227-e36ea7.29_lbvh.rag-repair.lbvh.b2-21670420cb44",
+      "command": "hipcc -include thrust/unique.h -x hip -std=c++14 -O2 -o build/lbvh main.cu",
+      "returncode": 0,
+      "elapsed_ms": 42748,
+      "at": "2026-10-23T09:22:44+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "main.cu"
+      ],
+      "executable": "build/lbvh",
+      "hip_command": [
+        "hipcc",
+        "-include",
+        "thrust/unique.h",
+        "-x",
+        "hip",
+        "-std=c++14",
+        "-O2",
+        "-o",
+        "build/lbvh",
+        "main.cu"
+      ],
+      "build_attempts": 2
+    }
+  ],
+  "build_verdict": "BUILD_PASS",
+  "mandatory_targets": [
+    "lbvh"
+  ],
+  "tests": [
+    {
+      "name": "lbvh_finite",
+      "target": "lbvh",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 106 bytes including 'testing query_host:overlap'; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 246,
+      "run_limit_requested": null,
+      "run_limit_applied": null,
+      "stdout_sha256": "9a37ccc62c2770991c29529608ee6f6e5b695030f775fa0c910865a5e5797696",
+      "stdout_bytes": 106
+    }
+  ],
+  "functional_verdict": "SMOKE_PASS",
+  "repair_enabled": true,
+  "max_repair_rounds": 3,
+  "repair_trigger": "hip_compile_failure",
+  "repair_rounds": 1,
+  "repair_stop_reason": "COMPILED",
+  "post_compile_repair_rounds": 0,
+  "failure_stage": null,
+  "failure_class": null,
+  "failure_detail": null,
+  "started_at": "2026-10-23T09:09:57+00:00",
+  "finished_at": "2026-10-23T09:23:27+00:00",
+  "duration_seconds": 809.833,
+  "candidate_zip_sha256": "57cd17caa124e25e33f6577e1e1c93ce390f5f663ad88c92ea44860b874fbe47",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 1,
+  "optional_targets_built": 0
+}

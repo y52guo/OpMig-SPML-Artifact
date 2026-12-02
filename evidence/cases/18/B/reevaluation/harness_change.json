@@ -1,0 +1,53 @@
+{
+  "before": [
+    "hipcc",
+    "-x",
+    "hip",
+    "-std=c++20",
+    "-Iinclude",
+    "-I.boundx_paper/harness/deps/raylib/include",
+    "-fgpu-rdc",
+    "-o",
+    "build/SPH_CUDA",
+    "src/kernels.cu",
+    "src/main.cu",
+    "src/renderer.cu",
+    ".boundx_paper/harness/deps/raylib/lib/libraylib.a",
+    "-ldl",
+    "-lpthread",
+    "-lm",
+    "-lrt",
+    "-L.boundx_paper/harness/deps/raylib/lib",
+    "-lGL",
+    "-lX11"
+  ],
+  "after": [
+    "hipcc",
+    "-x",
+    "hip",
+    "-std=c++20",
+    "-Iinclude",
+    "-I.boundx_paper/harness/deps/raylib/include",
+    "-fgpu-rdc",
+    "-o",
+    "build/SPH_CUDA",
+    "src/kernels.cu",
+    "src/main.cu",
+    "src/renderer.cu",
+    "-x",
+    "none",
+    ".boundx_paper/harness/deps/raylib/lib/libraylib.a",
+    "-ldl",
+    "-lpthread",
+    "-lm",
+    "-lrt",
+    "-L/usr/lib/x86_64-linux-gnu",
+    "-L.boundx_paper/harness/deps/raylib/lib",
+    "-l:libGL.so.1",
+    "-l:libX11.so.6"
+  ],
+  "only_change": "reset -x none before static archive; prefer existing VM24 ABI-compatible GL/X11 by SONAME; frozen raylib static archive unchanged",
+  "mandatory_targets": [
+    "SPH_CUDA"
+  ]
+}

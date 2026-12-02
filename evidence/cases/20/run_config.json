@@ -1,0 +1,171 @@
+{
+  "run_id": "bench26-throughput-v1-20261022T193100-6d5482",
+  "created_at": "2026-10-22T11:31:10+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "26_cuda-multigrid",
+    "zip_sha256": "6eaff8301ed7259d7aaeb604ac05ef9f7d16dfb73d2cde0fda6c091adc99bb91",
+    "manifest_sha256": "969e49e029da9c32a5eaf54cd2253c9c3ef4f52ec20c7ae5c43b0271499079f8",
+    "inventory_sha256": "4f91b2c7da777437d0b8d979b6b835d26396f540c2fb7e42e767fa08063bd4db",
+    "file_count": 12,
+    "cuda_files": [
+      "src/definitions.cuh",
+      "src/grid.cuh",
+      "src/poisson.cuh",
+      "test/test_grid.cu",
+      "test/test_poisson.cu"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "test_grid",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "test/test_grid.cu"
+          ],
+          "executable": "build/test_grid",
+          "cuda_argv": [
+            "nvcc",
+            "-O3",
+            "-g",
+            "--use_fast_math",
+            "-Xcompiler",
+            "-fopenmp",
+            "-std=c++11",
+            "-arch=sm_70",
+            "-Isrc",
+            "-Itest",
+            "-o",
+            "build/test_grid",
+            "test/test_grid.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-O3",
+            "-g",
+            "-ffast-math",
+            "-fopenmp",
+            "-std=c++11",
+            "-Isrc",
+            "-Itest",
+            "-o",
+            "build/test_grid",
+            "test/test_grid.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Explicit expansion of the frozen upstream build/source graph; see reviewed_build_basis"
+          ],
+          "staged": {}
+        },
+        {
+          "name": "test_poisson",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "test/test_poisson.cu"
+          ],
+          "executable": "build/test_poisson",
+          "cuda_argv": [
+            "nvcc",
+            "-O3",
+            "-g",
+            "--use_fast_math",
+            "-Xcompiler",
+            "-fopenmp",
+            "-std=c++11",
+            "-arch=sm_70",
+            "-Isrc",
+            "-Itest",
+            "-o",
+            "build/test_poisson",
+            "test/test_poisson.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-O3",
+            "-g",
+            "-ffast-math",
+            "-fopenmp",
+            "-std=c++11",
+            "-Isrc",
+            "-Itest",
+            "-o",
+            "build/test_poisson",
+            "test/test_poisson.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Explicit expansion of the frozen upstream build/source graph; see reviewed_build_basis"
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "src/definitions.cuh",
+        "src/grid.cuh",
+        "src/poisson.cuh"
+      ],
+      "sha256": "30f51578d5d2e7e0f5f742138edc98c6db0879b9bbf0b00b17843536bc189a3e"
+    },
+    "tests": [
+      {
+        "name": "test_grid_finite",
+        "target": "test_grid",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      },
+      {
+        "name": "test_poisson_finite",
+        "target": "test_poisson",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "a175983e3606705b3218f38abab544cc6de95b302eaaf76b024ef58158ba2c45"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

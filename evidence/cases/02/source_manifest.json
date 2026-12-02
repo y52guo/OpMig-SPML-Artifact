@@ -1,0 +1,16 @@
+{
+  "github_url": "https://github.com/ovcharenkoo/CUDA_FDTD_2D_acoustic_wave_propagation",
+  "commit": "ea9b84c57e69dd06fef5d07bc3d260d3828cb17d",
+  "repo_id": "02_CUDA_FDTD_2D_acoustic_wave_propagation",
+  "zip": "02_CUDA_FDTD_2D_acoustic_wave_propagation.zip",
+  "zip_sha256": "e230c89fb56643e76f5f6938cd899736bd7818701a878c33714624a11fca90a2",
+  "tests": [
+    {
+      "name": "run_default",
+      "target": "cuwaveprop2d",
+      "arguments": [],
+      "stdout_contains": "Clean memory...OK",
+      "timeout_seconds": 120
+    }
+  ]
+}

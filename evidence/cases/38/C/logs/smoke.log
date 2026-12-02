@@ -1,0 +1,9 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/072_pkestene_cuda-proj-tmpl/work_b60/cuda-proj-tmpl
+command=["[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/072_pkestene_cuda-proj-tmpl/work_b60/cuda-proj-tmpl/saxpy_hip", "1024"]
+Using 1 OpenMP threads
+CPU CODE (Serial):     1024 elements,   0.000269 ms per iteration,  7.602 GFLOP/s,  45.610 GB/s
+CPU CODE (OpenMP):     1024 elements,   0.000620 ms per iteration,  3.304 GFLOP/s,  19.823 GB/s
+GPU CODE (CUDA)  :     1024 elements,   0.936015 ms per iteration,  0.002 GFLOP/s,   0.013 GB/s
+GPU CODE (CUBLAS):     1024 elements,   4.500877 ms per iteration,  0.000 GFLOP/s,   0.003 GB/s
+Result comparison passed.
+H419_SAXPY_KERNEL_AND_BLAS_PASS

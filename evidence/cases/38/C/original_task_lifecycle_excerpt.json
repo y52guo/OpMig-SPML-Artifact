@@ -1,0 +1,74 @@
+{
+  "scope": "different project lifecycle; statuses not interchangeable with selected H419 mandatory-target build",
+  "task_id": "f93ca841f768",
+  "events": [
+    {
+      "original_log_index": 78,
+      "event": "project-precompile-gate",
+      "observed": {
+        "compile_allowed": true
+      }
+    },
+    {
+      "original_log_index": 81,
+      "event": "project-revision-compiled",
+      "observed": {
+        "attempted": true,
+        "verdict": "FAIL",
+        "ok": false,
+        "status": "FAIL",
+        "compile_number": 0
+      }
+    },
+    {
+      "original_log_index": 82,
+      "event": "project-compile",
+      "observed": {
+        "attempted": true,
+        "verdict": "FAIL",
+        "ok": false,
+        "compile_number": 0
+      }
+    },
+    {
+      "original_log_index": 121,
+      "event": "repair-attempt-started",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 124,
+      "event": "repair-candidate-validated",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 127,
+      "event": "repair-candidate-adopted",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 130,
+      "event": "project-revision-compiled",
+      "observed": {
+        "attempted": true,
+        "verdict": "PASS",
+        "ok": true,
+        "status": "PASS",
+        "compile_number": 1
+      }
+    },
+    {
+      "original_log_index": 151,
+      "event": "integration-build-result",
+      "observed": {
+        "status": "PASS",
+        "conclusive": true
+      }
+    }
+  ]
+}

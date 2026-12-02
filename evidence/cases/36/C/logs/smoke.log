@@ -1,0 +1,118 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/063_DIDSR_MCGPU/build_01/MCGPU
+command=["[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/063_DIDSR_MCGPU/build_01/MCGPU/MC-GPU_v1.3.x", "smoke.in"]
+
+
+     *****************************************************************************
+     ***         MC-GPU, version 1.3 ([REDACTED_URL])         ***
+     ***                                                                       ***
+     ***  A. Badal and A. Badano, "Accelerating Monte Carlo simulations of     *** 
+     ***  photon transport in a voxelized geometry using a massively parallel  *** 
+     ***  Graphics Processing Unit", Medical Physics 36, pp. 4878–4880 (2009)  ***
+     ***                                                                       ***
+     ***                     Andreu Badal ([REDACTED_EMAIL])     ***
+     *****************************************************************************
+
+****** Code execution started on: Thu Oct 22 17:09:06 2026
+
+
+
+             *** CUDA SIMULATION IN THE GPU ***
+
+    -- INITIALIZATION phase:
+
+    -- Reading the input file 'smoke.in':
+       Material dose deposition tally DISABLED.
+       3D voxel dose deposition tally DISABLED.
+
+       Source pointing to (0,1,0): detector not rotated, initial location in voxels found faster.
+       Array for 4 scatter images correctly allocated (256 pixels, 0.007812 Mbytes)
+    -- Reading the energy spectrum and initializing the Walker aliasing sampling algorithm.
+              x-ray tracks to simulate = 100000
+                   initial random seed = 1234567890
+      azimuthal (phi), polar apertures = 36.869897 , 36.869897 degrees
+                   focal spot position = (0.200000, -1.000000, 0.200000)
+                      source direction = (0.000000, 1.000000, 0.000000)
+                  initial angle from X = 0.000000
+              source-detector distance = 3.000000 cm
+                       detector center = (0.200000, 2.000000, 0.200000)
+           detector low corner (at +Y) = (-0.800000, 2.000000, -0.800000)
+                number of pixels image = 16x16 = 256
+                            pixel size = 0.125x0.125 cm
+                 number of projections = 1
+                      Input voxel file = smoke.vox
+                     Output image file = smoke_image.dat
+
+                  Energy spectrum file = smoke_spectrum.spc
+            number of energy bins read = 1
+             minimum, maximum energies = 60.000, 60.001 keV
+                  mean energy spectrum = 60.001 keV
+
+
+    -- Reading voxel file 'smoke.vox':
+         (note that MC-GPU can also read voxel and material files compressed with gzip)
+       Number of voxels in the input geometry file: 4 x 4 x 4 =  64
+       Size of the input voxels: 0.100000 x 0.100000 x 0.100000 cm  (voxel volume=0.001000 cm^3)
+       Voxel bounding box size: 0.400000 x 0.400000 x 0.400000 cm
+
+    -- Initializing the voxel material and density vector (0.000488 Mbytes)...
+       Total number of voxels read: 64
+       Total CPU memory allocated for voxels vector and data structures = 1.477507 Mbytes
+
+    -- Reading the material data files (MAX_MATERIALS=15):
+         Mat 1: File 'materials/Polyethylene__5-120keV.mcgpu.gz'
+                Nominal density = 0.950000 g/cm^3; Max density in voxels = 0.950000 g/cm^3
+                Number of energy values in the mean free path database: 23002.
+                Linear interpolation data correctly allocated (8.072601 Mbytes)
+                Lowest energy first bin = 5000.000000 eV, last bin = 120005.000000 eV; bin width = 5.000000 eV
+
+       ==> CUDA: 1 CUDA enabled GPU detected! Using device #0: "Device 66a1"
+                 Compute capability: 7.5, Number multiprocessors: 64, Number cores: 64
+                 Clock rate: 1.70 GHz, Global memory: 16368.000 Mbyte, Constant memory: 16.00 kbyte
+                 Shared memory per block: 64.00 kbyte, Registers per block: 0.00 kbyte
+                 CUDA Driver Version: 0.4, Runtime Version: 23.66
+
+       ==> CUDA: Constant data successfully copied to the device. CONSTANT memory used: 0.246094 kbytes (1.5%)
+       ==> CUDA: Device global memory correctly allocated. GLOBAL memory used: 9.550049 Mbytes (0.1%)
+       ==> CUDA: Launching kernel to initialize the device image to 0: number of blocks = 2, threads per block = 128
+                 Time spent allocating and copying memory to the device: 0.010000 s
+
+    -- INITIALIZATION finished: elapsed time = 0.120 s. 
+
+
+
+    -- MONTE CARLO LOOP phase. Time: Thu Oct 22 17:09:06 2026
+
+
+
+        ==> CUDA: Executing 782 blocks of 128 threads, with 1 histories in each thread: 100096 histories in total (random seed: 1234567890).
+
+
+          *** IMAGE TALLY PERFORMANCE REPORT ***
+              Simulated x rays:    100096
+              Simulation time [s]: 0.00
+              Fraction of initial energy arriving at the detector (over the mean energy of the spectrum):  98.208%
+              Maximum energy detected in pixel 214: (x,y)=(6,13). Maximum pixel value = 17532.117583 eV/cm^2
+
+       ==> CUDA: Time freeing the device memory and ending the GPU threads: 0.000000 s
+
+
+       ==> CUDA: Time reporting the dose data: 0.000000 s
+
+
+
+    -- SIMULATION FINISHED!
+
+
+       ****** TOTAL SIMULATION PERFORMANCE (including initialization and reporting) ******
+
+          >>> Execution time including initialization, transport and report: 0.130 s.
+          >>> Time spent in the Monte Carlo transport only: 0.000 s.
+          >>> Time spent in initialization, reporting and clean up: 0.130 s.
+
+          >>> Total number of simulated x rays:  100096
+          >>> Total speed (using 1 thread, including initialization time) [x-rays/s]:  769969.23
+
+
+****** Code execution finished on: Thu Oct 22 17:09:06 2026
+
+

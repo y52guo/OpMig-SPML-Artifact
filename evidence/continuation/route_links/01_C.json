@@ -1,0 +1,11 @@
+{
+  "run_id": "pilot01-smoke-01",
+  "arm": "C",
+  "route_alias": "paper-hip-runner",
+  "controller_and_route_logged": true,
+  "started_at": "2026-10-12T01:41:35+00:00",
+  "finished_at": "2026-10-12T01:43:49+00:00",
+  "falls_in_observed_process_lifetime": false,
+  "compile_service_pid_logged_in_job_response": false,
+  "compiler_banner_logged_in_job_response": false
+}

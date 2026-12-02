@@ -1,0 +1,30 @@
+[
+  {
+    "target": "test_grid",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench26-throughput-v1-20261022T193100-6d5482.26_cuda-multigrid.hipify.test_grid.b1-7a2f6c285dcb",
+    "command": "hipcc -x hip -O3 -g -ffast-math -fopenmp -std=c++11 -Isrc -Itest -o build/test_grid test/test_grid.cu",
+    "returncode": 1,
+    "elapsed_ms": 1025,
+    "at": "2026-10-22T11:31:36+00:00"
+  },
+  {
+    "target": "test_poisson",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench26-throughput-v1-20261022T193100-6d5482.26_cuda-multigrid.hipify.test_poisson.b1-8896e6004f34",
+    "command": "hipcc -x hip -O3 -g -ffast-math -fopenmp -std=c++11 -Isrc -Itest -o build/test_poisson test/test_poisson.cu",
+    "returncode": 1,
+    "elapsed_ms": 1417,
+    "at": "2026-10-22T11:31:37+00:00"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "run_id": "reuse025-abonly-20261026T183314-e074ba",
+  "arm": "A",
+  "route_alias": "paper-hip-runner",
+  "controller_and_route_logged": true,
+  "started_at": "2026-10-26T10:44:21+00:00",
+  "finished_at": "2026-10-26T10:45:06+00:00",
+  "falls_in_observed_process_lifetime": true,
+  "compile_service_pid_logged_in_job_response": false,
+  "compiler_banner_logged_in_job_response": false
+}

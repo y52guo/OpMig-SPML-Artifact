@@ -1,0 +1,190 @@
+{
+  "BUILD": "PASS",
+  "LINK": "PASS",
+  "GPU_SMOKE": "PASS",
+  "stage": "SMOKE",
+  "validation_flow_version": "h419-repair-v2",
+  "reason": "",
+  "coverage": {
+    "expected": [
+      "mma/lib.cu",
+      "mma/mmaOpt.cu"
+    ],
+    "compiled": [
+      "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cu",
+      "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/mmaOpt.cu"
+    ],
+    "missing": []
+  },
+  "attempts": [
+    {
+      "cmd": [
+        "/public/software/compiler/cmake/3.24.1/bin/cmake",
+        "-S",
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma",
+        "-B",
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-8",
+        "-DCMAKE_CXX_COMPILER=/public/software/compiler/gcc-11.2.0/bin/g++",
+        "-DCMAKE_C_COMPILER=/opt/rh/devtoolset-7/root/usr/bin/gcc",
+        "-DCMAKE_HIP_COMPILER=/public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++",
+        "-DCMAKE_HIP_COMPILER_ROCM_ROOT=/public/software/compiler/dtk/dtk-25.04.3",
+        "-DCMAKE_PREFIX_PATH=/public/software/compiler/dtk/dtk-25.04.3;/public/software/compiler/dtk/dtk-25.04.3/lib64/cmake/amd_comgr",
+        "-DCMAKE_HIP_ARCHITECTURES=gfx906;gfx926;gfx928;gfx936",
+        "-DCMAKE_HIP_FLAGS=-nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib",
+        "-DCMAKE_EXE_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux",
+        "-DCMAKE_SHARED_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux",
+        "-DCMAKE_BUILD_TYPE=Debug",
+        "-DCMAKE_CXX_FLAGS_DEBUG=-O0 -gdwarf-4",
+        "-DCMAKE_HIP_FLAGS_DEBUG=-O0 -gdwarf-4",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_FIND_USE_PACKAGE_REGISTRY=FALSE",
+        "-DCMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY=TRUE",
+        "-DEigen3_DIR=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/deps/install/share/eigen3/cmake"
+      ],
+      "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60",
+      "exit_code": 0,
+      "seconds": 14.85,
+      "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/v2_build_8_0.log"
+    },
+    {
+      "cmd": [
+        "/public/software/compiler/cmake/3.24.1/bin/cmake",
+        "--build",
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-8",
+        "--parallel",
+        "1",
+        "--verbose"
+      ],
+      "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60",
+      "exit_code": 0,
+      "seconds": 53.49,
+      "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/v2_build_8_1.log"
+    }
+  ],
+  "repair_attempts": 7,
+  "repair_types": [
+    "BUILD_FIX",
+    "CONVERSION_FIX",
+    "ENV_FIX",
+    "UPSTREAM_FIX",
+    "SMOKE_ADAPTATION"
+  ],
+  "smoke": {
+    "rank": 34,
+    "job": "22599112",
+    "GPU_SMOKE": "PASS",
+    "reason": "Build/link did not pass.",
+    "cmd": [
+      "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-8/test_mma",
+      "--smoke"
+    ],
+    "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma",
+    "exit_code": 0,
+    "seconds": 1.57,
+    "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/smoke.log",
+    "checks": {
+      "required_patterns": [
+        "MMA_SMOKE_PASS",
+        "MMA_SMOKE_RESULT objective=",
+        "H419_GPU_ARCH=gfx"
+      ],
+      "profile": {
+        "executables": [
+          "test_mma"
+        ],
+        "args": [
+          "--smoke"
+        ],
+        "cwd": ".",
+        "required_patterns": [
+          "MMA_SMOKE_PASS",
+          "MMA_SMOKE_RESULT objective=",
+          "H419_GPU_ARCH=gfx"
+        ],
+        "basis": "Existing beam2 example calls GPU mmasub_g; verify finite bounded variables, constraint feasibility and objective within 1 percent of the analytic optimum; require HIP synchronization success."
+      }
+    }
+  },
+  "metadata": {
+    "job": "22599112",
+    "host": "g13r2n17",
+    "allocation": "JobId=22599112 JobName=b60-34-code\n   UserId=wangludi(4677) GroupId=wangludi(11497) MCS_label=N/A\n   Priority=1145 Nice=0 Account=wangludi QOS=user_wangludi\n   JobState=RUNNING Reason=None Dependency=(null)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   DerivedExitCode=0:0\n   RunTime=00:00:02 TimeLimit=00:30:00 TimeMin=00:15:00\n   SubmitTime=2026-10-26T11:10:31 EligibleTime=2026-10-26T11:10:31\n   AccrueTime=2026-10-26T11:10:31\n   StartTime=2026-10-26T11:10:32 EndTime=2026-10-26T11:25:32 Deadline=N/A\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-10-26T11:10:32 Scheduler=Main\n   Partition=aibasepro AllocNode:Sid=g11r4n02:26773\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList=g13r2n17\n   BatchHost=g13r2n17\n   NumNodes=1 NumCPUs=2 NumTasks=1 CPUs/Task=2 ReqB:S:C:T=0:0:*:*\n   TRES=cpu=2,mem=8G,node=1,billing=2,gres/dcu=1\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   JOB_GRES=dcu:Hygon:1\n     Nodes=g13r2n17 CPU_IDs=0-1 Mem=8192 GRES=dcu:Hygon:1(IDX:0)\n   MinCPUsNode=3 MinMemoryNode=8G MinTmpDiskNode=0\n   Features=(null) DelayBoot=00:00:00\n   OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null)\n   Command=(null)\n   WorkDir=[RESEARCH_HOME]\n   StdErr=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/repair34_bounds_20261026_22599112.log\n   StdIn=/dev/null\n   StdOut=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/repair34_bounds_20261026_22599112.log\n   Power=\n   GresEnforceBind=Yes\n   TresPerNode=gres:dcu:1\n   \n\n",
+    "hipflags": "-nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib",
+    "environment": {
+      "PATH": "/public/software/compiler/dtk/dtk-25.04.3/bin:/public/software/compiler/gcc-11.2.0/bin:[RESEARCH_HOME]/bin:/opt/hpc/software/mpi/pmix/bin:/opt/hpc/software/mpi/pmix/sbin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/bin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/sbin:/opt/hpc/nodequal/bin:/opt/gridview/slurm/bin:/opt/gridview/slurm/sbin:/opt/gridview/munge/bin:/opt/gridview/munge/sbin:/opt/clusconf/sbin:/opt/clusconf/bin:/public/software/apps/conda-2023.09/bin:/public/software/apps/conda-2023.09/condabin:[RESEARCH_HOME]/bin:/public/software/mpi/intelmpi/2017.4.239/intel64/bin:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/bin/intel64:/public/software/compiler/dtk/dtk-22.10.1/bin:/public/software/compiler/dtk/dtk-22.10.1/llvm/bin:/public/software/compiler/dtk/dtk-22.10.1/hip/bin:/public/software/compiler/dtk/dtk-22.10.1/miopen/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/gcc-7.3.1/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/hcoll/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/ucx_without_rocm/bin:/opt/rh/devtoolset-7/root/usr/bin:/usr/lib64/qt-3.3/bin:/opt/hpc/software/mpi/pmix/bin:/opt/hpc/software/mpi/pmix/sbin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/bin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/sbin:[RESEARCH_HOME]/perl5/bin:/opt/hpc/nodequal/bin:/opt/gridview/slurm/bin:/opt/gridview/slurm/sbin:/opt/gridview/munge/bin:/opt/gridview/munge/sbin:/opt/clusconf/sbin:/opt/clusconf/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:[RESEARCH_HOME]/.local/bin:[RESEARCH_HOME]/bin:[RESEARCH_HOME]/.local/bin:[RESEARCH_HOME]/bin",
+      "HIP_PLATFORM": "amd",
+      "HIP_PATH": "/public/software/compiler/dtk/dtk-25.04.3/hip",
+      "ROCM_PATH": "/public/software/compiler/dtk/dtk-25.04.3",
+      "LD_LIBRARY_PATH": "/public/software/compiler/gcc-11.2.0/lib:/public/software/compiler/dtk/dtk-25.04.3/lib:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/compiler/lib/intel64_lin/:/opt/hpc/software/mpi/pmix/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib/ucx:/opt/hpc/software/mathlib/blas/hygon/0831/lib/:/opt/gridview/slurm/lib:/opt/gridview/slurm/lib64:/opt/gridview/munge/lib:/public/software/mpi/intelmpi/2017.4.239/intel64/lib:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/compiler/lib/intel64_lin:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/mkl/lib/intel64_lin:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/tbb/lib/intel64_lin:/public/software/compiler/dtk/dtk-22.10.1/lib:/public/software/compiler/dtk/dtk-22.10.1/lib64:/public/software/compiler/dtk/dtk-22.10.1/hip/lib:/public/software/compiler/dtk/dtk-22.10.1/llvm/lib:/public/software/compiler/dtk/dtk-22.10.1/miopen/lib:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/compiler/lib/intel64_lin/:/opt/hpc/software/mpi/hpcx/v2.11.0/gcc-7.3.1/lib:/opt/hpc/software/mpi/hpcx/v2.11.0/sharp/lib:/opt/hpc/software/mpi/hpcx/v2.11.0/hcoll/lib:/opt/hpc/software/mpi/hpcx/v2.11.0/ucx_without_rocm/lib:/opt/rh/devtoolset-7/root/usr/lib64:/opt/rh/devtoolset-7/root/usr/lib:/opt/hpc/software/mpi/pmix/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib/ucx:/opt/hpc/software/mathlib/blas/hygon/0831/lib/:/opt/gridview/slurm/lib:/opt/gridview/slurm/lib64:/opt/gridview/munge/lib:",
+      "ROCR_VISIBLE_DEVICES": null,
+      "HIP_VISIBLE_DEVICES": "0"
+    },
+    "hip_version": "dcc version: 25.08.0-0\nclang version 17.0.0 ([REDACTED_URL] d21995155f60c427e7df118689262a073369149a)\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: /public/software/compiler/dtk/dtk-25.04.3/llvm/bin\n",
+    "architectures": "gfx906",
+    "gxx_version": "g++ (conda-forge gcc 11.2.0-16) 11.2.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+    "cmake_path": "/public/software/compiler/cmake/3.24.1/bin/cmake",
+    "validation_flow_version": "h419-repair-v2",
+    "enumerated_architectures": "gfx000\ngfx906\ngfx926\ngfx928\ngfx936\n"
+  },
+  "spec": {
+    "rank": 34,
+    "folder": "034_lavenklau_mma",
+    "repository": "lavenklau/mma",
+    "commit": "8facdfc538fdeeda33c51c6b4bf60645684e9a89",
+    "task": "ce73a18ea748",
+    "sha256": "97ff590135ca503e7b6180efd44a772a26d39a68904335f5e6aca0371121f949",
+    "upload_name": "new_34_ce73a18ea748.zip",
+    "cuda_targets": [
+      "mma/lib.cu",
+      "mma/mmaOpt.cu"
+    ],
+    "output_unavailable": false,
+    "original_status": "succeeded",
+    "evidence_path": "projects\\034_lavenklau_mma\\current\\ce73a18ea748",
+    "extra_inputs": [
+      {
+        "name": "smoke_profiles.json",
+        "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "name": "eigen-3.4.0.zip",
+        "sha256": "eba3f3d414d2f8cba2919c78ec6daab08fc71ba2ba4ae502b7e5d4d99fc02cda"
+      },
+      {
+        "name": "h419_repair_engine_v2.py",
+        "sha256": "91ed4b6ff5b2896306fd995e7af4c83a3a5be7494cfb3a4b454f665b793ebd4b"
+      },
+      {
+        "name": "h419_source_repair.py",
+        "sha256": "aa5c9aae73d6b42a590f840d7d928e640228e63fa07b57f6466f7932a22b2c3b"
+      },
+      {
+        "name": "collection_v3.py",
+        "sha256": "a042687f7a8071cd313bbbca098215f208dbe07952e15cd3b6d8a5445eb522f8"
+      },
+      {
+        "name": "hipify-perl",
+        "sha256": "3205165f9d6cef8ce19d05ab923d9f3f7e9bf67946ecf0eac6858c567ce65993"
+      },
+      {
+        "name": "hipify-perl.provenance.json",
+        "sha256": "33b75f0f2f834bf41d7e9468e7f63513b4043f977e6357f1b752ac21883e2d6a"
+      }
+    ],
+    "validation_environment": "[RESEARCH_HOST]/wangludi",
+    "repair_policy": {
+      "max_rounds": null,
+      "budget_minutes": 30,
+      "minimum_rounds_when_feasible": 2,
+      "code_repair": true,
+      "complete_round": true,
+      "old_vm_repairs": false
+    },
+    "validation_flow_version": "h419-repair-v2",
+    "validator_sha256": "55bf97e46bf5bfbd2fbae4b3a73b05cc3e9b4a27d907396b23d363d391b8e380"
+  },
+  "stop_reason": "",
+  "final_status": "TARGET_SMOKE_PASS",
+  "terminal": true,
+  "failure_class": ""
+}

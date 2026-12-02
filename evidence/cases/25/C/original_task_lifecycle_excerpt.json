@@ -1,0 +1,40 @@
+{
+  "scope": "different project lifecycle; statuses not interchangeable with selected H419 mandatory-target build",
+  "task_id": "d8112a5c6e99",
+  "events": [
+    {
+      "original_log_index": 63,
+      "event": "project-precompile-gate",
+      "observed": {
+        "compile_allowed": true
+      }
+    },
+    {
+      "original_log_index": 66,
+      "event": "project-revision-compiled",
+      "observed": {
+        "attempted": false,
+        "verdict": "NOT_RUN",
+        "status": "NOT_RUN",
+        "compile_number": 0
+      }
+    },
+    {
+      "original_log_index": 67,
+      "event": "project-compile",
+      "observed": {
+        "attempted": false,
+        "verdict": "NOT_RUN",
+        "compile_number": 0
+      }
+    },
+    {
+      "original_log_index": 94,
+      "event": "integration-build-result",
+      "observed": {
+        "status": "BLOCKED",
+        "conclusive": false
+      }
+    }
+  ]
+}

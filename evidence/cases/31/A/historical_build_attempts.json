@@ -1,0 +1,58 @@
+[
+  {
+    "target": "main_cpu",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse022-abonly-20261026T155924-4e995e.reuse022_Wave_Equation.hipify.main_cpu.b1-d7bcf5492a2b",
+    "command": "g++ -std=c++17 -I. -I.boundx_paper/harness/deps/sfml/include main.cpp Particle.cpp Field.cpp .boundx_paper/harness/deps/sfml/lib64/libsfml-graphics.so.2.6 .boundx_paper/harness/deps/sfml/lib64/libsfml-window.so.2.6 .boundx_paper/harness/deps/sfml/lib64/libsfml-system.so.2.6 -Wl,--disable-new-dtags,-rpath,.boundx_paper/harness/deps/sfml/lib64 -o build/main_cpu",
+    "returncode": 0,
+    "elapsed_ms": 1743,
+    "at": "2026-10-26T07:59:27+00:00"
+  },
+  {
+    "target": "main_gpu",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "MISSING_HEADER",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse022-abonly-20261026T155924-4e995e.reuse022_Wave_Equation.hipify.main_gpu.b1-c981319585fa",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -std=c++17 -I. -I.boundx_paper/harness/deps/sfml/include main.cpp Particle.cpp FieldCUDA.cu -x none .boundx_paper/harness/deps/sfml/lib64/libsfml-graphics.so.2.6 .boundx_paper/harness/deps/sfml/lib64/libsfml-window.so.2.6 .boundx_paper/harness/deps/sfml/lib64/libsfml-system.so.2.6 -Wl,--disable-new-dtags,-rpath,.boundx_paper/harness/deps/sfml/lib64 -o build/main_gpu",
+    "returncode": 1,
+    "elapsed_ms": 6427,
+    "at": "2026-10-26T07:59:31+00:00"
+  },
+  {
+    "target": "physics_cpu",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse022-abonly-20261026T155924-4e995e.reuse022_Wave_Equation.hipify.physics_cpu.b1-7577150820b4",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -std=c++17 -I. -I.boundx_paper/harness/deps/sfml/include .boundx_paper/harness/wave_verify.cu Particle.cpp Field.cpp -x none .boundx_paper/harness/deps/sfml/lib64/libsfml-graphics.so.2.6 .boundx_paper/harness/deps/sfml/lib64/libsfml-window.so.2.6 .boundx_paper/harness/deps/sfml/lib64/libsfml-system.so.2.6 -Wl,--disable-new-dtags,-rpath,.boundx_paper/harness/deps/sfml/lib64 -o build/physics_cpu",
+    "returncode": 0,
+    "elapsed_ms": 7203,
+    "at": "2026-10-26T07:59:40+00:00"
+  },
+  {
+    "target": "physics_gpu",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "MISSING_HEADER",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse022-abonly-20261026T155924-4e995e.reuse022_Wave_Equation.hipify.physics_gpu.b1-b033e9a095b8",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -std=c++17 -I. -I.boundx_paper/harness/deps/sfml/include -DPAPER_GPU_TEST .boundx_paper/harness/wave_verify.cu Particle.cpp FieldCUDA.cu -x none .boundx_paper/harness/deps/sfml/lib64/libsfml-graphics.so.2.6 .boundx_paper/harness/deps/sfml/lib64/libsfml-window.so.2.6 .boundx_paper/harness/deps/sfml/lib64/libsfml-system.so.2.6 -Wl,--disable-new-dtags,-rpath,.boundx_paper/harness/deps/sfml/lib64 -o build/physics_gpu",
+    "returncode": 1,
+    "elapsed_ms": 6372,
+    "at": "2026-10-26T07:59:50+00:00"
+  }
+]

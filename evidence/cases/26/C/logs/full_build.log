@@ -1,0 +1,1856 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree
+argv=["bash", "-x", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/boundx-build.sh"]
++ set -euo pipefail
++++ dirname -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/boundx-build.sh
+++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree
+++ pwd
++ BOUNDX_ROOT=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree
++ HIPCC=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/CommandLineArguments.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -c rhic/src/CommandLineArguments.cpp -o .hip-build/gpu-vh_lib/rhic/src/CommandLineArguments.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/FileIO.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -c rhic/src/FileIO.cpp -o .hip-build/gpu-vh_lib/rhic/src/FileIO.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/GlauberModel.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -c rhic/src/GlauberModel.cpp -o .hip-build/gpu-vh_lib/rhic/src/GlauberModel.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+rhic/src/GlauberModel.cpp:70:1: warning: '/*' within block comment [-Wcomment]
+/************************************************************************************/
+^
+1 warning generated when compiling for gfx906.
+rhic/src/GlauberModel.cpp:70:1: warning: '/*' within block comment [-Wcomment]
+/************************************************************************************/
+^
+1 warning generated when compiling for gfx926.
+rhic/src/GlauberModel.cpp:70:1: warning: '/*' within block comment [-Wcomment]
+/************************************************************************************/
+^
+1 warning generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/HydroParameters.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -c rhic/src/HydroParameters.cpp -o .hip-build/gpu-vh_lib/rhic/src/HydroParameters.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/HydroPlugin.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/HydroPlugin.cpp -o .hip-build/gpu-vh_lib/rhic/src/HydroPlugin.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+rhic/src/HydroPlugin.cpp:113:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:210:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:225:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:429:1: warning: '/*' within block comment [-Wcomment]
+/************************************************************************************/
+^
+4 warnings generated when compiling for gfx906.
+rhic/src/HydroPlugin.cpp:113:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:210:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:225:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:429:1: warning: '/*' within block comment [-Wcomment]
+/************************************************************************************/
+^
+4 warnings generated when compiling for gfx926.
+rhic/src/HydroPlugin.cpp:113:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:210:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:225:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:429:1: warning: '/*' within block comment [-Wcomment]
+/************************************************************************************/
+^
+4 warnings generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/HydroWrapper.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -c rhic/src/HydroWrapper.cpp -o .hip-build/gpu-vh_lib/rhic/src/HydroWrapper.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/InitialConditionParameters.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -c rhic/src/InitialConditionParameters.cpp -o .hip-build/gpu-vh_lib/rhic/src/InitialConditionParameters.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/InitialConditions.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -c rhic/src/InitialConditions.cpp -o .hip-build/gpu-vh_lib/rhic/src/InitialConditions.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+rhic/src/InitialConditions.cpp:496:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:526:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:638:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:667:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************\
+^
+rhic/src/InitialConditions.cpp:728:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************\
+^
+rhic/src/InitialConditions.cpp:730:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:756:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:794:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:834:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:875:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:931:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:972:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1010:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1065:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1115:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1167:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+16 warnings generated when compiling for gfx906.
+rhic/src/InitialConditions.cpp:496:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:526:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:638:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:667:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************\
+^
+rhic/src/InitialConditions.cpp:728:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************\
+^
+rhic/src/InitialConditions.cpp:730:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:756:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:794:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:834:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:875:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:931:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:972:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1010:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1065:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1115:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1167:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+16 warnings generated when compiling for gfx926.
+rhic/src/InitialConditions.cpp:496:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:526:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:638:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:667:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************\
+^
+rhic/src/InitialConditions.cpp:728:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************\
+^
+rhic/src/InitialConditions.cpp:730:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:756:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:794:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:834:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:875:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:931:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:972:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1010:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1065:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1115:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1167:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+16 warnings generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/LatticeParameters.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -c rhic/src/LatticeParameters.cpp -o .hip-build/gpu-vh_lib/rhic/src/LatticeParameters.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/MonteCarloGlauberModel.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -c rhic/src/MonteCarloGlauberModel.cpp -o .hip-build/gpu-vh_lib/rhic/src/MonteCarloGlauberModel.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/Properties.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -c rhic/src/Properties.cpp -o .hip-build/gpu-vh_lib/rhic/src/Properties.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/RunHydroWrapper.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -c rhic/src/RunHydroWrapper.cpp -o .hip-build/gpu-vh_lib/rhic/src/RunHydroWrapper.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/CudaConfiguration.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/CudaConfiguration.cu -o .hip-build/gpu-vh_lib/rhic/src/CudaConfiguration.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+In file included from rhic/src/CudaConfiguration.cu:22:
+rhic/src/../include/EulerStep.cuh:14:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************\
+^
+rhic/src/../include/EulerStep.cuh:24:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/../include/EulerStep.cuh:72:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/CudaConfiguration.cu:105:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:111:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:113:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:119:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:121:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************/
+        ^
+rhic/src/CudaConfiguration.cu:152:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:181:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************/
+        ^
+10 warnings generated when compiling for gfx906.
+In file included from rhic/src/CudaConfiguration.cu:22:
+rhic/src/../include/EulerStep.cuh:14:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************\
+^
+rhic/src/../include/EulerStep.cuh:24:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/../include/EulerStep.cuh:72:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/CudaConfiguration.cu:105:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:111:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:113:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:119:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:121:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************/
+        ^
+rhic/src/CudaConfiguration.cu:152:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:181:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************/
+        ^
+10 warnings generated when compiling for gfx926.
+In file included from rhic/src/CudaConfiguration.cu:22:
+rhic/src/../include/EulerStep.cuh:14:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************\
+^
+rhic/src/../include/EulerStep.cuh:24:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/../include/EulerStep.cuh:72:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/CudaConfiguration.cu:105:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:111:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:113:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:119:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:121:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************/
+        ^
+rhic/src/CudaConfiguration.cu:152:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:181:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************/
+        ^
+10 warnings generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/DynamicalVariables.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/DynamicalVariables.cu -o .hip-build/gpu-vh_lib/rhic/src/DynamicalVariables.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/EnergyMomentumTensor.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/EnergyMomentumTensor.cu -o .hip-build/gpu-vh_lib/rhic/src/EnergyMomentumTensor.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+rhic/src/EnergyMomentumTensor.cu:141:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+1 warning generated when compiling for gfx906.
+rhic/src/EnergyMomentumTensor.cu:141:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+1 warning generated when compiling for gfx926.
+rhic/src/EnergyMomentumTensor.cu:141:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+1 warning generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/EquationOfState.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/EquationOfState.cu -o .hip-build/gpu-vh_lib/rhic/src/EquationOfState.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+rhic/src/EquationOfState.cu:28:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+1 warning generated when compiling for gfx906.
+rhic/src/EquationOfState.cu:28:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+1 warning generated when compiling for gfx926.
+rhic/src/EquationOfState.cu:28:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+1 warning generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/EulerStep.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/EulerStep.cu -o .hip-build/gpu-vh_lib/rhic/src/EulerStep.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+rhic/src/EulerStep.cu:126:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+rhic/src/EulerStep.cu:260:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+rhic/src/EulerStep.cu:613:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************\
+^
+rhic/src/EulerStep.cu:942:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************\
+^
+rhic/src/EulerStep.cu:944:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+5 warnings generated when compiling for gfx906.
+rhic/src/EulerStep.cu:126:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+rhic/src/EulerStep.cu:260:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+rhic/src/EulerStep.cu:613:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************\
+^
+rhic/src/EulerStep.cu:942:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************\
+^
+rhic/src/EulerStep.cu:944:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+5 warnings generated when compiling for gfx926.
+rhic/src/EulerStep.cu:126:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+rhic/src/EulerStep.cu:260:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+rhic/src/EulerStep.cu:613:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************\
+^
+rhic/src/EulerStep.cu:942:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************\
+^
+rhic/src/EulerStep.cu:944:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+5 warnings generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/FiniteDifference.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/FiniteDifference.cu -o .hip-build/gpu-vh_lib/rhic/src/FiniteDifference.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/FluxFunctions.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/FluxFunctions.cu -o .hip-build/gpu-vh_lib/rhic/src/FluxFunctions.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/FluxLimiter.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/FluxLimiter.cu -o .hip-build/gpu-vh_lib/rhic/src/FluxLimiter.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/FullyDiscreteKurganovTadmorScheme.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/FullyDiscreteKurganovTadmorScheme.cu -o .hip-build/gpu-vh_lib/rhic/src/FullyDiscreteKurganovTadmorScheme.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+In file included from rhic/src/FullyDiscreteKurganovTadmorScheme.cu:25:
+rhic/src/../include/EulerStep.cuh:14:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************\
+^
+rhic/src/../include/EulerStep.cuh:24:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/../include/EulerStep.cuh:72:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+3 warnings generated when compiling for gfx906.
+In file included from rhic/src/FullyDiscreteKurganovTadmorScheme.cu:25:
+rhic/src/../include/EulerStep.cuh:14:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************\
+^
+rhic/src/../include/EulerStep.cuh:24:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/../include/EulerStep.cuh:72:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+3 warnings generated when compiling for gfx926.
+In file included from rhic/src/FullyDiscreteKurganovTadmorScheme.cu:25:
+rhic/src/../include/EulerStep.cuh:14:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************\
+^
+rhic/src/../include/EulerStep.cuh:24:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/../include/EulerStep.cuh:72:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+3 warnings generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/GhostCells.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/GhostCells.cu -o .hip-build/gpu-vh_lib/rhic/src/GhostCells.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/HalfSiteExtrapolation.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/HalfSiteExtrapolation.cu -o .hip-build/gpu-vh_lib/rhic/src/HalfSiteExtrapolation.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/HydrodynamicValidity.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/HydrodynamicValidity.cu -o .hip-build/gpu-vh_lib/rhic/src/HydrodynamicValidity.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/LocalPropagationSpeed.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/LocalPropagationSpeed.cu -o .hip-build/gpu-vh_lib/rhic/src/LocalPropagationSpeed.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/RegulateDissipativeCurrents.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/RegulateDissipativeCurrents.cu -o .hip-build/gpu-vh_lib/rhic/src/RegulateDissipativeCurrents.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/SemiDiscreteKurganovTadmorScheme.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/SemiDiscreteKurganovTadmorScheme.cu -o .hip-build/gpu-vh_lib/rhic/src/SemiDiscreteKurganovTadmorScheme.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/SourceTerms.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/SourceTerms.cu -o .hip-build/gpu-vh_lib/rhic/src/SourceTerms.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+rhic/src/SourceTerms.cu:44:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:51:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:74:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:89:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:94:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:109:2: warning: '/*' within block comment [-Wcomment]
+        /*********************************************************/
+        ^
+rhic/src/SourceTerms.cu:139:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:153:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:167:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:181:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:206:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:221:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:236:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:241:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+14 warnings generated when compiling for gfx906.
+rhic/src/SourceTerms.cu:44:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:51:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:74:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:89:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:94:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:109:2: warning: '/*' within block comment [-Wcomment]
+        /*********************************************************/
+        ^
+rhic/src/SourceTerms.cu:139:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:153:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:167:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:181:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:206:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:221:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:236:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:241:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+14 warnings generated when compiling for gfx926.
+rhic/src/SourceTerms.cu:44:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:51:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:74:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:89:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:94:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:109:2: warning: '/*' within block comment [-Wcomment]
+        /*********************************************************/
+        ^
+rhic/src/SourceTerms.cu:139:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:153:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:167:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:181:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:206:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:221:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:236:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:241:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+14 warnings generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/SpectralRadius.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/SpectralRadius.cu -o .hip-build/gpu-vh_lib/rhic/src/SpectralRadius.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib/rhic/src
++ rm -f -- .hip-build/gpu-vh_lib/rhic/src/TransportCoefficients.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -fPIC -O3 -fopenmp -x hip -c rhic/src/TransportCoefficients.cu -o .hip-build/gpu-vh_lib/rhic/src/TransportCoefficients.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh_lib
++ rm -f -- .hip-build/gpu-vh_lib/libgpu-vh_lib.so
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -shared .hip-build/gpu-vh_lib/rhic/src/CommandLineArguments.cpp.o .hip-build/gpu-vh_lib/rhic/src/FileIO.cpp.o .hip-build/gpu-vh_lib/rhic/src/GlauberModel.cpp.o .hip-build/gpu-vh_lib/rhic/src/HydroParameters.cpp.o .hip-build/gpu-vh_lib/rhic/src/HydroPlugin.cpp.o .hip-build/gpu-vh_lib/rhic/src/HydroWrapper.cpp.o .hip-build/gpu-vh_lib/rhic/src/InitialConditionParameters.cpp.o .hip-build/gpu-vh_lib/rhic/src/InitialConditions.cpp.o .hip-build/gpu-vh_lib/rhic/src/LatticeParameters.cpp.o .hip-build/gpu-vh_lib/rhic/src/MonteCarloGlauberModel.cpp.o .hip-build/gpu-vh_lib/rhic/src/Properties.cpp.o .hip-build/gpu-vh_lib/rhic/src/RunHydroWrapper.cpp.o .hip-build/gpu-vh_lib/rhic/src/CudaConfiguration.cu.o .hip-build/gpu-vh_lib/rhic/src/DynamicalVariables.cu.o .hip-build/gpu-vh_lib/rhic/src/EnergyMomentumTensor.cu.o .hip-build/gpu-vh_lib/rhic/src/EquationOfState.cu.o .hip-build/gpu-vh_lib/rhic/src/EulerStep.cu.o .hip-build/gpu-vh_lib/rhic/src/FiniteDifference.cu.o .hip-build/gpu-vh_lib/rhic/src/FluxFunctions.cu.o .hip-build/gpu-vh_lib/rhic/src/FluxLimiter.cu.o .hip-build/gpu-vh_lib/rhic/src/FullyDiscreteKurganovTadmorScheme.cu.o .hip-build/gpu-vh_lib/rhic/src/GhostCells.cu.o .hip-build/gpu-vh_lib/rhic/src/HalfSiteExtrapolation.cu.o .hip-build/gpu-vh_lib/rhic/src/HydrodynamicValidity.cu.o .hip-build/gpu-vh_lib/rhic/src/LocalPropagationSpeed.cu.o .hip-build/gpu-vh_lib/rhic/src/RegulateDissipativeCurrents.cu.o .hip-build/gpu-vh_lib/rhic/src/SemiDiscreteKurganovTadmorScheme.cu.o .hip-build/gpu-vh_lib/rhic/src/SourceTerms.cu.o .hip-build/gpu-vh_lib/rhic/src/SpectralRadius.cu.o .hip-build/gpu-vh_lib/rhic/src/TransportCoefficients.cu.o -lgsl -lgslcblas -lm -o .hip-build/gpu-vh_lib/libgpu-vh_lib.so
+clang-14: warning: argument unused during compilation: '-nostdinc++' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '--gpu-max-threads-per-block=1024' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/CommandLineArguments.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -c rhic/src/CommandLineArguments.cpp -o .hip-build/gpu-vh/rhic/src/CommandLineArguments.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/FileIO.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -c rhic/src/FileIO.cpp -o .hip-build/gpu-vh/rhic/src/FileIO.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/GlauberModel.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -c rhic/src/GlauberModel.cpp -o .hip-build/gpu-vh/rhic/src/GlauberModel.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+rhic/src/GlauberModel.cpp:70:1: warning: '/*' within block comment [-Wcomment]
+/************************************************************************************/
+^
+1 warning generated when compiling for gfx906.
+rhic/src/GlauberModel.cpp:70:1: warning: '/*' within block comment [-Wcomment]
+/************************************************************************************/
+^
+1 warning generated when compiling for gfx926.
+rhic/src/GlauberModel.cpp:70:1: warning: '/*' within block comment [-Wcomment]
+/************************************************************************************/
+^
+1 warning generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/HydroParameters.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -c rhic/src/HydroParameters.cpp -o .hip-build/gpu-vh/rhic/src/HydroParameters.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/HydroPlugin.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/HydroPlugin.cpp -o .hip-build/gpu-vh/rhic/src/HydroPlugin.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+rhic/src/HydroPlugin.cpp:113:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:210:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:225:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:429:1: warning: '/*' within block comment [-Wcomment]
+/************************************************************************************/
+^
+4 warnings generated when compiling for gfx906.
+rhic/src/HydroPlugin.cpp:113:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:210:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:225:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:429:1: warning: '/*' within block comment [-Wcomment]
+/************************************************************************************/
+^
+4 warnings generated when compiling for gfx926.
+rhic/src/HydroPlugin.cpp:113:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:210:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:225:2: warning: '/*' within block comment [-Wcomment]
+        /************************************************************************************/
+        ^
+rhic/src/HydroPlugin.cpp:429:1: warning: '/*' within block comment [-Wcomment]
+/************************************************************************************/
+^
+4 warnings generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/HydroWrapper.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -c rhic/src/HydroWrapper.cpp -o .hip-build/gpu-vh/rhic/src/HydroWrapper.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/InitialConditionParameters.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -c rhic/src/InitialConditionParameters.cpp -o .hip-build/gpu-vh/rhic/src/InitialConditionParameters.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/InitialConditions.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -c rhic/src/InitialConditions.cpp -o .hip-build/gpu-vh/rhic/src/InitialConditions.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+rhic/src/InitialConditions.cpp:496:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:526:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:638:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:667:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************\
+^
+rhic/src/InitialConditions.cpp:728:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************\
+^
+rhic/src/InitialConditions.cpp:730:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:756:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:794:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:834:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:875:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:931:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:972:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1010:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1065:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1115:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1167:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+16 warnings generated when compiling for gfx906.
+rhic/src/InitialConditions.cpp:496:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:526:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:638:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:667:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************\
+^
+rhic/src/InitialConditions.cpp:728:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************\
+^
+rhic/src/InitialConditions.cpp:730:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:756:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:794:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:834:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:875:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:931:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:972:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1010:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1065:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1115:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1167:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+16 warnings generated when compiling for gfx926.
+rhic/src/InitialConditions.cpp:496:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:526:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:638:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:667:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************\
+^
+rhic/src/InitialConditions.cpp:728:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************\
+^
+rhic/src/InitialConditions.cpp:730:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:756:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:794:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:834:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:875:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:931:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:972:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1010:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1065:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1115:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+rhic/src/InitialConditions.cpp:1167:1: warning: '/*' within block comment [-Wcomment]
+/*********************************************************************************************************/
+^
+16 warnings generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/LatticeParameters.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -c rhic/src/LatticeParameters.cpp -o .hip-build/gpu-vh/rhic/src/LatticeParameters.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/MonteCarloGlauberModel.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -c rhic/src/MonteCarloGlauberModel.cpp -o .hip-build/gpu-vh/rhic/src/MonteCarloGlauberModel.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/Properties.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -c rhic/src/Properties.cpp -o .hip-build/gpu-vh/rhic/src/Properties.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/RunHydroWrapper.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -c rhic/src/RunHydroWrapper.cpp -o .hip-build/gpu-vh/rhic/src/RunHydroWrapper.cpp.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/CudaConfiguration.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/CudaConfiguration.cu -o .hip-build/gpu-vh/rhic/src/CudaConfiguration.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+In file included from rhic/src/CudaConfiguration.cu:22:
+rhic/src/../include/EulerStep.cuh:14:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************\
+^
+rhic/src/../include/EulerStep.cuh:24:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/../include/EulerStep.cuh:72:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/CudaConfiguration.cu:105:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:111:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:113:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:119:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:121:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************/
+        ^
+rhic/src/CudaConfiguration.cu:152:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:181:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************/
+        ^
+10 warnings generated when compiling for gfx906.
+In file included from rhic/src/CudaConfiguration.cu:22:
+rhic/src/../include/EulerStep.cuh:14:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************\
+^
+rhic/src/../include/EulerStep.cuh:24:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/../include/EulerStep.cuh:72:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/CudaConfiguration.cu:105:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:111:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:113:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:119:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:121:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************/
+        ^
+rhic/src/CudaConfiguration.cu:152:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:181:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************/
+        ^
+10 warnings generated when compiling for gfx926.
+In file included from rhic/src/CudaConfiguration.cu:22:
+rhic/src/../include/EulerStep.cuh:14:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************\
+^
+rhic/src/../include/EulerStep.cuh:24:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/../include/EulerStep.cuh:72:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/CudaConfiguration.cu:105:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:111:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:113:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:119:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:121:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************/
+        ^
+rhic/src/CudaConfiguration.cu:152:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************\
+        ^
+rhic/src/CudaConfiguration.cu:181:2: warning: '/*' within block comment [-Wcomment]
+        /***************************************************************************************************************/
+        ^
+10 warnings generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/DynamicalVariables.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/DynamicalVariables.cu -o .hip-build/gpu-vh/rhic/src/DynamicalVariables.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/EnergyMomentumTensor.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/EnergyMomentumTensor.cu -o .hip-build/gpu-vh/rhic/src/EnergyMomentumTensor.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+rhic/src/EnergyMomentumTensor.cu:141:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+1 warning generated when compiling for gfx906.
+rhic/src/EnergyMomentumTensor.cu:141:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+1 warning generated when compiling for gfx926.
+rhic/src/EnergyMomentumTensor.cu:141:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+1 warning generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/EquationOfState.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/EquationOfState.cu -o .hip-build/gpu-vh/rhic/src/EquationOfState.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+rhic/src/EquationOfState.cu:28:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+1 warning generated when compiling for gfx906.
+rhic/src/EquationOfState.cu:28:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+1 warning generated when compiling for gfx926.
+rhic/src/EquationOfState.cu:28:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+1 warning generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/EulerStep.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/EulerStep.cu -o .hip-build/gpu-vh/rhic/src/EulerStep.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+rhic/src/EulerStep.cu:126:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+rhic/src/EulerStep.cu:260:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+rhic/src/EulerStep.cu:613:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************\
+^
+rhic/src/EulerStep.cu:942:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************\
+^
+rhic/src/EulerStep.cu:944:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+5 warnings generated when compiling for gfx906.
+rhic/src/EulerStep.cu:126:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+rhic/src/EulerStep.cu:260:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+rhic/src/EulerStep.cu:613:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************\
+^
+rhic/src/EulerStep.cu:942:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************\
+^
+rhic/src/EulerStep.cu:944:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+5 warnings generated when compiling for gfx926.
+rhic/src/EulerStep.cu:126:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+rhic/src/EulerStep.cu:260:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+rhic/src/EulerStep.cu:613:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************\
+^
+rhic/src/EulerStep.cu:942:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************\
+^
+rhic/src/EulerStep.cu:944:1: warning: '/*' within block comment [-Wcomment]
+/**************************************************************************************************************************************************/
+^
+5 warnings generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/FiniteDifference.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/FiniteDifference.cu -o .hip-build/gpu-vh/rhic/src/FiniteDifference.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/FluxFunctions.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/FluxFunctions.cu -o .hip-build/gpu-vh/rhic/src/FluxFunctions.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/FluxLimiter.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/FluxLimiter.cu -o .hip-build/gpu-vh/rhic/src/FluxLimiter.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/FullyDiscreteKurganovTadmorScheme.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/FullyDiscreteKurganovTadmorScheme.cu -o .hip-build/gpu-vh/rhic/src/FullyDiscreteKurganovTadmorScheme.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+In file included from rhic/src/FullyDiscreteKurganovTadmorScheme.cu:25:
+rhic/src/../include/EulerStep.cuh:14:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************\
+^
+rhic/src/../include/EulerStep.cuh:24:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/../include/EulerStep.cuh:72:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+3 warnings generated when compiling for gfx906.
+In file included from rhic/src/FullyDiscreteKurganovTadmorScheme.cu:25:
+rhic/src/../include/EulerStep.cuh:14:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************\
+^
+rhic/src/../include/EulerStep.cuh:24:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/../include/EulerStep.cuh:72:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+3 warnings generated when compiling for gfx926.
+In file included from rhic/src/FullyDiscreteKurganovTadmorScheme.cu:25:
+rhic/src/../include/EulerStep.cuh:14:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************\
+^
+rhic/src/../include/EulerStep.cuh:24:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+rhic/src/../include/EulerStep.cuh:72:1: warning: '/*' within block comment [-Wcomment]
+/****************************************************************************/
+^
+3 warnings generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/GhostCells.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/GhostCells.cu -o .hip-build/gpu-vh/rhic/src/GhostCells.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/HalfSiteExtrapolation.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/HalfSiteExtrapolation.cu -o .hip-build/gpu-vh/rhic/src/HalfSiteExtrapolation.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/HydrodynamicValidity.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/HydrodynamicValidity.cu -o .hip-build/gpu-vh/rhic/src/HydrodynamicValidity.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/LocalPropagationSpeed.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/LocalPropagationSpeed.cu -o .hip-build/gpu-vh/rhic/src/LocalPropagationSpeed.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/RegulateDissipativeCurrents.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/RegulateDissipativeCurrents.cu -o .hip-build/gpu-vh/rhic/src/RegulateDissipativeCurrents.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/SemiDiscreteKurganovTadmorScheme.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/SemiDiscreteKurganovTadmorScheme.cu -o .hip-build/gpu-vh/rhic/src/SemiDiscreteKurganovTadmorScheme.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/SourceTerms.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/SourceTerms.cu -o .hip-build/gpu-vh/rhic/src/SourceTerms.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
+rhic/src/SourceTerms.cu:44:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:51:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:74:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:89:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:94:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:109:2: warning: '/*' within block comment [-Wcomment]
+        /*********************************************************/
+        ^
+rhic/src/SourceTerms.cu:139:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:153:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:167:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:181:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:206:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:221:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:236:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:241:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+14 warnings generated when compiling for gfx906.
+rhic/src/SourceTerms.cu:44:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:51:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:74:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:89:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:94:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:109:2: warning: '/*' within block comment [-Wcomment]
+        /*********************************************************/
+        ^
+rhic/src/SourceTerms.cu:139:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:153:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:167:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:181:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:206:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:221:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:236:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:241:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+14 warnings generated when compiling for gfx926.
+rhic/src/SourceTerms.cu:44:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:51:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:74:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:89:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:94:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:109:2: warning: '/*' within block comment [-Wcomment]
+        /*********************************************************/
+        ^
+rhic/src/SourceTerms.cu:139:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:153:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:167:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:181:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:206:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:221:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:236:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+rhic/src/SourceTerms.cu:241:3: warning: '/*' within block comment [-Wcomment]
+         /*********************************************************/
+         ^
+14 warnings generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/SpectralRadius.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/SpectralRadius.cu -o .hip-build/gpu-vh/rhic/src/SpectralRadius.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh/rhic/src
++ rm -f -- .hip-build/gpu-vh/rhic/src/TransportCoefficients.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 -I rhic/include -I freezeout -I freezeout/cornelius-c++-1.3 -std=c++14 -O3 -fopenmp -x hip -c rhic/src/TransportCoefficients.cu -o .hip-build/gpu-vh/rhic/src/TransportCoefficients.cu.o
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/mathlib/gsl/2.7/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/mathlib/gsl/2.7/lib' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib' [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/gpu-vh
++ mkdir -p -- .hip-build/gpu-vh
++ rm -f -- .hip-build/gpu-vh/gpu-vh
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171/tree/hipcc-h419 .hip-build/gpu-vh/rhic/src/CommandLineArguments.cpp.o .hip-build/gpu-vh/rhic/src/FileIO.cpp.o .hip-build/gpu-vh/rhic/src/GlauberModel.cpp.o .hip-build/gpu-vh/rhic/src/HydroParameters.cpp.o .hip-build/gpu-vh/rhic/src/HydroPlugin.cpp.o .hip-build/gpu-vh/rhic/src/HydroWrapper.cpp.o .hip-build/gpu-vh/rhic/src/InitialConditionParameters.cpp.o .hip-build/gpu-vh/rhic/src/InitialConditions.cpp.o .hip-build/gpu-vh/rhic/src/LatticeParameters.cpp.o .hip-build/gpu-vh/rhic/src/MonteCarloGlauberModel.cpp.o .hip-build/gpu-vh/rhic/src/Properties.cpp.o .hip-build/gpu-vh/rhic/src/RunHydroWrapper.cpp.o .hip-build/gpu-vh/rhic/src/CudaConfiguration.cu.o .hip-build/gpu-vh/rhic/src/DynamicalVariables.cu.o .hip-build/gpu-vh/rhic/src/EnergyMomentumTensor.cu.o .hip-build/gpu-vh/rhic/src/EquationOfState.cu.o .hip-build/gpu-vh/rhic/src/EulerStep.cu.o .hip-build/gpu-vh/rhic/src/FiniteDifference.cu.o .hip-build/gpu-vh/rhic/src/FluxFunctions.cu.o .hip-build/gpu-vh/rhic/src/FluxLimiter.cu.o .hip-build/gpu-vh/rhic/src/FullyDiscreteKurganovTadmorScheme.cu.o .hip-build/gpu-vh/rhic/src/GhostCells.cu.o .hip-build/gpu-vh/rhic/src/HalfSiteExtrapolation.cu.o .hip-build/gpu-vh/rhic/src/HydrodynamicValidity.cu.o .hip-build/gpu-vh/rhic/src/LocalPropagationSpeed.cu.o .hip-build/gpu-vh/rhic/src/RegulateDissipativeCurrents.cu.o .hip-build/gpu-vh/rhic/src/SemiDiscreteKurganovTadmorScheme.cu.o .hip-build/gpu-vh/rhic/src/SourceTerms.cu.o .hip-build/gpu-vh/rhic/src/SpectralRadius.cu.o .hip-build/gpu-vh/rhic/src/TransportCoefficients.cu.o -lgsl -lgslcblas -lm -o .hip-build/gpu-vh/gpu-vh
+clang-14: warning: argument unused during compilation: '-nostdinc++' [-Wunused-command-line-argument]
+clang-14: warning: argument unused during compilation: '--gpu-max-threads-per-block=1024' [-Wunused-command-line-argument]

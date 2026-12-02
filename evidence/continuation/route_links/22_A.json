@@ -1,0 +1,11 @@
+{
+  "run_id": "bench30-throughput-v1-20261023T172327-d7fc26",
+  "arm": "A",
+  "route_alias": "paper-hip-runner",
+  "controller_and_route_logged": true,
+  "started_at": "2026-10-23T09:23:45+00:00",
+  "finished_at": "2026-10-23T09:24:30+00:00",
+  "falls_in_observed_process_lifetime": true,
+  "compile_service_pid_logged_in_job_response": false,
+  "compiler_banner_logged_in_job_response": false
+}

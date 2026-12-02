@@ -1,0 +1,30 @@
+{
+  "stage": "controlled first mandatory build attempts and historical terminal result",
+  "archive_id": 22,
+  "mandatory_targets": [
+    "GPUPrefixSumsCUDA",
+    "prefix_smoke"
+  ],
+  "first_attempts": {
+    "GPUPrefixSumsCUDA": [
+      {
+        "target": "GPUPrefixSumsCUDA",
+        "attempt": 1,
+        "ok": false,
+        "returncode": 1,
+        "mandatory": true
+      }
+    ],
+    "prefix_smoke": [
+      {
+        "target": "prefix_smoke",
+        "attempt": 1,
+        "ok": false,
+        "returncode": 1,
+        "mandatory": true
+      }
+    ]
+  },
+  "optional_first_attempts_failed": [],
+  "historical_terminal_build": "PASS"
+}

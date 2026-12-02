@@ -1,0 +1,56 @@
+{
+  "commands": [
+    {
+      "cmd": [
+        "/public/software/apps/qiskit/bin/cmake",
+        "-S",
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work/cuda-fluids",
+        "-B",
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work/cuda-fluids/h419-repair2",
+        "-DCMAKE_CXX_COMPILER=/public/software/compiler/gcc-11.2.0/bin/g++",
+        "-DCMAKE_HIP_COMPILER=/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++",
+        "-DCMAKE_HIP_COMPILER_ROCM_ROOT=/public/software/compiler/dtk/dtk-22.10.1",
+        "-DCMAKE_PREFIX_PATH=/public/software/compiler/dtk/dtk-22.10.1;/public/software/apps/conda-2023.09",
+        "-DCMAKE_HIP_ARCHITECTURES=gfx906;gfx926",
+        "-DCMAKE_HIP_FLAGS=-nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib",
+        "-DCMAKE_BUILD_TYPE=Debug",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
+        "-DFETCHCONTENT_SOURCE_DIR_GLFW=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work/_h419_deps/glfw-3.3.9",
+        "-DFETCHCONTENT_SOURCE_DIR_IMGUI=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work/_h419_deps/imgui-1.90.8",
+        "-DGLEW_INCLUDE_DIR=/public/software/apps/occt/7.6.0/include",
+        "-DGLEW_SHARED_LIBRARY_RELEASE=/public/software/apps/occt/7.6.0/lib/libGLEW.so",
+        "-DCMAKE_EXE_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux",
+        "-DCMAKE_SHARED_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux",
+        "-DCMAKE_C_COMPILER=/opt/rh/devtoolset-7/root/usr/bin/gcc",
+        "-DCMAKE_CXX_FLAGS=-idirafter /usr/include"
+      ],
+      "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work",
+      "exit_code": 0,
+      "seconds": 7.43,
+      "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/repair2_configure.log"
+    },
+    {
+      "cmd": [
+        "/public/software/apps/qiskit/bin/cmake",
+        "--build",
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work/cuda-fluids/h419-repair2",
+        "--parallel",
+        "1",
+        "--verbose"
+      ],
+      "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work",
+      "exit_code": 2,
+      "seconds": 19.85,
+      "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/repair2_build.log"
+    }
+  ],
+  "original_tree": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work",
+  "environment": {
+    "PATH": "/public/software/compiler/dtk/dtk-22.10.1/bin:/public/software/compiler/gcc-11.2.0/bin:[RESEARCH_HOME]/bin:/opt/hpc/software/mpi/pmix/bin:/opt/hpc/software/mpi/pmix/sbin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/bin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/sbin:/opt/hpc/nodequal/bin:/opt/gridview/slurm/bin:/opt/gridview/slurm/sbin:/opt/gridview/munge/bin:/opt/gridview/munge/sbin:/opt/clusconf/sbin:/opt/clusconf/bin:/public/software/apps/conda-2023.09/bin:/public/software/apps/conda-2023.09/condabin:[RESEARCH_HOME]/bin:/public/software/mpi/intelmpi/2017.4.239/intel64/bin:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/bin/intel64:/public/software/compiler/dtk/dtk-22.10.1/bin:/public/software/compiler/dtk/dtk-22.10.1/llvm/bin:/public/software/compiler/dtk/dtk-22.10.1/hip/bin:/public/software/compiler/dtk/dtk-22.10.1/miopen/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/gcc-7.3.1/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/hcoll/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/ucx_without_rocm/bin:/opt/rh/devtoolset-7/root/usr/bin:/usr/lib64/qt-3.3/bin:/opt/hpc/software/mpi/pmix/bin:/opt/hpc/software/mpi/pmix/sbin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/bin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/sbin:[RESEARCH_HOME]/perl5/bin:/opt/hpc/nodequal/bin:/opt/gridview/slurm/bin:/opt/gridview/slurm/sbin:/opt/gridview/munge/bin:/opt/gridview/munge/sbin:/opt/clusconf/sbin:/opt/clusconf/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:[RESEARCH_HOME]/.local/bin:[RESEARCH_HOME]/bin:[RESEARCH_HOME]/.local/bin:[RESEARCH_HOME]/bin",
+    "HIP_PLATFORM": "amd",
+    "HIP_PATH": "/public/software/compiler/dtk/dtk-22.10.1",
+    "ROCM_PATH": "/public/software/compiler/dtk/dtk-22.10.1",
+    "LD_LIBRARY_PATH": "/public/software/compiler/gcc-11.2.0/lib:/public/software/compiler/dtk/dtk-22.10.1/lib:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/compiler/lib/intel64_lin/:/opt/hpc/software/mpi/pmix/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib/ucx:/opt/hpc/software/mathlib/blas/hygon/0831/lib/:/opt/gridview/slurm/lib:/opt/gridview/slurm/lib64:/opt/gridview/munge/lib:/public/software/mpi/intelmpi/2017.4.239/intel64/lib:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/compiler/lib/intel64_lin:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/mkl/lib/intel64_lin:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/tbb/lib/intel64_lin:/public/software/compiler/dtk/dtk-22.10.1/lib:/public/software/compiler/dtk/dtk-22.10.1/lib64:/public/software/compiler/dtk/dtk-22.10.1/hip/lib:/public/software/compiler/dtk/dtk-22.10.1/llvm/lib:/public/software/compiler/dtk/dtk-22.10.1/miopen/lib:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/compiler/lib/intel64_lin/:/opt/hpc/software/mpi/hpcx/v2.11.0/gcc-7.3.1/lib:/opt/hpc/software/mpi/hpcx/v2.11.0/sharp/lib:/opt/hpc/software/mpi/hpcx/v2.11.0/hcoll/lib:/opt/hpc/software/mpi/hpcx/v2.11.0/ucx_without_rocm/lib:/opt/rh/devtoolset-7/root/usr/lib64:/opt/rh/devtoolset-7/root/usr/lib:/opt/hpc/software/mpi/pmix/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib/ucx:/opt/hpc/software/mathlib/blas/hygon/0831/lib/:/opt/gridview/slurm/lib:/opt/gridview/slurm/lib64:/opt/gridview/munge/lib:"
+  }
+}

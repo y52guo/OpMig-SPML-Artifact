@@ -1,0 +1,291 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60
+command=["bash", "-x", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/boundx-build.sh"]
++ set -euo pipefail
++++ dirname -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/boundx-build.sh
+++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60
+++ pwd
++ BOUNDX_ROOT=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60
++ HIPCC=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/hipcc-h419
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/Fat-Clouds
++ rm -f -- run_fluid
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/hipcc-h419 -x hip fluid.cu -std=c++11 -o run_fluid --rocm-path=/public/software/compiler/dtk/dtk-25.04.3 --offload-arch=gfx906
+fluid.cufluid.cu::7070::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}
+}^
+
+^
+fluid.cufluid.cu::464464::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+fluid.cufluid.cu::123123::2121::  error: error: use of overloaded operator '+=' is ambiguous (with operand types 'HIP_vector_type<float, 3>' and 'float3' (aka 'HIP_vector_type<float, 3>'))use of overloaded operator '+=' is ambiguous (with operand types 'HIP_vector_type<float, 3>' and 'float3' (aka 'HIP_vector_type<float, 3>'))
+
+                sum += abs(float(1-a)-dif.x) *                sum += abs(float(1-a)-dif.x) *
+
+                ~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~                ~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~
+
+fluid.cufluid.cu::275275::5050::  note: note: in instantiation of function template specialization 'get_cellF<HIP_vector_type<float, 3>>' requested herein instantiation of function template specialization 'get_cellF<HIP_vector_type<float, 3>>' requested here
+
+    dest[ get_voxel(x,y,z, vd) ] = dissipation * get_cellF(np, vd, source);    dest[ get_voxel(x,y,z, vd) ] = dissipation * get_cellF(np, vd, source);
+
+                                                 ^                                                 ^
+
+fluid.cufluid.cu::384384::55::  note: note: in instantiation of function template specialization 'advection<HIP_vector_type<float, 3>, HIP_vector_type<float, 3>>' requested herein instantiation of function template specialization 'advection<HIP_vector_type<float, 3>, HIP_vector_type<float, 3>>' requested here
+
+    advection<<<grid,block>>>(    advection<<<grid,block>>>(
+
+    ^    ^
+
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h::520520::2626::  note: note: candidate functioncandidate function
+
+        HIP_vector_type& operator+=(const HIP_vector_type& x) noexcept
+        HIP_vector_type& operator+=(const HIP_vector_type& x) noexcept                         ^
+
+                         ^
+./cutil_math.h:./cutil_math.h303::30333:: 33note: :candidate function 
+note: candidate functioninline __host__ __device__ void operator+=(float3 &a, float3 b)
+
+                                ^inline __host__ __device__ void operator+=(float3 &a, float3 b)
+
+                                ^
+fluid.cufluid.cu::209209::55::  error: error: no matching function for call to 'load_shared'no matching function for call to 'load_shared'
+
+    load_shared(    load_shared(
+
+    ^~~~~~~~~~~    ^~~~~~~~~~~
+
+fluid.cufluid.cu::429429::55::  note: note: in instantiation of function template specialization 'divergence<HIP_vector_type<float, 3>, float>' requested herein instantiation of function template specialization 'divergence<HIP_vector_type<float, 3>, float>' requested here
+
+    divergence<<<grid,block>>>(    divergence<<<grid,block>>>(
+
+    ^    ^
+
+fluid.cufluid.cu::147147::1717::  note: note: candidate function template not viable: no known conversion from 'const __hip_builtin_blockDim_t' to 'dim3' for 1st argumentcandidate function template not viable: no known conversion from 'const __hip_builtin_blockDim_t' to 'dim3' for 1st argument
+
+__device__ void load_shared(dim3 blkDim, dim3 blkIdx, 
+__device__ void load_shared(dim3 blkDim, dim3 blkIdx,                 ^
+
+                ^
+fluid.cufluid.cu::216216::1010::  error: error: no matching function for call to 'read_shared'no matching function for call to 'read_shared'
+
+         read_shared(loc, threadIdx, s_dims, padding,  1,  0,  0).x;         read_shared(loc, threadIdx, s_dims, padding,  1,  0,  0).x;
+
+         ^~~~~~~~~~~         ^~~~~~~~~~~
+
+fluid.cufluid.cu::140140::2121::  note: note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentcandidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+
+inline __device__ T read_shared(T *mem, dim3 c, 
+inline __device__ T read_shared(T *mem, dim3 c,                     ^
+
+                    ^
+fluid.cufluid.cu::217217::1010::  error: error: no matching function for call to 'read_shared'no matching function for call to 'read_shared'
+
+    d -= read_shared(loc, threadIdx, s_dims, padding, -1,  0,  0).x;    d -= read_shared(loc, threadIdx, s_dims, padding, -1,  0,  0).x;
+
+         ^~~~~~~~~~~         ^~~~~~~~~~~
+
+fluid.cufluid.cu::140140::2121:: note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+ inline __device__ T read_shared(T *mem, dim3 c, note: 
+candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument                    ^
+
+inline __device__ T read_shared(T *mem, dim3 c, 
+                    ^
+fluid.cu:218fluid.cu::10218:: 10error: :no matching function for call to 'read_shared' 
+error: no matching function for call to 'read_shared'    d += read_shared(loc, threadIdx, s_dims, padding,  0,  1,  0).y;
+
+         ^~~~~~~~~~~    d += read_shared(loc, threadIdx, s_dims, padding,  0,  1,  0).y;
+
+         ^~~~~~~~~~~fluid.cu
+:fluid.cu140::14021::21 :note:  candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentnote: 
+candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+inline __device__ T read_shared(T *mem, dim3 c, 
+inline __device__ T read_shared(T *mem, dim3 c,                     ^
+
+                    ^
+fluid.cu:fluid.cu219::21910::10 :error:  no matching function for call to 'read_shared'error: 
+no matching function for call to 'read_shared'
+    d -= read_shared(loc, threadIdx, s_dims, padding,  0, -1,  0).y;
+    d -= read_shared(loc, threadIdx, s_dims, padding,  0, -1,  0).y;         ^~~~~~~~~~~
+
+         ^~~~~~~~~~~
+fluid.cu:140fluid.cu::21140:: 21note: :candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument 
+note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentinline __device__ T read_shared(T *mem, dim3 c, 
+
+                    ^inline __device__ T read_shared(T *mem, dim3 c, 
+
+                    ^
+fluid.cu:fluid.cu220::22010::10 :error:  no matching function for call to 'read_shared'error: 
+no matching function for call to 'read_shared'
+    d += read_shared(loc, threadIdx, s_dims, padding,  0,  0,  1).z;
+    d += read_shared(loc, threadIdx, s_dims, padding,  0,  0,  1).z;         ^~~~~~~~~~~
+
+         ^~~~~~~~~~~
+fluid.cu:fluid.cu140::14021::21 :note:  candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentnote: 
+candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentinline __device__ T read_shared(T *mem, dim3 c, 
+
+                    ^inline __device__ T read_shared(T *mem, dim3 c, 
+
+                    ^
+fluid.cu:fluid.cu221::22110::10 :error:  no matching function for call to 'read_shared'error: 
+no matching function for call to 'read_shared'
+    d -= read_shared(loc, threadIdx, s_dims, padding,  0,  0, -1).z;
+    d -= read_shared(loc, threadIdx, s_dims, padding,  0,  0, -1).z;         ^~~~~~~~~~~
+
+         ^~~~~~~~~~~
+fluid.cu:fluid.cu140::14021::21 :note:  candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentnote: 
+candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+inline __device__ T read_shared(T *mem, dim3 c, 
+inline __device__ T read_shared(T *mem, dim3 c,                     ^
+
+                    ^
+fluid.cufluid.cu::177177::55::  error: error: no matching function for call to 'load_shared'no matching function for call to 'load_shared'
+
+    load_shared(    load_shared(
+
+    ^~~~~~~~~~~    ^~~~~~~~~~~
+
+fluid.cufluid.cu::441441::99::  note: note: in instantiation of function template specialization 'pressure_solve<float>' requested herein instantiation of function template specialization 'pressure_solve<float>' requested here
+
+        pressure_solve<<<grid,block>>>(         pressure_solve<<<grid,block>>>( 
+
+        ^        ^
+
+fluid.cufluid.cu::147147::1717::  note: note: candidate function template not viable: no known conversion from 'const __hip_builtin_blockDim_t' to 'dim3' for 1st argumentcandidate function template not viable: no known conversion from 'const __hip_builtin_blockDim_t' to 'dim3' for 1st argument
+
+__device__ void load_shared(dim3 blkDim, dim3 blkIdx, __device__ void load_shared(dim3 blkDim, dim3 blkIdx, 
+
+                ^                ^
+
+fluid.cufluid.cu::186186::1414::  error: no matching function for call to 'read_shared'error: 
+no matching function for call to 'read_shared'
+             read_shared(loc, threadIdx, s_dims, padding, -1,  0,  0);
+             read_shared(loc, threadIdx, s_dims, padding, -1,  0,  0);             ^~~~~~~~~~~
+
+             ^~~~~~~~~~~
+fluid.cu:fluid.cu140::14021::21 :note:  candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentnote: 
+candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+inline __device__ T read_shared(T *mem, dim3 c, 
+inline __device__ T read_shared(T *mem, dim3 c,                     ^
+
+                    ^
+fluid.cufluid.cu::187187::1414::  error: error: no matching function for call to 'read_shared'no matching function for call to 'read_shared'
+
+    p_sum += read_shared(loc, threadIdx, s_dims, padding,  1,  0,  0);    p_sum += read_shared(loc, threadIdx, s_dims, padding,  1,  0,  0);
+
+             ^~~~~~~~~~~             ^~~~~~~~~~~
+
+fluid.cufluid.cu::140140::2121::  note: note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentcandidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+
+inline __device__ T read_shared(T *mem, dim3 c, inline __device__ T read_shared(T *mem, dim3 c, 
+
+                    ^                    ^
+
+fluid.cufluid.cu::188188::1414::  error: error: no matching function for call to 'read_shared'no matching function for call to 'read_shared'
+
+    p_sum += read_shared(loc, threadIdx, s_dims, padding,  0, -1,  0);    p_sum += read_shared(loc, threadIdx, s_dims, padding,  0, -1,  0);
+
+             ^~~~~~~~~~~             ^~~~~~~~~~~
+
+fluid.cufluid.cu::140140::2121::  note: note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentcandidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+
+inline __device__ T read_shared(T *mem, dim3 c, 
+inline __device__ T read_shared(T *mem, dim3 c,                     ^
+
+                    ^
+fluid.cufluid.cu::189189::1414::  error: error: no matching function for call to 'read_shared'no matching function for call to 'read_shared'
+
+    p_sum += read_shared(loc, threadIdx, s_dims, padding,  0,  1,  0);    p_sum += read_shared(loc, threadIdx, s_dims, padding,  0,  1,  0);
+
+             ^~~~~~~~~~~             ^~~~~~~~~~~
+
+fluid.cufluid.cu::140140::2121::  note: note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentcandidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+
+inline __device__ T read_shared(T *mem, dim3 c, inline __device__ T read_shared(T *mem, dim3 c, 
+
+                    ^                    ^
+
+fluid.cufluid.cu::190190::1414::  error: error: no matching function for call to 'read_shared'no matching function for call to 'read_shared'
+
+    p_sum += read_shared(loc, threadIdx, s_dims, padding,  0,  0, -1);    p_sum += read_shared(loc, threadIdx, s_dims, padding,  0,  0, -1);
+
+             ^~~~~~~~~~~             ^~~~~~~~~~~
+
+fluid.cufluid.cu::140140::2121::  note: note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentcandidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+
+inline __device__ T read_shared(T *mem, dim3 c, inline __device__ T read_shared(T *mem, dim3 c, 
+
+                    ^                    ^
+
+fluid.cufluid.cu::191191::1414::  error: error: no matching function for call to 'read_shared'no matching function for call to 'read_shared'
+
+    p_sum += read_shared(loc, threadIdx, s_dims, padding,  0,  0,  1);    p_sum += read_shared(loc, threadIdx, s_dims, padding,  0,  0,  1);
+
+             ^~~~~~~~~~~             ^~~~~~~~~~~
+
+fluid.cufluid.cu::140140::2121::  note: note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentcandidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+
+inline __device__ T read_shared(T *mem, dim3 c, inline __device__ T read_shared(T *mem, dim3 c, 
+
+                    ^                    ^
+
+fluid.cufluid.cu::239239::55::  error: error: no matching function for call to 'load_shared'no matching function for call to 'load_shared'
+
+    load_shared(    load_shared(
+
+    ^~~~~~~~~~~    ^~~~~~~~~~~
+
+fluid.cufluid.cu::449449::55::  note: note: in instantiation of function template specialization 'subtract_pressure<HIP_vector_type<float, 3>, float>' requested herein instantiation of function template specialization 'subtract_pressure<HIP_vector_type<float, 3>, float>' requested here
+
+    subtract_pressure<<<grid,block>>>(    subtract_pressure<<<grid,block>>>(
+
+    ^    ^
+
+fluid.cufluid.cu::147147::1717::  note: note: candidate function template not viable: no known conversion from 'const __hip_builtin_blockDim_t' to 'dim3' for 1st argumentcandidate function template not viable: no known conversion from 'const __hip_builtin_blockDim_t' to 'dim3' for 1st argument
+
+__device__ void load_shared(dim3 blkDim, dim3 blkIdx, __device__ void load_shared(dim3 blkDim, dim3 blkIdx, 
+
+                ^                ^
+
+fluid.cufluid.cu::249249::99::  error: error: no matching function for call to 'read_shared'no matching function for call to 'read_shared'
+
+        read_shared(loc, threadIdx, s_dims, padding,  1,  0,  0) -         read_shared(loc, threadIdx, s_dims, padding,  1,  0,  0) - 
+
+        ^~~~~~~~~~~        ^~~~~~~~~~~
+
+fluid.cu:fluid.cu140::14021::21 :note:  candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentnote: 
+candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentinline __device__ T read_shared(T *mem, dim3 c, 
+
+                    ^inline __device__ T read_shared(T *mem, dim3 c, 
+
+                    ^
+fluid.cu:fluid.cu250::2509::9 :error:  no matching function for call to 'read_shared'error: 
+no matching function for call to 'read_shared'
+        read_shared(loc, threadIdx, s_dims, padding, -1,  0,  0);
+        read_shared(loc, threadIdx, s_dims, padding, -1,  0,  0);        ^~~~~~~~~~~
+
+        ^~~~~~~~~~~
+fluid.cu:fluid.cu140::14021::21 :note:  candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentnote: 
+candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+inline __device__ T read_shared(T *mem, dim3 c, 
+inline __device__ T read_shared(T *mem, dim3 c,                     ^
+
+                    ^
+fluid.cufluid.cu::252252::99::  error: error: no matching function for call to 'read_shared'no matching function for call to 'read_shared'
+
+        read_shared(loc, threadIdx, s_dims, padding,  0,  1,  0) -        read_shared(loc, threadIdx, s_dims, padding,  0,  1,  0) -
+
+        ^~~~~~~~~~~        ^~~~~~~~~~~
+
+fluid.cufluid.cu::140140::2121::  note: note: candidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argumentcandidate function template not viable: no known conversion from 'const __hip_builtin_threadIdx_t' to 'dim3' for 2nd argument
+
+inline __device__ T read_shared(T *mem, dim3 c, inline __device__ T read_shared(T *mem, dim3 c, 
+
+                    ^                    ^
+
+fatal error: fatal error: too many errors emitted, stopping now [-ferror-limit=]too many errors emitted, stopping now [-ferror-limit=]
+
+22 warning warningss and  and 2020 error errorss generated generated when compiling for  when compiling for gfx906gfx926.
+.

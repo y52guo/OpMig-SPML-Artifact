@@ -1,0 +1,76 @@
+{
+  "github_url": "https://github.com/KAdamek/SMFFT",
+  "commit": "7ffca641b111e55fdbe44baea83d045ac5ff5e64",
+  "repo_id": "reuse045_SMFFT",
+  "zip": "34_SMFFT.zip",
+  "zip_sha256": "a96a76c26444eb828afa2a64a78dcad8875fbf007180487c2bba018c7c60e54a",
+  "tests": [
+    {
+      "name": "fft_cooleytukey_c2c_checked",
+      "target": "fft_cooleytukey_c2c",
+      "arguments": [
+        "256",
+        "100",
+        "1",
+        "0",
+        "1"
+      ],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "BOUNDX_FFT_NUMERICAL_CHECK_PASS"
+    },
+    {
+      "name": "fft_stockham_c2c_checked",
+      "target": "fft_stockham_c2c",
+      "arguments": [
+        "256",
+        "100",
+        "1"
+      ],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "BOUNDX_FFT_NUMERICAL_CHECK_PASS"
+    },
+    {
+      "name": "fft_stockham_r2c_c2r_checked",
+      "target": "fft_stockham_r2c_c2r",
+      "arguments": [
+        "512",
+        "100",
+        "1"
+      ],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "BOUNDX_FFT_NUMERICAL_CHECK_PASS"
+    }
+  ],
+  "paper_files": [],
+  "source_adaptations": [
+    {
+      "path": "SMFFT_CooleyTukey_C2C/FFT.c",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse045_20261026T164517/assets/fft_cooleytukey_c2c_checked_FFT.c",
+      "sha256": "b0b5893698a9c26b925a7f16c03fd9a86236e05a5504825b8ef5e68b852ea7a2",
+      "original_sha256": "865c00ff853d0f51e44d8e67907993c46d264e2b5e896a4126b698872869c6bd",
+      "reason": "Testing-only correction: reject non-finite comparisons, propagate existing1e-4 numerical-test failures, use the original supported finite inputs, and match malloc/free. No FFT kernel or tolerance change."
+    },
+    {
+      "path": "SMFFT_Stockham_C2C/FFT.c",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse045_20261026T164517/assets/fft_stockham_c2c_checked_FFT.c",
+      "sha256": "6dd90e5ca0947ace87a94e3ca968b679fa01565b926ab0b45930421505665bf4",
+      "original_sha256": "a9a0bd3e98f7eaffcd0504d7eb827b7e8ddb34e449be3be625f96efe4b5999fb",
+      "reason": "Testing-only correction: reject non-finite comparisons, propagate existing1e-4 numerical-test failures, use the original supported finite inputs, and match malloc/free. No FFT kernel or tolerance change."
+    },
+    {
+      "path": "SMFFT_Stockham_R2C_C2R/FFT.c",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse045_20261026T164517/assets/fft_stockham_r2c_c2r_checked_FFT.c",
+      "sha256": "ba96b3ff77f72cb961722d14768c52f959024ed551ef12d94e083690b11b84f2",
+      "original_sha256": "62915e12ed31d98a0c6b37aa5a9bae4fdf9bed4c723198aaa51ff1f72f6c55be",
+      "reason": "Testing-only correction: reject non-finite comparisons, propagate existing1e-4 numerical-test failures, use the original supported finite inputs, and match malloc/free. No FFT kernel or tolerance change."
+    }
+  ],
+  "adaptations": [
+    "All three original mandatory programs and CUDA-bearing host drivers/headers included.",
+    "Match existing C tests: CooleyTukey/Stockham C2C256, Stockham R2C/C2R512,100transforms,one execution.",
+    "Preserve original FFT algorithms and numerical tolerances; strengthen only the original host test's failure reporting."
+  ]
+}

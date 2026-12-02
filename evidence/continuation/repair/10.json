@@ -1,0 +1,30 @@
+{
+  "stage": "controlled first mandatory build attempts and historical terminal result",
+  "archive_id": 10,
+  "mandatory_targets": [
+    "BarnzNhutt_optimal",
+    "cudanlogn"
+  ],
+  "first_attempts": {
+    "BarnzNhutt_optimal": [
+      {
+        "target": "BarnzNhutt_optimal",
+        "attempt": 1,
+        "ok": true,
+        "returncode": 0,
+        "mandatory": true
+      }
+    ],
+    "cudanlogn": [
+      {
+        "target": "cudanlogn",
+        "attempt": 1,
+        "ok": false,
+        "returncode": 1,
+        "mandatory": true
+      }
+    ]
+  },
+  "optional_first_attempts_failed": [],
+  "historical_terminal_build": "PASS"
+}

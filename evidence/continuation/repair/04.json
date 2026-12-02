@@ -1,0 +1,20 @@
+{
+  "stage": "controlled first mandatory build attempts and historical terminal result",
+  "archive_id": 4,
+  "mandatory_targets": [
+    "euler_bench"
+  ],
+  "first_attempts": {
+    "euler_bench": [
+      {
+        "target": "euler_bench",
+        "attempt": 1,
+        "ok": true,
+        "returncode": 0,
+        "mandatory": true
+      }
+    ]
+  },
+  "optional_first_attempts_failed": [],
+  "historical_terminal_build": "PASS"
+}

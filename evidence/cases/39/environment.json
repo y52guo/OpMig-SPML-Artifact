@@ -1,0 +1,25 @@
+{
+  "captured_at": "2026-10-26T12:33:48+00:00",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "git_dirty": true,
+  "platform": "Linux-6.17.0-23-generic-x86_64-with-glibc2.39",
+  "python": "3.13.12",
+  "toolchain": {
+    "hip_service_url": "[REDACTED_URL]",
+    "hip_compile": "remote hip_runner",
+    "hipcc": "hipcc",
+    "hipcc_path": "",
+    "nvcc": "nvcc",
+    "nvcc_path": "/usr/local/cuda-12.5/bin/nvcc",
+    "hipify": "hipify-perl",
+    "hipify_path": "",
+    "hipcc_extra_flags": "",
+    "nvcc_extra_flags": "",
+    "compile_timeout_sec": 60,
+    "run_timeout_sec": 30
+  },
+  "verify_tolerances": {
+    "atol": 1e-06,
+    "rtol": 1e-05
+  }
+}

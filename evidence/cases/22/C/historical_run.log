@@ -1,0 +1,17 @@
+===== original_main_all_algorithms_finite (GPUPrefixSumsCUDA) =====
+cmd: ./build/GPUPrefixSumsCUDA --boundx-smoke
+ran: True exit: 21 elapsed_ms: 218
+----- stdout -----
+
+----- stderr -----
+prefix mismatch CSDL exclusive index=516 got=6193 expected=6187
+
+
+===== prefix_smoke_finite (prefix_smoke) =====
+cmd: ./build/prefix_smoke
+ran: True exit: 21 elapsed_ms: 211
+----- stdout -----
+
+----- stderr -----
+prefix mismatch CSDL exclusive index=516 got=6193 expected=6187
+

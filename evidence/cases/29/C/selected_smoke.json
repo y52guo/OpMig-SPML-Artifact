@@ -1,0 +1,10 @@
+{
+  "GPU_SMOKE": "PASS",
+  "job": "22522817",
+  "reason": "GPU Fluid2D step/readback; OpenGL display is outside this minimum GPU test.",
+  "cmd": [
+    "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work_fix10_20261023/cuda-fluids/h419-fix10-r2/fluid",
+    "--h419-smoke"
+  ],
+  "exit_code": 0
+}

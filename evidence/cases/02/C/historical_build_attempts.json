@@ -1,0 +1,16 @@
+[
+  {
+    "target": "cuwaveprop2d",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot02-smoke-01.02_CUDA_FDTD_2D_acoustic_wave_propagation.rag-repair.cuwaveprop2d.b1-5522be7ab037",
+    "command": "hipcc -x hip -O3 -ffast-math cuwaveprop2d.cu -o cuwaveprop2d",
+    "returncode": 0,
+    "elapsed_ms": 3370,
+    "at": "2026-10-12T02:04:37+00:00"
+  }
+]

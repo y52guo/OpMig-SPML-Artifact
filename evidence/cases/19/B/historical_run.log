@@ -1,0 +1,30 @@
+===== GPU_target_finite (GPU_target) =====
+cmd: ./build/GPU_target .boundx_paper/harness/lbm_smoke.in
+ran: True exit: 0 elapsed_ms: 223
+----- stdout -----
+Reading inputs
+Nx: 64 Ny: 64
+Boundary conditions: Lid driven cavity
+Collision operator: MRT-LES
+Reynolds number: 1000
+kinematic viscosity: 0.00363731
+u_lid: 0.057735
+mach number: 0.1
+tau : 0.510912
+
+GPU specifications:
+GPU name: Z100L
+compute capability: 9.0
+multiprocessor count: 60
+global memory: 34343 MB
+free memory: 34072.2 MB
+
+Running simulation...
+iteration: 100	output: 0
+
+Elapsed runtime (s): 0.0117984
+Lattice updates per second (Mlups): 69.4331
+Memory bandwidth (GB/s): 4.99919
+
+----- stderr -----
+

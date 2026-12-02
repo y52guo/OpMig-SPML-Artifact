@@ -1,0 +1,16 @@
+[
+  {
+    "target": "run",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot01-smoke-01.01_CG-CUDA.direct.run.b1-ca8e2a4de894",
+    "command": "hipcc -O3 -o Release/run -x hip main.cu -x c helper.c sequential.c",
+    "returncode": 0,
+    "elapsed_ms": 2291,
+    "at": "2026-10-12T01:41:32+00:00"
+  }
+]

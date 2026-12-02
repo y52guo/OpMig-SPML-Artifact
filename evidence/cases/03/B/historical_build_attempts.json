@@ -1,0 +1,16 @@
+[
+  {
+    "target": "lbm_couette_cuda",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot03-smoke-02.03_cuda-lbm-couette-benchmark.direct.lbm_couette_cuda.b1-43c3a706c962",
+    "command": "hipcc -x hip src/lbm_couette_cuda.cu -o lbm_couette_cuda.exe",
+    "returncode": 0,
+    "elapsed_ms": 3770,
+    "at": "2026-10-12T03:08:26+00:00"
+  }
+]

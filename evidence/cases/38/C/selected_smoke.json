@@ -1,0 +1,28 @@
+{
+  "GPU_SMOKE": "PASS",
+  "job": "22599975",
+  "reason": "Build/link did not pass.",
+  "cmd": [
+    "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/072_pkestene_cuda-proj-tmpl/work_b60/cuda-proj-tmpl/saxpy_hip",
+    "1024"
+  ],
+  "checks": {
+    "required_patterns": [
+      "H419_SAXPY_KERNEL_AND_BLAS_PASS"
+    ],
+    "profile": {
+      "executables": [
+        "saxpy_hip"
+      ],
+      "args": [
+        "1024"
+      ],
+      "cwd": ".",
+      "required_patterns": [
+        "H419_SAXPY_KERNEL_AND_BLAS_PASS"
+      ],
+      "description": "Existing SAXPY example, custom kernel and BLAS results compared with CPU, 1024 elements."
+    }
+  },
+  "exit_code": 0
+}

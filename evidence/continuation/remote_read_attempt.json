@@ -1,0 +1,6 @@
+{
+  "read_only_scheduler_list_review": "rejected_or_unavailable",
+  "exception": "RuntimeError",
+  "service_code": "800101",
+  "historical_artifacts_retrieved": 0
+}

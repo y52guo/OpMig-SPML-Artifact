@@ -1,0 +1,187 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "pilot08-smoke-01",
+  "sample_id": "08_N-Body-simulation",
+  "repo_id": "08_N-Body-simulation",
+  "condition": "hipify",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "b764ed7c0d67c75733943e2d831f41a7b21d1cb9365006fe440ca3db128fb950",
+  "manifest_sha256": "1d72dc7f60fd299e30fa60ee2ed8fc3e66192d6b3712f287083a5420291c234e",
+  "inventory_sha256": "45fb3a62f89c44ea31e8c27ccc1ec98218f095753bfcc0aecb809b2beadb337f",
+  "plan_sha256": "bbcd28076eb98f040d99836d9e0e3bff8a42c30ff0725c63047f6b9357ccfceb",
+  "tests_sha256": "320a79d44f1b27d56fd4f2dbfb7df619d51e03700eeb22690338b3dec4af92bd",
+  "git_commit": "fdcc519d7a87f7d5f67f8146cf3f0d0d07101516",
+  "model": null,
+  "temperature": null,
+  "max_tokens": null,
+  "prompt_template_sha256": null,
+  "hipify_methods": [
+    "hipify-remote"
+  ],
+  "cuda_files": [
+    "common/get_devices.cu",
+    "cuda/barnes-hut.cu",
+    "cuda/exhaustive.cu"
+  ],
+  "targets": [
+    {
+      "target": "barneshut_cuda",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot08-smoke-01.08_N-Body-simulation.hipify.barneshut_cuda.b1-a5920905d844",
+      "command": "hipcc -x hip -o build/barnes-hut-cuda cuda/barnes-hut.cu -lm",
+      "returncode": 1,
+      "elapsed_ms": 1082,
+      "at": "2026-10-10T08:38:59+00:00",
+      "origin": "Makefile:55",
+      "sources": [
+        "cuda/barnes-hut.cu"
+      ],
+      "executable": "build/barnes-hut-cuda",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "build/barnes-hut-cuda",
+        "cuda/barnes-hut.cu",
+        "-lm"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "exhaustive_cuda",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot08-smoke-01.08_N-Body-simulation.hipify.exhaustive_cuda.b1-5ab47593043f",
+      "command": "hipcc -DRESULTS -x hip -o build/exhaustive-cuda cuda/exhaustive.cu -lm",
+      "returncode": 0,
+      "elapsed_ms": 3270,
+      "at": "2026-10-10T08:39:04+00:00",
+      "origin": "Makefile:61",
+      "sources": [
+        "cuda/exhaustive.cu"
+      ],
+      "executable": "build/exhaustive-cuda",
+      "hip_command": [
+        "hipcc",
+        "-DRESULTS",
+        "-x",
+        "hip",
+        "-o",
+        "build/exhaustive-cuda",
+        "cuda/exhaustive.cu",
+        "-lm"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "get_devices",
+      "mandatory": false,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot08-smoke-01.08_N-Body-simulation.hipify.get_devices.b1-d6ffd91a2b53",
+      "command": "hipcc -x hip -o build/get_devices common/get_devices.cu",
+      "returncode": 1,
+      "elapsed_ms": 976,
+      "at": "2026-10-10T08:39:11+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "common/get_devices.cu"
+      ],
+      "executable": "build/get_devices",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "build/get_devices",
+        "common/get_devices.cu"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_FAIL",
+  "mandatory_targets": [
+    "barneshut_cuda",
+    "exhaustive_cuda"
+  ],
+  "tests": [
+    {
+      "name": "barneshut_10_bodies",
+      "target": "barneshut_cuda",
+      "mandatory_target": true,
+      "arguments": [
+        "tests/10_bodies.csv",
+        "0",
+        "0.02",
+        "0.01",
+        ".boundx_paper/out/barneshut_10_bodies.out"
+      ],
+      "atol": 1e-05,
+      "rtol": 1e-06,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    },
+    {
+      "name": "exhaustive_10_bodies",
+      "target": "exhaustive_cuda",
+      "mandatory_target": true,
+      "arguments": [
+        "tests/10_bodies.csv",
+        "0",
+        "0.02",
+        "0.01",
+        ".boundx_paper/out/exhaustive_10_bodies.out",
+        "1",
+        "128"
+      ],
+      "atol": 1e-05,
+      "rtol": 1e-06,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_output_file",
+      "detail": "exit code 0; output file has 30 rows (1185 bytes); values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 221,
+      "output_sha256": "fc500839312f14db52ac38bf1dd3da8aab3f133ce120e1862085620776864207",
+      "output_bytes": 1185,
+      "output_rows": 30
+    }
+  ],
+  "functional_verdict": "SMOKE_INCOMPLETE",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": "compile",
+  "failure_class": "COMPILE_ERROR",
+  "failure_detail": "mandatory target barneshut_cuda did not build",
+  "started_at": "2026-10-10T08:38:13+00:00",
+  "finished_at": "2026-10-10T08:39:18+00:00",
+  "duration_seconds": 65.203,
+  "candidate_zip_sha256": "9bd5ede26b63e6701e3415eb32f9e3e31d3a5029794899aaf3a44fe3d9c6a96d",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 1,
+  "optional_targets_built": 0
+}

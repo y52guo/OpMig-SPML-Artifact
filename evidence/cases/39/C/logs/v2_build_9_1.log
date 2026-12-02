@@ -1,0 +1,339 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60
+command=["/public/software/compiler/cmake/3.24.1/bin/cmake", "--build", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9", "--parallel", "1", "--verbose"]
+/public/software/compiler/cmake/3.24.1/bin/cmake -S[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation -B[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9 --check-build-system CMakeFiles/Makefile.cmake 0
+/public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_progress_start [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/CMakeFiles [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9//CMakeFiles/progress.marks
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/Makefile2 all
+gmake[1]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/gpu/DS/CMakeFiles/DirectSum.dir/build.make src/gpu/DS/CMakeFiles/DirectSum.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9 && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/DS [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/DS [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/DS/CMakeFiles/DirectSum.dir/DependInfo.cmake --color=
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/DS/CMakeFiles/DirectSum.dir/DependInfo.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/DS/CMakeFiles/DirectSum.dir/depend.internal".
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/DS/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/DS/CMakeFiles/DirectSum.dir/depend.internal".
+Scanning dependencies of target DirectSum
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/gpu/DS/CMakeFiles/DirectSum.dir/build.make src/gpu/DS/CMakeFiles/DirectSum.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+[  5%] Building HIP object src/gpu/DS/CMakeFiles/DirectSum.dir/directSum_kernel.cu.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/DS && /public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -D__HIP_ROCclr__=1 -isystem /public/software/mathlib/opencv-3.1.0/include/opencv -isystem /public/software/mathlib/opencv-3.1.0/include -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -isystem /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 -O2 -fno-fast-math -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -std=gnu++11 -o CMakeFiles/DirectSum.dir/directSum_kernel.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/DS/directSum_kernel.cu
+clang++: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/DS/directSum_kernel.cu:107:1: [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/DS/directSum_kernel.cuwarning: :void function is missing a return statement [-Wreturn-type]107
+:1: warning: }void function is missing a return statement [-Wreturn-type]
+
+^
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/DS/directSum_kernel.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/DS/directSum_kernel.cu::129129::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/DS/directSum_kernel.cu:221:1[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/DS/directSum_kernel.cu:: 221warning: :void function is missing a return statement [-Wreturn-type]1
+:} 
+warning: ^void function is missing a return statement [-Wreturn-type]
+
+}
+^
+33 warning warningss generated generated when compiling for  when compiling for gfx926gfx906.
+.
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/DS/directSum_kernel.cu:107:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/DS/directSum_kernel.cu:129:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/DS/directSum_kernel.cu:221:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+3 warnings generated when compiling for host.
+[ 11%] Linking HIP executable DirectSum
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/DS && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_link_script CMakeFiles/DirectSum.dir/link.txt --verbose=1
+/public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 -L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux --hip-link CMakeFiles/DirectSum.dir/directSum_kernel.cu.o -o DirectSum  -Wl,-rpath,/public/software/mathlib/opencv-3.1.0/lib:/public/software/compiler/dtk/dtk-25.04.3/hip/lib /public/software/mathlib/opencv-3.1.0/lib/libopencv_videostab.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_superres.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_stitching.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_shape.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_photo.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_objdetect.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_calib3d.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_features2d.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_ml.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_highgui.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_videoio.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_imgcodecs.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_flann.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_video.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_imgproc.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_core.so.3.1.0 /public/software/compiler/dtk/dtk-25.04.3/hip/lib/libgalaxyhip.so.5.2.25422.1551-0d9df77e /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux/libclang_rt.builtins-x86_64.a 
+clang++: warning: argument unused during compilation: '-nostdinc++' [-Wunused-command-line-argument]
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+[ 11%] Built target DirectSum
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/gpu/BH/CMakeFiles/BarnesHut.dir/build.make src/gpu/BH/CMakeFiles/BarnesHut.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9 && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/BH [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/BH/CMakeFiles/BarnesHut.dir/DependInfo.cmake --color=
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/BH/CMakeFiles/BarnesHut.dir/DependInfo.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/BH/CMakeFiles/BarnesHut.dir/depend.internal".
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/BH/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/BH/CMakeFiles/BarnesHut.dir/depend.internal".
+Scanning dependencies of target BarnesHut
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/gpu/BH/CMakeFiles/BarnesHut.dir/build.make src/gpu/BH/CMakeFiles/BarnesHut.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+[ 17%] Building HIP object src/gpu/BH/CMakeFiles/BarnesHut.dir/barnesHutCuda.cu.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/BH && /public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -D__HIP_ROCclr__=1 -isystem /public/software/mathlib/opencv-3.1.0/include/opencv -isystem /public/software/mathlib/opencv-3.1.0/include -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -isystem /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 -fgpu-rdc -O2 -fno-fast-math -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -std=gnu++20 -o CMakeFiles/BarnesHut.dir/barnesHutCuda.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu
+clang++: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang++: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:53:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:59:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:65:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:72:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:104:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:146:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:227:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:237:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:246:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:257:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:280:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:288:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+12 warnings generated when compiling for host.
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:53:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:59:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:65:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:72:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:104:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:146:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:227:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:237:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:246:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:257:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:280:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:288:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:53:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:59:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:65:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:72:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:104:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:146:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:227:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:237:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:246:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:257:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:280:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu:288:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+12 warnings generated when compiling for gfx906.
+12 warnings generated when compiling for gfx926.
+[ 23%] Building HIP object src/gpu/BH/CMakeFiles/BarnesHut.dir/barnesHut_kernel.cu.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/BH && /public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -D__HIP_ROCclr__=1 -isystem /public/software/mathlib/opencv-3.1.0/include/opencv -isystem /public/software/mathlib/opencv-3.1.0/include -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -isystem /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 -fgpu-rdc -O2 -fno-fast-math -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -std=gnu++20 -o CMakeFiles/BarnesHut.dir/barnesHut_kernel.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu
+clang++: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang++: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:56:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:112:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:173:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:195:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:244:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:261:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:276:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:289:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:376:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:460:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+10 warnings generated when compiling for host.
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:56:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:112:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:56:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:173:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:195:1: warning: void function is missing a return statement [-Wreturn-type][RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu
+:}112
+:^1
+: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:244:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:173:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:195:1: warning: void function is missing a return statement [-Wreturn-type][RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu
+:}261
+:^1
+: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:276:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:289:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:244:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:261:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:276:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:376:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:289:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:376:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:460:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu:460:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+10 warnings generated when compiling for gfx906.
+10 warnings generated when compiling for gfx926.
+[ 29%] Building HIP object src/gpu/BH/CMakeFiles/BarnesHut.dir/main.cu.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/BH && /public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -D__HIP_ROCclr__=1 -isystem /public/software/mathlib/opencv-3.1.0/include/opencv -isystem /public/software/mathlib/opencv-3.1.0/include -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -isystem /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 -fgpu-rdc -O2 -fno-fast-math -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -std=gnu++20 -o CMakeFiles/BarnesHut.dir/main.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/main.cu
+clang++: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+clang++: warning: argument unused during compilation: '-L/public/software/compiler/gcc-11.2.0/lib' [-Wunused-command-line-argument]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/main.cu:61:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/main.cu:61:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+1 warning generated when compiling for gfx926.
+1 warning generated when compiling for host.
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/main.cu:61:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+1 warning generated when compiling for gfx906.
+[ 35%] Linking HIP executable BarnesHut
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/BH && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_link_script CMakeFiles/BarnesHut.dir/link.txt --verbose=1
+/public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 -L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux -fgpu-rdc --hip-link CMakeFiles/BarnesHut.dir/barnesHutCuda.cu.o CMakeFiles/BarnesHut.dir/barnesHut_kernel.cu.o CMakeFiles/BarnesHut.dir/main.cu.o -o BarnesHut  -Wl,-rpath,/public/software/mathlib/opencv-3.1.0/lib:/public/software/compiler/dtk/dtk-25.04.3/hip/lib /public/software/mathlib/opencv-3.1.0/lib/libopencv_videostab.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_superres.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_stitching.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_shape.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_photo.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_objdetect.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_calib3d.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_features2d.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_ml.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_highgui.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_videoio.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_imgcodecs.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_flann.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_video.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_imgproc.so.3.1.0 /public/software/mathlib/opencv-3.1.0/lib/libopencv_core.so.3.1.0 /public/software/compiler/dtk/dtk-25.04.3/hip/lib/libgalaxyhip.so.5.2.25422.1551-0d9df77e /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux/libclang_rt.builtins-x86_64.a 
+clang++: warning: argument unused during compilation: '-nostdinc++' [-Wunused-command-line-argument]
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+[ 35%] Built target BarnesHut
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/h419_nbody_smoke.dir/build.make CMakeFiles/h419_nbody_smoke.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9 && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/CMakeFiles/h419_nbody_smoke.dir/DependInfo.cmake --color=
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/h419_nbody_smoke.dir/build.make CMakeFiles/h419_nbody_smoke.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+[ 41%] Building CXX object CMakeFiles/h419_nbody_smoke.dir/h419_nbody_smoke.cpp.o
+/public/software/compiler/gcc-11.2.0/bin/g++ -DBH_PATH=\"[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/BH/BarnesHut\" -DDS_PATH=\"[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/gpu/DS/DirectSum\"  -O0 -gdwarf-4 -MD -MT CMakeFiles/h419_nbody_smoke.dir/h419_nbody_smoke.cpp.o -MF CMakeFiles/h419_nbody_smoke.dir/h419_nbody_smoke.cpp.o.d -o CMakeFiles/h419_nbody_smoke.dir/h419_nbody_smoke.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419_nbody_smoke.cpp
+[ 47%] Linking CXX executable h419_nbody_smoke
+/public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_link_script CMakeFiles/h419_nbody_smoke.dir/link.txt --verbose=1
+/public/software/compiler/gcc-11.2.0/bin/g++ -O0 -gdwarf-4 -L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux CMakeFiles/h419_nbody_smoke.dir/h419_nbody_smoke.cpp.o -o h419_nbody_smoke 
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+[ 47%] Built target h419_nbody_smoke
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/cpu/CMakeFiles/nBodyCPU.dir/build.make src/cpu/CMakeFiles/nBodyCPU.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9 && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/cpu [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/cpu/CMakeFiles/nBodyCPU.dir/DependInfo.cmake --color=
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/cpu/CMakeFiles/nBodyCPU.dir/build.make src/cpu/CMakeFiles/nBodyCPU.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+[ 52%] Building CXX object src/cpu/CMakeFiles/nBodyCPU.dir/main.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/cpu && /public/software/compiler/gcc-11.2.0/bin/g++  -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu -isystem /usr/include -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/deps/glfw/include -Wno-deprecated -O0 -gdwarf-4 -std=gnu++17 -MD -MT src/cpu/CMakeFiles/nBodyCPU.dir/main.cpp.o -MF CMakeFiles/nBodyCPU.dir/main.cpp.o.d -o CMakeFiles/nBodyCPU.dir/main.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu/main.cpp
+[ 58%] Building CXX object src/cpu/CMakeFiles/nBodyCPU.dir/algorithm.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/cpu && /public/software/compiler/gcc-11.2.0/bin/g++  -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu -isystem /usr/include -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/deps/glfw/include -Wno-deprecated -O0 -gdwarf-4 -std=gnu++17 -MD -MT src/cpu/CMakeFiles/nBodyCPU.dir/algorithm.cpp.o -MF CMakeFiles/nBodyCPU.dir/algorithm.cpp.o.d -o CMakeFiles/nBodyCPU.dir/algorithm.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu/algorithm.cpp
+[ 64%] Building CXX object src/cpu/CMakeFiles/nBodyCPU.dir/barnesHut.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/cpu && /public/software/compiler/gcc-11.2.0/bin/g++  -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu -isystem /usr/include -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/deps/glfw/include -Wno-deprecated -O0 -gdwarf-4 -std=gnu++17 -MD -MT src/cpu/CMakeFiles/nBodyCPU.dir/barnesHut.cpp.o -MF CMakeFiles/nBodyCPU.dir/barnesHut.cpp.o.d -o CMakeFiles/nBodyCPU.dir/barnesHut.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu/barnesHut.cpp
+[ 70%] Building CXX object src/cpu/CMakeFiles/nBodyCPU.dir/body.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/cpu && /public/software/compiler/gcc-11.2.0/bin/g++  -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu -isystem /usr/include -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/deps/glfw/include -Wno-deprecated -O0 -gdwarf-4 -std=gnu++17 -MD -MT src/cpu/CMakeFiles/nBodyCPU.dir/body.cpp.o -MF CMakeFiles/nBodyCPU.dir/body.cpp.o.d -o CMakeFiles/nBodyCPU.dir/body.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu/body.cpp
+[ 76%] Building CXX object src/cpu/CMakeFiles/nBodyCPU.dir/directSum.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/cpu && /public/software/compiler/gcc-11.2.0/bin/g++  -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu -isystem /usr/include -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/deps/glfw/include -Wno-deprecated -O0 -gdwarf-4 -std=gnu++17 -MD -MT src/cpu/CMakeFiles/nBodyCPU.dir/directSum.cpp.o -MF CMakeFiles/nBodyCPU.dir/directSum.cpp.o.d -o CMakeFiles/nBodyCPU.dir/directSum.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu/directSum.cpp
+[ 82%] Building CXX object src/cpu/CMakeFiles/nBodyCPU.dir/nBody.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/cpu && /public/software/compiler/gcc-11.2.0/bin/g++  -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu -isystem /usr/include -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/deps/glfw/include -Wno-deprecated -O0 -gdwarf-4 -std=gnu++17 -MD -MT src/cpu/CMakeFiles/nBodyCPU.dir/nBody.cpp.o -MF CMakeFiles/nBodyCPU.dir/nBody.cpp.o.d -o CMakeFiles/nBodyCPU.dir/nBody.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu/nBody.cpp
+[ 88%] Building CXX object src/cpu/CMakeFiles/nBodyCPU.dir/quadtree.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/cpu && /public/software/compiler/gcc-11.2.0/bin/g++  -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu -isystem /usr/include -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/deps/glfw/include -Wno-deprecated -O0 -gdwarf-4 -std=gnu++17 -MD -MT src/cpu/CMakeFiles/nBodyCPU.dir/quadtree.cpp.o -MF CMakeFiles/nBodyCPU.dir/quadtree.cpp.o.d -o CMakeFiles/nBodyCPU.dir/quadtree.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu/quadtree.cpp
+[ 94%] Building CXX object src/cpu/CMakeFiles/nBodyCPU.dir/vector.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/cpu && /public/software/compiler/gcc-11.2.0/bin/g++  -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu -isystem /usr/include -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/deps/glfw/include -Wno-deprecated -O0 -gdwarf-4 -std=gnu++17 -MD -MT src/cpu/CMakeFiles/nBodyCPU.dir/vector.cpp.o -MF CMakeFiles/nBodyCPU.dir/vector.cpp.o.d -o CMakeFiles/nBodyCPU.dir/vector.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/cpu/vector.cpp
+[100%] Linking CXX executable nBodyCPU
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/src/cpu && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_link_script CMakeFiles/nBodyCPU.dir/link.txt --verbose=1
+/public/software/compiler/gcc-11.2.0/bin/g++  -Wno-deprecated -O0 -gdwarf-4 -L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux -Wl,-rpath-link,/usr/lib64 -Wl,-rpath-link,/lib64 CMakeFiles/nBodyCPU.dir/main.cpp.o CMakeFiles/nBodyCPU.dir/algorithm.cpp.o CMakeFiles/nBodyCPU.dir/barnesHut.cpp.o CMakeFiles/nBodyCPU.dir/body.cpp.o CMakeFiles/nBodyCPU.dir/directSum.cpp.o CMakeFiles/nBodyCPU.dir/nBody.cpp.o CMakeFiles/nBodyCPU.dir/quadtree.cpp.o CMakeFiles/nBodyCPU.dir/vector.cpp.o -o nBodyCPU  -Wl,-rpath,[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/deps/glfw/lib64 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/deps/glfw/lib64/libglfw.so.3.3 /usr/lib64/libGLX.so /usr/lib64/libOpenGL.so 
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+[100%] Built target nBodyCPU
+gmake[1]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9'
+/public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_progress_start [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/CMakeFiles 0

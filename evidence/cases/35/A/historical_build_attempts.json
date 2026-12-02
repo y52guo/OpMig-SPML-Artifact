@@ -1,0 +1,44 @@
+[
+  {
+    "target": "fft_cooleytukey_c2c",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse045-abonly-20261026T165914-d7fda3.reuse045_SMFFT.hipify.fft_cooleytukey_c2c.b1-42630ccbdc8b",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -O2 -std=c++17 -DTESTING -ISMFFT_CooleyTukey_C2C SMFFT_CooleyTukey_C2C/FFT.c SMFFT_CooleyTukey_C2C/FFT-GPU-32bit.cu -lhipfft -o build/fft_cooleytukey_c2c",
+    "returncode": 1,
+    "elapsed_ms": 3576,
+    "at": "2026-10-26T09:00:40+00:00"
+  },
+  {
+    "target": "fft_stockham_c2c",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse045-abonly-20261026T165914-d7fda3.reuse045_SMFFT.hipify.fft_stockham_c2c.b1-87840aeabfa8",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -O2 -std=c++17 -DTESTING -ISMFFT_Stockham_C2C SMFFT_Stockham_C2C/FFT.c SMFFT_Stockham_C2C/FFT-GPU-32bit-Stockham.cu -lhipfft -o build/fft_stockham_c2c",
+    "returncode": 0,
+    "elapsed_ms": 7923,
+    "at": "2026-10-26T09:00:44+00:00"
+  },
+  {
+    "target": "fft_stockham_r2c_c2r",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse045-abonly-20261026T165914-d7fda3.reuse045_SMFFT.hipify.fft_stockham_r2c_c2r.b1-03e27590c914",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -O2 -std=c++17 -DTESTING -ISMFFT_Stockham_R2C_C2R SMFFT_Stockham_R2C_C2R/FFT.c SMFFT_Stockham_R2C_C2R/FFT-GPU-32bit-Stockham.cu -lhipfft -o build/fft_stockham_r2c_c2r",
+    "returncode": 0,
+    "elapsed_ms": 11106,
+    "at": "2026-10-26T09:00:52+00:00"
+  }
+]

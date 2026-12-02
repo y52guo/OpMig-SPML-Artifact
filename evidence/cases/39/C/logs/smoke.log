@@ -1,0 +1,82 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation
+command=["[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/h419_nbody_smoke"]
+Invalid address access: 0xffffcae00000, Error code: 1.
+
+>>>>>>>> KERNEL VMFault !!!! <<<<<<
+
+>>>>>>>> PID: 20999, SIGNAL: 0 !!!! <<<<<<
+
+===========================================================================================
+=========> HOSTQUEUE <0x1d5ba30>: VMFault HSA QUEUE ANALYSIS <=========
+HOSTQUEUE <0x1d5ba30>: get hsa queue W/R ptr: write index: 14, read index: 11
+
+HOSTQUEUE <0x1d5ba30>: >>>>>>>> DUMP AQL 0x2b6ba8c7d000 PACKET WITH INDEX 11 <<<<<<<<<
+HOSTQUEUE <0x1d5ba30>: >>>>>>>> MATCH KERNEL COMMAND <<<<<<<<<
+HOSTQUEUE <0x1d5ba30>: header: 0xb02
+HOSTQUEUE <0x1d5ba30>: setup: 3
+HOSTQUEUE <0x1d5ba30>: workgroup: x:1024, y:1, z:1
+HOSTQUEUE <0x1d5ba30>: grid: x:1024, y:1, z:1
+HOSTQUEUE <0x1d5ba30>: group_segment_size: 24608
+HOSTQUEUE <0x1d5ba30>: private_segment_size: 17008
+HOSTQUEUE <0x1d5ba30>: completion_signal: 0x0
+HOSTQUEUE <0x1d5ba30>: kernel_object: 0x2b6bbfdc1c80
+HOSTQUEUE <0x1d5ba30>: device id: 0
+
+HOSTQUEUE <0x1d5ba30>: >>>>>>>> FIND MATCH KERNEL DETAILS <<<<<<<<<
+HOSTQUEUE <0x1d5ba30>: kernel name: _Z23ConstructQuadTreeKernelP4NodeP4BodyS2_iiii
+HOSTQUEUE <0x1d5ba30>: >>>>>>>> DUMP KERNEL ARGS: size: 40 <<<<<<<<<
+
+00 00 e0 ca 6c 2b 00 00 00 00 e0 c2 6c 2b 00 00 
+00 b0 f5 c2 6c 2b 00 00 00 00 00 00 55 55 05 00 
+00 01 00 00 55 55 01 00 
+
+HOSTQUEUE <0x1d5ba30>: >>>>>>>> DUMP KERNEL ARGS PTR INFO <<<<<<<<<
+HOSTQUEUE <0x1d5ba30>: ptr arg index: 0, ptr: 0x2b6ccae00000
+HOSTQUEUE <0x1d5ba30>: origin ptr: 0x2b6ccae00000, size byte: 25165800
+HOSTQUEUE <0x1d5ba30>: ptr arg index: 1, ptr: 0x2b6cc2e00000
+HOSTQUEUE <0x1d5ba30>: origin ptr: 0x2b6cc2e00000, size byte: 18432
+HOSTQUEUE <0x1d5ba30>: ptr arg index: 2, ptr: 0x2b6cc2f5b000
+HOSTQUEUE <0x1d5ba30>: origin ptr: 0x2b6cc2f5b000, size byte: 18432
+
+HOSTQUEUE <0x1d5ba30>: >>>>>>>> DUMP AQL 0x2b6ba8c7d000 PACKET WITH INDEX 12 <<<<<<<<<
+HOSTQUEUE <0x1d5ba30>: >>>>>>>> MATCH KERNEL COMMAND <<<<<<<<<
+HOSTQUEUE <0x1d5ba30>: header: 0xb02
+HOSTQUEUE <0x1d5ba30>: setup: 3
+HOSTQUEUE <0x1d5ba30>: workgroup: x:32, y:1, z:1
+HOSTQUEUE <0x1d5ba30>: grid: x:256, y:1, z:1
+HOSTQUEUE <0x1d5ba30>: group_segment_size: 0
+HOSTQUEUE <0x1d5ba30>: private_segment_size: 16992
+HOSTQUEUE <0x1d5ba30>: completion_signal: 0x0
+HOSTQUEUE <0x1d5ba30>: kernel_object: 0x2b6bbfdc1cc0
+HOSTQUEUE <0x1d5ba30>: device id: 0
+
+HOSTQUEUE <0x1d5ba30>: >>>>>>>> FIND MATCH KERNEL DETAILS <<<<<<<<<
+HOSTQUEUE <0x1d5ba30>: kernel name: _Z18ComputeForceKernelP4NodeP4Bodyiii
+HOSTQUEUE <0x1d5ba30>: >>>>>>>> DUMP KERNEL ARGS: size: 28 <<<<<<<<<
+
+00 00 e0 ca 6c 2b 00 00 00 00 e0 c2 6c 2b 00 00 
+55 55 05 00 00 01 00 00 55 55 01 00 
+
+HOSTQUEUE <0x1d5ba30>: >>>>>>>> DUMP KERNEL ARGS PTR INFO <<<<<<<<<
+HOSTQUEUE <0x1d5ba30>: ptr arg index: 0, ptr: 0x2b6ccae00000
+HOSTQUEUE <0x1d5ba30>: origin ptr: 0x2b6ccae00000, size byte: 25165800
+HOSTQUEUE <0x1d5ba30>: ptr arg index: 1, ptr: 0x2b6cc2e00000
+HOSTQUEUE <0x1d5ba30>: origin ptr: 0x2b6cc2e00000, size byte: 18432
+
+HOSTQUEUE <0x1d5ba30>: >>>>>>>> DUMP AQL 0x2b6ba8c7d000 PACKET WITH INDEX 13 <<<<<<<<<
+HOSTQUEUE <0x1d5ba30>: >>>>>>>> MATCH BARRIER AND COMMAND <<<<<<<<<
+HOSTQUEUE <0x1d5ba30>: header: 0x1503
+HOSTQUEUE <0x1d5ba30>: dep_signal[0]: 0x0
+HOSTQUEUE <0x1d5ba30>: dep_signal[1]: 0x0
+HOSTQUEUE <0x1d5ba30>: dep_signal[2]: 0x0
+HOSTQUEUE <0x1d5ba30>: dep_signal[3]: 0x0
+HOSTQUEUE <0x1d5ba30>: dep_signal[4]: 0x0
+HOSTQUEUE <0x1d5ba30>: completion_signal: 0x2b6bbfe7f280
+
+
+
+>>>>>>>> KERNEL VMFault Analysis END !!!! <<<<<<
+
+
+>>>>>>>> KERNEL VMFault Analysis END !!!! <<<<<<
+

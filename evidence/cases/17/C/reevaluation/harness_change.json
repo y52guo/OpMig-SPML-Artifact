@@ -1,0 +1,72 @@
+{
+  "before": [
+    "hipcc",
+    "-O3",
+    "-DGPU_COMPUTE",
+    "-o",
+    "src/a.out",
+    "-x",
+    "c",
+    "src/cuda.c",
+    "src/elements.c",
+    "src/hash_table.c",
+    "src/linear_algebra.c",
+    ".boundx_paper/harness/20_conjugate_gradient.c",
+    "src/solver.c",
+    "src/visualize.c",
+    "-lc",
+    "-lm",
+    "-lhipblas",
+    "-lhipsparse"
+  ],
+  "after": [
+    "hipcc",
+    "-D__HIP_PLATFORM_AMD__=1",
+    "-I.boundx_revalidate/c_sdk_compat",
+    "-O3",
+    "-DGPU_COMPUTE",
+    "-o",
+    "src/a.out",
+    "-x",
+    "c",
+    "src/cuda.c",
+    "src/elements.c",
+    "src/hash_table.c",
+    "src/linear_algebra.c",
+    ".boundx_paper/harness/20_conjugate_gradient.c",
+    "src/solver.c",
+    "src/visualize.c",
+    "-lc",
+    "-lm",
+    "-lhipblas",
+    "-lhipsparse"
+  ],
+  "sdk_header_sha256": "8a6e960d3d859f2f679816e6204d5c82b4873d041004e2492312e5d221fd35c0",
+  "sdk_projection": {
+    "source": "[RESEARCH_HOME]/dtk-25.04/include/hipblas/hipblas.h",
+    "source_sha256": "56797d19e96e78bfe0f96ec9c467c34043204ae22b012ba0e61bdca93231d502",
+    "corrected_sha256": "8a6e960d3d859f2f679816e6204d5c82b4873d041004e2492312e5d221fd35c0",
+    "removed_defaults": 8,
+    "diff": "--- DTK/hipblas/hipblas.h\n+++ harness/c_sdk_compat/hipblas.h\n@@ -20337,8 +20337,8 @@\n                                             int                lda,\n                                             const float*       B,\n                                             int                ldb,\n-                                            float*             C =nullptr,\n-                                            int                ldc = 0 );\n+                                            float*             C,\n+                                            int                ldc );\n \n HIPBLAS_EXPORT hipblasStatus_t hipblasDtrmm(hipblasHandle_t    handle,\n                                             hipblasSideMode_t  side,\n@@ -20352,8 +20352,8 @@\n                                             int                lda,\n                                             const double*      B,\n                                             int                ldb,\n-                                            double*            C =nullptr,\n-                                            int                ldc = 0);\n+                                            double*            C,\n+                                            int                ldc);\n \n HIPBLAS_EXPORT hipblasStatus_t hipblasCtrmm(hipblasHandle_t       handle,\n                                             hipblasSideMode_t     side,\n@@ -20367,8 +20367,8 @@\n                                             int                   lda,\n                                             const hipblasComplex* B,\n                                             int                   ldb,\n-                                            hipblasComplex*       C =nullptr,\n-                                            int                   ldc = 0 );\n+                                            hipblasComplex*       C,\n+                                            int                   ldc );\n \n HIPBLAS_EXPORT hipblasStatus_t hipblasZtrmm(hipblasHandle_t             handle,\n                                             hipblasSideMode_t           side,\n@@ -20382,8 +20382,8 @@\n                                             int                         lda,\n                                             const hipblasDoubleComplex* B,\n                                             int                         ldb,\n-                                            hipblasDoubleComplex*       C = nullptr,\n-                                            int                         ldc = 0);\n+                                            hipblasDoubleComplex*       C,\n+                                            int                         ldc);\n \n HIPBLAS_EXPORT hipblasStatus_t hipblasCtrmm_v2(hipblasHandle_t    handle,\n                                                hipblasSideMode_t  side,\n",
+    "probe_command": [
+      "[RESEARCH_HOME]/dtk-25.04/bin/hipcc",
+      "-D__HIP_PLATFORM_AMD__=1",
+      "-I[RESEARCH_HOME]/boundx-paper-harness-reval-20261102-probes/c_sdk_compat",
+      "-x",
+      "c",
+      "-std=gnu11",
+      "-c",
+      "[RESEARCH_HOME]/boundx-paper-harness-reval-20261102-probes/sdk_probe.c",
+      "-o",
+      "[RESEARCH_HOME]/boundx-paper-harness-reval-20261102-probes/C_compat.o"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "reason": "All original .c TUs are host C calling HIP C APIs, with no device kernels; retain C semantics, select platform explicitly, project-local official header copy removes only eight unused C++ defaults. No ABI/type/enum/function-body changes.",
+  "mandatory_targets": [
+    "gpu"
+  ],
+  "main_inclusion": ".boundx_paper/harness/20_conjugate_gradient.c includes frozen src/main.c"
+}

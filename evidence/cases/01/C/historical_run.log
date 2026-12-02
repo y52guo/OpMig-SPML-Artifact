@@ -1,0 +1,11 @@
+===== run_default (run) =====
+cmd: ./Release/run
+ran: True exit: 0 elapsed_ms: 291
+----- stdout -----
+Time spent gpu per iter [s]: 3.070000e-04
+Time spent seq per iter [s]: 4.568000e-03
+
+Assertion passed!
+
+----- stderr -----
+

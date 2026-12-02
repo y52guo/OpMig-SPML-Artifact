@@ -1,0 +1,322 @@
+{
+  "run_id": "reuse041-abonly-20261026T154819-2b2e73",
+  "created_at": "2026-10-26T07:48:20+00:00",
+  "conditions": [
+    "hipify",
+    "direct"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "reuse041_cuda_to_sycl_nbody",
+    "zip_sha256": "575a749fce696b07a098578f7b1d743d3c7d9eef5910ca835b861a9266e9a1c2",
+    "manifest_sha256": "d2c84c637eeb44e5e3376b8dd22a18ece178ddcbe6d4c99944ab4d2ab324641d",
+    "inventory_sha256": "3528ec77ede3c32ed06a22764aa25701d14f6ff3621b4b25a3a229c48d96d691",
+    "file_count": 85,
+    "cuda_files": [
+      "src/simulator.cu",
+      "src/simulator.cuh"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "nbody_release",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/nbody.cpp",
+            "src/simulator.cu",
+            "src/sim_param.cpp"
+          ],
+          "executable": "build/nbody_release",
+          "cuda_argv": [
+            "nvcc",
+            "-std=c++17",
+            "-Isrc",
+            "-I.",
+            "-DDISABLE_GL",
+            "-DCOMPILER_NAME=\\\"CUDA\\\"",
+            "-O3",
+            "-use_fast_math",
+            "src/nbody.cpp",
+            "src/simulator.cu",
+            "src/sim_param.cpp",
+            "-lcuda",
+            "-o",
+            "build/nbody_release"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "--gpu-max-threads-per-block=1024",
+            "-x",
+            "hip",
+            "-std=c++17",
+            "-Isrc",
+            "-I.",
+            "-DDISABLE_GL",
+            "-DCOMPILER_NAME=\\\"CUDA\\\"",
+            "-O3",
+            "-ffast-math",
+            "src/nbody.cpp",
+            "src/simulator.cu",
+            "src/sim_param.cpp",
+            "-o",
+            "build/nbody_release"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Both upstream RENDER=OFF release/debug programs, plus finite readback check linked to the same original simulation implementation"
+          ],
+          "staged": {}
+        },
+        {
+          "name": "nbody_debug",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/nbody.cpp",
+            "src/simulator.cu",
+            "src/sim_param.cpp"
+          ],
+          "executable": "build/nbody_debug",
+          "cuda_argv": [
+            "nvcc",
+            "-std=c++17",
+            "-Isrc",
+            "-I.",
+            "-DDISABLE_GL",
+            "-DCOMPILER_NAME=\\\"CUDA\\\"",
+            "-g",
+            "-O0",
+            "src/nbody.cpp",
+            "src/simulator.cu",
+            "src/sim_param.cpp",
+            "-lcuda",
+            "-o",
+            "build/nbody_debug"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "--gpu-max-threads-per-block=1024",
+            "-x",
+            "hip",
+            "-std=c++17",
+            "-Isrc",
+            "-I.",
+            "-DDISABLE_GL",
+            "-DCOMPILER_NAME=\\\"CUDA\\\"",
+            "-g",
+            "-O0",
+            "src/nbody.cpp",
+            "src/simulator.cu",
+            "src/sim_param.cpp",
+            "-o",
+            "build/nbody_debug"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Both upstream RENDER=OFF release/debug programs, plus finite readback check linked to the same original simulation implementation"
+          ],
+          "staged": {}
+        },
+        {
+          "name": "verify_release",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            ".boundx_paper/harness/nbody_verify.cu",
+            "src/simulator.cu",
+            "src/sim_param.cpp"
+          ],
+          "executable": "build/verify_release",
+          "cuda_argv": [
+            "nvcc",
+            "-std=c++17",
+            "-Isrc",
+            "-I.",
+            "-DDISABLE_GL",
+            "-DCOMPILER_NAME=\\\"CUDA\\\"",
+            "-O3",
+            "-use_fast_math",
+            ".boundx_paper/harness/nbody_verify.cu",
+            "src/simulator.cu",
+            "src/sim_param.cpp",
+            "-lcuda",
+            "-o",
+            "build/verify_release"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "--gpu-max-threads-per-block=1024",
+            "-x",
+            "hip",
+            "-std=c++17",
+            "-Isrc",
+            "-I.",
+            "-DDISABLE_GL",
+            "-DCOMPILER_NAME=\\\"CUDA\\\"",
+            "-O3",
+            "-ffast-math",
+            ".boundx_paper/harness/nbody_verify.cu",
+            "src/simulator.cu",
+            "src/sim_param.cpp",
+            "-o",
+            "build/verify_release"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Both upstream RENDER=OFF release/debug programs, plus finite readback check linked to the same original simulation implementation"
+          ],
+          "staged": {}
+        },
+        {
+          "name": "verify_debug",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            ".boundx_paper/harness/nbody_verify.cu",
+            "src/simulator.cu",
+            "src/sim_param.cpp"
+          ],
+          "executable": "build/verify_debug",
+          "cuda_argv": [
+            "nvcc",
+            "-std=c++17",
+            "-Isrc",
+            "-I.",
+            "-DDISABLE_GL",
+            "-DCOMPILER_NAME=\\\"CUDA\\\"",
+            "-g",
+            "-O0",
+            ".boundx_paper/harness/nbody_verify.cu",
+            "src/simulator.cu",
+            "src/sim_param.cpp",
+            "-lcuda",
+            "-o",
+            "build/verify_debug"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "--gpu-max-threads-per-block=1024",
+            "-x",
+            "hip",
+            "-std=c++17",
+            "-Isrc",
+            "-I.",
+            "-DDISABLE_GL",
+            "-DCOMPILER_NAME=\\\"CUDA\\\"",
+            "-g",
+            "-O0",
+            ".boundx_paper/harness/nbody_verify.cu",
+            "src/simulator.cu",
+            "src/sim_param.cpp",
+            "-o",
+            "build/verify_debug"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Both upstream RENDER=OFF release/debug programs, plus finite readback check linked to the same original simulation implementation"
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [
+        {
+          "target": "OpenGL interactive renderer",
+          "reason": "Upstream explicitly supports RENDER=OFF; original simulation and both mandatory release/debug programs remain evaluated. No GUI success claimed."
+        }
+      ],
+      "unbuilt_cuda_files": [
+        "src/simulator.cuh"
+      ],
+      "sha256": "199e0ea89038f5111a6e44f87ce5a21441d35d01df2dec2598fd9e1eeda82293"
+    },
+    "tests": [
+      {
+        "name": "nbody_release_gpu_smoke",
+        "target": "nbody_release",
+        "arguments": [
+          "1",
+          "1",
+          "0.999998",
+          "0.005",
+          "0.01",
+          "2.0",
+          "3",
+          "256"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      },
+      {
+        "name": "nbody_debug_gpu_smoke",
+        "target": "nbody_debug",
+        "arguments": [
+          "1",
+          "1",
+          "0.999998",
+          "0.005",
+          "0.01",
+          "2.0",
+          "3",
+          "256"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      },
+      {
+        "name": "verify_release_gpu_smoke",
+        "target": "verify_release",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      },
+      {
+        "name": "verify_debug_gpu_smoke",
+        "target": "verify_debug",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "dbb89ac1b4238547b3759c149a3ed2e92c8b03dc481f536c8b8fcc37b2fa6e44",
+    "paper_files": [
+      {
+        "path": ".boundx_paper/harness/nbody_verify.cu",
+        "sha256": "bf3e678406ffd273e68051071578fecf69268c3b216394217bcb9d1ede9b6d23"
+      }
+    ]
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

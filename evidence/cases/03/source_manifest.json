@@ -1,0 +1,25 @@
+{
+  "github_url": "https://github.com/MechShahid/cuda-lbm-couette-benchmark",
+  "commit": "e54979de2b15984c2ac8446471bc84dda2edaad8",
+  "repo_id": "03_cuda-lbm-couette-benchmark",
+  "zip": "03_cuda-lbm-couette-benchmark.zip",
+  "zip_sha256": "469de3ec6ede7fdf9769bb86a33d4a6d570c44964d375ca90431e51d1c51f579",
+  "tests": [
+    {
+      "name": "small_81x41_5000",
+      "target": "lbm_couette_cuda",
+      "arguments": [
+        "81",
+        "41",
+        "5000",
+        "0.05",
+        "1.0"
+      ],
+      "output_file": "results/profile_cuda.csv",
+      "timeout_seconds": 120,
+      "output_alternatives": [
+        "results/profile_hip.csv"
+      ]
+    }
+  ]
+}

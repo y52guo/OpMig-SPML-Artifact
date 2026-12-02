@@ -1,0 +1,99 @@
+===== cuda_default (cuda) =====
+cmd: ./cuda
+ran: True exit: 1 elapsed_ms: 54
+----- stdout -----
+beamforming.hip
+
+----- stderr -----
+Unsupported: this source requires the rocWMMA WMMA API, but <rocwmma/rocwmma.hpp> is not available on this platform.
+
+
+===== cuda3_default (cuda3) =====
+cmd: ./cuda3
+ran: True exit: 1 elapsed_ms: 2547
+----- stdout -----
+beamforming.cuda3
+Setting up input data...
+ROCWMMA is not available on this platform; beamforming tensor-core kernels are unsupported.
+
+----- stderr -----
+
+
+===== fragment2_default (fragment2) =====
+cmd: ./fragment2
+ran: True exit: 0 elapsed_ms: 54
+----- stdout -----
+
+----- stderr -----
+unsupported: rocwmma/rocwmma.hpp not found on this target; rocwmma fragment inspection cannot be compiled/run.
+
+
+===== matmul_default (matmul) =====
+cmd: ./matmul
+ran: True exit: 0 elapsed_ms: 212
+----- stdout -----
+matmul.hip
+A:
+  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+  0 0 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+B:
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 2 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+  1 1 1 1 1 1 1 1 
+C:
+  0 0 0 0 0 0 0 0 
+  0 0 0 0 0 0 0 0 
+  0 0 0 0 0 0 0 0 
+  0 0 0 0 0 0 0 0 
+  0 0 0 0 0 4 0 0 
+  0 0 0 0 0 0 0 0 
+  0 0 0 0 0 0 0 0 
+  0 0 0 0 0 0 0 0 
+C:
+  0 0 0 0 0 0 0 0 
+  0 0 0 0 0 0 0 0 
+  3 6 3 3 3 3 3 3 
+  0 0 0 0 0 0 0 0 
+  0 0 0 0 0 4 0 0 
+  0 0 0 0 0 0 0 0 
+  0 0 0 0 0 0 0 0 
+  0 0 0 0 0 0 0 0 
+Done.
+
+----- stderr -----
+

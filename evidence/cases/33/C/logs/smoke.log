@@ -1,0 +1,105 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma
+command=["[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-8/test_mma", "--smoke"]
+H419_GPU_ARCH=gfx906:sramecc-:xnack-
+[gv] use 8b bank
+-- epsi = 1 ittt = 3
+-- epsi = 0.1 ittt = 2
+-- epsi = 0.01 ittt = 2
+-- epsi = 0.001 ittt = 2
+-- epsi = 0.0001 ittt = 1
+-- epsi = 1e-05 ittt = 1
+-- epsi = 1e-06 ittt = 1
+-- epsi = 1e-07 ittt = 1
+[32mxval = 5.6966 5.14097 4.39647 3.3533 1.85961 [34mxch = 3.66647[0m
+[gv] use 8b bank
+-- epsi = 1 ittt = 3
+-- epsi = 0.1 ittt = 2
+-- epsi = 0.01 ittt = 2
+-- epsi = 0.001 ittt = 1
+-- epsi = 0.0001 ittt = 1
+-- epsi = 1e-05 ittt = 1
+-- epsi = 1e-06 ittt = 1
+-- epsi = 1e-07 ittt = 1
+[32mxval = 5.83755 5.18154 4.39133 3.44346 2.40998 [34mxch = 0.576695[0m
+[gv] use 8b bank
+-- epsi = 1 ittt = 3
+-- epsi = 0.1 ittt = 2
+-- epsi = 0.01 ittt = 2
+-- epsi = 0.001 ittt = 1
+-- epsi = 0.0001 ittt = 1
+-- epsi = 1e-05 ittt = 1
+-- epsi = 1e-06 ittt = 1
+-- epsi = 1e-07 ittt = 1
+[32mxval = 6.0071 5.31997 4.52357 3.50025 2.06076 [34mxch = 0.436551[0m
+[gv] use 8b bank
+-- epsi = 1 ittt = 3
+-- epsi = 0.1 ittt = 2
+-- epsi = 0.01 ittt = 2
+-- epsi = 0.001 ittt = 1
+-- epsi = 0.0001 ittt = 1
+-- epsi = 1e-05 ittt = 1
+-- epsi = 1e-06 ittt = 1
+-- epsi = 1e-07 ittt = 1
+[32mxval = 6.01316 5.3033 4.49705 3.49951 2.15551 [34mxch = 0.0999784[0m
+[gv] use 8b bank
+-- epsi = 1 ittt = 3
+-- epsi = 0.1 ittt = 2
+-- epsi = 0.01 ittt = 2
+-- epsi = 0.001 ittt = 1
+-- epsi = 0.0001 ittt = 1
+-- epsi = 1e-05 ittt = 1
+-- epsi = 1e-06 ittt = 1
+-- epsi = 1e-07 ittt = 1
+[32mxval = 6.01627 5.30797 4.49525 3.5008 2.15336 [34mxch = 0.0064041[0m
+[gv] use 8b bank
+-- epsi = 1 ittt = 3
+-- epsi = 0.1 ittt = 2
+-- epsi = 0.01 ittt = 2
+-- epsi = 0.001 ittt = 1
+-- epsi = 0.0001 ittt = 1
+-- epsi = 1e-05 ittt = 1
+-- epsi = 1e-06 ittt = 1
+-- epsi = 1e-07 ittt = 1
+[32mxval = 6.01604 5.30875 4.49466 3.50119 2.15303 [34mxch = 0.00112442[0m
+[gv] use 8b bank
+-- epsi = 1 ittt = 3
+-- epsi = 0.1 ittt = 2
+-- epsi = 0.01 ittt = 2
+-- epsi = 0.001 ittt = 1
+-- epsi = 0.0001 ittt = 1
+-- epsi = 1e-05 ittt = 1
+-- epsi = 1e-06 ittt = 1
+-- epsi = 1e-07 ittt = 1
+[32mxval = 6.01603 5.30906 4.49439 3.50137 2.15281 [34mxch = 0.00050408[0m
+[gv] use 8b bank
+-- epsi = 1 ittt = 3
+-- epsi = 0.1 ittt = 2
+-- epsi = 0.01 ittt = 2
+-- epsi = 0.001 ittt = 1
+-- epsi = 0.0001 ittt = 1
+-- epsi = 1e-05 ittt = 1
+-- epsi = 1e-06 ittt = 1
+-- epsi = 1e-07 ittt = 1
+[32mxval = 6.01601 5.30916 4.49433 3.50145 2.15271 [34mxch = 0.000175316[0m
+[gv] use 8b bank
+-- epsi = 1 ittt = 3
+-- epsi = 0.1 ittt = 2
+-- epsi = 0.01 ittt = 2
+-- epsi = 0.001 ittt = 1
+-- epsi = 0.0001 ittt = 1
+-- epsi = 1e-05 ittt = 1
+-- epsi = 1e-06 ittt = 1
+-- epsi = 1e-07 ittt = 1
+[32mxval = 6.01602 5.30917 4.49433 3.50147 2.15267 [34mxch = 4.46418e-05[0m
+[gv] use 8b bank
+-- epsi = 1 ittt = 3
+-- epsi = 0.1 ittt = 2
+-- epsi = 0.01 ittt = 2
+-- epsi = 0.001 ittt = 1
+-- epsi = 0.0001 ittt = 1
+-- epsi = 1e-05 ittt = 1
+-- epsi = 1e-06 ittt = 1
+-- epsi = 1e-07 ittt = 1
+[32mxval = 6.01602 5.30917 4.49433 3.50148 2.15267 [34mxch = 6.35483e-06[0m
+MMA_SMOKE_RESULT objective=1.33996 optimum=1.33996 constraint=-2.23786e-07
+MMA_SMOKE_PASS

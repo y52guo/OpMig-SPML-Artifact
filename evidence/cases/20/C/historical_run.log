@@ -1,0 +1,95 @@
+===== test_grid_finite (test_grid) =====
+cmd: ./build/test_grid
+ran: True exit: 0 elapsed_ms: 207
+----- stdout -----
+Testing grid points generation with nx = 10 ny = 10 nz = 10 and h = 1.000000 
+Number of tests passed: 10 failed: 0 
+CUDA Testing grid points generation with nx = 10 ny = 10 nz = 10 and h = 1.000000 
+Number of tests passed: 7 failed: 0 
+Testing L1 and L2 norm on grid with nx = 11 ny = 11 nz = 11 and hx = 0.100000 hy = 0.100000 hz = 0.100000 
+Number of tests passed: 3 failed: 0 
+CUDA Testing L1 and L2 norm on grid with nx = 11 ny = 11 nz = 11 and hx = 0.100000 hy = 0.100000 hz = 0.100000 
+Number of tests passed: 2 failed: 0 
+Restriction in x l1-error: 1.79856e-17, l2-error: 1.664e-33 
+Prolongation in x l1-error: 0, l2-error: 0 
+Restriction in y l1-error: 5.9952e-18, l2-error: 3.32801e-34 
+Prolongation in y l1-error: 4.4964e-18, l2-error: 4.99201e-34 
+Restriction in z l1-error: 0, l2-error: 0 
+Prolongation in z l1-error: 1.0679e-17, l2-error: 1.092e-33 
+Number of tests passed: 12 failed: 0 
+CUDA Restriction in x l1-error: 0, l2-error: 0 
+CUDA Prolongation in x l1-error: 0, l2-error: 0 
+CUDA Restriction in y l1-error: 0, l2-error: 0 
+CUDA Prolongation in y l1-error: 2.2482e-18, l2-error: 2.49601e-34 
+CUDA Restriction in z l1-error: 2.39808e-17, l2-error: 2.66241e-33 
+CUDA Prolongation in z l1-error: 6.18255e-18, l2-error: 5.92801e-34 
+Number of tests passed: 12 failed: 0 
+
+----- stderr -----
+
+
+===== test_poisson_finite (test_poisson) =====
+cmd: ./build/test_poisson
+ran: True exit: 0 elapsed_ms: 1625
+----- stdout -----
+Solver: Gauss-Seidel (red-black) 
+Iteration 	 Residual
+10      	 6.281136 
+20      	 1.289274 
+30      	 0.2646379 
+40      	 0.0543199 
+50      	 0.01114977 
+60      	 0.002288615 
+70      	 0.000469764 
+80      	 9.642433e-05 
+90      	 1.979218e-05 
+100     	 4.062567e-06 
+110     	 8.338874e-07 
+120     	 1.711648e-07 
+130     	 3.513351e-08 
+Iterations: 138, Residual: 9.89847e-09 
+Solver: Multi-Grid<Gauss-Seidel (red-black)> 
+Iteration 	 Residual
+10      	 2.207963e-06 
+Iterations: 14, Residual: 2.97282e-09 
+Solver: HIP Gauss-Seidel (red-black) 
+Iteration 	 Residual
+10      	 6.281136 
+20      	 1.289274 
+30      	 0.2646379 
+40      	 0.0543199 
+50      	 0.01114977 
+60      	 0.002288615 
+70      	 0.000469764 
+80      	 9.642433e-05 
+90      	 1.979218e-05 
+100     	 4.062567e-06 
+110     	 8.338874e-07 
+120     	 1.711648e-07 
+130     	 3.513351e-08 
+Iterations: 138, Residual: 9.89847e-09 
+Solver: HIP Multi-Grid<HIP Gauss-Seidel (red-black)> 
+Iteration 	 Residual
+10      	 2.207963e-06 
+Iterations: 14, Residual: 2.97282e-09 
+MMS convergence test
+Solver: Multi-Grid<Gauss-Seidel (red-black)> 
+Grid Size 	 Iterations 	 Time (ms) 	 Residual 	 Error 		 Rate 
+  5^3   	 1       	 0.00912 	 2.0364e-15 	 1.8696 	 -inf  
+  9^3   	 11      	 0.15776 	 5.6376e-09 	 0.74618 	 1.32514 
+ 17^3   	 15      	 1.64784 	 2.2769e-09 	 0.20569 	 1.85903 
+ 33^3   	 16      	 14.48524 	 2.7822e-09 	 0.052643 	 1.96618 
+ 65^3   	 16      	 124.74673 	 5.5398e-09 	 0.013237 	 1.99163 
+129^3   	 16      	 1051.68262 	 8.5277e-09 	 0.0033141 	 1.99791 
+MMS convergence test
+Solver: HIP Multi-Grid<HIP Gauss-Seidel (red-black)> 
+Grid Size 	 Iterations 	 Time (ms) 	 Residual 	 Error 		 Rate 
+  5^3   	 1       	 0.30208 	 2.0364e-15 	 1.8696 	 -inf  
+  9^3   	 11      	 1.83984 	 5.6376e-09 	 0.74618 	 1.32514 
+ 17^3   	 15      	 3.25311 	 2.2769e-09 	 0.20569 	 1.85903 
+ 33^3   	 16      	 4.70943 	 2.7821e-09 	 0.052643 	 1.96618 
+ 65^3   	 16      	 8.14558 	 5.5397e-09 	 0.013237 	 1.99163 
+129^3   	 16      	 27.73992 	 8.5272e-09 	 0.0033141 	 1.99791 
+
+----- stderr -----
+

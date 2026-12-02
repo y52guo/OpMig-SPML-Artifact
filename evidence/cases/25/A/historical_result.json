@@ -1,0 +1,116 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "reuse002-abonly-inventory-20261026T194338-fe6cfc",
+  "sample_id": "reuse002_cfd_sim",
+  "repo_id": "reuse002_cfd_sim",
+  "condition": "hipify",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "db4143f7547b32ae2ed054fa34a1389e0618af6c29991d7365c4b473bb246308",
+  "manifest_sha256": "4e1c27a7e761a988d4c45f3cce17a7f39d806df95c1061d27cddd6cf7bb0b1c3",
+  "inventory_sha256": "88d855714640e1c7b912094070a01211f65e968f9536bd57aa4940d8d9d3748f",
+  "plan_sha256": "885cdf898bd61dcf1481b9ccc95d24caa3276f5c40eed56a1579edb45885ab10",
+  "tests_sha256": "fa2eda977e3f39c15768ad89fe1f8efaffce6bf3d3a6deddf1ad4769efd96d25",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": null,
+  "temperature": null,
+  "max_tokens": null,
+  "prompt_template_sha256": null,
+  "hipify_methods": [
+    "hipify-remote"
+  ],
+  "cuda_files": [
+    "backend/cuda/include/CudaBackend.hpp",
+    "backend/cuda/src/CudaBackend.cu"
+  ],
+  "targets": [
+    {
+      "target": "original_CFD_project",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "reuse002-abonly-inventory-20261026T194338-fe6cfc.reuse002_cfd_sim.hipify.original_CFD_project.b1-516bfa4777eb",
+      "command": "hipcc --gpu-max-threads-per-block=1024 -std=c++17 -O0 -g -fopenmp -fPIC -D__HIP_PLATFORM_AMD__ -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_HIP -DCFD_BACKEND=1 -DCFD_BACKEND_CUDA=1 -DCFD_ENABLE_CUDA=1 -DCFD_SCALAR_FLOAT=0 -nostdinc++ -isystem /usr/include/c++/11 -isystem /usr/include/x86_64-linux-gnu/c++/11 -isystem /usr/include/c++/11/backward -I. -Iinclude -Ibackend -Ibackend/cuda/include -Icases/examples -Itests/validation -I[RESEARCH_HOME]/boundx-paper-ab-deps26/eigen/include/eigen3 -Isrc/include --emit-static-lib -x hip src/linear/Vector.cpp src/linear/Matrix.cpp src/linear/Solver.cpp src/linear/BiCGSTAB.cpp src/linear/CG.cpp src/linear/LU.cpp src/linear/AdaptiveSolver.cpp backend/cuda/src/CudaBackend.cu -o build/src/linear/liblinear.a",
+      "returncode": 1,
+      "elapsed_ms": 46644,
+      "at": "2026-10-26T11:43:54+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "backend/cuda/src/CudaBackend.cu",
+        "src/assembly/GenericScalarAssembler.cpp",
+        "src/core/BoundaryCondition.cpp",
+        "src/core/Field.cpp",
+        "src/core/Mesh.cpp",
+        "src/linear/AdaptiveSolver.cpp",
+        "src/linear/BiCGSTAB.cpp",
+        "src/linear/CG.cpp",
+        "src/linear/LU.cpp",
+        "src/linear/Matrix.cpp",
+        "src/linear/Solver.cpp",
+        "src/linear/Vector.cpp",
+        "src/main.cpp",
+        "src/numerics/ConvectionSchemes.cpp",
+        "src/physics/ScalarTransport.cpp",
+        "tests/unit/test_poisson.cpp",
+        "tests/unit/test_scalar_mms.cpp",
+        "tests/validation/GhiaReference.cpp",
+        "tests/validation/test_cavity_re100.cpp",
+        "tests/validation/test_cavity_re1000.cpp",
+        ".boundx_paper/harness/cfd_launcher.cpp"
+      ],
+      "executable": "build/paper_cfd_smoke",
+      "hip_command": [
+        "g++",
+        "-std=c++17",
+        "-O2",
+        ".boundx_paper/harness/cfd_launcher.cpp",
+        "-o",
+        "build/paper_cfd_smoke"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_FAIL",
+  "mandatory_targets": [
+    "original_CFD_project"
+  ],
+  "tests": [
+    {
+      "name": "finite_GPU_cylinder_flow",
+      "target": "original_CFD_project",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    }
+  ],
+  "functional_verdict": "NOT_RUN",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": "compile",
+  "failure_class": "COMPILE_ERROR",
+  "failure_detail": "mandatory target original_CFD_project did not build",
+  "started_at": "2026-10-26T11:43:39+00:00",
+  "finished_at": "2026-10-26T11:44:41+00:00",
+  "duration_seconds": 61.436,
+  "candidate_zip_sha256": "9679d740b8a0c0986fa78bc705f109aba07561000c078d6bd41b51d12ce472be",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 0,
+  "optional_targets_built": 0
+}

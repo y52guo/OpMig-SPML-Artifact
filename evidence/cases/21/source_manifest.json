@@ -1,0 +1,36 @@
+{
+  "github_url": "https://github.com/ToruNiina/lbvh",
+  "commit": "2b746f1241a64b84f535a2f9bdbcc9510f875031",
+  "repo_id": "29_lbvh",
+  "zip": "29_lbvh.zip",
+  "zip_sha256": "b934717f05ee57a87ed4d604f41d4d9ef75e463666e4670616f6eee50b81c906",
+  "tests": [
+    {
+      "name": "lbvh_finite",
+      "target": "lbvh",
+      "arguments": [],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "testing query_host:overlap"
+    }
+  ],
+  "paper_files": [],
+  "source_adaptations": [
+    {
+      "path": "lbvh/bvh.cuh",
+      "original_sha256": "4c5119a696a42baff447d0d2d927259b33e9896fca5d3d24c7aaa3ab7d7019fc",
+      "sha256": "08fba7a26db92c7d159ad6865633fecc903e63e91ae1d30bc4a3f548281536c2",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/assets/29_bvh.compat.host_device_v3.cuh",
+      "reason": "CUDA12.5/Thrust host return-type introspection: pure AABB reduction lambda made explicitly host-device and typed; body and GPU execution policy unchanged.",
+      "uniform_native_and_ABC": true,
+      "source_compatibility_round": 2
+    }
+  ],
+  "adaptations": [
+    "Same source bytes, mutable-file surface and smoke definition for CUDA and A/B/C.",
+    "Explicit Linux compiler/source graph expansion; CUDA architecture flags do not pass to HIP.",
+    "CUDA libraries map to corresponding HIP libraries, never stubs or CPU algorithm replacements.",
+    "Uniform compiler-only missing-header adaptation: -include thrust/unique.h in native CUDA and all A/B/C builds. No original or generated source edits; no algorithm replacement; frozen source ZIP/hash unchanged.",
+    "Confirmed environment compatibility correction, uniform native CUDA and A/B/C C++14. DTK25.04 rocPRIM rejects C++11 before source compilation; a minimal thrust/unique.h probe fails C++11 and passes C++14. No migrated HIP code manually changed."
+  ]
+}

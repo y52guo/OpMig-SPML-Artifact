@@ -1,0 +1,104 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "pilot19-unbounded-01",
+  "sample_id": "19_SimpleGPUHashTable",
+  "repo_id": "19_SimpleGPUHashTable",
+  "condition": "hipify",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "9cdb4857b090ce46b858886cd0c0e468e2f7f6afc2d085cbbb0f39f179a36687",
+  "manifest_sha256": "fbc5f670788d0177c0416d011d7db360941c3e5977e20028cd22bbc85b00ea61",
+  "inventory_sha256": "4fb56b95ed1568558198e468c191adfc81447a8380d93cd55241fb6f8fb5c1db",
+  "plan_sha256": "da3abc6b9b435d90e812e13ecff42eb0dad2d23f73ade79b189a442b206d70c4",
+  "tests_sha256": "ba0ea58d417469c6a99eaf4aac86667a1f94b69f20208c4d1c970a35437f9c39",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": null,
+  "temperature": null,
+  "max_tokens": null,
+  "prompt_template_sha256": null,
+  "hipify_methods": [
+    "hipify-remote"
+  ],
+  "cuda_files": [
+    "src/linearprobing.cu"
+  ],
+  "targets": [
+    {
+      "target": "test",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot19-unbounded-01.19_SimpleGPUHashTable.hipify.test.b1-ec928df9834b",
+      "command": "hipcc -x hip -I src -o build/test .boundx_paper/harness/19_hashtable.cpp src/test.cpp src/linearprobing.cu",
+      "returncode": 1,
+      "elapsed_ms": 6294,
+      "at": "2026-10-21T22:39:23+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/main.cpp",
+        "src/test.cpp",
+        "src/linearprobing.cu",
+        ".boundx_paper/harness/19_hashtable.cpp"
+      ],
+      "executable": "build/test",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-I",
+        "src",
+        "-o",
+        "build/test",
+        ".boundx_paper/harness/19_hashtable.cpp",
+        "src/test.cpp",
+        "src/linearprobing.cu"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_FAIL",
+  "mandatory_targets": [
+    "test"
+  ],
+  "tests": [
+    {
+      "name": "finite_gpu_hashtable",
+      "target": "test",
+      "mandatory_target": true,
+      "arguments": [
+        ".boundx_paper/out/finite_gpu_hashtable.out"
+      ],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    }
+  ],
+  "functional_verdict": "NOT_RUN",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": "compile",
+  "failure_class": "COMPILE_ERROR",
+  "failure_detail": "mandatory target test did not build",
+  "started_at": "2026-10-21T22:39:16+00:00",
+  "finished_at": "2026-10-21T22:39:30+00:00",
+  "duration_seconds": 14.048,
+  "candidate_zip_sha256": "2b42b16a9e33b8152996fa03ae3f15ac3eda520e0ae9cdbb9b88debaebc114f6",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 0,
+  "optional_targets_built": 0
+}

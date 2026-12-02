@@ -1,0 +1,86 @@
+{
+  "github_url": "https://github.com/ProfessorNova/SPH-CUDA",
+  "commit": "01446138ebecf8337dc67a344a13ae68f9f34dfd",
+  "repo_id": "23_SPH-CUDA",
+  "zip": "23_SPH-CUDA.zip",
+  "zip_sha256": "b92a8d4e5e3ab1d7b16b1da10b566271d5ebcb8038cb6184f882061d01534436",
+  "tests": [
+    {
+      "name": "finite_original_sph_gpu_physics",
+      "target": "SPH_CUDA",
+      "arguments": [
+        "--boundx-smoke"
+      ],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "BOUNDX_SPH_HEADLESS_DONE",
+      "output_file": "sph_snapshot.csv",
+      "columns": 7,
+      "id_columns": [
+        0
+      ],
+      "atol": 0.0001,
+      "rtol": 0.001
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/sph_finite_physics.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/assets/23_sph_finite_physics_v1.hpp",
+      "sha256": "944283e1739065fb6bfecc587560b1b0192938f7d8a2e6648a3ffb0738f69499"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/raylib/include/raylib.h",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/verified_jammy_deps/deps/raylib/include/raylib.h",
+      "sha256": "afb287ecd313de61e0000921375190b7e1cc35cd381ad6caf914489473a3c871"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/raylib/include/raymath.h",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/verified_jammy_deps/deps/raylib/include/raymath.h",
+      "sha256": "9fa884cf6b6a4701bc13a7000d6e303a9f2db3695d6b45d4b20ff6e18b971d31"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/raylib/include/rlgl.h",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/verified_jammy_deps/deps/raylib/include/rlgl.h",
+      "sha256": "c6c516d3751fd1547866a9f4b6d0c71cd41c54d0d37b981fec7fc62794ba5be1"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/raylib/lib/libraylib.a",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/verified_jammy_deps/deps/raylib/lib/libraylib.a",
+      "sha256": "918477a7915d18756ca370a45d8468c8fc054844b389193e38114b9dcbbdded2"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/raylib/lib/libGL.so",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/graphics_dependencies/prefix/usr/lib/x86_64-linux-gnu/libGL.so.1",
+      "sha256": "67f471213576d225d38347a0b6d2a08a231980685301ff6461bd74d3994e5027"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/raylib/lib/libX11.so",
+      "source": "/usr/lib/x86_64-linux-gnu/libX11.so.6",
+      "sha256": "edd2ddf6e00a81c40b8645f7dbb6d6603c6a0a78d583bdbe7491d8a84de6e3b6"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/jammy_build_provenance.json",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/verified_jammy_deps/SOURCE_AND_BUILD_PROVENANCE.json",
+      "sha256": "dd30b9c075e566b05e573a43930bc5413a28201da9a68eec4402e6136ee9657a"
+    }
+  ],
+  "source_adaptations": [
+    {
+      "path": "src/main.cu",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/assets/23_main.finite_v1.cu",
+      "sha256": "3cab4004ac92c22e6d861c0368dfb8ba5e7d8db9be2756b0fdd78b70c75d8858",
+      "original_sha256": "60bfc804cec0ce55e92b7fbe165a1c87796c8ca8e9019634f7b6603e8347b9dd",
+      "reason": "Add finite no-mouse GPU physics CLI; unchanged original default GUI and physics kernels."
+    }
+  ],
+  "adaptations": [
+    "Same source bytes, mutable-file surface and smoke definition for CUDA and A/B/C.",
+    "Explicit Linux compiler/source graph expansion; CUDA architecture flags do not pass to HIP.",
+    "CUDA libraries map to corresponding HIP libraries, never stubs or CPU algorithm replacements.",
+    "Project-private genuine upstream raylib5.5. Full original GUI translation units compile/link; finite CLI runs12 original physics launches in original order for10 steps with N15000, fixed seed1729, no mouse. GUI runtime success is not claimed.",
+    "Uniform C++20 build compatibility: CUDA12.5 does not support requested C++23; no C++23-only source feature used. Protected CUDA/HIP harness mappings do not leak into original migration inventory.",
+    "Native compiler-only validation first; GPU validation and reference repeatability remain pending. Numerical tolerance is provisional until native repeated GPU outputs are checked. Private dependency HIP host ABI/link validation remains pending.",
+    "Use exact same upstream raylib5.5 rebuilt on actual paper host Ubuntu22.04/GCC11/glibc2.35; identical pinned binary/header dependency package for native CUDA and A/B/C. Source and build provenance archived; no shared toolchain changes."
+  ]
+}

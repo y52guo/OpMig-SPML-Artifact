@@ -1,0 +1,32 @@
+[
+  {
+    "repository": "gpu_finite_element",
+    "arm": "A",
+    "candidate_zip_sha256": "8c4efc64f3405f542e29506b5f7dc52131d4ec3182c12fd234aa73512c1c332d"
+  },
+  {
+    "repository": "gpu_finite_element",
+    "arm": "B",
+    "candidate_zip_sha256": "4f6b2d342e0de14412ed903adc675792958a283dc2ee121c4a41fa012413027d"
+  },
+  {
+    "repository": "gpu_finite_element",
+    "arm": "C",
+    "candidate_zip_sha256": "90e8c47298efef5bfa546699ee659a60c6bf46f3734c18080c5bc42c71bd886b"
+  },
+  {
+    "repository": "SPH-CUDA",
+    "arm": "A",
+    "candidate_zip_sha256": "e186985f4bcb0eb9be57d9aef6ba3362bce1a35787637add1b21379d0ce2603d"
+  },
+  {
+    "repository": "SPH-CUDA",
+    "arm": "B",
+    "candidate_zip_sha256": "680cbb039c12b2cc49ae293c666180820af9216535c4db8455e4d26717d4fd64"
+  },
+  {
+    "repository": "SPH-CUDA",
+    "arm": "C",
+    "candidate_zip_sha256": "7533f474ec3e136281348081cc83cb757904eb65b3139f1db4dc19011e20ed80"
+  }
+]

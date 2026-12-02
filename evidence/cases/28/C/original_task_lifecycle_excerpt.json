@@ -1,0 +1,28 @@
+{
+  "scope": "different project lifecycle; statuses not interchangeable with selected H419 mandatory-target build",
+  "task_id": "4cd0384a8742",
+  "events": [
+    {
+      "original_log_index": 131,
+      "event": "project-precompile-gate",
+      "observed": {
+        "compile_allowed": false
+      }
+    },
+    {
+      "original_log_index": 132,
+      "event": "project-compile",
+      "observed": {
+        "attempted": false
+      }
+    },
+    {
+      "original_log_index": 171,
+      "event": "integration-build-result",
+      "observed": {
+        "status": "BLOCKED",
+        "conclusive": false
+      }
+    }
+  ]
+}

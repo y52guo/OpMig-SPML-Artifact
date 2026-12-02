@@ -1,0 +1,36 @@
+{
+  "github_url": "https://github.com/mohsensadr/VRPIC",
+  "commit": "337ef255df74867561fd8b28e3749653db8d7ef3",
+  "repo_id": "14_VRPIC",
+  "zip": "14_VRPIC.zip",
+  "zip_sha256": "bc6565cff2f2e9f2a56712f03306eef1272e0fc8719352ded17c55ef83d7d2b9",
+  "tests": [
+    {
+      "name": "main_readme_landau_sorting_mxe_vr",
+      "target": "main",
+      "arguments": [
+        "100",
+        "100",
+        "1000000",
+        "0.1",
+        "200",
+        "12.5663706144",
+        "12.5663706144",
+        "256",
+        "sorting",
+        "mxe",
+        "vr",
+        "cosine",
+        "0.05",
+        "0.5"
+      ],
+      "stdout_contains": "Performance metrics: data/performance_metrics.csv"
+    },
+    {
+      "name": "poisson_solver_default",
+      "target": "poisson_solver",
+      "arguments": [],
+      "stdout_contains": "Residual L2 norm = "
+    }
+  ]
+}

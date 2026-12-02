@@ -1,0 +1,30 @@
+[
+  {
+    "target": "FNELEM-GPU",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "MISSING_HEADER",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot18-unbounded-01.18_FNELEM-GPU.rag-repair.FNELEM-GPU.b1-acb732428093",
+    "command": "hipcc -x hip -o FNELEM-GPU .boundx_paper/harness/18_matrix_inverse.cpp",
+    "returncode": 1,
+    "elapsed_ms": 1665,
+    "at": "2026-10-21T22:35:58+00:00"
+  },
+  {
+    "target": "FNELEM-GPU",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 2,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot18-unbounded-01.18_FNELEM-GPU.rag-repair.FNELEM-GPU.b2-f18616c61f0e",
+    "command": "hipcc -x hip -o FNELEM-GPU .boundx_paper/harness/18_matrix_inverse.cpp",
+    "returncode": 0,
+    "elapsed_ms": 10426,
+    "at": "2026-10-21T22:39:04+00:00"
+  }
+]

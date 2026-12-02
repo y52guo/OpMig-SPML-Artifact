@@ -1,0 +1,27 @@
+{
+  "github_url": "https://github.com/themathgeek13/N-Body-Simulations-CUDA",
+  "commit": "51338d67c8942ff44e862407db2cca37496e3681",
+  "repo_id": "10_N-Body-Simulations-CUDA",
+  "zip": "10_N-Body-Simulations-CUDA.zip",
+  "zip_sha256": "a10f1660397e5aeed78cea4d7881812cefe590f009f6a490f88d0c2906856496",
+  "tests": [
+    {
+      "name": "BarnzNhutt_optimal_default",
+      "target": "BarnzNhutt_optimal",
+      "arguments": [],
+      "stdout_contains": "timestep: 1999\n\nwe made it"
+    },
+    {
+      "name": "cudanlogn_default",
+      "target": "cudanlogn",
+      "arguments": [],
+      "stdout_contains": "timestep: 4\n\nwe made it"
+    },
+    {
+      "name": "BarnzNhutt_tiled_default",
+      "target": "BarnzNhutt_tiled",
+      "arguments": [],
+      "stdout_contains": "timestep: 1999\n\nwe made it"
+    }
+  ]
+}

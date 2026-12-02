@@ -1,0 +1,169 @@
+{
+  "run_id": "bench23-throughput-v1-20261023T180242-cc0831",
+  "created_at": "2026-10-23T10:02:51+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "23_SPH-CUDA",
+    "zip_sha256": "b92a8d4e5e3ab1d7b16b1da10b566271d5ebcb8038cb6184f882061d01534436",
+    "manifest_sha256": "b834632b261940a009d2980c8ccbd1c87ee3101b2f23bc456508b24593c06477",
+    "inventory_sha256": "6de0abc3d918829aae2789733168a60c4ce2f668559976855b404301debb85b3",
+    "file_count": 16,
+    "cuda_files": [
+      "include/grid.h",
+      "include/kernels.h",
+      "include/particle.h",
+      "src/kernels.cu",
+      "src/main.cu"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "SPH_CUDA",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/kernels.cu",
+            "src/main.cu",
+            "src/renderer.cu"
+          ],
+          "executable": "build/SPH_CUDA",
+          "cuda_argv": [
+            "nvcc",
+            "-std=c++20",
+            "-Iinclude",
+            "-I.boundx_paper/harness/deps/raylib/include",
+            "-rdc=true",
+            "-o",
+            "build/SPH_CUDA",
+            "src/kernels.cu",
+            "src/main.cu",
+            "src/renderer.cu",
+            ".boundx_paper/harness/deps/raylib/lib/libraylib.a",
+            "-ldl",
+            "-lpthread",
+            "-lm",
+            "-lrt",
+            "-L.boundx_paper/harness/deps/raylib/lib",
+            "-lGL",
+            "-lX11"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-std=c++20",
+            "-Iinclude",
+            "-I.boundx_paper/harness/deps/raylib/include",
+            "-fgpu-rdc",
+            "-o",
+            "build/SPH_CUDA",
+            "src/kernels.cu",
+            "src/main.cu",
+            "src/renderer.cu",
+            ".boundx_paper/harness/deps/raylib/lib/libraylib.a",
+            "-ldl",
+            "-lpthread",
+            "-lm",
+            "-lrt",
+            "-L.boundx_paper/harness/deps/raylib/lib",
+            "-lGL",
+            "-lX11"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Explicit expansion of the frozen upstream build/source graph; see reviewed_build_basis"
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "include/grid.h",
+        "include/kernels.h",
+        "include/particle.h"
+      ],
+      "sha256": "56fbc4cb5f3e571648707abdb12f5cd5627353a50c93c777faad8539c5dadb48"
+    },
+    "tests": [
+      {
+        "name": "finite_original_sph_gpu_physics",
+        "target": "SPH_CUDA",
+        "arguments": [
+          "--boundx-smoke"
+        ],
+        "atol": 0.0001,
+        "rtol": 0.001,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "38b2a6099071fe8b5640d6ede01322f8e7d70b5d97466c3a4a38a9485d54b46b",
+    "paper_files": [
+      {
+        "path": ".boundx_paper/harness/sph_finite_physics.hpp",
+        "sha256": "944283e1739065fb6bfecc587560b1b0192938f7d8a2e6648a3ffb0738f69499"
+      },
+      {
+        "path": ".boundx_paper/harness/deps/raylib/include/raylib.h",
+        "sha256": "afb287ecd313de61e0000921375190b7e1cc35cd381ad6caf914489473a3c871"
+      },
+      {
+        "path": ".boundx_paper/harness/deps/raylib/include/raymath.h",
+        "sha256": "9fa884cf6b6a4701bc13a7000d6e303a9f2db3695d6b45d4b20ff6e18b971d31"
+      },
+      {
+        "path": ".boundx_paper/harness/deps/raylib/include/rlgl.h",
+        "sha256": "c6c516d3751fd1547866a9f4b6d0c71cd41c54d0d37b981fec7fc62794ba5be1"
+      },
+      {
+        "path": ".boundx_paper/harness/deps/raylib/lib/libraylib.a",
+        "sha256": "918477a7915d18756ca370a45d8468c8fc054844b389193e38114b9dcbbdded2"
+      },
+      {
+        "path": ".boundx_paper/harness/deps/raylib/lib/libGL.so",
+        "sha256": "67f471213576d225d38347a0b6d2a08a231980685301ff6461bd74d3994e5027"
+      },
+      {
+        "path": ".boundx_paper/harness/deps/raylib/lib/libX11.so",
+        "sha256": "edd2ddf6e00a81c40b8645f7dbb6d6603c6a0a78d583bdbe7491d8a84de6e3b6"
+      },
+      {
+        "path": ".boundx_paper/harness/deps/jammy_build_provenance.json",
+        "sha256": "dd30b9c075e566b05e573a43930bc5413a28201da9a68eec4402e6136ee9657a"
+      }
+    ]
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

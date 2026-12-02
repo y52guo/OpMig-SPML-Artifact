@@ -1,0 +1,129 @@
+{
+  "run_id": "reuse002-abonly-inventory-20261026T194338-fe6cfc",
+  "created_at": "2026-10-26T11:43:39+00:00",
+  "conditions": [
+    "hipify",
+    "direct"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "reuse002_cfd_sim",
+    "zip_sha256": "db4143f7547b32ae2ed054fa34a1389e0618af6c29991d7365c4b473bb246308",
+    "manifest_sha256": "4e1c27a7e761a988d4c45f3cce17a7f39d806df95c1061d27cddd6cf7bb0b1c3",
+    "inventory_sha256": "88d855714640e1c7b912094070a01211f65e968f9536bd57aa4940d8d9d3748f",
+    "file_count": 117,
+    "cuda_files": [
+      "backend/cuda/include/CudaBackend.hpp",
+      "backend/cuda/src/CudaBackend.cu"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "original_CFD_project",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "backend/cuda/src/CudaBackend.cu",
+            "src/assembly/GenericScalarAssembler.cpp",
+            "src/core/BoundaryCondition.cpp",
+            "src/core/Field.cpp",
+            "src/core/Mesh.cpp",
+            "src/linear/AdaptiveSolver.cpp",
+            "src/linear/BiCGSTAB.cpp",
+            "src/linear/CG.cpp",
+            "src/linear/LU.cpp",
+            "src/linear/Matrix.cpp",
+            "src/linear/Solver.cpp",
+            "src/linear/Vector.cpp",
+            "src/main.cpp",
+            "src/numerics/ConvectionSchemes.cpp",
+            "src/physics/ScalarTransport.cpp",
+            "tests/unit/test_poisson.cpp",
+            "tests/unit/test_scalar_mms.cpp",
+            "tests/validation/GhiaReference.cpp",
+            "tests/validation/test_cavity_re100.cpp",
+            "tests/validation/test_cavity_re1000.cpp",
+            ".boundx_paper/harness/cfd_launcher.cpp"
+          ],
+          "executable": "build/paper_cfd_smoke",
+          "cuda_argv": [
+            "g++",
+            "-std=c++17",
+            "-O2",
+            ".boundx_paper/harness/cfd_launcher.cpp",
+            "-o",
+            "build/paper_cfd_smoke"
+          ],
+          "hip_argv": [
+            "g++",
+            "-std=c++17",
+            "-O2",
+            ".boundx_paper/harness/cfd_launcher.cpp",
+            "-o",
+            "build/paper_cfd_smoke"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Aggregate original default build graph: six static libraries and five executables, every build command required; finite project GPU smoke uses the same existing C cylinder scenario."
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "backend/cuda/include/CudaBackend.hpp"
+      ],
+      "sha256": "885cdf898bd61dcf1481b9ccc95d24caa3276f5c40eed56a1579edb45885ab10"
+    },
+    "tests": [
+      {
+        "name": "finite_GPU_cylinder_flow",
+        "target": "original_CFD_project",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "fa2eda977e3f39c15768ad89fe1f8efaffce6bf3d3a6deddf1ad4769efd96d25",
+    "paper_files": [
+      {
+        "path": ".boundx_paper/harness/cfd_smoke.py",
+        "sha256": "736f5b711bb40844b6214c3bd7f0887ebcc9dc1d8498220c8c31ead65f151607"
+      },
+      {
+        "path": ".boundx_paper/harness/cfd_launcher.cpp",
+        "sha256": "5e2cb3174f0204a8fa6b094b62e35128ce23b57a0837e455982d8ab3d81dfde9"
+      }
+    ]
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

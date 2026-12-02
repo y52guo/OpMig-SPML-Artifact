@@ -1,0 +1,124 @@
+{
+  "run_id": "bench22-throughput-v1-abonly-20261026T151628-e420af",
+  "created_at": "2026-10-26T07:16:29+00:00",
+  "conditions": [
+    "hipify",
+    "direct"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "22_FDTD",
+    "zip_sha256": "b72f5400132245bd9339f64fb74448739be1b737dc8871af53cd0728fe96a670",
+    "manifest_sha256": "c64a8b8d0a3ae2203a6d6dc8ed32234350ef5fcc0138de8f78da28408e230123",
+    "inventory_sha256": "6c26dc8bf4f00edec89af31531137af9aa63600bcc8e642bb090176e58af1a84",
+    "file_count": 15,
+    "cuda_files": [
+      "inc/device.h",
+      "src/device.cu"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "fdtd",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/fdtd.cu",
+            "src/device.cu"
+          ],
+          "executable": "build/fdtd",
+          "cuda_argv": [
+            "nvcc",
+            "-g",
+            "-Iinc",
+            "-o",
+            "build/fdtd",
+            "src/fdtd.cu",
+            "src/device.cu",
+            ".boundx_paper/harness/deps/libfdtd_host.a",
+            "-lm"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "--gpu-max-threads-per-block=1024",
+            "-x",
+            "hip",
+            "-g",
+            "-Iinc",
+            "-o",
+            "build/fdtd",
+            "src/fdtd.cu",
+            "src/device.cu",
+            "-x",
+            "none",
+            ".boundx_paper/harness/deps/libfdtd_host.a",
+            "-lm"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Explicit expansion of the frozen upstream build/source graph; see reviewed_build_basis"
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "inc/device.h"
+      ],
+      "sha256": "08756419c4de7b242ff3a1013de6b8e857758205eb7a0553a0f8b976630a96e3"
+    },
+    "tests": [
+      {
+        "name": "fdtd_finite",
+        "target": "fdtd",
+        "arguments": [
+          "--cpu",
+          "--Nx=8",
+          "--Ny=6",
+          "--Nz=4",
+          "--timesteps=4",
+          "--it_batch=2"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "cbeb3517f1a3482949662ebdf0a5c31ab2beeff70c4fd7948a48f8a78d5e42d8",
+    "paper_files": [
+      {
+        "path": ".boundx_paper/harness/deps/libfdtd_host.a",
+        "sha256": "322505dc14705429c8ebef26d638ea9e7664c27087705ef5acd0a6600e6fcc45"
+      }
+    ]
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

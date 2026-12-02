@@ -1,0 +1,109 @@
+{
+  "run_id": "reuse025-abonly-20261026T183314-e074ba",
+  "created_at": "2026-10-26T10:44:21+00:00",
+  "conditions": [
+    "hipify",
+    "direct"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "reuse025_Fat_Clouds",
+    "zip_sha256": "fc7431c0fd61a4ccb1d25db39ac69ca2866644229f3f3223373720bdf71d6a1f",
+    "manifest_sha256": "f84348cfb97c77af4d0bb677f3a88251e2cd718bd9d769d6d28b598c01c787f9",
+    "inventory_sha256": "331f2003ce9581a73e9650367879c8328e50fc10e86a3d0999bbed3330dca39f",
+    "file_count": 11,
+    "cuda_files": [
+      "cutil_math.h",
+      "double_buffer.cpp",
+      "double_buffer.h",
+      "fluid.cu"
+    ],
+    "build_plan": {
+      "build_file": "build.sh",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "run_fluid",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "fluid.cu"
+          ],
+          "executable": "build/run_fluid",
+          "cuda_argv": [
+            "nvcc",
+            "-arch=sm_80",
+            "-std=c++11",
+            "-O2",
+            "fluid.cu",
+            "-o",
+            "build/run_fluid"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "--gpu-max-threads-per-block=1024",
+            "-x",
+            "hip",
+            "-std=c++11",
+            "-O2",
+            "fluid.cu",
+            "-o",
+            "build/run_fluid"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Complete original build.sh GPU fluid simulation and renderer executable"
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "cutil_math.h",
+        "double_buffer.cpp",
+        "double_buffer.h"
+      ],
+      "sha256": "0a77e4e80fdba40d3ef5bb5283a0cf079b688d4846d8ce9cb62507df6c7e78a3"
+    },
+    "tests": [
+      {
+        "name": "finite_GPU_fluid_and_render",
+        "target": "run_fluid",
+        "arguments": [
+          "--h419-smoke"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "28a688af73adec616bb73358faf99b065125aebea97c2b5dde29ce43835f48c4"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

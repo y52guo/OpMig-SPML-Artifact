@@ -1,0 +1,63 @@
+{
+  "status": "RESOLVED",
+  "build_system": "paper-declared",
+  "commands": [
+    {
+      "argv": [
+        "gcc",
+        "-O1",
+        "-o",
+        "build/boundx_paper_emit",
+        ".boundx_paper/emit.c"
+      ],
+      "cwd": ".",
+      "target": "boundx_paper_emit",
+      "role": "build",
+      "outputs": [
+        "build/boundx_paper_emit"
+      ],
+      "sources": [
+        ".boundx_paper/emit.c"
+      ]
+    },
+    {
+      "argv": [
+        "hipcc",
+        "-D__HIP_PLATFORM_AMD__=1",
+        "-I.boundx_revalidate/c_sdk_compat",
+        "-O3",
+        "-DGPU_COMPUTE",
+        "-o",
+        "src/a.out",
+        "-x",
+        "c",
+        "src/cuda.c",
+        "src/elements.c",
+        "src/hash_table.c",
+        "src/linear_algebra.c",
+        ".boundx_paper/harness/20_conjugate_gradient.c",
+        "src/solver.c",
+        "src/visualize.c",
+        "-lc",
+        "-lm",
+        "-lhipblas",
+        "-lhipsparse"
+      ],
+      "cwd": ".",
+      "target": "gpu",
+      "role": "build",
+      "outputs": [
+        "src/a.out"
+      ],
+      "sources": [
+        "src/cuda.c",
+        "src/elements.c",
+        "src/hash_table.c",
+        "src/linear_algebra.c",
+        ".boundx_paper/harness/20_conjugate_gradient.c",
+        "src/solver.c",
+        "src/visualize.c"
+      ]
+    }
+  ]
+}

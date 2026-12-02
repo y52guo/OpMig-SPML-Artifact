@@ -1,0 +1,16 @@
+[
+  {
+    "target": "test",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot19-unbounded-01.19_SimpleGPUHashTable.direct.test.b1-32d423d0d30a",
+    "command": "hipcc -x hip -I src -o build/test .boundx_paper/harness/19_hashtable.cpp src/test.cpp src/linearprobing.cu",
+    "returncode": 0,
+    "elapsed_ms": 8312,
+    "at": "2026-10-21T22:40:40+00:00"
+  }
+]

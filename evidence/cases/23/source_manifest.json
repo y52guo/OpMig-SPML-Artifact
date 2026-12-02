@@ -1,0 +1,29 @@
+{
+  "github_url": "https://github.com/andreyypopov/integrator2",
+  "commit": "74e54f0c39aface07c7b7ad5821aec5627fc06d5",
+  "repo_id": "33_integrator2",
+  "zip": "33_integrator2.zip",
+  "zip_sha256": "37875e673e13154e575638d7b9e94def3c949e2a6594594d92cf2b7ff97948f5",
+  "tests": [
+    {
+      "name": "integrator2test3D_finite",
+      "target": "integrator2test3D",
+      "arguments": [
+        "--meshfile",
+        "examples/Case1.dat",
+        "--refine",
+        "0",
+        "--checkresults"
+      ],
+      "timeout_seconds": null,
+      "expected_exit_code": 0
+    }
+  ],
+  "paper_files": [],
+  "adaptations": [
+    "Same source bytes, mutable-file surface and smoke definition for CUDA and A/B/C.",
+    "Explicit Linux compiler/source graph expansion; CUDA architecture flags do not pass to HIP.",
+    "CUDA libraries map to corresponding HIP libraries, never stubs or CPU algorithm replacements.",
+    "BuildPlan v2 restores upstream cmake/functions.cmake CUDA_ARCHITECTURES 61;70;75 by selecting supported sm_70 with forward-compatible PTX on RTX4090. HIP architecture unchanged. Original source bytes unchanged."
+  ]
+}

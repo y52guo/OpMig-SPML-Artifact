@@ -1,0 +1,70 @@
+{
+  "stage": "controlled first mandatory build attempts and historical terminal result",
+  "archive_id": 12,
+  "mandatory_targets": [
+    "cuda",
+    "cuda3",
+    "cuda4",
+    "fragment",
+    "fragment2",
+    "matmul"
+  ],
+  "first_attempts": {
+    "cuda": [
+      {
+        "target": "cuda",
+        "attempt": 1,
+        "ok": false,
+        "returncode": 1,
+        "mandatory": true
+      }
+    ],
+    "cuda3": [
+      {
+        "target": "cuda3",
+        "attempt": 1,
+        "ok": false,
+        "returncode": 1,
+        "mandatory": true
+      }
+    ],
+    "cuda4": [
+      {
+        "target": "cuda4",
+        "attempt": 1,
+        "ok": false,
+        "returncode": 1,
+        "mandatory": true
+      }
+    ],
+    "fragment": [
+      {
+        "target": "fragment",
+        "attempt": 1,
+        "ok": false,
+        "returncode": 1,
+        "mandatory": true
+      }
+    ],
+    "fragment2": [
+      {
+        "target": "fragment2",
+        "attempt": 1,
+        "ok": false,
+        "returncode": 1,
+        "mandatory": true
+      }
+    ],
+    "matmul": [
+      {
+        "target": "matmul",
+        "attempt": 1,
+        "ok": false,
+        "returncode": 1,
+        "mandatory": true
+      }
+    ]
+  },
+  "optional_first_attempts_failed": [],
+  "historical_terminal_build": "FAIL"
+}

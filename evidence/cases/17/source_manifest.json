@@ -1,0 +1,30 @@
+{
+  "github_url": "https://github.com/bryance-oyang/gpu_finite_element",
+  "commit": "d3c3d7fb9b549a38e8ca13bee343912e8a00dcb4",
+  "repo_id": "20_gpu_finite_element",
+  "zip": "20_gpu_finite_element.zip",
+  "zip_sha256": "7c8807dfdae57d9f9d17d40b846199d4c05c077cd2dad43c4775a1fe45fb55dc",
+  "tests": [
+    {
+      "name": "finite_gpu_cg",
+      "target": "gpu",
+      "arguments": [
+        "{output}"
+      ],
+      "columns": 2,
+      "id_columns": [
+        0
+      ],
+      "atol": 1e-08,
+      "rtol": 1e-08,
+      "stdout_contains": "BOUNDX_FINITE_GPU_PASS"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/20_conjugate_gradient.c",
+      "source": "../smoke_harnesses/v1/20_conjugate_gradient.c",
+      "sha256": "3e4ef6dc1cee9904a42e916d61acb4e00fe07ce3b556297f12c5cbe8af260bcf"
+    }
+  ]
+}

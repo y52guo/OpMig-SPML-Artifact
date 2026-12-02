@@ -1,0 +1,11 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/068_simonschoelly_Poisson-Solver/work_b60/Poisson-Solver
+command=["[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/068_simonschoelly_Poisson-Solver/work_b60/Poisson-Solver/bin/test", "--h419-smoke"]
+54 iterations
+H419_POISSON_RESIDUAL dim=2 value=8.0763e-08 tolerance=1e-07
+47 iterations
+H419_POISSON_RESIDUAL dim=2 value=8.62437e-08 tolerance=1e-07
+48 iterations
+H419_POISSON_RESIDUAL dim=2 value=8.13145e-08 tolerance=1e-07
+170 iterations
+H419_POISSON_RESIDUAL dim=3 value=9.91241e-08 tolerance=1e-07
+H419_POISSON_ALL_FOUR_GPU_PASS

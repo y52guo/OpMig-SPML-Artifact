@@ -1,16 +1,23 @@
-# OpMig (SPML_HK_0104) Replication Evidence
+# OpMig replication archive
 
-Replication evidence for *"An Operator-Aware Agent Framework for CUDA-to-HIP Repository Migration with Compiler-Feedback Repair"* (SPML_HK_0104).
+This fixed release accompanies SPML_HK_0104. It contains the frozen results for the 39 valid repositories and all three migration methods.
 
-- **Quick overview (39 repositories, exact commit SHAs, 117 per-method outcomes, toolchain provenance)**: see [Supplementary_Table_S1.md](Supplementary_Table_S1.md) directly in this repository.
-- **Full sanitized replication archive**: download `OpMig-SPML-Artifact.zip` and `OpMig-SPML-Artifact.zip.sha256` from the [spml-hk-0104-evidence-v1 release](https://github.com/y52guo/OpMig-SPML-Artifact/releases/tag/spml-hk-0104-evidence-v1).
+| Evidence | File |
+|---|---|
+| Source URLs, full historical commit SHAs and results | [Supplementary Table S1](Supplementary_Table_S1.md) |
+| Original and selected Build and GPU Smoke outcomes | [117 method records](per_method_results_117.csv) |
+| Toolchains by batch, repository and method | [Mapping](toolchain_by_batch.csv) and [interpretation](BATCH_EVIDENCE.md) |
+| Build commands, job receipts and compiler evidence | [Toolchain manifest](toolchain_manifest.csv) and [case records](evidence/cases/) |
+| October and November reconciliation | [Harness changes](evidence/continuation/SPH_CUDA_HARNESS_CHANGE.csv) |
+| Candidate tokens, ablations, numerical agreement and CASS-Bench | [Supplementary ledgers](evidence/supplement/) |
 
-## Offline Verification of Paper Tables
+Download the ZIP and accompanying SHA-256 checksum from the [fixed release](https://github.com/y52guo/OpMig-SPML-Artifact/releases/tag/spml-hk-0104-evidence-v2). After extraction, run the following commands with Python 3.11 or later from the archive root.
 
-1. Download `OpMig-SPML-Artifact.zip` and `OpMig-SPML-Artifact.zip.sha256` from the release and verify the ZIP checksum.
-2. Extract the archive and open a terminal inside the extracted directory.
-3. Run `python verify_results.py` (Python 3.11+, standard library only, no network required), or run `python verify_results.py --archive ../OpMig-SPML-Artifact.zip` to also verify every member against `SHA256SUMS.txt`.
+```sh
+python verify_results.py --archive ../OpMig-SPML-Artifact.zip
+python verify_supplement.py
+```
 
-The verifier recalculates Table 3, Table 4 (exact two-sided McNemar tests with Holm adjustment), repair-round counts, and toolchain coverage directly from the 117 frozen method-repository records.
+The first command checks ZIP member hashes, historical receipts, the main outcome and paired-test tables, the repair cohort and compiler evidence coverage. The second recalculates Tables 5–9, including the large-repository token reduction. Table 2 shows 14 illustrative cases. The denominator for the main comparisons is 39. In Table 7 both repair arms retain an interrupted case in the six allocated repositories.
 
-The archive preserves both original October runs and the November 2 standardized-harness reevaluation (`SPH-CUDA` and `gpu_finite_element`), and documents all unresolved historical toolchain metadata without extrapolation. Upstream source code is not redistributed; see `THIRD_PARTY_LICENSE_REVIEW.csv` inside the archive for upstream license records.
+The two November 2 harness reevaluations used frozen candidates. SPH-CUDA changed from a build failure to a GPU Smoke pass for all three methods. The outcome of gpu_finite_element remained a build failure for all three. No migration or model repair was performed for those reevaluations. All source repositories remain under their upstream licenses.

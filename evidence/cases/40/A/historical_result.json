@@ -1,0 +1,113 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "reuse038-abonly-20261026T203424-f04ba3",
+  "sample_id": "reuse038_lennard_jones_cuda",
+  "repo_id": "reuse038_lennard_jones_cuda",
+  "condition": "hipify",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "5f5702a4b35c1a86d869c0aee435f8ea3f0c47b5a86035f6207f9f7a2ad31701",
+  "manifest_sha256": "00dac57ae53442e6e79bf94f5e77c8c96c5241695b662eb5034cec3003fea2af",
+  "inventory_sha256": "961fc4d219869101b30302dc8729304b0d87033eb4ad62938a48227116cd7134",
+  "plan_sha256": "6df34c99b4ab378b4d42f41054b165d693e1a8fe4da0562728d62022b2d5b31f",
+  "tests_sha256": "e6d4829b227139ccbf405c4c463d11dc975a4f5383392f9172d7e2ff2927f35f",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": null,
+  "temperature": null,
+  "max_tokens": null,
+  "prompt_template_sha256": null,
+  "hipify_methods": [
+    "hipify-remote"
+  ],
+  "cuda_files": [
+    "paper_deps/cuda_samples/common/inc/helper_cuda.h",
+    "src/gui/mainwindow.cpp",
+    "src/library/MDSystem.cu",
+    "src/tasks/run-fluctuations/run-fluctuations.cpp",
+    "src/tasks/run-isotherm/run-isotherm.cpp"
+  ],
+  "targets": [
+    {
+      "target": "original_LennardJones_project",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "reuse038-abonly-20261026T203424-f04ba3.reuse038_lennard_jones_cuda.hipify.original_LennardJones_project.b1-e3c331e45fe7",
+      "command": "hipcc --gpu-max-threads-per-block=1024 -D__HIP_PLATFORM_AMD__ -DUSE_CUDA_TOOLKIT -std=c++11 -O2 -include limits -nostdinc++ -isystem /usr/include/c++/11 -isystem /usr/include/x86_64-linux-gnu/c++/11 -isystem /usr/include/c++/11/backward -I. -Isrc/library -Isrc/extra/sample-moments -Ithirdparty -Ithirdparty/QCustomPlot -Ipaper_deps/cuda_samples/common/inc -I[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/include -I[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/include/x86_64-linux-gnu -I[RESEARCH_HOME]/dtk-25.04/hip/include -I[RESEARCH_HOME]/dtk-25.04/include --emit-static-lib -x none build/mdsystem_host.o -x hip src/library/MDSystem.cu -o build/libmdsystem.a",
+      "returncode": 1,
+      "elapsed_ms": 1386,
+      "at": "2026-10-26T12:37:37+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/library/MDSystem.cpp",
+        "src/library/splinefunction.cpp",
+        "src/library/MDSystem.cu",
+        "src/gui/constants.cpp",
+        "src/gui/glwidget.cpp",
+        "src/gui/main.cpp",
+        "src/gui/mainwindow.cpp",
+        "src/gui/MDSystemGL.cpp",
+        "thirdparty/QCustomPlot/qcustomplot.cpp",
+        ".boundx_paper/harness/paper_deps/qt_moc/moc_glwidget.cpp",
+        ".boundx_paper/harness/paper_deps/qt_moc/moc_mainwindow.cpp",
+        ".boundx_paper/harness/paper_deps/qt_moc/moc_qcustomplot.cpp",
+        "src/tasks/run-fluctuations/run-fluctuations.cpp",
+        "src/tasks/run-isotherm/run-isotherm.cpp",
+        "src/tasks/semiGCEfluctuations/semiGCEfluctuations.cpp",
+        ".boundx_paper/harness/lj_launcher.cpp"
+      ],
+      "executable": "build/lj_smoke",
+      "hip_command": [
+        "g++",
+        "-std=c++11",
+        ".boundx_paper/harness/lj_launcher.cpp",
+        "-o",
+        "build/lj_smoke"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_FAIL",
+  "mandatory_targets": [
+    "original_LennardJones_project"
+  ],
+  "tests": [
+    {
+      "name": "finite_original_GPU_MD",
+      "target": "original_LennardJones_project",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    }
+  ],
+  "functional_verdict": "NOT_RUN",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": "compile",
+  "failure_class": "COMPILE_ERROR",
+  "failure_detail": "mandatory target original_LennardJones_project did not build",
+  "started_at": "2026-10-26T12:36:37+00:00",
+  "finished_at": "2026-10-26T12:37:41+00:00",
+  "duration_seconds": 64.793,
+  "candidate_zip_sha256": "2b88d02eeefbd18e78081c4e381267c77eaa2f0112acbc7036ee38fd8202ab5e",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 0,
+  "optional_targets_built": 0
+}

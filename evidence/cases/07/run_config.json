@@ -1,0 +1,241 @@
+{
+  "run_id": "pilot07-smoke-01",
+  "created_at": "2026-10-13T06:16:07+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 16000,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 2,
+    "max_pair_attempts": 3
+  },
+  "repository": {
+    "repo_id": "07_CUDA-3D-poisson-solver",
+    "zip_sha256": "b2dd4a4c70072c2f261c23864fbf304479ec740387421a771dedc68755f167bb",
+    "manifest_sha256": "bd3f7390c7398599b8a16959c66e0913e41f5c299630cd38b67f91c87c427beb",
+    "inventory_sha256": "facac97e4ad78e8919e8230d5cdc59fd051e96ec42d45480d3ac6f5743c7f1dc",
+    "file_count": 13,
+    "cuda_files": [
+      "src/poisson_cuda_gs_rb.cu",
+      "src/poisson_cuda_gs_rb_float.cu",
+      "src/poisson_cuda_jacobi.cu",
+      "src/poisson_cuda_jacobi_float.cu",
+      "src/poisson_cuda_jacobi_share.cu"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "cuda_jacobi_exec",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/poisson_cuda_jacobi.cu"
+          ],
+          "executable": "cuda_jacobi_exec",
+          "cuda_argv": [
+            "nvcc",
+            "-o",
+            "cuda_jacobi_exec",
+            "src/poisson_cuda_jacobi.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-o",
+            "cuda_jacobi_exec",
+            "src/poisson_cuda_jacobi.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Makefile target 'cuda_jacobi_exec: poisson_cuda_jacobi.cu' with the rule '$(CC) -o $@ $^', CC = nvcc, no flags. Restated with the source where it actually is, src/poisson_cuda_jacobi.cu; the executable stays in the root, where the Makefile and slurm_files/ expect it."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "cuda_gs_rb_exec",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/poisson_cuda_gs_rb.cu"
+          ],
+          "executable": "cuda_gs_rb_exec",
+          "cuda_argv": [
+            "nvcc",
+            "-o",
+            "cuda_gs_rb_exec",
+            "src/poisson_cuda_gs_rb.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-o",
+            "cuda_gs_rb_exec",
+            "src/poisson_cuda_gs_rb.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Makefile target 'cuda_gs_rb_exec: poisson_cuda_gs_rb.cu' with the rule '$(CC) -o $@ $^', CC = nvcc, no flags. Restated with the source where it actually is, src/poisson_cuda_gs_rb.cu; the executable stays in the root, where the Makefile and slurm_files/ expect it."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "cuda_jacobi_float_exec",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/poisson_cuda_jacobi_float.cu"
+          ],
+          "executable": "cuda_jacobi_float_exec",
+          "cuda_argv": [
+            "nvcc",
+            "-o",
+            "cuda_jacobi_float_exec",
+            "src/poisson_cuda_jacobi_float.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-o",
+            "cuda_jacobi_float_exec",
+            "src/poisson_cuda_jacobi_float.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Makefile target 'cuda_jacobi_float_exec: poisson_cuda_jacobi_float.cu' with the rule '$(CC) -o $@ $^', CC = nvcc, no flags. Restated with the source where it actually is, src/poisson_cuda_jacobi_float.cu; the executable stays in the root, where the Makefile and slurm_files/ expect it."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "cuda_gs_rb_float_exec",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/poisson_cuda_gs_rb_float.cu"
+          ],
+          "executable": "cuda_gs_rb_float_exec",
+          "cuda_argv": [
+            "nvcc",
+            "-o",
+            "cuda_gs_rb_float_exec",
+            "src/poisson_cuda_gs_rb_float.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-o",
+            "cuda_gs_rb_float_exec",
+            "src/poisson_cuda_gs_rb_float.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Makefile target 'cuda_gs_rb_float_exec: poisson_cuda_gs_rb_float.cu' with the rule '$(CC) -o $@ $^', CC = nvcc, no flags. Restated with the source where it actually is, src/poisson_cuda_gs_rb_float.cu; the executable stays in the root, where the Makefile and slurm_files/ expect it."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "cuda_jacobi_share_exec",
+          "mandatory": false,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/poisson_cuda_jacobi_share.cu"
+          ],
+          "executable": "cuda_jacobi_share_exec",
+          "cuda_argv": [
+            "nvcc",
+            "-o",
+            "cuda_jacobi_share_exec",
+            "src/poisson_cuda_jacobi_share.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-o",
+            "cuda_jacobi_share_exec",
+            "src/poisson_cuda_jacobi_share.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: src/poisson_cuda_jacobi_share.cu (Jacobi with shared-memory tiles) is a complete program of the same shape as the other four, but the Makefile has no target for it and no script runs it, so nothing in the repository shows it was ever built at this commit. It is built by the same rule and recorded, as an optional target: it does not decide the build verdict."
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [],
+      "sha256": "39171489b223bef08e493e2577a3f45b84d603195ffb3d9d7cbafcd9f06b3d15"
+    },
+    "tests": [
+      {
+        "name": "cuda_jacobi_default",
+        "target": "cuda_jacobi_exec",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": 600
+      },
+      {
+        "name": "cuda_gs_rb_default",
+        "target": "cuda_gs_rb_exec",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": 600
+      },
+      {
+        "name": "cuda_jacobi_float_default",
+        "target": "cuda_jacobi_float_exec",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": 600
+      },
+      {
+        "name": "cuda_gs_rb_float_default",
+        "target": "cuda_gs_rb_float_exec",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": 600
+      },
+      {
+        "name": "cuda_jacobi_share_default",
+        "target": "cuda_jacobi_share_exec",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": 600
+      }
+    ],
+    "tests_sha256": "0f660a243cda7761fc4a407d7ec92613f9a1bd068f4083e0edce8766b07c1d99"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

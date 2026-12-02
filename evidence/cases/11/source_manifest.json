@@ -1,0 +1,15 @@
+{
+  "github_url": "https://github.com/vincentfpgarcia/kNN-CUDA",
+  "commit": "d135b79391f5ffbfd45ef1c53d2217d9fa53c299",
+  "repo_id": "11_kNN-CUDA",
+  "zip": "11_kNN-CUDA.zip",
+  "zip_sha256": "5255b6acb187c57daaa320e70b8aa893bb9525f67c5cf71ff003b90f37300d93",
+  "tests": [
+    {
+      "name": "test_default",
+      "target": "test",
+      "arguments": [],
+      "stdout_contains": "- knn_cublas        : PASSED"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "target": "gpu-vh_lib",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse004-ab-eval-gnu-host-20261026T194925-54059e.reuse004_gpu_vh.hipify.gpu-vh_lib.b1-e0c4a85978fb",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -fgpu-rdc -std=c++11 -O2 -fPIC -fopenmp -D__HIP_PLATFORM_AMD__ -nostdinc++ -isystem /usr/include/c++/11 -isystem /usr/include/x86_64-linux-gnu/c++/11 -isystem /usr/include/c++/11/backward -Irhic/include -Ifreezeout -Ifreezeout/cornelius-c++-1.3 -I[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/include -shared -x none build/host_CommandLineArguments.o build/host_FileIO.o build/host_GlauberModel.o build/host_HydroParameters.o build/host_HydroPlugin.o build/host_HydroWrapper.o build/host_InitialConditionParameters.o build/host_InitialConditions.o build/host_LatticeParameters.o build/host_MonteCarloGlauberModel.o build/host_Properties.o build/host_RunHydroWrapper.o -x hip rhic/src/CudaConfiguration.cu rhic/src/DynamicalVariables.cu rhic/src/EnergyMomentumTensor.cu rhic/src/EquationOfState.cu rhic/src/EulerStep.cu rhic/src/FiniteDifference.cu rhic/src/FluxFunctions.cu rhic/src/FluxLimiter.cu rhic/src/FullyDiscreteKurganovTadmorScheme.cu rhic/src/GhostCells.cu rhic/src/HalfSiteExtrapolation.cu rhic/src/HydrodynamicValidity.cu rhic/src/LocalPropagationSpeed.cu rhic/src/RegulateDissipativeCurrents.cu rhic/src/SemiDiscreteKurganovTadmorScheme.cu rhic/src/SourceTerms.cu rhic/src/SpectralRadius.cu rhic/src/TransportCoefficients.cu -L[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/lib/x86_64-linux-gnu -lgsl -lgslcblas -lm -Wl,-rpath,[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/lib/x86_64-linux-gnu -o build/libgpu-vh_lib.so",
+    "returncode": 0,
+    "elapsed_ms": 58935,
+    "at": "2026-10-26T11:56:40+00:00"
+  },
+  {
+    "target": "gpu-vh",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse004-ab-eval-gnu-host-20261026T194925-54059e.reuse004_gpu_vh.hipify.gpu-vh.b1-4adf73fad955",
+    "command": "g++ -std=c++11 -O2 .boundx_paper/harness/gpuvh_launcher.cpp -o build/gpuvh_smoke",
+    "returncode": 0,
+    "elapsed_ms": 121,
+    "at": "2026-10-26T11:57:49+00:00"
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "bench24-throughput-v1-20261022T191652-e1b743",
+  "sample_id": "24_GPU-LBMsim",
+  "repo_id": "24_GPU-LBMsim",
+  "condition": "hipify",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "dd004e5304f238c75ebafdc074bd875008f8a7329080274b8477741db21ed682",
+  "manifest_sha256": "4322f2208fed2961858ac6f5ebdd7a6a2373625cd97d3741e221f30a9beab9c7",
+  "inventory_sha256": "a4c34480464ae602411d18e399b7837b3763fed5786c69f07b5e812ab190e30c",
+  "plan_sha256": "a35736b31bc06fd7752185eaa00701c5b377356040e3c039fd8c2a4c9512e8d1",
+  "tests_sha256": "235445b8e98d708b5a83bff2d0fe3903c37665aef0d27232c3ede5fb840535b7",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": null,
+  "temperature": null,
+  "max_tokens": null,
+  "prompt_template_sha256": null,
+  "hipify_methods": [
+    "hipify-remote"
+  ],
+  "cuda_files": [
+    "include/core_gpu.hpp",
+    "include/init_gpu.hpp",
+    "src/core_gpu.cu",
+    "src/init_gpu.cu",
+    "src/main_gpu.cu"
+  ],
+  "targets": [
+    {
+      "target": "GPU_target",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "bench24-throughput-v1-20261022T191652-e1b743.24_GPU-LBMsim.hipify.GPU_target.b1-03dfb2d7fd0c",
+      "command": "hipcc -x hip -O3 -std=c++11 -Iinclude -DLES=1 -DMRT=1 -o build/GPU_target src/main_gpu.cu src/core_gpu.cu src/init_gpu.cu src/utils.cpp",
+      "returncode": 0,
+      "elapsed_ms": 10007,
+      "at": "2026-10-22T11:17:35+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/main_gpu.cu",
+        "src/core_gpu.cu",
+        "src/init_gpu.cu",
+        "src/utils.cpp"
+      ],
+      "executable": "build/GPU_target",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-O3",
+        "-std=c++11",
+        "-Iinclude",
+        "-DLES=1",
+        "-DMRT=1",
+        "-o",
+        "build/GPU_target",
+        "src/main_gpu.cu",
+        "src/core_gpu.cu",
+        "src/init_gpu.cu",
+        "src/utils.cpp"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_PASS",
+  "mandatory_targets": [
+    "GPU_target"
+  ],
+  "tests": [
+    {
+      "name": "GPU_target_finite",
+      "target": "GPU_target",
+      "mandatory_target": true,
+      "arguments": [
+        ".boundx_paper/harness/lbm_smoke.in"
+      ],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 489 bytes including 'Elapsed runtime'; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 226,
+      "run_limit_requested": null,
+      "run_limit_applied": null,
+      "stdout_sha256": "34cc701e78ae00d18e5a250f4c843251e924fbfdc7a27351d0cb000189123a9f",
+      "stdout_bytes": 489
+    }
+  ],
+  "functional_verdict": "SMOKE_PASS",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": null,
+  "failure_class": null,
+  "failure_detail": null,
+  "started_at": "2026-10-22T11:17:00+00:00",
+  "finished_at": "2026-10-22T11:17:46+00:00",
+  "duration_seconds": 46.018,
+  "candidate_zip_sha256": "6c35807faa486300ead694ef2e9aebdf65ae7c0081bedf8bd811ebdce5ed6d5e",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 1,
+  "optional_targets_built": 0
+}

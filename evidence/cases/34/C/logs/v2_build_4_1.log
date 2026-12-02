@@ -1,0 +1,130 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60
+command=["/public/software/compiler/cmake/3.24.1/bin/cmake", "--build", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4", "--parallel", "1", "--verbose"]
+/public/software/compiler/cmake/3.24.1/bin/cmake -S[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody -B[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4 --check-build-system CMakeFiles/Makefile.cmake 0
+/public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_progress_start [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/CMakeFiles [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4//CMakeFiles/progress.marks
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/Makefile2 all
+gmake[1]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/CMakeFiles/nbody_hip.dir/build.make src/CMakeFiles/nbody_hip.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4 && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src/CMakeFiles/nbody_hip.dir/DependInfo.cmake --color=
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src/CMakeFiles/nbody_hip.dir/DependInfo.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src/CMakeFiles/nbody_hip.dir/depend.internal".
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src/CMakeFiles/nbody_hip.dir/depend.internal".
+Scanning dependencies of target nbody_hip
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/CMakeFiles/nbody_hip.dir/build.make src/CMakeFiles/nbody_hip.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4'
+[ 12%] Building CXX object src/CMakeFiles/nbody_hip.dir/nbody.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src && /public/software/compiler/gcc-11.2.0/bin/g++ -DCOMPILER_NAME=\"HIP\" -DDISABLE_GL -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -I/public/software/compiler/dtk/dtk-25.04.3/include -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -O0 -gdwarf-4 -ffast-math -MD -MT src/CMakeFiles/nbody_hip.dir/nbody.cpp.o -MF CMakeFiles/nbody_hip.dir/nbody.cpp.o.d -o CMakeFiles/nbody_hip.dir/nbody.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/nbody.cpp
+[ 25%] Building CXX object src/CMakeFiles/nbody_hip.dir/sim_param.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src && /public/software/compiler/gcc-11.2.0/bin/g++ -DCOMPILER_NAME=\"HIP\" -DDISABLE_GL -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -I/public/software/compiler/dtk/dtk-25.04.3/include -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -O0 -gdwarf-4 -ffast-math -MD -MT src/CMakeFiles/nbody_hip.dir/sim_param.cpp.o -MF CMakeFiles/nbody_hip.dir/sim_param.cpp.o.d -o CMakeFiles/nbody_hip.dir/sim_param.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/sim_param.cpp
+[ 37%] Building HIP object src/CMakeFiles/nbody_hip.dir/simulator.cu.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src && /public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -DCOMPILER_NAME=\"HIP\" -DDISABLE_GL -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -isystem /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 -ffast-math -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -std=gnu++17 -o CMakeFiles/nbody_hip.dir/simulator.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu
+clang++: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu::105105::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu::131131::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu::149149::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu::160160::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+4 warnings generated when compiling for gfx906.
+4 warnings generated when compiling for gfx926.
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu:105:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu:131:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu:149:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu:160:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+4 warnings generated when compiling for host.
+[ 50%] Linking HIP executable [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/nbody_hip
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_link_script CMakeFiles/nbody_hip.dir/link.txt --verbose=1
+/public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 -L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux -B/public/software/compiler/dtk/dtk-25.04.3/llvm/bin -fuse-ld=lld -Wl,-rpath-link,/usr/lib64 -Wl,-rpath-link,/lib64 --hip-link CMakeFiles/nbody_hip.dir/nbody.cpp.o CMakeFiles/nbody_hip.dir/sim_param.cpp.o CMakeFiles/nbody_hip.dir/simulator.cu.o -o [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/nbody_hip   -L/public/software/compiler/dtk/dtk-25.04.3/llvm/bin  -L/public/software/compiler/gcc-11.2.0/lib/gcc/x86_64-conda-linux-gnu/11.2.0  -L/public/software/compiler/gcc-11.2.0/lib/gcc  -L/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/lib  -L/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/sysroot/lib  -L/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/sysroot/usr/lib  -Wl,-rpath,/public/software/compiler/dtk/dtk-25.04.3/hip/lib /public/software/compiler/dtk/dtk-25.04.3/hip/lib/libgalaxyhip.so.5.2.25422.1551-0d9df77e -L"/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/../lib/linux" -lclang_rt.builtins-x86_64 /public/software/compiler/dtk/dtk-25.04.3/hip/lib/libgalaxyhip.so.5.2.25422.1551-0d9df77e /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux/libclang_rt.builtins-x86_64.a 
+clang++: warning: argument unused during compilation: '-nostdinc++' [-Wunused-command-line-argument]
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4'
+[ 50%] Built target nbody_hip
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/CMakeFiles/nbody_hip_d.dir/build.make src/CMakeFiles/nbody_hip_d.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4 && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src/CMakeFiles/nbody_hip_d.dir/DependInfo.cmake --color=
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src/CMakeFiles/nbody_hip_d.dir/DependInfo.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src/CMakeFiles/nbody_hip_d.dir/depend.internal".
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src/CMakeFiles/nbody_hip_d.dir/depend.internal".
+Scanning dependencies of target nbody_hip_d
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/CMakeFiles/nbody_hip_d.dir/build.make src/CMakeFiles/nbody_hip_d.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4'
+[ 62%] Building CXX object src/CMakeFiles/nbody_hip_d.dir/nbody.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src && /public/software/compiler/gcc-11.2.0/bin/g++ -DCOMPILER_NAME=\"HIP\" -DDISABLE_GL -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -I/public/software/compiler/dtk/dtk-25.04.3/include -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -O0 -gdwarf-4 -g -O0 -MD -MT src/CMakeFiles/nbody_hip_d.dir/nbody.cpp.o -MF CMakeFiles/nbody_hip_d.dir/nbody.cpp.o.d -o CMakeFiles/nbody_hip_d.dir/nbody.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/nbody.cpp
+[ 75%] Building CXX object src/CMakeFiles/nbody_hip_d.dir/sim_param.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src && /public/software/compiler/gcc-11.2.0/bin/g++ -DCOMPILER_NAME=\"HIP\" -DDISABLE_GL -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -I/public/software/compiler/dtk/dtk-25.04.3/include -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -O0 -gdwarf-4 -g -O0 -MD -MT src/CMakeFiles/nbody_hip_d.dir/sim_param.cpp.o -MF CMakeFiles/nbody_hip_d.dir/sim_param.cpp.o.d -o CMakeFiles/nbody_hip_d.dir/sim_param.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/sim_param.cpp
+[ 87%] Building HIP object src/CMakeFiles/nbody_hip_d.dir/simulator.cu.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src && /public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -DCOMPILER_NAME=\"HIP\" -DDISABLE_GL -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -isystem /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 -g -O0 -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -std=gnu++17 -o CMakeFiles/nbody_hip_d.dir/simulator.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu
+clang++: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu::105105::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu::131131::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu::149149::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu::160160::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+4 warnings generated when compiling for gfx906.
+4 warnings generated when compiling for gfx926.
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu:105:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu:131:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu:149:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu:160:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+4 warnings generated when compiling for host.
+[100%] Linking HIP executable [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/nbody_hip_d
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/src && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_link_script CMakeFiles/nbody_hip_d.dir/link.txt --verbose=1
+/public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 -L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux -B/public/software/compiler/dtk/dtk-25.04.3/llvm/bin -fuse-ld=lld -Wl,-rpath-link,/usr/lib64 -Wl,-rpath-link,/lib64 --hip-link CMakeFiles/nbody_hip_d.dir/nbody.cpp.o CMakeFiles/nbody_hip_d.dir/sim_param.cpp.o CMakeFiles/nbody_hip_d.dir/simulator.cu.o -o [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/nbody_hip_d   -L/public/software/compiler/dtk/dtk-25.04.3/llvm/bin  -L/public/software/compiler/gcc-11.2.0/lib/gcc/x86_64-conda-linux-gnu/11.2.0  -L/public/software/compiler/gcc-11.2.0/lib/gcc  -L/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/lib  -L/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/sysroot/lib  -L/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/sysroot/usr/lib  -Wl,-rpath,/public/software/compiler/dtk/dtk-25.04.3/hip/lib /public/software/compiler/dtk/dtk-25.04.3/hip/lib/libgalaxyhip.so.5.2.25422.1551-0d9df77e -L"/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/../lib/linux" -lclang_rt.builtins-x86_64 /public/software/compiler/dtk/dtk-25.04.3/hip/lib/libgalaxyhip.so.5.2.25422.1551-0d9df77e /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux/libclang_rt.builtins-x86_64.a 
+clang++: warning: argument unused during compilation: '-nostdinc++' [-Wunused-command-line-argument]
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4'
+[100%] Built target nbody_hip_d
+gmake[1]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4'
+/public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_progress_start [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4/CMakeFiles 0

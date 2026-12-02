@@ -1,0 +1,90 @@
+{
+  "github_url": "https://github.com/b0nes164/GPUPrefixSums",
+  "commit": "98d93a4e9ed2f3c8353119515bf9be90a2e137ad",
+  "repo_id": "30_GPUPrefixSums",
+  "zip": "30_GPUPrefixSums.zip",
+  "zip_sha256": "e93d34c206beb0b169f3c28ea429539fcc4eca6df661a35261526b15e0809acd",
+  "tests": [
+    {
+      "name": "original_main_all_algorithms_finite",
+      "target": "GPUPrefixSumsCUDA",
+      "arguments": [
+        "--boundx-smoke"
+      ],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "BOUNDX_PREFIX_ALL_FOUR_GPU_ALGORITHMS_CHECKED",
+      "output_file": ".boundx_paper/out/prefix_results.txt"
+    },
+    {
+      "name": "prefix_smoke_finite",
+      "target": "prefix_smoke",
+      "arguments": [],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "BOUNDX_PREFIX_ALL_FOUR_GPU_ALGORITHMS_CHECKED",
+      "output_file": ".boundx_paper/out/prefix_results.txt"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/prefix_smoke.cu",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/assets/30_prefix_smoke.checked-v2.cu",
+      "sha256": "15d3e88f444d85cf3f6491eaaec6f948bf2a6be9ad79ce8b0cdc7247e9ad62ce"
+    },
+    {
+      "path": ".boundx_paper/harness/prefix_smoke_impl.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/assets/30_prefix_smoke_impl.v2.hpp",
+      "sha256": "14bfd4bdeec02c47f37a2c7f93156a60ff9f8f292a06198f45aa3fc95a51df5c"
+    }
+  ],
+  "source_adaptations": [
+    {
+      "path": "GPUPrefixSumsCUDA/ChainedScanDecoupledLookbackDispatcher.cuh",
+      "original_sha256": "ecaae0a748bc6d13c0e4181687e94075ad89c971622c4553a3faab57baed3dd3",
+      "sha256": "c1c09103eb286162d88c451771acdc4ab7294b1c77d9ff4247e37440962b3aa2",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/assets/30_source_adaptations/GPUPrefixSumsCUDA/ChainedScanDecoupledLookbackDispatcher.cuh",
+      "reason": "Public test-observation/dispatch accessors only; original GPU kernel launches, algorithms and launch bounds unchanged. Numeric oracle is outside mutable migration inventory.",
+      "uniform_native_and_ABC": true
+    },
+    {
+      "path": "GPUPrefixSumsCUDA/ReduceThenScanDispatcher.cuh",
+      "original_sha256": "adf72b96fe56f916198c51e53f42e7b3ea79d0fa9a322e9f70dc69e5b8024d93",
+      "sha256": "f7600228aaa9ebd541ea5dc61a0f53f9a417a4f8b2f07da59bbf4cebc432b13c",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/assets/30_source_adaptations/GPUPrefixSumsCUDA/ReduceThenScanDispatcher.cuh",
+      "reason": "Public test-observation/dispatch accessors only; original GPU kernel launches, algorithms and launch bounds unchanged. Numeric oracle is outside mutable migration inventory.",
+      "uniform_native_and_ABC": true
+    },
+    {
+      "path": "GPUPrefixSumsCUDA/EmulatedDeadlockingDispatcher.cuh",
+      "original_sha256": "b7540572732acca3204e216e8b9bcc3af55b7df7c0852400380b6fd2eacc4225",
+      "sha256": "090ede6fe7ccead8f634ffe4e160fc231ccf77c47c26f2ad8db4ea6bd8347c22",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/assets/30_source_adaptations/GPUPrefixSumsCUDA/EmulatedDeadlockingDispatcher.cuh",
+      "reason": "Public test-observation/dispatch accessors only; original GPU kernel launches, algorithms and launch bounds unchanged. Numeric oracle is outside mutable migration inventory.",
+      "uniform_native_and_ABC": true
+    },
+    {
+      "path": "GPUPrefixSumsCUDA/CubDispatcher.cuh",
+      "original_sha256": "bc79b01b98fdd4fcb9beca691f3549199ff679d52393f0712ce9e80cd196131c",
+      "sha256": "660a6db21284f72ad0656dfebe23307c039cf2b0377e6d5635ba550325435935",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/assets/30_source_adaptations/GPUPrefixSumsCUDA/CubDispatcher.cuh",
+      "reason": "Read-only device-buffer accessor for immutable external GPU result validation; original CUB algorithm unchanged.",
+      "uniform_native_and_ABC": true
+    },
+    {
+      "path": "GPUPrefixSumsCUDA/GPUPrefixSumsCUDA.cu",
+      "original_sha256": "840c0eb28b0e2a5aab567356678800458c95b796213085ff0c7c11832b320923",
+      "sha256": "9e574db4cdcb10174903db93c1f15502d8e73cd938d3afd55e60acc50254c019",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/assets/30_source_adaptations/GPUPrefixSumsCUDA/GPUPrefixSumsCUDA.cu",
+      "reason": "Add finite CLI branch to original main; default source and all four original algorithms retained. No generated HIP edits; no launch-bounds changes.",
+      "uniform_native_and_ABC": true
+    }
+  ],
+  "adaptations": [
+    "Same source bytes, mutable-file surface and smoke definition for CUDA and A/B/C.",
+    "Explicit Linux compiler/source graph expansion; CUDA architecture flags do not pass to HIP.",
+    "CUDA libraries map to corresponding HIP libraries, never stubs or CPU algorithm replacements.",
+    "Full original executable remains mandatory build; finite smoke calls original four public GPU dispatchers with 4096 elements/two batches. No correctness/numerical-equivalence claim from timing smoke.",
+    "Original-main smoke has immutable external GPU/host-oracle checks; CSDL and RTS inclusive/exclusive use nonuniform16384 input, ED inclusive1024 avoids oversubscription, CUB inclusive16384 all ones. No original/generated kernel launch bounds repaired; any launch error or incorrect GPU output is a real smoke failure."
+  ]
+}

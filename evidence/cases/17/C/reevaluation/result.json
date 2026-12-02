@@ -1,0 +1,42 @@
+{
+  "repository": "gpu_finite_element",
+  "arm": "C",
+  "method": "rag-repair",
+  "run_id": "harness-reval-20261102-v2-gfe-c",
+  "original_run_id": "pilot20-unbounded-01",
+  "frozen_candidate_sha256": "90e8c47298efef5bfa546699ee659a60c6bf46f3734c18080c5bc42c71bd886b",
+  "model_calls": 0,
+  "additional_repair_rounds": 0,
+  "mandatory_targets": [
+    "gpu"
+  ],
+  "build": "BUILD_FAIL",
+  "smoke": "NOT_RUN",
+  "build_command": [
+    "hipcc",
+    "-D__HIP_PLATFORM_AMD__=1",
+    "-I.boundx_revalidate/c_sdk_compat",
+    "-O3",
+    "-DGPU_COMPUTE",
+    "-o",
+    "src/a.out",
+    "-x",
+    "c",
+    "src/cuda.c",
+    "src/elements.c",
+    "src/hash_table.c",
+    "src/linear_algebra.c",
+    ".boundx_paper/harness/20_conjugate_gradient.c",
+    "src/solver.c",
+    "src/visualize.c",
+    "-lc",
+    "-lm",
+    "-lhipblas",
+    "-lhipsparse"
+  ],
+  "logs": "[RESEARCH_HOME]/boundx-paper-results/harness_revalidation_20261102_v1/gpu_finite_element-v2/C",
+  "remote_project_id": "harness-reval-20261102-v2-gfe-c-476960610240",
+  "original_build": "BUILD_FAIL",
+  "original_smoke": "NOT_RUN",
+  "frozen_tree_unchanged": true
+}

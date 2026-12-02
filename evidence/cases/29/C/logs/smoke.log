@@ -1,0 +1,8 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work_fix10_20261023/cuda-fluids
+command=["[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work_fix10_20261023/cuda-fluids/h419-fix10-r2/fluid", "--h419-smoke"]
+using GPU: Device 66a1
+capability: 7.5
+global memory: 15.98 GB
+mem clock rate: 1.00 GHz
+[CUDA] Fluid simulation initialized (16x16 grid, 0.01 MB VRAM)
+H419_FLUID_GPU_PASS size=1024 rgb_sum=120105

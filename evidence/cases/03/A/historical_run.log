@@ -1,0 +1,24 @@
+===== small_81x41_5000 (lbm_couette_cuda) =====
+cmd: ./lbm_couette_cuda.exe 81 41 5000 0.05 1.0
+ran: True exit: 0 elapsed_ms: 612
+----- stdout -----
+CUDA D2Q9 BGK Couette flow
+Grid: 81 x 41
+Timesteps: 5000
+Uwall: 0.05, omega: 1
+Completed timestep 1000
+Completed timestep 2000
+Completed timestep 3000
+Completed timestep 4000
+Completed timestep 5000
+CUDA solver time: 0.404214 seconds
+CUDA timesteps per second: 12369.7
+CUDA MLUPS: 41.0797
+Wrote results/field_cuda.csv
+rho range: 1 to 1
+max speed: 0.0493811
+Wrote results/profile_cuda.csv
+CUDA Couette simulation finished.
+
+----- stderr -----
+

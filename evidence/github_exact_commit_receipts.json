@@ -1,0 +1,301 @@
+[
+  {
+    "repository": "tileb1/CG-CUDA",
+    "sha": "339b35da3e2e56b1ac08fdd0cd0b980d5250cdfa",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:56:49Z",
+    "url": "https://github.com/tileb1/CG-CUDA/commit/339b35da3e2e56b1ac08fdd0cd0b980d5250cdfa.patch"
+  },
+  {
+    "repository": "ovcharenkoo/CUDA_FDTD_2D_acoustic_wave_propagation",
+    "sha": "ea9b84c57e69dd06fef5d07bc3d260d3828cb17d",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:56:52Z",
+    "url": "https://github.com/ovcharenkoo/CUDA_FDTD_2D_acoustic_wave_propagation/commit/ea9b84c57e69dd06fef5d07bc3d260d3828cb17d.patch"
+  },
+  {
+    "repository": "MechShahid/cuda-lbm-couette-benchmark",
+    "sha": "e54979de2b15984c2ac8446471bc84dda2edaad8",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:56:53Z",
+    "url": "https://github.com/MechShahid/cuda-lbm-couette-benchmark/commit/e54979de2b15984c2ac8446471bc84dda2edaad8.patch"
+  },
+  {
+    "repository": "lulu223366/cuda-euler-solver",
+    "sha": "2d592b7d592ece4dc394b1bb6ead6f227eb888df",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:56:55Z",
+    "url": "https://github.com/lulu223366/cuda-euler-solver/commit/2d592b7d592ece4dc394b1bb6ead6f227eb888df.patch"
+  },
+  {
+    "repository": "harrism/mini-nbody",
+    "sha": "38fda6717eb2f5ae1a4c59e66a1150f5881b7fad",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:56:56Z",
+    "url": "https://github.com/harrism/mini-nbody/commit/38fda6717eb2f5ae1a4c59e66a1150f5881b7fad.patch"
+  },
+  {
+    "repository": "arkavo/poissonCUDA",
+    "sha": "482b317bcc2d9443df214502590c622a8921edb6",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:56:58Z",
+    "url": "https://github.com/arkavo/poissonCUDA/commit/482b317bcc2d9443df214502590c622a8921edb6.patch"
+  },
+  {
+    "repository": "tengjiang/CUDA-3D-poisson-solver",
+    "sha": "b148bffdeb837ddd2c99cca0ed1746cf58a8b372",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:56:59Z",
+    "url": "https://github.com/tengjiang/CUDA-3D-poisson-solver/commit/b148bffdeb837ddd2c99cca0ed1746cf58a8b372.patch"
+  },
+  {
+    "repository": "Metgraph/N-Body-simulation",
+    "sha": "a78cf7fce9ae45d19fcd3b03b0c21eb4f2f45da0",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:01Z",
+    "url": "https://github.com/Metgraph/N-Body-simulation/commit/a78cf7fce9ae45d19fcd3b03b0c21eb4f2f45da0.patch"
+  },
+  {
+    "repository": "themathgeek13/N-Body-Simulations-CUDA",
+    "sha": "51338d67c8942ff44e862407db2cca37496e3681",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:04Z",
+    "url": "https://github.com/themathgeek13/N-Body-Simulations-CUDA/commit/51338d67c8942ff44e862407db2cca37496e3681.patch"
+  },
+  {
+    "repository": "vincentfpgarcia/kNN-CUDA",
+    "sha": "d135b79391f5ffbfd45ef1c53d2217d9fa53c299",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:05Z",
+    "url": "https://github.com/vincentfpgarcia/kNN-CUDA/commit/d135b79391f5ffbfd45ef1c53d2217d9fa53c299.patch"
+  },
+  {
+    "repository": "eschnett/beamforming",
+    "sha": "5ec3788e4dda7f7ba628c5270d4a90e63372b6a1",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:07Z",
+    "url": "https://github.com/eschnett/beamforming/commit/5ec3788e4dda7f7ba628c5270d4a90e63372b6a1.patch"
+  },
+  {
+    "repository": "mohsensadr/VRPIC",
+    "sha": "337ef255df74867561fd8b28e3749653db8d7ef3",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:10Z",
+    "url": "https://github.com/mohsensadr/VRPIC/commit/337ef255df74867561fd8b28e3749653db8d7ef3.patch"
+  },
+  {
+    "repository": "shwina/cuda_3Dheat",
+    "sha": "4a130af8c5550c266f7949c3f505014e37e293a1",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:15Z",
+    "url": "https://github.com/shwina/cuda_3Dheat/commit/4a130af8c5550c266f7949c3f505014e37e293a1.patch"
+  },
+  {
+    "repository": "ppizarror/FNELEM-GPU",
+    "sha": "360d99eccaaf575a8e09464fdabba1a11c896317",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:16Z",
+    "url": "https://github.com/ppizarror/FNELEM-GPU/commit/360d99eccaaf575a8e09464fdabba1a11c896317.patch"
+  },
+  {
+    "repository": "nosferalatu/SimpleGPUHashTable",
+    "sha": "d3f5b74f3176f40120cd5dc61a8d4811302eb829",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:17Z",
+    "url": "https://github.com/nosferalatu/SimpleGPUHashTable/commit/d3f5b74f3176f40120cd5dc61a8d4811302eb829.patch"
+  },
+  {
+    "repository": "bryance-oyang/gpu_finite_element",
+    "sha": "d3c3d7fb9b549a38e8ca13bee343912e8a00dcb4",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:19Z",
+    "url": "https://github.com/bryance-oyang/gpu_finite_element/commit/d3c3d7fb9b549a38e8ca13bee343912e8a00dcb4.patch"
+  },
+  {
+    "repository": "ProfessorNova/SPH-CUDA",
+    "sha": "01446138ebecf8337dc67a344a13ae68f9f34dfd",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:23Z",
+    "url": "https://github.com/ProfessorNova/SPH-CUDA/commit/01446138ebecf8337dc67a344a13ae68f9f34dfd.patch"
+  },
+  {
+    "repository": "jakobtorben/GPU-LBMsim",
+    "sha": "e9d708e962de1f6fd7a363844a1caa0e5b05e33f",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:24Z",
+    "url": "https://github.com/jakobtorben/GPU-LBMsim/commit/e9d708e962de1f6fd7a363844a1caa0e5b05e33f.patch"
+  },
+  {
+    "repository": "ooreilly/cuda-multigrid",
+    "sha": "35339eb7222d891a5fd31c6b8a5c5b0099798e10",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:28Z",
+    "url": "https://github.com/ooreilly/cuda-multigrid/commit/35339eb7222d891a5fd31c6b8a5c5b0099798e10.patch"
+  },
+  {
+    "repository": "ToruNiina/lbvh",
+    "sha": "2b746f1241a64b84f535a2f9bdbcc9510f875031",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:32Z",
+    "url": "https://github.com/ToruNiina/lbvh/commit/2b746f1241a64b84f535a2f9bdbcc9510f875031.patch"
+  },
+  {
+    "repository": "b0nes164/GPUPrefixSums",
+    "sha": "98d93a4e9ed2f3c8353119515bf9be90a2e137ad",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:33Z",
+    "url": "https://github.com/b0nes164/GPUPrefixSums/commit/98d93a4e9ed2f3c8353119515bf9be90a2e137ad.patch"
+  },
+  {
+    "repository": "andreyypopov/integrator2",
+    "sha": "74e54f0c39aface07c7b7ad5821aec5627fc06d5",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:51Z",
+    "url": "https://github.com/andreyypopov/integrator2/commit/74e54f0c39aface07c7b7ad5821aec5627fc06d5.patch"
+  },
+  {
+    "repository": "Jonah-E/FDTD",
+    "sha": "2aa9ebdee7b76c94216334ff9540dc6f5cc5d511",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:22Z",
+    "url": "https://github.com/Jonah-E/FDTD/commit/2aa9ebdee7b76c94216334ff9540dc6f5cc5d511.patch"
+  },
+  {
+    "repository": "shamekhing/cfd-sim",
+    "sha": "41b16f2173e20c1f926f7ad51e716784d406f92a",
+    "url": "https://github.com/shamekhing/cfd-sim/commit/41b16f2173e20c1f926f7ad51e716784d406f92a.patch",
+    "checked": "2026-12-01T10:09:58+00:00",
+    "http": 200,
+    "verified_header": "From 41b16f2173e20c1f926f7ad51e716784d406f92a Mon Sep 17 00:00:00 2001",
+    "status": "verified_exact_GitHub_patch"
+  },
+  {
+    "repository": "derekeverett/gpu-vh",
+    "sha": "01ef2fd59f1dec92bdd83f45cb98e0aeb8056a76",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:59Z",
+    "url": "https://github.com/derekeverett/gpu-vh/commit/01ef2fd59f1dec92bdd83f45cb98e0aeb8056a76.patch"
+  },
+  {
+    "repository": "mshadkhah/CLIP",
+    "sha": "111e1969388b6430350a30fa0551a7a9aefa8731",
+    "url": "https://github.com/mshadkhah/CLIP/commit/111e1969388b6430350a30fa0551a7a9aefa8731.patch",
+    "checked": "2026-12-01T10:09:58+00:00",
+    "http": 200,
+    "verified_header": "From 111e1969388b6430350a30fa0551a7a9aefa8731 Mon Sep 17 00:00:00 2001",
+    "status": "verified_exact_GitHub_patch"
+  },
+  {
+    "repository": "Keyuan-Wang/CUDA-optimization",
+    "sha": "484819550cc47be88b7a0429c186f7718a652123",
+    "url": "https://github.com/Keyuan-Wang/CUDA-optimization/commit/484819550cc47be88b7a0429c186f7718a652123.patch",
+    "checked": "2026-12-01T10:09:58+00:00",
+    "http": 200,
+    "verified_header": "From 484819550cc47be88b7a0429c186f7718a652123 Mon Sep 17 00:00:00 2001",
+    "status": "verified_exact_GitHub_patch"
+  },
+  {
+    "repository": "AndrewBlackwell/cuda-fluids",
+    "sha": "63405a9834920a418857b01b9d29ccd83d252fa6",
+    "url": "https://github.com/AndrewBlackwell/cuda-fluids/commit/63405a9834920a418857b01b9d29ccd83d252fa6.patch",
+    "checked": "2026-12-01T10:09:58+00:00",
+    "http": 200,
+    "verified_header": "From 63405a9834920a418857b01b9d29ccd83d252fa6 Mon Sep 17 00:00:00 2001",
+    "status": "verified_exact_GitHub_patch"
+  },
+  {
+    "repository": "DavidDiazGuerra/gpuRIR",
+    "sha": "06da27dd2621d0598bc63f5b279b96e96c501eb8",
+    "url": "https://github.com/DavidDiazGuerra/gpuRIR/commit/06da27dd2621d0598bc63f5b279b96e96c501eb8.patch",
+    "checked": "2026-12-01T10:09:58+00:00",
+    "http": 200,
+    "verified_header": "From 06da27dd2621d0598bc63f5b279b96e96c501eb8 Mon Sep 17 00:00:00 2001",
+    "status": "verified_exact_GitHub_patch"
+  },
+  {
+    "repository": "gregora/Wave-Equation",
+    "sha": "cd7f28b8ab9b621aa8ab22836e9c2f4c9ffc5031",
+    "url": "https://github.com/gregora/Wave-Equation/commit/cd7f28b8ab9b621aa8ab22836e9c2f4c9ffc5031.patch",
+    "checked": "2026-12-01T10:09:58+00:00",
+    "http": 200,
+    "verified_header": "From cd7f28b8ab9b621aa8ab22836e9c2f4c9ffc5031 Mon Sep 17 00:00:00 2001",
+    "status": "verified_exact_GitHub_patch"
+  },
+  {
+    "repository": "PWhiddy/Fat-Clouds",
+    "sha": "a918ee51634f1de4296714c999051b09ab3c79d3",
+    "url": "https://github.com/PWhiddy/Fat-Clouds/commit/a918ee51634f1de4296714c999051b09ab3c79d3.patch",
+    "checked": "2026-12-01T10:10:01+00:00",
+    "http": 200,
+    "verified_header": "From a918ee51634f1de4296714c999051b09ab3c79d3 Mon Sep 17 00:00:00 2001",
+    "status": "verified_exact_GitHub_patch"
+  },
+  {
+    "repository": "lavenklau/mma",
+    "sha": "8facdfc538fdeeda33c51c6b4bf60645684e9a89",
+    "url": "https://github.com/lavenklau/mma/commit/8facdfc538fdeeda33c51c6b4bf60645684e9a89.patch",
+    "checked": "2026-12-01T10:10:01+00:00",
+    "http": 200,
+    "verified_header": "From 8facdfc538fdeeda33c51c6b4bf60645684e9a89 Mon Sep 17 00:00:00 2001",
+    "status": "verified_exact_GitHub_patch"
+  },
+  {
+    "repository": "codeplaysoftware/cuda-to-sycl-nbody",
+    "sha": "c8f013a7b554faeabc6c39107b742916c66b7cd4",
+    "url": "https://github.com/codeplaysoftware/cuda-to-sycl-nbody/commit/c8f013a7b554faeabc6c39107b742916c66b7cd4.patch",
+    "checked": "2026-12-01T10:10:01+00:00",
+    "http": 200,
+    "verified_header": "From c8f013a7b554faeabc6c39107b742916c66b7cd4 Mon Sep 17 00:00:00 2001",
+    "status": "verified_exact_GitHub_patch"
+  },
+  {
+    "repository": "KAdamek/SMFFT",
+    "sha": "7ffca641b111e55fdbe44baea83d045ac5ff5e64",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:53Z",
+    "url": "https://github.com/KAdamek/SMFFT/commit/7ffca641b111e55fdbe44baea83d045ac5ff5e64.patch"
+  },
+  {
+    "repository": "DIDSR/MCGPU",
+    "sha": "cb16a5f52661ea5342d6f8291c78b7584dfba60c",
+    "url": "https://github.com/DIDSR/MCGPU/commit/cb16a5f52661ea5342d6f8291c78b7584dfba60c.patch",
+    "checked": "2026-12-01T10:10:01+00:00",
+    "http": 200,
+    "verified_header": "From cb16a5f52661ea5342d6f8291c78b7584dfba60c Mon Sep 17 00:00:00 2001",
+    "status": "verified_exact_GitHub_patch"
+  },
+  {
+    "repository": "simonschoelly/Poisson-Solver",
+    "sha": "dc7bd0407313719739fbe26017154815e93641c4",
+    "status": "verified_in_archived_GitHub_receipt",
+    "checked": "2026-10-14T01:57:29Z",
+    "url": "https://github.com/simonschoelly/Poisson-Solver/commit/dc7bd0407313719739fbe26017154815e93641c4.patch"
+  },
+  {
+    "repository": "pkestene/cuda-proj-tmpl",
+    "sha": "6944a52a581097e9b43beb4dfb05aa1ee2f7762a",
+    "url": "https://github.com/pkestene/cuda-proj-tmpl/commit/6944a52a581097e9b43beb4dfb05aa1ee2f7762a.patch",
+    "checked": "2026-12-01T10:10:02+00:00",
+    "http": 200,
+    "verified_header": "From 6944a52a581097e9b43beb4dfb05aa1ee2f7762a Mon Sep 17 00:00:00 2001",
+    "status": "verified_exact_GitHub_patch"
+  },
+  {
+    "repository": "Hsin-Hung/N-body-simulation",
+    "sha": "34a212cfa5040107833c3548803c0403105bdc8c",
+    "url": "https://github.com/Hsin-Hung/N-body-simulation/commit/34a212cfa5040107833c3548803c0403105bdc8c.patch",
+    "checked": "2026-12-01T10:10:04+00:00",
+    "http": 200,
+    "verified_header": "From 34a212cfa5040107833c3548803c0403105bdc8c Mon Sep 17 00:00:00 2001",
+    "status": "verified_exact_GitHub_patch"
+  },
+  {
+    "repository": "vlvovch/lennard-jones-cuda",
+    "sha": "1a418547ca99c18d40460ade91f5042e3c69c347",
+    "url": "https://github.com/vlvovch/lennard-jones-cuda/commit/1a418547ca99c18d40460ade91f5042e3c69c347.patch",
+    "checked": "2026-12-01T10:10:14+00:00",
+    "http": 200,
+    "verified_header": "From 1a418547ca99c18d40460ade91f5042e3c69c347 Mon Sep 17 00:00:00 2001",
+    "status": "verified_exact_GitHub_patch"
+  }
+]

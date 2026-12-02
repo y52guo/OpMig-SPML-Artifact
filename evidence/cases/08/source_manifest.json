@@ -1,0 +1,123 @@
+{
+  "github_url": "https://github.com/Metgraph/N-Body-simulation",
+  "commit": "a78cf7fce9ae45d19fcd3b03b0c21eb4f2f45da0",
+  "repo_id": "08_N-Body-simulation",
+  "zip": "08_N-Body-simulation.zip",
+  "zip_sha256": "b764ed7c0d67c75733943e2d831f41a7b21d1cb9365006fe440ca3db128fb950",
+  "tests": [
+    {
+      "name": "exhaustive_10_bodies",
+      "target": "exhaustive_cuda",
+      "arguments": [
+        "tests/10_bodies.csv",
+        "0",
+        "0.02",
+        "0.01",
+        "{output}",
+        "1",
+        "128"
+      ],
+      "atol": 1e-05,
+      "rtol": 1e-06,
+      "timeout_seconds": 120,
+      "columns": 5,
+      "id_columns": [
+        0
+      ]
+    },
+    {
+      "name": "barneshut_10_bodies",
+      "target": "barneshut_cuda",
+      "arguments": [
+        "tests/10_bodies.csv",
+        "0",
+        "0.02",
+        "0.01",
+        "{output}"
+      ],
+      "atol": 1e-05,
+      "rtol": 1e-06,
+      "timeout_seconds": 120,
+      "columns": 5,
+      "id_columns": [
+        0
+      ]
+    },
+    {
+      "name": "exhaustive_100_bodies",
+      "target": "exhaustive_cuda",
+      "arguments": [
+        "tests/100_bodies_g1.csv",
+        "0",
+        "1",
+        "0.0625",
+        "{output}",
+        "1",
+        "128"
+      ],
+      "atol": 1e-05,
+      "rtol": 1e-06,
+      "timeout_seconds": 120,
+      "columns": 5,
+      "id_columns": [
+        0
+      ]
+    },
+    {
+      "name": "exhaustive_1k_bodies",
+      "target": "exhaustive_cuda",
+      "arguments": [
+        "tests/1k_bodies.csv",
+        "0",
+        "1",
+        "0.0625",
+        "{output}",
+        "4",
+        "256"
+      ],
+      "atol": 1e-05,
+      "rtol": 1e-06,
+      "timeout_seconds": 120,
+      "columns": 5,
+      "id_columns": [
+        0
+      ]
+    },
+    {
+      "name": "barneshut_100_bodies",
+      "target": "barneshut_cuda",
+      "arguments": [
+        "tests/100_bodies_g1.csv",
+        "0",
+        "1",
+        "0.0625",
+        "{output}"
+      ],
+      "atol": 1e-05,
+      "rtol": 1e-06,
+      "timeout_seconds": 120,
+      "columns": 5,
+      "id_columns": [
+        0
+      ]
+    },
+    {
+      "name": "barneshut_1k_bodies",
+      "target": "barneshut_cuda",
+      "arguments": [
+        "tests/1k_bodies.csv",
+        "0",
+        "1",
+        "0.0625",
+        "{output}"
+      ],
+      "atol": 1e-05,
+      "rtol": 1e-06,
+      "timeout_seconds": 120,
+      "columns": 5,
+      "id_columns": [
+        0
+      ]
+    }
+  ]
+}

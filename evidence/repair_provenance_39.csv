@@ -1,0 +1,40 @@
+﻿original_experiment_no,repository,cohort,outcome_definition,initial_observed,eligible_for_full_paper_initial_claim,ledger_model_repair_rounds,lifecycle_attempts_started,lifecycle_candidates_validated,lifecycle_candidates_adopted,lifecycle_noncompiled_attempts,evidence_ref
+1,tileb1/CG-CUDA,archived_three_arm_trial,trial mandatory-target initial build,PASS,trial_mandatory_target,0,,,,,evidence/cases/01/C/historical_build_attempts.json
+2,ovcharenkoo/CUDA_FDTD_2D_acoustic_wave_propagation,archived_three_arm_trial,trial mandatory-target initial build,PASS,trial_mandatory_target,0,,,,,evidence/cases/02/C/historical_build_attempts.json
+3,MechShahid/cuda-lbm-couette-benchmark,archived_three_arm_trial,trial mandatory-target initial build,PASS,trial_mandatory_target,0,,,,,evidence/cases/03/C/historical_build_attempts.json
+4,lulu223366/cuda-euler-solver,archived_three_arm_trial,trial mandatory-target initial build,PASS,trial_mandatory_target,0,,,,,evidence/cases/04/C/historical_build_attempts.json
+5,harrism/mini-nbody,archived_three_arm_trial,trial mandatory-target initial build,PASS,trial_mandatory_target,0,,,,,evidence/cases/05/C/historical_build_attempts.json
+6,arkavo/poissonCUDA,archived_three_arm_trial,trial mandatory-target initial build,PASS,trial_mandatory_target,0,,,,,evidence/cases/06/C/historical_build_attempts.json
+7,tengjiang/CUDA-3D-poisson-solver,archived_three_arm_trial,trial mandatory-target initial build,PASS,trial_mandatory_target,0,,,,,evidence/cases/07/C/historical_build_attempts.json
+8,Metgraph/N-Body-simulation,archived_three_arm_trial,trial mandatory-target initial build,FAIL,trial_mandatory_target,1,,,,,evidence/cases/08/C/historical_build_attempts.json
+10,themathgeek13/N-Body-Simulations-CUDA,archived_three_arm_trial,trial mandatory-target initial build,FAIL,trial_mandatory_target,2,,,,,evidence/cases/10/C/historical_build_attempts.json
+11,vincentfpgarcia/kNN-CUDA,archived_three_arm_trial,trial mandatory-target initial build,PASS,trial_mandatory_target,1,,,,,evidence/cases/11/C/historical_build_attempts.json
+12,eschnett/beamforming,archived_three_arm_trial,trial mandatory-target initial build,FAIL,trial_mandatory_target,3,,,,,evidence/cases/12/C/historical_build_attempts.json
+13,mohsensadr/VRPIC,archived_three_arm_trial,trial mandatory-target initial build,FAIL,trial_mandatory_target,3,,,,,evidence/cases/13/C/historical_build_attempts.json
+14,shwina/cuda_3Dheat,archived_three_arm_trial,trial mandatory-target initial build,FAIL,trial_mandatory_target,1,,,,,evidence/cases/14/C/historical_build_attempts.json
+15,ppizarror/FNELEM-GPU,archived_three_arm_trial,trial mandatory-target initial build,FAIL,trial_mandatory_target,1,,,,,evidence/cases/15/C/historical_build_attempts.json
+16,nosferalatu/SimpleGPUHashTable,archived_three_arm_trial,trial mandatory-target initial build,PASS,trial_mandatory_target,0,,,,,evidence/cases/16/C/historical_build_attempts.json
+17,bryance-oyang/gpu_finite_element,archived_three_arm_trial,trial mandatory-target initial build,FAIL,trial_mandatory_target,3,,,,,evidence/cases/17/C/historical_build_attempts.json
+18,ProfessorNova/SPH-CUDA,archived_three_arm_trial,trial mandatory-target initial build,FAIL,trial_mandatory_target,3,,,,,evidence/cases/18/C/historical_build_attempts.json
+19,jakobtorben/GPU-LBMsim,archived_three_arm_trial,trial mandatory-target initial build,PASS,trial_mandatory_target,0,,,,,evidence/cases/19/C/historical_build_attempts.json
+20,ooreilly/cuda-multigrid,archived_three_arm_trial,trial mandatory-target initial build,FAIL,trial_mandatory_target,1,,,,,evidence/cases/20/C/historical_build_attempts.json
+21,ToruNiina/lbvh,archived_three_arm_trial,trial mandatory-target initial build,FAIL,trial_mandatory_target,1,,,,,evidence/cases/21/C/historical_build_attempts.json
+22,b0nes164/GPUPrefixSums,archived_three_arm_trial,trial mandatory-target initial build,FAIL,trial_mandatory_target,3,,,,,evidence/cases/22/C/historical_build_attempts.json
+23,andreyypopov/integrator2,archived_three_arm_trial,trial mandatory-target initial build,FAIL,trial_mandatory_target,3,,,,,evidence/cases/23/C/historical_build_attempts.json
+24,Jonah-E/FDTD,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_NOT_RUN,different protocol,0,0,0,0,0,evidence/cases/24/C/original_task_lifecycle_excerpt.json
+25,shamekhing/cfd-sim,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_NOT_RUN,different protocol,0,0,0,0,0,evidence/cases/25/C/original_task_lifecycle_excerpt.json
+26,derekeverett/gpu-vh,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_NO_INITIAL_COMPILE_RECORD,different protocol,0,0,0,0,0,evidence/cases/26/C/original_task_lifecycle_excerpt.json
+27,mshadkhah/CLIP,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_NO_INITIAL_COMPILE_RECORD,different protocol,2,3,2,2,1,evidence/cases/27/C/original_task_lifecycle_excerpt.json
+28,Keyuan-Wang/CUDA-optimization,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_NOT_RUN,different protocol,0,0,0,0,0,evidence/cases/28/C/original_task_lifecycle_excerpt.json
+29,AndrewBlackwell/cuda-fluids,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_NOT_RUN,different protocol,0,0,0,0,0,evidence/cases/29/C/original_task_lifecycle_excerpt.json
+30,DavidDiazGuerra/gpuRIR,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_NOT_RUN,different protocol,3,3,3,3,0,evidence/cases/30/C/original_task_lifecycle_excerpt.json
+31,gregora/Wave-Equation,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_ATTEMPTED_FAIL,different protocol,3,3,3,3,0,evidence/cases/31/C/original_task_lifecycle_excerpt.json
+32,PWhiddy/Fat-Clouds,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_ATTEMPTED_FAIL,different protocol,0,1,0,0,1,evidence/cases/32/C/original_task_lifecycle_excerpt.json
+33,lavenklau/mma,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_NOT_RUN,different protocol,0,0,0,0,0,evidence/cases/33/C/original_task_lifecycle_excerpt.json
+34,codeplaysoftware/cuda-to-sycl-nbody,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_NOT_RUN,different protocol,0,0,0,0,0,evidence/cases/34/C/original_task_lifecycle_excerpt.json
+35,KAdamek/SMFFT,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_NOT_RUN,different protocol,0,0,0,0,0,evidence/cases/35/C/original_task_lifecycle_excerpt.json
+36,DIDSR/MCGPU,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_ATTEMPTED_FAIL,different protocol,1,1,1,1,0,evidence/cases/36/C/original_task_lifecycle_excerpt.json
+37,simonschoelly/Poisson-Solver,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_ATTEMPTED_FAIL,different protocol,3,3,3,3,0,evidence/cases/37/C/original_task_lifecycle_excerpt.json
+38,pkestene/cuda-proj-tmpl,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_ATTEMPTED_FAIL,different protocol,1,1,1,1,0,evidence/cases/38/C/original_task_lifecycle_excerpt.json
+39,Hsin-Hung/N-body-simulation,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_NOT_RUN,different protocol,0,1,1,1,1,evidence/cases/39/C/original_task_lifecycle_excerpt.json
+40,vlvovch/lennard-jones-cuda,reused_C_artifact,project lifecycle telemetry before independent frozen H419 artifact validation,LIFECYCLE_NO_INITIAL_COMPILE_RECORD,different protocol,3,3,3,3,0,evidence/cases/40/C/original_task_lifecycle_excerpt.json

@@ -1,0 +1,50 @@
+{
+  "stage": "controlled first mandatory build attempts and historical terminal result",
+  "archive_id": 7,
+  "mandatory_targets": [
+    "cuda_jacobi_exec",
+    "cuda_gs_rb_exec",
+    "cuda_jacobi_float_exec",
+    "cuda_gs_rb_float_exec"
+  ],
+  "first_attempts": {
+    "cuda_jacobi_exec": [
+      {
+        "target": "cuda_jacobi_exec",
+        "attempt": 1,
+        "ok": true,
+        "returncode": 0,
+        "mandatory": true
+      }
+    ],
+    "cuda_gs_rb_exec": [
+      {
+        "target": "cuda_gs_rb_exec",
+        "attempt": 1,
+        "ok": true,
+        "returncode": 0,
+        "mandatory": true
+      }
+    ],
+    "cuda_jacobi_float_exec": [
+      {
+        "target": "cuda_jacobi_float_exec",
+        "attempt": 1,
+        "ok": true,
+        "returncode": 0,
+        "mandatory": true
+      }
+    ],
+    "cuda_gs_rb_float_exec": [
+      {
+        "target": "cuda_gs_rb_float_exec",
+        "attempt": 1,
+        "ok": true,
+        "returncode": 0,
+        "mandatory": true
+      }
+    ]
+  },
+  "optional_first_attempts_failed": [],
+  "historical_terminal_build": "PASS"
+}

@@ -1,0 +1,97 @@
+{
+  "scope": "different project lifecycle; statuses not interchangeable with selected H419 mandatory-target build",
+  "task_id": "c2297ed9f30e",
+  "events": [
+    {
+      "original_log_index": 66,
+      "event": "repair-attempt-started",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 69,
+      "event": "repair-candidate-validated",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 72,
+      "event": "repair-candidate-adopted",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 75,
+      "event": "project-revision-compiled",
+      "observed": {
+        "attempted": false,
+        "verdict": "FAIL",
+        "status": "FAIL",
+        "compile_number": 1
+      }
+    },
+    {
+      "original_log_index": 81,
+      "event": "repair-attempt-started",
+      "observed": {
+        "attempt": 2
+      }
+    },
+    {
+      "original_log_index": 85,
+      "event": "repair-candidate-validated",
+      "observed": {
+        "attempt": 2
+      }
+    },
+    {
+      "original_log_index": 88,
+      "event": "repair-candidate-adopted",
+      "observed": {
+        "attempt": 2
+      }
+    },
+    {
+      "original_log_index": 91,
+      "event": "project-revision-compiled",
+      "observed": {
+        "attempted": false,
+        "verdict": "NOT_RUN",
+        "status": "NOT_RUN",
+        "compile_number": 2
+      }
+    },
+    {
+      "original_log_index": 97,
+      "event": "repair-attempt-started",
+      "observed": {
+        "attempt": 3
+      }
+    },
+    {
+      "original_log_index": 104,
+      "event": "repair-candidate-rejected",
+      "observed": {
+        "attempt": 3
+      }
+    },
+    {
+      "original_log_index": 105,
+      "event": "repair-attempt-abandoned",
+      "observed": {
+        "attempt": 3
+      }
+    },
+    {
+      "original_log_index": 117,
+      "event": "integration-build-result",
+      "observed": {
+        "status": "BLOCKED",
+        "conclusive": false
+      }
+    }
+  ]
+}

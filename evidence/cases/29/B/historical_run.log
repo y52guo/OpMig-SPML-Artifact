@@ -1,0 +1,13 @@
+===== finite_GPU_dye_readback (fluid) =====
+cmd: ./build/fluid --h419-smoke
+ran: True exit: 0 elapsed_ms: 212
+----- stdout -----
+BOUNDX_FLUID_GPU_PASS size=1024 rgb_sum=120105
+
+----- stderr -----
+using GPU: Z100L
+capability: 9.0
+global memory: 31.98 GB
+mem clock rate: 1.00 GHz
+[HIP] Fluid simulation initialized (16x16 grid, 0.01 MB VRAM)
+

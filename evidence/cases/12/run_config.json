@@ -1,0 +1,434 @@
+{
+  "run_id": "pilot12-unbounded-01",
+  "created_at": "2026-10-21T16:37:27+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 5,
+    "max_pair_attempts": 3,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 5
+  },
+  "repository": {
+    "repo_id": "12_beamforming",
+    "zip_sha256": "ab6ed3341df68dcef825b3083d4d01cd50368a72c85393e5c421cf1785383ad6",
+    "manifest_sha256": "63b7533a25340f2c14c11d92d2a63a8146d2354b5cd8baa32bcf321658d2d5e5",
+    "inventory_sha256": "78a280f8a1b78d8b21c190b98292c9b405569640b0b0a0b099441c0c90e540df",
+    "file_count": 20,
+    "cuda_files": [
+      "cuda-old.cu",
+      "cuda.cu",
+      "cuda2.cu",
+      "cuda3.cu",
+      "cuda4.cu",
+      "fragment.cu",
+      "fragment2.cu",
+      "icomplex4.hxx",
+      "matmul.cu"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "cuda",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "adler32.c",
+            "cuda.cu",
+            "arraysizes.cxx"
+          ],
+          "executable": "cuda",
+          "cuda_argv": [
+            "nvcc",
+            "-std=c++17",
+            "--compiler-options",
+            "-std=c++17",
+            "-Drestrict=__restrict__",
+            "--expt-relaxed-constexpr",
+            "--gpu-architecture",
+            "sm_75",
+            "--compiler-options",
+            "-march=native",
+            "-O3",
+            "--compiler-options",
+            "-O3",
+            "-DNDEBUG",
+            "-o",
+            "cuda",
+            "adler32.c",
+            "cuda.cu",
+            "arraysizes.cxx"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-std=c++17",
+            "-std=c++17",
+            "-Drestrict=__restrict__",
+            "-march=native",
+            "-O3",
+            "-O3",
+            "-DNDEBUG",
+            "-o",
+            "cuda",
+            "adler32.c",
+            "cuda.cu",
+            "arraysizes.cxx"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Makefile rule 'cuda: adler32.o cuda.o arraysizes.o' (the program the README runs as './cuda'). Declared as one command from the archive root. HIP command: hipcc -x hip with the same arguments under the production flag policy (backend/agent/build_flags.py): '--compiler-options X' unwrapped to X (rule nvcc_host_passthrough), '--expt-relaxed-constexpr' dropped (nvcc_expt_relaxed_constexpr), '--gpu-architecture sm_75' dropped (cuda_arch; stated explicitly because that rule's pattern only matches the '=' spelling). The duplicate -std=c++17 and -O3 tokens are what the unwrap produces and are kept. No --offload-arch."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "cuda3",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "adler32.c",
+            "cuda3.cu",
+            "arraysizes.cxx"
+          ],
+          "executable": "cuda3",
+          "cuda_argv": [
+            "nvcc",
+            "-std=c++17",
+            "--compiler-options",
+            "-std=c++17",
+            "-Drestrict=__restrict__",
+            "--expt-relaxed-constexpr",
+            "--gpu-architecture",
+            "sm_75",
+            "--compiler-options",
+            "-march=native",
+            "-O3",
+            "--compiler-options",
+            "-O3",
+            "-DNDEBUG",
+            "-o",
+            "cuda3",
+            "adler32.c",
+            "cuda3.cu",
+            "arraysizes.cxx"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-std=c++17",
+            "-std=c++17",
+            "-Drestrict=__restrict__",
+            "-march=native",
+            "-O3",
+            "-O3",
+            "-DNDEBUG",
+            "-o",
+            "cuda3",
+            "adler32.c",
+            "cuda3.cu",
+            "arraysizes.cxx"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Makefile rule 'cuda3: adler32.o cuda3.o arraysizes.o'. Declared as one command from the archive root. HIP command: hipcc -x hip with the same arguments under the production flag policy (backend/agent/build_flags.py): '--compiler-options X' unwrapped to X (rule nvcc_host_passthrough), '--expt-relaxed-constexpr' dropped (nvcc_expt_relaxed_constexpr), '--gpu-architecture sm_75' dropped (cuda_arch; stated explicitly because that rule's pattern only matches the '=' spelling). The duplicate -std=c++17 and -O3 tokens are what the unwrap produces and are kept. No --offload-arch."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "cuda4",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "adler32.c",
+            "cuda4.cu",
+            "arraysizes.cxx"
+          ],
+          "executable": "cuda4",
+          "cuda_argv": [
+            "nvcc",
+            "-std=c++17",
+            "--compiler-options",
+            "-std=c++17",
+            "-Drestrict=__restrict__",
+            "--expt-relaxed-constexpr",
+            "--gpu-architecture",
+            "sm_75",
+            "--compiler-options",
+            "-march=native",
+            "-O3",
+            "--compiler-options",
+            "-O3",
+            "-DNDEBUG",
+            "-o",
+            "cuda4",
+            "adler32.c",
+            "cuda4.cu",
+            "arraysizes.cxx"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-std=c++17",
+            "-std=c++17",
+            "-Drestrict=__restrict__",
+            "-march=native",
+            "-O3",
+            "-O3",
+            "-DNDEBUG",
+            "-o",
+            "cuda4",
+            "adler32.c",
+            "cuda4.cu",
+            "arraysizes.cxx"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Makefile rule 'cuda4: adler32.o cuda4.o arraysizes.o' (cuda4.cu does not include adler32.h but the rule links adler32.o; kept as written). Declared as one command from the archive root. HIP command: hipcc -x hip with the same arguments under the production flag policy (backend/agent/build_flags.py): '--compiler-options X' unwrapped to X (rule nvcc_host_passthrough), '--expt-relaxed-constexpr' dropped (nvcc_expt_relaxed_constexpr), '--gpu-architecture sm_75' dropped (cuda_arch; stated explicitly because that rule's pattern only matches the '=' spelling). The duplicate -std=c++17 and -O3 tokens are what the unwrap produces and are kept. No --offload-arch."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "fragment",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "fragment.cu"
+          ],
+          "executable": "fragment",
+          "cuda_argv": [
+            "nvcc",
+            "-std=c++17",
+            "--compiler-options",
+            "-std=c++17",
+            "-Drestrict=__restrict__",
+            "--expt-relaxed-constexpr",
+            "--gpu-architecture",
+            "sm_75",
+            "--compiler-options",
+            "-march=native",
+            "-O3",
+            "--compiler-options",
+            "-O3",
+            "-DNDEBUG",
+            "-o",
+            "fragment",
+            "fragment.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-std=c++17",
+            "-std=c++17",
+            "-Drestrict=__restrict__",
+            "-march=native",
+            "-O3",
+            "-O3",
+            "-DNDEBUG",
+            "-o",
+            "fragment",
+            "fragment.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Makefile rule 'fragment: fragment.o'. Declared as one command from the archive root. HIP command: hipcc -x hip with the same arguments under the production flag policy (backend/agent/build_flags.py): '--compiler-options X' unwrapped to X (rule nvcc_host_passthrough), '--expt-relaxed-constexpr' dropped (nvcc_expt_relaxed_constexpr), '--gpu-architecture sm_75' dropped (cuda_arch; stated explicitly because that rule's pattern only matches the '=' spelling). The duplicate -std=c++17 and -O3 tokens are what the unwrap produces and are kept. No --offload-arch."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "fragment2",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "fragment2.cu"
+          ],
+          "executable": "fragment2",
+          "cuda_argv": [
+            "nvcc",
+            "-std=c++17",
+            "--compiler-options",
+            "-std=c++17",
+            "-Drestrict=__restrict__",
+            "--expt-relaxed-constexpr",
+            "--gpu-architecture",
+            "sm_75",
+            "--compiler-options",
+            "-march=native",
+            "-O3",
+            "--compiler-options",
+            "-O3",
+            "-DNDEBUG",
+            "-o",
+            "fragment2",
+            "fragment2.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-std=c++17",
+            "-std=c++17",
+            "-Drestrict=__restrict__",
+            "-march=native",
+            "-O3",
+            "-O3",
+            "-DNDEBUG",
+            "-o",
+            "fragment2",
+            "fragment2.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Makefile rule 'fragment2: fragment2.o'. Declared as one command from the archive root. HIP command: hipcc -x hip with the same arguments under the production flag policy (backend/agent/build_flags.py): '--compiler-options X' unwrapped to X (rule nvcc_host_passthrough), '--expt-relaxed-constexpr' dropped (nvcc_expt_relaxed_constexpr), '--gpu-architecture sm_75' dropped (cuda_arch; stated explicitly because that rule's pattern only matches the '=' spelling). The duplicate -std=c++17 and -O3 tokens are what the unwrap produces and are kept. No --offload-arch."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "matmul",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "matmul.cu"
+          ],
+          "executable": "matmul",
+          "cuda_argv": [
+            "nvcc",
+            "-std=c++17",
+            "--compiler-options",
+            "-std=c++17",
+            "-Drestrict=__restrict__",
+            "--expt-relaxed-constexpr",
+            "--gpu-architecture",
+            "sm_75",
+            "--compiler-options",
+            "-march=native",
+            "-O3",
+            "--compiler-options",
+            "-O3",
+            "-DNDEBUG",
+            "-o",
+            "matmul",
+            "matmul.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-std=c++17",
+            "-std=c++17",
+            "-Drestrict=__restrict__",
+            "-march=native",
+            "-O3",
+            "-O3",
+            "-DNDEBUG",
+            "-o",
+            "matmul",
+            "matmul.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Makefile rule 'matmul: matmul.o'. Declared as one command from the archive root. HIP command: hipcc -x hip with the same arguments under the production flag policy (backend/agent/build_flags.py): '--compiler-options X' unwrapped to X (rule nvcc_host_passthrough), '--expt-relaxed-constexpr' dropped (nvcc_expt_relaxed_constexpr), '--gpu-architecture sm_75' dropped (cuda_arch; stated explicitly because that rule's pattern only matches the '=' spelling). The duplicate -std=c++17 and -O3 tokens are what the unwrap produces and are kept. No --offload-arch."
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [
+        {
+          "name": "cuda2",
+          "reason": "Makefile rule 'cuda2: adler32.o cuda2.o arraysizes.o', but cuda2.cu cannot compile as committed: line 130 assigns 'A1c.debias()' (type icomplex4) to an element of a vector<ucomplex4>, and icomplex4.hxx defines no conversion from icomplex4 to ucomplex4. nvcc 13.3 (2026-10-21, Makefile CUFLAGS, unmodified file; a scratch sys/time.h stand-in only to get past the missing MSVC header) reports exactly 'cuda2.cu(130): error: no operator \"=\" matches these operands; operand types are: ucomplex4 = icomplex4' and no other error. This is a C++ type error, independent of compiler and platform; the README says 'cuda2 is unfinished'. A defect of the upstream source: not a build or smoke target for any arm. The file is unchanged in the tree and still migrated by every arm."
+        },
+        {
+          "name": "cuda-old",
+          "reason": "cuda-old.cu has its own main() but no Makefile rule builds it (it is also absent from the Makefile's 'format' and 'clean' lists), and it cannot compile as committed: it includes neither arraysizes.hxx nor any definition of the problem sizes, so nvcc 13.3 (same conditions as cuda2) reports 'identifier \"nbeams\" is undefined', the same for ndishes, ntimes and npolarizations, and dependent errors. A stale upstream file, not a program of the build: not a build or smoke target for any arm. Unchanged in the tree and still migrated by every arm."
+        }
+      ],
+      "unbuilt_cuda_files": [
+        "cuda-old.cu",
+        "cuda2.cu",
+        "icomplex4.hxx"
+      ],
+      "sha256": "33844f6faee7509d12d66e70dd2ed32f58b6707179268cf922fc7ea8eaa37311"
+    },
+    "tests": [
+      {
+        "name": "cuda_default",
+        "target": "cuda",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      },
+      {
+        "name": "cuda3_default",
+        "target": "cuda3",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      },
+      {
+        "name": "cuda4_default",
+        "target": "cuda4",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      },
+      {
+        "name": "fragment_default",
+        "target": "fragment",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      },
+      {
+        "name": "fragment2_default",
+        "target": "fragment2",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      },
+      {
+        "name": "matmul_default",
+        "target": "matmul",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "d76619d57d260037e6b978643c4ff46847eac69f64b6976b8820ee4bac5c3f04"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

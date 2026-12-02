@@ -1,0 +1,96 @@
+{
+  "run_id": "pilot04-smoke-01",
+  "created_at": "2026-10-12T03:12:43+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 32000,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 2,
+    "max_pair_attempts": 3
+  },
+  "repository": {
+    "repo_id": "04_cuda-euler-solver",
+    "zip_sha256": "f8e38b9e227cefb07263af8255c764e982525749ca2603c00c85c76d3b959d81",
+    "manifest_sha256": "81170ce824b9aac4cbe43aa4c13da7f83b5f1d8cf43ad23d27c7c436f5a95665",
+    "inventory_sha256": "bb400705a229aae2fcacf8936028720b7be9720aab226f4426f839a2e3b8085f",
+    "file_count": 6,
+    "cuda_files": [
+      "euler_bench.cu"
+    ],
+    "build_plan": {
+      "build_file": "Makefile",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "euler_bench",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "euler_bench.cu"
+          ],
+          "executable": "euler_bench",
+          "cuda_argv": [
+            "nvcc",
+            "-O2",
+            "-lineinfo",
+            "-arch=native",
+            "-o",
+            "euler_bench",
+            "euler_bench.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-O2",
+            "-o",
+            "euler_bench",
+            "euler_bench.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Makefile command, unchanged for CUDA. The HIP command is stated explicitly because '-lineinfo' and '-arch=native' are nvcc options that clang-based hipcc does not accept; they select debug line tables and the GPU architecture and have no HIP counterpart here. Same source, same -O2, same output."
+          ]
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [],
+      "sha256": "c435bd5fa4e801a0a66abeb8b508598a43cc631d34927d316dbcd7f0867a71e0"
+    },
+    "tests": [
+      {
+        "name": "default_100x40",
+        "target": "euler_bench",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": 120
+      }
+    ],
+    "tests_sha256": "24587154d13236bdef00908f8fdd99edf1b21d2148dab115dc90fffb994dbac0"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

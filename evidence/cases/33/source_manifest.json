@@ -1,0 +1,45 @@
+{
+  "github_url": "https://github.com/lavenklau/mma",
+  "commit": "8facdfc538fdeeda33c51c6b4bf60645684e9a89",
+  "repo_id": "reuse034_mma",
+  "zip": "reuse034_original_cuda.zip",
+  "zip_sha256": "d138ddeb246b8894269c4b381a663176520b9fb7a73a2756ef290e69eede50c4",
+  "tests": [
+    {
+      "name": "beam2_GPU_optimization",
+      "target": "test_mma",
+      "arguments": [
+        "--smoke"
+      ],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "BOUNDX_MMA_GPU_PASS"
+    }
+  ],
+  "paper_files": [],
+  "source_adaptations": [
+    {
+      "path": "test_suits.cpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse034_gnu_eval_20261026T194107/assets/test_suits.checked_before_migration.cpp",
+      "sha256": "7e8d8d2c1aa1ebf866a994f5b2956964704aee639730139a7673661db9e9a4a2",
+      "original_sha256": "d4e58fa29d103d58653aa26d0620841914496f133e39da49abafd81bf6be7769",
+      "reason": "Test-only selection of original beam2 GPU solver, finite parameters/constraint and analytic objective check, matching existing C; guard optional MATLAB path when default USE_MATLAB=OFF. Original solver kernels unchanged."
+    },
+    {
+      "path": "mmaOpt.cpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse034_gnu_eval_20261026T194107/assets/mmaOpt.optional_matlab_guard.cpp",
+      "sha256": "c041a49ee77ba0dbbc29ec82a68bda7c96248f865c6efb72bf9bd9aa20fba3e4",
+      "original_sha256": "9bc554fa4595476aaf2b38a981a4ecad2a4390e9a8c8b6b790af50139e971510",
+      "reason": "Header for optional MATLAB support is not required by the default no-MATLAB GPU wrapper. Guard that include uniformly before migration; all GPU solver operations preserved."
+    }
+  ],
+  "evaluation_reuse": {
+    "run_id": "reuse034-ab-eval-hostflags-20261026T185522-031c8c",
+    "reason": "Complete host/device language separation: unchanged host C++ objects compiled with GNU C++ plus actual hip::host definitions/includes, unchanged GPU TUs compiled with HIP. Isolated vector+HIP-runtime+Eigen GNU-host probe passed. The previous run also contained independent genuine generated GPU-code errors; preserve them and recheck with the corrected host BuildPlan. No candidate edits or new model calls."
+  },
+  "adaptations": [
+    "Both default original library and test targets mandatory.",
+    "Original GPU solver and native CUDA beam2 numerical oracle; no CPU fallback.",
+    "Project-private genuine Eigen3.4.0 from verified C evidence, compiler-local existing GCC11 headers for DCC compatibility; no system changes."
+  ]
+}

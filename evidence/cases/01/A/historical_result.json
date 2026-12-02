@@ -1,0 +1,106 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "pilot01-smoke-01",
+  "sample_id": "01_CG-CUDA",
+  "repo_id": "01_CG-CUDA",
+  "condition": "hipify",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "65ff0d56ddd4dbb3680cd00aa0a839f0048b04e035e15043d940642c324de828",
+  "manifest_sha256": "1d44a6c4e8f8b8f2e6a272cc7a231b645fe2765ef1a4223552f2d5f3af7a532b",
+  "inventory_sha256": "3a8916c70bdfff586cbb8c8d5cecccfa7d29372ac572ee696e283dc846dc828d",
+  "plan_sha256": "debbd85d68fd93eb39df8de32cdc9165c7541a8438d63a614a3fc9f8a24cd9a5",
+  "tests_sha256": "905805d47930a7e22d7fe221fa77c8ba8cf80003e1d0ab033172fa317a8ebf6c",
+  "git_commit": "414b23ed7a8d8c0c0253b10ae973e586eaa13768",
+  "model": null,
+  "temperature": null,
+  "max_tokens": null,
+  "prompt_template_sha256": null,
+  "hipify_methods": [
+    "hipify-remote"
+  ],
+  "cuda_files": [
+    "main.cu"
+  ],
+  "targets": [
+    {
+      "target": "run",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot01-smoke-01.01_CG-CUDA.hipify.run.b1-c3b7a778eb11",
+      "command": "hipcc -O3 -o Release/run -x hip main.cu -x c helper.c sequential.c",
+      "returncode": 0,
+      "elapsed_ms": 2263,
+      "at": "2026-10-12T01:40:38+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "main.cu",
+        "helper.c",
+        "sequential.c"
+      ],
+      "executable": "Release/run",
+      "hip_command": [
+        "hipcc",
+        "-O3",
+        "-o",
+        "Release/run",
+        "-x",
+        "hip",
+        "main.cu",
+        "-x",
+        "c",
+        "helper.c",
+        "sequential.c"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_PASS",
+  "mandatory_targets": [
+    "run"
+  ],
+  "tests": [
+    {
+      "name": "run_default",
+      "target": "run",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 103 bytes including 'Assertion passed!'; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 313,
+      "stdout_sha256": "71b833fd7c5a4d6965369165cb261ea57ce3653ae5db18d34dbd2975dcc39333",
+      "stdout_bytes": 103
+    }
+  ],
+  "functional_verdict": "SMOKE_PASS",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": null,
+  "failure_class": null,
+  "failure_detail": null,
+  "started_at": "2026-10-12T01:40:28+00:00",
+  "finished_at": "2026-10-12T01:40:41+00:00",
+  "duration_seconds": 12.518,
+  "candidate_zip_sha256": "7ca164018aa535472c0c9d3589dd7cedf47ba19dfdfa13ce07521cc9b36a8861",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 1,
+  "optional_targets_built": 0
+}

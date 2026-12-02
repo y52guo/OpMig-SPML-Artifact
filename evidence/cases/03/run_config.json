@@ -1,0 +1,98 @@
+{
+  "run_id": "pilot03-smoke-02",
+  "created_at": "2026-10-12T03:07:21+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 16000,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 2,
+    "max_pair_attempts": 3
+  },
+  "repository": {
+    "repo_id": "03_cuda-lbm-couette-benchmark",
+    "zip_sha256": "469de3ec6ede7fdf9769bb86a33d4a6d570c44964d375ca90431e51d1c51f579",
+    "manifest_sha256": "78683e9a4c9d5d9a24822712c1a0c3071ac1c4b5e9489ebc68749b160057ce44",
+    "inventory_sha256": "ab8ca440d94277ffaf668004138f7a2df0b55d4368541608edd2d131b8b33c3b",
+    "file_count": 11,
+    "cuda_files": [
+      "src/lbm_couette_cuda.cu"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "lbm_couette_cuda",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/lbm_couette_cuda.cu"
+          ],
+          "executable": "lbm_couette_cuda.exe",
+          "cuda_argv": [
+            "nvcc",
+            "src/lbm_couette_cuda.cu",
+            "-o",
+            "lbm_couette_cuda.exe"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "src/lbm_couette_cuda.cu",
+            "-o",
+            "lbm_couette_cuda.exe"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: README / build_windows.bat command; only the path separator differs. The output keeps the name the README gives it."
+          ]
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [],
+      "sha256": "c67bb95a0b09db7af60eb50900c061c4ac1a3c7d029cb70d4b8e02bcae2034e1"
+    },
+    "tests": [
+      {
+        "name": "small_81x41_5000",
+        "target": "lbm_couette_cuda",
+        "arguments": [
+          "81",
+          "41",
+          "5000",
+          "0.05",
+          "1.0"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": 120
+      }
+    ],
+    "tests_sha256": "01321d91e62982d43e4dbf66238eed496f1705232f3f93ef8f5206eb1059a0ee"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

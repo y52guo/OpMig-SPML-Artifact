@@ -1,0 +1,113 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "reuse040-abonly-20261026T203346-fe441b",
+  "sample_id": "reuse040_Hsin_Hung_Nbody",
+  "repo_id": "reuse040_Hsin_Hung_Nbody",
+  "condition": "hipify",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "64fe6ca20f0f062b1a8b6e65c167e988f94e9be06c9051580468df5ddeb1b476",
+  "manifest_sha256": "b968b0bd5d908b567ba054a13e5330a6771687ed2317168a2972af40cdeed335",
+  "inventory_sha256": "c9e7cf34204c87ef92931e41a8eaf863ad79d6d86bafcc3003efcc2ac4adb5ae",
+  "plan_sha256": "ccf6b2c023e4a81cee8b5c0d2f9de2cd80f5343670b47f4d4febc67945ce60fc",
+  "tests_sha256": "a511b5007d858e9712031f7910ffd8a4ece581b459cef296abad4191a169a8bd",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": null,
+  "temperature": null,
+  "max_tokens": null,
+  "prompt_template_sha256": null,
+  "hipify_methods": [
+    "hipify-remote"
+  ],
+  "cuda_files": [
+    "src/gpu/BH/barnesHutCuda.cu",
+    "src/gpu/BH/barnesHut_kernel.cu",
+    "src/gpu/BH/barnesHut_kernel.cuh",
+    "src/gpu/BH/err.h",
+    "src/gpu/BH/main.cu",
+    "src/gpu/DS/directSum_kernel.cu",
+    "src/gpu/DS/err.h"
+  ],
+  "targets": [
+    {
+      "target": "original_Nbody_project",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "reuse040-abonly-20261026T203346-fe441b.reuse040_Hsin_Hung_Nbody.hipify.original_Nbody_project.b1-18ba63a3d8c8",
+      "command": "hipcc --gpu-max-threads-per-block=1024 -D__HIP_PLATFORM_AMD__ -x hip -std=c++17 -O2 -include cmath -nostdinc++ -isystem /usr/include/c++/11 -isystem /usr/include/x86_64-linux-gnu/c++/11 -isystem /usr/include/c++/11/backward -I[RESEARCH_HOME]/boundx-paper-ab-deps26/opencv/usr/include/opencv4 -I[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/include -fgpu-rdc -include memory src/gpu/BH/barnesHutCuda.cu src/gpu/BH/barnesHut_kernel.cu src/gpu/BH/main.cu -Wl,-rpath-link,[RESEARCH_HOME]/boundx-paper-ab-deps26/opencv/usr/lib/x86_64-linux-gnu:[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/lib/x86_64-linux-gnu:[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/lib:[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/lib/x86_64-linux-gnu:[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/lib/x86_64-linux-gnu/blas:[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/lib/x86_64-linux-gnu/lapack -L[RESEARCH_HOME]/boundx-paper-ab-deps26/opencv/usr/lib/x86_64-linux-gnu -lopencv_videoio -lopencv_imgcodecs -lopencv_imgproc -lopencv_core -Wl,-rpath,[RESEARCH_HOME]/boundx-paper-ab-deps26/opencv/usr/lib/x86_64-linux-gnu -o build/BarnesHut",
+      "returncode": 1,
+      "elapsed_ms": 5337,
+      "at": "2026-10-26T12:34:25+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/cpu/algorithm.cpp",
+        "src/cpu/barnesHut.cpp",
+        "src/cpu/body.cpp",
+        "src/cpu/directSum.cpp",
+        "src/cpu/main.cpp",
+        "src/cpu/nBody.cpp",
+        "src/cpu/quadtree.cpp",
+        "src/cpu/vector.cpp",
+        "src/gpu/BH/barnesHutCuda.cu",
+        "src/gpu/BH/barnesHut_kernel.cu",
+        "src/gpu/BH/main.cu",
+        "src/gpu/DS/directSum_kernel.cu",
+        ".boundx_paper/harness/nbody_launcher.cpp"
+      ],
+      "executable": "build/nbody_smoke",
+      "hip_command": [
+        "g++",
+        "-std=c++17",
+        "-O2",
+        ".boundx_paper/harness/nbody_launcher.cpp",
+        "-o",
+        "build/nbody_smoke"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_FAIL",
+  "mandatory_targets": [
+    "original_Nbody_project"
+  ],
+  "tests": [
+    {
+      "name": "both_GPU_Nbody_programs",
+      "target": "original_Nbody_project",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    }
+  ],
+  "functional_verdict": "NOT_RUN",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": "compile",
+  "failure_class": "COMPILE_ERROR",
+  "failure_detail": "mandatory target original_Nbody_project did not build",
+  "started_at": "2026-10-26T12:33:48+00:00",
+  "finished_at": "2026-10-26T12:34:37+00:00",
+  "duration_seconds": 49.356,
+  "candidate_zip_sha256": "5e38672610d943ced22af3884bb94d225e4efbd746f9f0840144f05d83c37924",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 0,
+  "optional_targets_built": 0
+}

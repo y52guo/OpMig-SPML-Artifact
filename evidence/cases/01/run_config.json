@@ -1,0 +1,102 @@
+{
+  "run_id": "pilot01-smoke-01",
+  "created_at": "2026-10-12T01:40:28+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 16000,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 2,
+    "max_pair_attempts": 3
+  },
+  "repository": {
+    "repo_id": "01_CG-CUDA",
+    "zip_sha256": "65ff0d56ddd4dbb3680cd00aa0a839f0048b04e035e15043d940642c324de828",
+    "manifest_sha256": "1d44a6c4e8f8b8f2e6a272cc7a231b645fe2765ef1a4223552f2d5f3af7a532b",
+    "inventory_sha256": "3a8916c70bdfff586cbb8c8d5cecccfa7d29372ac572ee696e283dc846dc828d",
+    "file_count": 14,
+    "cuda_files": [
+      "main.cu"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "run",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "main.cu",
+            "helper.c",
+            "sequential.c"
+          ],
+          "executable": "Release/run",
+          "cuda_argv": [
+            "nvcc",
+            "-O3",
+            "-o",
+            "Release/run",
+            "main.cu",
+            "helper.c",
+            "sequential.c"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-O3",
+            "-o",
+            "Release/run",
+            "-x",
+            "hip",
+            "main.cu",
+            "-x",
+            "c",
+            "helper.c",
+            "sequential.c"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Release/makefile target 'run' restated as one command per toolchain: same three sources, same -O3, same output Release/run. Dropped because they cannot be used on the experiment hosts: the absolute cluster path of nvcc, '-gencode arch=compute_35,...' (sm_35 is not supported by CUDA 12) and '--cudart static'. nvcc picks the language from the file suffix (.cu CUDA, .c C), as the makefile does. The HIP command is stated explicitly because helper.c and sequential.c must stay C: main.cu is compiled as HIP ('-x hip') and the two C files as C ('-x c'), then linked."
+          ]
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [],
+      "sha256": "debbd85d68fd93eb39df8de32cdc9165c7541a8438d63a614a3fc9f8a24cd9a5"
+    },
+    "tests": [
+      {
+        "name": "run_default",
+        "target": "run",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": 120
+      }
+    ],
+    "tests_sha256": "905805d47930a7e22d7fe221fa77c8ba8cf80003e1d0ab033172fa317a8ebf6c"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

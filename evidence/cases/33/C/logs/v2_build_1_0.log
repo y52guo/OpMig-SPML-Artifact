@@ -1,0 +1,42 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60
+command=["/public/software/compiler/cmake/3.24.1/bin/cmake", "-S", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma", "-B", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-1", "-DCMAKE_CXX_COMPILER=/public/software/compiler/gcc-11.2.0/bin/g++", "-DCMAKE_C_COMPILER=/opt/rh/devtoolset-7/root/usr/bin/gcc", "-DCMAKE_HIP_COMPILER=/public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++", "-DCMAKE_HIP_COMPILER_ROCM_ROOT=/public/software/compiler/dtk/dtk-25.04.3", "-DCMAKE_PREFIX_PATH=/public/software/compiler/dtk/dtk-25.04.3;/public/software/compiler/dtk/dtk-25.04.3/lib64/cmake/amd_comgr", "-DCMAKE_HIP_ARCHITECTURES=gfx906;gfx926", "-DCMAKE_HIP_FLAGS=-nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib", "-DCMAKE_EXE_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux", "-DCMAKE_SHARED_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux", "-DCMAKE_BUILD_TYPE=Debug", "-DCMAKE_CXX_FLAGS_DEBUG=-O0 -gdwarf-4", "-DCMAKE_HIP_FLAGS_DEBUG=-O0 -gdwarf-4", "-DCMAKE_POLICY_VERSION_MINIMUM=3.5", "-DCMAKE_FIND_USE_PACKAGE_REGISTRY=FALSE", "-DCMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY=TRUE"]
+-- The CXX compiler identification is GNU 11.2.0
+-- The HIP compiler identification is Clang 17.0.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /public/software/compiler/gcc-11.2.0/bin/g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting HIP compiler ABI info
+-- Detecting HIP compiler ABI info - done
+-- Check for working HIP compiler: /public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ - skipped
+-- Detecting HIP compile features
+-- Detecting HIP compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - found
+-- Found Threads: TRUE  
+-- System architecture is x86_64
+CMake Error at CMakeLists.txt:10 (find_package):
+  By not providing "FindEigen3.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "Eigen3", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "Eigen3" with any
+  of the following names:
+
+    Eigen3Config.cmake
+    eigen3-config.cmake
+
+  Add the installation prefix of "Eigen3" to CMAKE_PREFIX_PATH or set
+  "Eigen3_DIR" to a directory containing one of the above files.  If "Eigen3"
+  provides a separate development package or SDK, be sure it has been
+  installed.
+
+
+-- Configuring incomplete, errors occurred!
+See also "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-1/CMakeFiles/CMakeOutput.log".
+See also "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-1/CMakeFiles/CMakeError.log".

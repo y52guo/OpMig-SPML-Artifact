@@ -1,0 +1,45 @@
+{
+  "github_url": "https://github.com/harrism/mini-nbody",
+  "commit": "38fda6717eb2f5ae1a4c59e66a1150f5881b7fad",
+  "repo_id": "05_mini-nbody",
+  "zip": "05_mini-nbody.zip",
+  "zip_sha256": "4fd0174324e8c0cb56d7259d59de009ef0eba4825508d87480a2c1f08d8255b5",
+  "tests": [
+    {
+      "name": "nbody-orig_1024",
+      "target": "nbody-orig",
+      "arguments": [
+        "1024"
+      ],
+      "stdout_contains": "1024, ",
+      "timeout_seconds": 120
+    },
+    {
+      "name": "nbody-soa_1024",
+      "target": "nbody-soa",
+      "arguments": [
+        "1024"
+      ],
+      "stdout_contains": "1024, ",
+      "timeout_seconds": 120
+    },
+    {
+      "name": "nbody-block_1024",
+      "target": "nbody-block",
+      "arguments": [
+        "1024"
+      ],
+      "stdout_contains": "1024, ",
+      "timeout_seconds": 120
+    },
+    {
+      "name": "nbody-unroll_1024",
+      "target": "nbody-unroll",
+      "arguments": [
+        "1024"
+      ],
+      "stdout_contains": "1024, ",
+      "timeout_seconds": 120
+    }
+  ]
+}

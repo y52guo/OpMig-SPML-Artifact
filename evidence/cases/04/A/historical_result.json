@@ -1,0 +1,96 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "pilot04-smoke-01",
+  "sample_id": "04_cuda-euler-solver",
+  "repo_id": "04_cuda-euler-solver",
+  "condition": "hipify",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "f8e38b9e227cefb07263af8255c764e982525749ca2603c00c85c76d3b959d81",
+  "manifest_sha256": "81170ce824b9aac4cbe43aa4c13da7f83b5f1d8cf43ad23d27c7c436f5a95665",
+  "inventory_sha256": "bb400705a229aae2fcacf8936028720b7be9720aab226f4426f839a2e3b8085f",
+  "plan_sha256": "c435bd5fa4e801a0a66abeb8b508598a43cc631d34927d316dbcd7f0867a71e0",
+  "tests_sha256": "24587154d13236bdef00908f8fdd99edf1b21d2148dab115dc90fffb994dbac0",
+  "git_commit": "4f7f6bb4983dc4b1aa3f31929d2de889455e15d9",
+  "model": null,
+  "temperature": null,
+  "max_tokens": null,
+  "prompt_template_sha256": null,
+  "hipify_methods": [
+    "hipify-remote"
+  ],
+  "cuda_files": [
+    "euler_bench.cu"
+  ],
+  "targets": [
+    {
+      "target": "euler_bench",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "LANGUAGE_STANDARD",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot04-smoke-01.04_cuda-euler-solver.hipify.euler_bench.b1-84e1d49d68d8",
+      "command": "hipcc -x hip -O2 -o euler_bench euler_bench.cu",
+      "returncode": 1,
+      "elapsed_ms": 2678,
+      "at": "2026-10-12T03:13:17+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "euler_bench.cu"
+      ],
+      "executable": "euler_bench",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-O2",
+        "-o",
+        "euler_bench",
+        "euler_bench.cu"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_FAIL",
+  "mandatory_targets": [
+    "euler_bench"
+  ],
+  "tests": [
+    {
+      "name": "default_100x40",
+      "target": "euler_bench",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    }
+  ],
+  "functional_verdict": "NOT_RUN",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": "compile",
+  "failure_class": "LANGUAGE_STANDARD",
+  "failure_detail": "mandatory target euler_bench did not build",
+  "started_at": "2026-10-12T03:12:43+00:00",
+  "finished_at": "2026-10-12T03:13:20+00:00",
+  "duration_seconds": 36.63,
+  "candidate_zip_sha256": "3a3e1b87dca7d88de4161f63a28d6e7f811e18c3f7ea8cb9e56de80ef4cfd758",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 0,
+  "optional_targets_built": 0
+}

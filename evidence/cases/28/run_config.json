@@ -1,0 +1,201 @@
+{
+  "run_id": "reuse008-ab-eval-gcc11-20261026T182151-fae459",
+  "created_at": "2026-10-26T10:31:53+00:00",
+  "conditions": [
+    "hipify",
+    "direct"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "reuse008_CUDA_optimization",
+    "zip_sha256": "38392cfe9a8d41890fdba16a650e206bd305ff63b62de9f442597f089af54829",
+    "manifest_sha256": "cf089614cfef1e577b2b5120916987d147ecd2b5d7a5cb70a6d969dd0d7aff1c",
+    "inventory_sha256": "b44fe10a63873b6e561e158e0bfdc91fac5bec7acadfeff881737304c17e47d4",
+    "file_count": 692,
+    "cuda_files": [
+      "GPU.cu",
+      "includes/GPU/BoundaryConditions.cuh",
+      "includes/GPU/DataStructs.cuh",
+      "includes/GPU/FluxEqs.cuh",
+      "includes/GPU/GlobalFuncs.cuh",
+      "includes/GPU/HLLCSolverEuler.cuh",
+      "includes/GPU/HLLCSolverMHD.cuh",
+      "includes/GPU/HLLCSolverMHD_fast.cuh",
+      "includes/GPU/HLLCSolverMHD_inplace.cuh",
+      "includes/GPU/InitialFuncs.cuh",
+      "includes/GPU/KernelFunc.cuh",
+      "includes/GPU/KernelFunc_inplace.cuh",
+      "includes/GPU/KernelFunc_sharedflux.cuh",
+      "includes/GPU/SLICFunc.cuh"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "CPU",
+          "mandatory": false,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "CPU.cpp"
+          ],
+          "executable": "build/CPU",
+          "cuda_argv": [
+            "g++",
+            "-fopenmp",
+            "-std=c++20",
+            "-O2",
+            "-Iincludes",
+            "-Iincludes/third_party/VCL",
+            "-Iincludes/third_party/yaml-cpp/include",
+            "-Iincludes/CPU",
+            "CPU.cpp",
+            ".boundx_paper/harness/deps/libyaml-cpp.a",
+            "-o",
+            "build/CPU"
+          ],
+          "hip_argv": [
+            "g++",
+            "-fopenmp",
+            "-std=c++20",
+            "-O2",
+            "-Iincludes",
+            "-Iincludes/third_party/VCL",
+            "-Iincludes/third_party/yaml-cpp/include",
+            "-Iincludes/CPU",
+            "CPU.cpp",
+            ".boundx_paper/harness/deps/libyaml-cpp.a",
+            "-o",
+            "build/CPU"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Original CPU reference compiled as optional; no CPU-only result is GPU migration evidence"
+          ],
+          "staged": {}
+        },
+        {
+          "name": "GPU_FORCE_SharedFlux_Euler",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "GPU.cu"
+          ],
+          "executable": "build/GPU_FORCE_SharedFlux_Euler",
+          "cuda_argv": [
+            "nvcc",
+            "-arch=sm_80",
+            "-std=c++20",
+            "-O2",
+            "-Iincludes",
+            "-Iincludes/third_party/VCL",
+            "-Iincludes/third_party/yaml-cpp/include",
+            "-Iincludes/GPU",
+            "GPU.cu",
+            ".boundx_paper/harness/deps/libyaml-cpp.a",
+            "-o",
+            "build/GPU_FORCE_SharedFlux_Euler"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-nostdinc++",
+            "-isystem",
+            "/usr/include/c++/11",
+            "-isystem",
+            "/usr/include/x86_64-linux-gnu/c++/11",
+            "-isystem",
+            "/usr/include/c++/11/backward",
+            "--gpu-max-threads-per-block=1024",
+            "-x",
+            "hip",
+            "-std=c++20",
+            "-O2",
+            "-Iincludes",
+            "-Iincludes/third_party/VCL",
+            "-Iincludes/third_party/yaml-cpp/include",
+            "-Iincludes/GPU",
+            "GPU.cu",
+            "-x",
+            "none",
+            ".boundx_paper/harness/deps/libyaml-cpp.a",
+            "-o",
+            "build/GPU_FORCE_SharedFlux_Euler"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Original mandatory GPU executable and every original CUDA-bearing header"
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "includes/GPU/BoundaryConditions.cuh",
+        "includes/GPU/DataStructs.cuh",
+        "includes/GPU/FluxEqs.cuh",
+        "includes/GPU/GlobalFuncs.cuh",
+        "includes/GPU/HLLCSolverEuler.cuh",
+        "includes/GPU/HLLCSolverMHD.cuh",
+        "includes/GPU/HLLCSolverMHD_fast.cuh",
+        "includes/GPU/HLLCSolverMHD_inplace.cuh",
+        "includes/GPU/InitialFuncs.cuh",
+        "includes/GPU/KernelFunc.cuh",
+        "includes/GPU/KernelFunc_inplace.cuh",
+        "includes/GPU/KernelFunc_sharedflux.cuh",
+        "includes/GPU/SLICFunc.cuh"
+      ],
+      "sha256": "ebc9c2fc56640960b5bfded7fa7983275afd98119b1e0d60f79d36867c86a8ce"
+    },
+    "tests": [
+      {
+        "name": "finite_gpu_fields",
+        "target": "GPU_FORCE_SharedFlux_Euler",
+        "arguments": [
+          ".boundx_paper/harness/smoke.yaml",
+          "--h419-smoke-check"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "da7e1244451483a0ffc521a77282ed9738deb4fead641678dd634a565a67faaa",
+    "paper_files": [
+      {
+        "path": ".boundx_paper/harness/deps/libyaml-cpp.a",
+        "sha256": "a24f5be3b37d6ba72e8b905bfe3a9cdd17567e7141ebfb612c10790f28b26869"
+      },
+      {
+        "path": ".boundx_paper/harness/smoke.yaml",
+        "sha256": "ffff003ff024fe55fcb829e81ab51e287c080262974b60963e7d2aa1f6188a73"
+      }
+    ]
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

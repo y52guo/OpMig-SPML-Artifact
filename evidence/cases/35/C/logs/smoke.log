@@ -1,0 +1,49 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/SMFFT
+command=["[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/SMFFT/h419_fft_smoke"]
+H419_FFT_CASE 1
+Host memory allocation...	done.
+Host memory memset...		done.
+Initializing data with random numbers...	done.
+
+  Device has 16368.000 MB of total memory, which 16101.613 MB is available.
+  Running cuFFT...: 		done in 0.06352 ms.
+  FFT size: 256; cuFFT time = 0.064 ms;
+
+  Device has 16368.000 MB of total memory, which 16099.391 MB is available.
+  Running shared memory FFT (Cooley-Tukey) 100 times per GPU kernel (eliminates device memory)... done in 4.26039 ms.
+  Running shared memory FFT (Cooley-Tukey)... done in 0.053281 ms.
+  SH FFT normal = 0.053 ms; SM FFT multiple times = 4.260 ms
+H419_FFT_REFERENCE_PASS
+  FFT test:[1;32mPASSED[0m
+H419_FFT_CASE 2
+FFT size: 256; Number of FFTs: 100; input size: 25600 elements = 0.195 MB; output size: 25600 elements = 0.195
+
+Host memory allocation...	done.
+Host memory memset...		done.
+Random data set...		done.
+  Device has 16368.000 MB of total memory, which 16101.613 MB is available.
+  FFT size: 256; cuFFT time = 0.065 ms;
+
+  Device has 16368.000 MB of total memory, which 16099.379 MB is available.
+  Running shared memory FFT 100 (Stockham) times per GPU kernel (eliminates device memory)... done in 1.49459 ms.
+  Running shared memory FFT (Stockham)... done in 0.050721 ms.
+  SH FFT normal = 0.051 ms; SM FFT multiple times = 1.495 ms
+H419_FFT_REFERENCE_PASS
+  FFT test:[1;32mPASSED[0m
+H419_FFT_CASE 3
+FFT size: 512; Number of FFTs: 100; input size = 0.195 MB; output size = 0.196 MB
+
+Host memory allocation...	done.
+Host memory memset...		done.
+Random data set...		done.
+  cuFFT R2C time: 0.079 ms
+  smFFT R2C time: ex: 0.065 ms; mul: 1.592 ms
+H419_FFT_REFERENCE_PASS
+  FFT test:[1;32mPASSED[0m
+  cuFFT C2R time: 0.035 ms
+  smFFT C2R time: ex: 0.067 ms;
+H419_FFT_REFERENCE_PASS
+  FFT test:[1;32mPASSED[0m
+
+Finished!
+H419_ALL_THREE_FFT_PASS

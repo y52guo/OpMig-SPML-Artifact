@@ -1,0 +1,214 @@
+{
+  "run_id": "pilot10-unbounded-01",
+  "created_at": "2026-10-20T10:08:26+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 5,
+    "max_pair_attempts": 3,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 5
+  },
+  "repository": {
+    "repo_id": "10_N-Body-Simulations-CUDA",
+    "zip_sha256": "a10f1660397e5aeed78cea4d7881812cefe590f009f6a490f88d0c2906856496",
+    "manifest_sha256": "780e87f84f865c91312d0a0e51ef228334e7abe092574c89d88c194d503e55cc",
+    "inventory_sha256": "8065f25dd04bcb009d0c4f50ebd2bf65f7278ac6ad0ed5cb660594c13f5e1e78",
+    "file_count": 16,
+    "cuda_files": [
+      "AllPairs_N2/BarnzNhutt_n2threads.cu",
+      "AllPairs_N2/BarnzNhutt_optimal.cu",
+      "AllPairs_N2/BarnzNhutt_tiled.cu",
+      "DynamicPar_NlogN/cudaBhtree.cu",
+      "DynamicPar_NlogN/cudaOctant.cu",
+      "DynamicPar_NlogN/cudanlogn.cu"
+    ],
+    "build_plan": {
+      "build_file": "AllPairs_N2/build.bash",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "BarnzNhutt_optimal",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "AllPairs_N2/BarnzNhutt_optimal.cu"
+          ],
+          "executable": "AllPairs_N2/BarnzNhutt_optimal",
+          "cuda_argv": [
+            "nvcc",
+            "AllPairs_N2/BarnzNhutt_optimal.cu",
+            "-std=c++11",
+            "-o",
+            "AllPairs_N2/BarnzNhutt_optimal"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "AllPairs_N2/BarnzNhutt_optimal.cu",
+            "-std=c++11",
+            "-o",
+            "AllPairs_N2/BarnzNhutt_optimal"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: AllPairs_N2/build.bash: 'nvcc BarnzNhutt_optimal.cu -std=c++11' (output a.out). The program the repository's own build script builds for the O(N^2) method. Same compiler and options; the source path is prefixed with its folder and the output is AllPairs_N2/BarnzNhutt_optimal instead of a.out (see _targets_note). HIP command by the shared rule: hipcc -x hip with the same arguments."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "cudanlogn",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "DynamicPar_NlogN/cudanlogn.cu"
+          ],
+          "executable": "DynamicPar_NlogN/cudanlogn",
+          "cuda_argv": [
+            "nvcc",
+            "-std=c++11",
+            "-rdc=true",
+            "-arch=sm_35",
+            "-o",
+            "DynamicPar_NlogN/cudanlogn",
+            "DynamicPar_NlogN/cudanlogn.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-std=c++11",
+            "-fgpu-rdc",
+            "-o",
+            "DynamicPar_NlogN/cudanlogn",
+            "DynamicPar_NlogN/cudanlogn.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: DynamicPar_NlogN/build.bash: 'nvcc -std=c++11 -rdc=true -arch=sm_35 cudanlogn.cu' (output a.out). The program the repository's own build script builds for the O(N log N) Barnes-Hut method; one translation unit that #includes cudaBhtree.cu and cudaOctant.cu. Same compiler and options; the source path is prefixed with its folder and the output is DynamicPar_NlogN/cudanlogn instead of a.out. The HIP command is stated rather than derived, because a bare 'hipcc -x hip' prefix would pass the two nvcc-only options on unchanged: it is what the production flag policy (backend.agent.build_flags.sanitize) makes of the same command, '-rdc=true' mapped to '-fgpu-rdc' (rule nvcc_rdc) and '-arch=sm_35' removed (rule cuda_arch: a compute capability has no HIP equivalent). The CUDA command is kept as written: CUDA 12 and later no longer accept sm_35, so a CUDA reference build needs an older toolkit or a different -arch (recorded as an upstream build-script obsolescence; smoke mode builds no CUDA reference). Mandatory although HIP has no dynamic parallelism: it is half of what the repository's build scripts produce, and leaving it out because it is hard to migrate would bias the build verdict in every arm's favour."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "BarnzNhutt_tiled",
+          "mandatory": false,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "AllPairs_N2/BarnzNhutt_tiled.cu"
+          ],
+          "executable": "AllPairs_N2/BarnzNhutt_tiled",
+          "cuda_argv": [
+            "nvcc",
+            "AllPairs_N2/BarnzNhutt_tiled.cu",
+            "-std=c++11",
+            "-o",
+            "AllPairs_N2/BarnzNhutt_tiled"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "AllPairs_N2/BarnzNhutt_tiled.cu",
+            "-std=c++11",
+            "-o",
+            "AllPairs_N2/BarnzNhutt_tiled"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Self-contained AllPairs program (shared-memory tiled force kernel, float4 layout). Listed in the README, built by no script. Built with the options of AllPairs_N2/build.bash and recorded as an optional target: it does not decide the build verdict."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "BarnzNhutt_n2threads",
+          "mandatory": false,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "AllPairs_N2/BarnzNhutt_n2threads.cu"
+          ],
+          "executable": "AllPairs_N2/BarnzNhutt_n2threads",
+          "cuda_argv": [
+            "nvcc",
+            "AllPairs_N2/BarnzNhutt_n2threads.cu",
+            "-std=c++11",
+            "-o",
+            "AllPairs_N2/BarnzNhutt_n2threads"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "AllPairs_N2/BarnzNhutt_n2threads.cu",
+            "-std=c++11",
+            "-o",
+            "AllPairs_N2/BarnzNhutt_n2threads"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Self-contained AllPairs program (one thread per body pair, atomicAdd accumulation). Listed in the README, built by no script. Built with the options of AllPairs_N2/build.bash and recorded as an optional target. It is build-only, with no smoke test, because of an upstream defect (see _tests_note): its launch of 1024 x 1024 blocks of 1024 threads with three float atomicAdds per thread, repeated for 1999 steps, is far beyond a smoke-sized run (with no run limit it would occupy the GPU for an impractically long time), and its pair index does not cover the pairs it is meant to."
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "DynamicPar_NlogN/cudaBhtree.cu",
+        "DynamicPar_NlogN/cudaOctant.cu"
+      ],
+      "sha256": "0b0a9d155a77b0d3adb1f3f279336f2ada06622da5018b753eb5deba03f647d4"
+    },
+    "tests": [
+      {
+        "name": "BarnzNhutt_optimal_default",
+        "target": "BarnzNhutt_optimal",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      },
+      {
+        "name": "cudanlogn_default",
+        "target": "cudanlogn",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      },
+      {
+        "name": "BarnzNhutt_tiled_default",
+        "target": "BarnzNhutt_tiled",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "f33d8aff9615f38ccc922dc066f03fe6f304f9809f0f355e24250f54f4b19896"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

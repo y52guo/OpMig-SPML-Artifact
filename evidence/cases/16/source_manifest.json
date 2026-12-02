@@ -1,0 +1,30 @@
+{
+  "github_url": "https://github.com/nosferalatu/SimpleGPUHashTable",
+  "commit": "d3f5b74f3176f40120cd5dc61a8d4811302eb829",
+  "repo_id": "19_SimpleGPUHashTable",
+  "zip": "19_SimpleGPUHashTable.zip",
+  "zip_sha256": "9cdb4857b090ce46b858886cd0c0e468e2f7f6afc2d085cbbb0f39f179a36687",
+  "tests": [
+    {
+      "name": "finite_gpu_hashtable",
+      "target": "test",
+      "arguments": [
+        "{output}"
+      ],
+      "columns": 2,
+      "id_columns": [
+        0
+      ],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "stdout_contains": "BOUNDX_FINITE_GPU_PASS"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/19_hashtable.cpp",
+      "source": "../smoke_harnesses/v1/19_hashtable.cpp",
+      "sha256": "a38a4ae5e25a22ad054903afd7885c56d5b802077442fde0377119171f4f3892"
+    }
+  ]
+}

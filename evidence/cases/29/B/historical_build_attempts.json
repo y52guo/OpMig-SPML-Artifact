@@ -1,0 +1,30 @@
+[
+  {
+    "target": "imgui_lib",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse012-ab-eval-gnu-host-20261026T192703-ad3cf3.reuse012_cuda_fluids.direct.imgui_lib.b1-0fb0870ef1af",
+    "command": "hipcc --emit-static-lib -x c++ -std=c++17 -O2 -fPIC -I[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/include -I.boundx_paper/harness/vendor/imgui -I.boundx_paper/harness/vendor/imgui/backends -Isrc .boundx_paper/harness/vendor/imgui/imgui.cpp .boundx_paper/harness/vendor/imgui/imgui_draw.cpp .boundx_paper/harness/vendor/imgui/imgui_tables.cpp .boundx_paper/harness/vendor/imgui/imgui_widgets.cpp .boundx_paper/harness/vendor/imgui/backends/imgui_impl_glfw.cpp .boundx_paper/harness/vendor/imgui/backends/imgui_impl_opengl3.cpp -o build/libimgui_lib.a",
+    "returncode": 0,
+    "elapsed_ms": 10189,
+    "at": "2026-10-26T11:27:33+00:00"
+  },
+  {
+    "target": "fluid",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse012-ab-eval-gnu-host-20261026T192703-ad3cf3.reuse012_cuda_fluids.direct.fluid.b1-c5269c360b3b",
+    "command": "hipcc -D__HIP_PLATFORM_AMD__ --gpu-max-threads-per-block=1024 -nostdinc++ -isystem /usr/include/c++/11 -isystem /usr/include/x86_64-linux-gnu/c++/11 -isystem /usr/include/c++/11/backward -std=c++17 -O2 -include cstddef -I[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/include -I.boundx_paper/harness/vendor/imgui -I.boundx_paper/harness/vendor/imgui/backends -Isrc -x none build/paper_main_host.o -x hip src/fluid.cu -x none build/libimgui_lib.a -L[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/lib/x86_64-linux-gnu -lglfw -lGLEW -lGL -ldl -lpthread -Wl,-rpath,[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/lib/x86_64-linux-gnu -o build/fluid",
+    "returncode": 0,
+    "elapsed_ms": 5194,
+    "at": "2026-10-26T11:27:45+00:00"
+  }
+]

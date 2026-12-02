@@ -1,0 +1,71 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419_smoke
+command=["[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1/clip"]
+[1;34m[Info] [0mReading input parameters...
+case = drop
+finalStep = 2
+outputInterval = 1
+checkpointInterval = 100
+checkpointCopy = 0
+reportInterval = 1
+N = [64, 256, 1]
+referenceLength = 20
+interfaceWidth = 4
+gravity = [0, -1e-06, 0]
+mobility = 0.02
+muRatio = 10
+rhoRatio = 100
+We = 10
+Re = 100
+[1;32m[Success] [0mInput parameters loaded successfully.
+[1;34m[Info] [0mReading geometries...
+
+Parsed Geometries:
+  Geometry 0:
+    Type: Circle
+    ID: 0
+    Center: [32, 192, 0]
+    Radius: 10
+    Length: [0, 0, 0]
+    Amplitude: 0
+
+[1;32m[Success] [0mSuccessfully read 1 geometries.
+
+Parsed Boundary Conditions:
+  Block 0:
+    Side: x-
+    Type: periodic
+    Value: [0, 0, 0]
+    Refinement: false
+
+  Block 1:
+    Side: x+
+    Type: periodic
+    Value: [0, 0, 0]
+    Refinement: false
+
+  Block 2:
+    Side: y-
+    Type: wall
+    Value: [0, 0, 0]
+    Refinement: false
+
+  Block 3:
+    Side: y+
+    Type: wall
+    Value: [0, 0, 0]
+    Refinement: false
+
+[1;32m[Success] [0mDevice vectors are allocated successfully.
+[1;32m[Success] [0mHost vectors are allocated successfully.
+[1;34m[Info] [0m
+===================== Solver Status =====================
+Step        : 1
+Sum(c)      : 324.494
+Domain Size : 17028
+---------------------------------------------------------
+[1;34m[Info] [0m
+===================== Solver Status =====================
+Step        : 2
+Sum(c)      : 324.494
+Domain Size : 17028
+---------------------------------------------------------

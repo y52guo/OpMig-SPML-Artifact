@@ -1,0 +1,10 @@
+===== exhaustive_10_bodies (exhaustive_cuda) =====
+cmd: ./build/exhaustive-cuda tests/10_bodies.csv 0 0.02 0.01 .boundx_paper/out/exhaustive_10_bodies.out 1 128
+ran: True exit: 0 elapsed_ms: 221
+----- stdout -----
+Start: 0.000000, end: 0.020000, delta time: 0.010000, time steps: 2, ents: 10
+Completed. Output file: .boundx_paper/out/exhaustive_10_bodies.out
+Elapsed wall time: 0.141851 s
+
+----- stderr -----
+

@@ -1,0 +1,16 @@
+[
+  {
+    "target": "integrator2test3D",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench33-throughput-v1-20261023T100628-5f5b22.33_integrator2.hipify.integrator2test3D.b1-70a9910680e0",
+    "command": "hipcc -x hip -std=c++17 -O3 -DUSE_CUDA -fgpu-rdc -Isrc -Isrc/common -Isrc/evaluators -o build/integrator2test3D src/Mesh3d.cu src/NumericalIntegrator3d.cu src/common/cuda_helper.cu src/common/cuda_math.cu src/evaluators/evaluator3d.cu src/evaluators/evaluatorJ3DK.cu tests/integrator3D/main.cu",
+    "returncode": 1,
+    "elapsed_ms": 2258,
+    "at": "2026-10-23T02:08:46+00:00"
+  }
+]

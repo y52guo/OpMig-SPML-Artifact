@@ -1,0 +1,16 @@
+[
+  {
+    "target": "run_fluid",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse025-abonly-20261026T183314-e074ba.reuse025_Fat_Clouds.hipify.run_fluid.b1-d514062fa0ea",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -std=c++11 -O2 fluid.cu -o build/run_fluid",
+    "returncode": 1,
+    "elapsed_ms": 1650,
+    "at": "2026-10-26T10:45:04+00:00"
+  }
+]

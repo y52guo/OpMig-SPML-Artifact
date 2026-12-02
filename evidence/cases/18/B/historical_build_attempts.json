@@ -1,0 +1,16 @@
+[
+  {
+    "target": "SPH_CUDA",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench23-throughput-v1-20261023T180242-cc0831.23_SPH-CUDA.direct.SPH_CUDA.b1-703a248c7e8e",
+    "command": "hipcc -x hip -std=c++20 -Iinclude -I.boundx_paper/harness/deps/raylib/include -fgpu-rdc -o build/SPH_CUDA src/kernels.cu src/main.cu src/renderer.cu .boundx_paper/harness/deps/raylib/lib/libraylib.a -ldl -lpthread -lm -lrt -L.boundx_paper/harness/deps/raylib/lib -lGL -lX11",
+    "returncode": 1,
+    "elapsed_ms": 5510,
+    "at": "2026-10-23T10:06:10+00:00"
+  }
+]

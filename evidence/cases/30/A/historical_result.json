@@ -1,0 +1,132 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "reuse018-abonly-20261026T181047-4b3ea1",
+  "sample_id": "reuse018_gpuRIR",
+  "repo_id": "reuse018_gpuRIR",
+  "condition": "hipify",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "31b15d2c7f0bfd2ed1dc3b33fc2d8738b1257682ed001dd7d7fb768b06bbe93c",
+  "manifest_sha256": "82928af41a0acc62c1238bb9fa1a5550dce463d4a6d813c1a52a1b4ee0e474cc",
+  "inventory_sha256": "647207bb5077850be9a7300ef064b169874d5a9e1a18ade9080d207a1d39c76e",
+  "plan_sha256": "2e3aa718902d0846f385f7f10806a4aefe92c3580b2ca988f8b1ea498828b468",
+  "tests_sha256": "a64c5430b1e67b9a309bf59b9c3c279de9ec7810781875b1ac797aae07e1d7bb",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": null,
+  "temperature": null,
+  "max_tokens": null,
+  "prompt_template_sha256": null,
+  "hipify_methods": [
+    "hipify-remote"
+  ],
+  "cuda_files": [
+    "src/gpuRIR_cuda.cu"
+  ],
+  "targets": [
+    {
+      "target": "gpuRIRcu",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "reuse018-abonly-20261026T181047-4b3ea1.reuse018_gpuRIR.hipify.gpuRIRcu.b1-bf4d02159779",
+      "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -std=c++14 -O2 -fPIC -D_FORCE_INLINES --emit-static-lib src/gpuRIR_cuda.cu -o build/libgpuRIRcu.a",
+      "returncode": 1,
+      "elapsed_ms": 1372,
+      "at": "2026-10-26T10:11:20+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/gpuRIR_cuda.cu"
+      ],
+      "executable": "build/libgpuRIRcu.a",
+      "hip_command": [
+        "hipcc",
+        "--gpu-max-threads-per-block=1024",
+        "-x",
+        "hip",
+        "-std=c++14",
+        "-O2",
+        "-fPIC",
+        "-D_FORCE_INLINES",
+        "--emit-static-lib",
+        "src/gpuRIR_cuda.cu",
+        "-o",
+        "build/libgpuRIRcu.a"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "gpuRIR_bind",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "reuse018-abonly-20261026T181047-4b3ea1.reuse018_gpuRIR.hipify.gpuRIR_bind.b1-6f13b3c516c5",
+      "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -std=c++14 -O2 -fPIC -D_FORCE_INLINES --emit-static-lib src/gpuRIR_cuda.cu -o build/libgpuRIRcu.a",
+      "returncode": 1,
+      "elapsed_ms": 1698,
+      "at": "2026-10-26T10:11:22+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/python_bind.cpp",
+        "src/gpuRIR_cuda.cu",
+        ".boundx_paper/harness/gpu_rir_launcher.cpp"
+      ],
+      "executable": "build/gpuRIR_smoke",
+      "hip_command": [
+        "g++",
+        "-std=c++14",
+        "-O2",
+        ".boundx_paper/harness/gpu_rir_launcher.cpp",
+        "-o",
+        "build/gpuRIR_smoke"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_FAIL",
+  "mandatory_targets": [
+    "gpuRIRcu",
+    "gpuRIR_bind"
+  ],
+  "tests": [
+    {
+      "name": "finite_gpu_RIR",
+      "target": "gpuRIR_bind",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    }
+  ],
+  "functional_verdict": "NOT_RUN",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": "compile",
+  "failure_class": "COMPILE_ERROR",
+  "failure_detail": "mandatory target gpuRIRcu did not build",
+  "started_at": "2026-10-26T10:10:49+00:00",
+  "finished_at": "2026-10-26T10:11:24+00:00",
+  "duration_seconds": 35.002,
+  "candidate_zip_sha256": "fa7ce4fe9f4c9c8eb91940eabe234a84398634a446bf80d653f979b9a7281e09",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 0,
+  "optional_targets_built": 0
+}

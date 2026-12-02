@@ -1,0 +1,44 @@
+[
+  {
+    "target": "barneshut_cuda",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot08-smoke-01.08_N-Body-simulation.hipify.barneshut_cuda.b1-a5920905d844",
+    "command": "hipcc -x hip -o build/barnes-hut-cuda cuda/barnes-hut.cu -lm",
+    "returncode": 1,
+    "elapsed_ms": 1082,
+    "at": "2026-10-10T08:38:59+00:00"
+  },
+  {
+    "target": "exhaustive_cuda",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot08-smoke-01.08_N-Body-simulation.hipify.exhaustive_cuda.b1-5ab47593043f",
+    "command": "hipcc -DRESULTS -x hip -o build/exhaustive-cuda cuda/exhaustive.cu -lm",
+    "returncode": 0,
+    "elapsed_ms": 3270,
+    "at": "2026-10-10T08:39:04+00:00"
+  },
+  {
+    "target": "get_devices",
+    "mandatory": false,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot08-smoke-01.08_N-Body-simulation.hipify.get_devices.b1-d6ffd91a2b53",
+    "command": "hipcc -x hip -o build/get_devices common/get_devices.cu",
+    "returncode": 1,
+    "elapsed_ms": 976,
+    "at": "2026-10-10T08:39:11+00:00"
+  }
+]

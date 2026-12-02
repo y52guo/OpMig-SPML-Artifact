@@ -1,0 +1,114 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "pilot03-smoke-02",
+  "sample_id": "03_cuda-lbm-couette-benchmark",
+  "repo_id": "03_cuda-lbm-couette-benchmark",
+  "condition": "hipify",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "469de3ec6ede7fdf9769bb86a33d4a6d570c44964d375ca90431e51d1c51f579",
+  "manifest_sha256": "78683e9a4c9d5d9a24822712c1a0c3071ac1c4b5e9489ebc68749b160057ce44",
+  "inventory_sha256": "ab8ca440d94277ffaf668004138f7a2df0b55d4368541608edd2d131b8b33c3b",
+  "plan_sha256": "c67bb95a0b09db7af60eb50900c061c4ac1a3c7d029cb70d4b8e02bcae2034e1",
+  "tests_sha256": "01321d91e62982d43e4dbf66238eed496f1705232f3f93ef8f5206eb1059a0ee",
+  "git_commit": "4f7f6bb4983dc4b1aa3f31929d2de889455e15d9",
+  "model": null,
+  "temperature": null,
+  "max_tokens": null,
+  "prompt_template_sha256": null,
+  "hipify_methods": [
+    "hipify-remote"
+  ],
+  "cuda_files": [
+    "src/lbm_couette_cuda.cu"
+  ],
+  "targets": [
+    {
+      "target": "lbm_couette_cuda",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot03-smoke-02.03_cuda-lbm-couette-benchmark.hipify.lbm_couette_cuda.b1-924de1c9dccd",
+      "command": "hipcc -x hip src/lbm_couette_cuda.cu -o lbm_couette_cuda.exe",
+      "returncode": 0,
+      "elapsed_ms": 3948,
+      "at": "2026-10-12T03:07:31+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/lbm_couette_cuda.cu"
+      ],
+      "executable": "lbm_couette_cuda.exe",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "src/lbm_couette_cuda.cu",
+        "-o",
+        "lbm_couette_cuda.exe"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_PASS",
+  "mandatory_targets": [
+    "lbm_couette_cuda"
+  ],
+  "tests": [
+    {
+      "name": "small_81x41_5000",
+      "target": "lbm_couette_cuda",
+      "mandatory_target": true,
+      "arguments": [
+        "81",
+        "41",
+        "5000",
+        "0.05",
+        "1.0"
+      ],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_output_file",
+      "detail": "exit code 0; output file results/profile_cuda.csv has 42 rows (843 bytes); values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 612,
+      "output_files_checked": [
+        {
+          "path": "results/profile_cuda.csv",
+          "status": "OK",
+          "rows": 42
+        }
+      ],
+      "output_file": "results/profile_cuda.csv",
+      "output_sha256": "247df198baa4b40e1b1034f83c11f403be07795530c97dfd88b0b55e3fe72659",
+      "output_bytes": 843,
+      "output_rows": 42
+    }
+  ],
+  "functional_verdict": "SMOKE_PASS",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": null,
+  "failure_class": null,
+  "failure_detail": null,
+  "started_at": "2026-10-12T03:07:21+00:00",
+  "finished_at": "2026-10-12T03:07:35+00:00",
+  "duration_seconds": 14.376,
+  "candidate_zip_sha256": "e3d63d23486966c7a6fbe0b4110bbc14a75abf5132c0755d8d18e0c66315bff5",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 1,
+  "optional_targets_built": 0
+}

@@ -1,0 +1,35 @@
+===== nbody_release_gpu_smoke (nbody_release) =====
+cmd: ./build/nbody_release 1 1 0.999998 0.005 0.01 2.0 3 256
+ran: True exit: 0 elapsed_ms: 196
+----- stdout -----
+At step 3 kernel time is 0.097052 and mean is 0.097052 and stddev is: 0
+
+----- stderr -----
+
+
+===== nbody_debug_gpu_smoke (nbody_debug) =====
+cmd: ./build/nbody_debug 1 1 0.999998 0.005 0.01 2.0 3 256
+ran: True exit: 0 elapsed_ms: 246
+----- stdout -----
+At step 3 kernel time is 5.14689 and mean is 5.14689 and stddev is: 0
+
+----- stderr -----
+
+
+===== verify_release_gpu_smoke (verify_release) =====
+cmd: ./build/verify_release
+ran: True exit: 0 elapsed_ms: 210
+----- stdout -----
+NBODY_ORIGINAL_GPU_STATE_PASS particles=256 steps=3 delta=45.17306566
+
+----- stderr -----
+
+
+===== verify_debug_gpu_smoke (verify_debug) =====
+cmd: ./build/verify_debug
+ran: True exit: 0 elapsed_ms: 246
+----- stdout -----
+NBODY_ORIGINAL_GPU_STATE_PASS particles=256 steps=3 delta=45.17306715
+
+----- stderr -----
+

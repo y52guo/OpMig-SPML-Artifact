@@ -1,0 +1,58 @@
+[
+  {
+    "target": "SPH_CUDA",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench23-throughput-v1-20261023T180242-cc0831.23_SPH-CUDA.rag-repair.SPH_CUDA.b1-4d570f366330",
+    "command": "hipcc -x hip -std=c++20 -Iinclude -I.boundx_paper/harness/deps/raylib/include -fgpu-rdc -o build/SPH_CUDA src/kernels.cu src/main.cu src/renderer.cu .boundx_paper/harness/deps/raylib/lib/libraylib.a -ldl -lpthread -lm -lrt -L.boundx_paper/harness/deps/raylib/lib -lGL -lX11",
+    "returncode": 1,
+    "elapsed_ms": 5670,
+    "at": "2026-10-23T10:13:42+00:00"
+  },
+  {
+    "target": "SPH_CUDA",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 2,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench23-throughput-v1-20261023T180242-cc0831.23_SPH-CUDA.rag-repair.SPH_CUDA.b2-eea3caa8d561",
+    "command": "hipcc -x hip -std=c++20 -Iinclude -I.boundx_paper/harness/deps/raylib/include -fgpu-rdc -o build/SPH_CUDA src/kernels.cu src/main.cu src/renderer.cu .boundx_paper/harness/deps/raylib/lib/libraylib.a -ldl -lpthread -lm -lrt -L.boundx_paper/harness/deps/raylib/lib -lGL -lX11",
+    "returncode": 1,
+    "elapsed_ms": 4282,
+    "at": "2026-10-23T10:16:17+00:00"
+  },
+  {
+    "target": "SPH_CUDA",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 3,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench23-throughput-v1-20261023T180242-cc0831.23_SPH-CUDA.rag-repair.SPH_CUDA.b3-f6c10fcfbe33",
+    "command": "hipcc -x hip -std=c++20 -Iinclude -I.boundx_paper/harness/deps/raylib/include -fgpu-rdc -o build/SPH_CUDA src/kernels.cu src/main.cu src/renderer.cu .boundx_paper/harness/deps/raylib/lib/libraylib.a -ldl -lpthread -lm -lrt -L.boundx_paper/harness/deps/raylib/lib -lGL -lX11",
+    "returncode": 1,
+    "elapsed_ms": 5815,
+    "at": "2026-10-23T10:18:31+00:00"
+  },
+  {
+    "target": "SPH_CUDA",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 4,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench23-throughput-v1-20261023T180242-cc0831.23_SPH-CUDA.rag-repair.SPH_CUDA.b4-365e5d60115c",
+    "command": "hipcc -x hip -std=c++20 -Iinclude -I.boundx_paper/harness/deps/raylib/include -fgpu-rdc -o build/SPH_CUDA src/kernels.cu src/main.cu src/renderer.cu .boundx_paper/harness/deps/raylib/lib/libraylib.a -ldl -lpthread -lm -lrt -L.boundx_paper/harness/deps/raylib/lib -lGL -lX11",
+    "returncode": 1,
+    "elapsed_ms": 5475,
+    "at": "2026-10-23T10:22:11+00:00"
+  }
+]

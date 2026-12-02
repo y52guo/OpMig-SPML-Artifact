@@ -1,0 +1,255 @@
+{
+  "run_id": "reuse045-abonly-20261026T165914-d7fda3",
+  "created_at": "2026-10-26T08:59:15+00:00",
+  "conditions": [
+    "hipify",
+    "direct"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "reuse045_SMFFT",
+    "zip_sha256": "a96a76c26444eb828afa2a64a78dcad8875fbf007180487c2bba018c7c60e54a",
+    "manifest_sha256": "98a76974adbf5ca0da7d2d51e650279058244bbe84a242635652ffc7da1e0264",
+    "inventory_sha256": "d056b40829447438bca23221e4d2c903f049612fc9a17df052ae7652bf58acff",
+    "file_count": 21,
+    "cuda_files": [
+      "SMFFT_CooleyTukey_C2C/FFT-GPU-32bit.cu",
+      "SMFFT_CooleyTukey_C2C/FFT.c",
+      "SMFFT_CooleyTukey_C2C/timer.h",
+      "SMFFT_CooleyTukey_C2C/utils_cuda.h",
+      "SMFFT_Stockham_C2C/FFT-GPU-32bit-Stockham.cu",
+      "SMFFT_Stockham_C2C/FFT.c",
+      "SMFFT_Stockham_C2C/timer.h",
+      "SMFFT_Stockham_C2C/utils_cuda.h",
+      "SMFFT_Stockham_R2C_C2R/FFT-GPU-32bit-Stockham.cu",
+      "SMFFT_Stockham_R2C_C2R/FFT.c",
+      "SMFFT_Stockham_R2C_C2R/timer.h",
+      "SMFFT_Stockham_R2C_C2R/utils_cuda.h"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "fft_cooleytukey_c2c",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "SMFFT_CooleyTukey_C2C/FFT.c",
+            "SMFFT_CooleyTukey_C2C/FFT-GPU-32bit.cu"
+          ],
+          "executable": "build/fft_cooleytukey_c2c",
+          "cuda_argv": [
+            "nvcc",
+            "-x",
+            "cu",
+            "-arch=sm_70",
+            "-O2",
+            "--use_fast_math",
+            "-std=c++17",
+            "-DTESTING",
+            "-ISMFFT_CooleyTukey_C2C",
+            "SMFFT_CooleyTukey_C2C/FFT.c",
+            "SMFFT_CooleyTukey_C2C/FFT-GPU-32bit.cu",
+            "-lcufft",
+            "-lcuda",
+            "-o",
+            "build/fft_cooleytukey_c2c"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "--gpu-max-threads-per-block=1024",
+            "-x",
+            "hip",
+            "-O2",
+            "-std=c++17",
+            "-DTESTING",
+            "-ISMFFT_CooleyTukey_C2C",
+            "SMFFT_CooleyTukey_C2C/FFT.c",
+            "SMFFT_CooleyTukey_C2C/FFT-GPU-32bit.cu",
+            "-lhipfft",
+            "-o",
+            "build/fft_cooleytukey_c2c"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Original mandatory FFT executable and corresponding unmodified custom GPU implementation plus cuFFT reference"
+          ],
+          "staged": {}
+        },
+        {
+          "name": "fft_stockham_c2c",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "SMFFT_Stockham_C2C/FFT.c",
+            "SMFFT_Stockham_C2C/FFT-GPU-32bit-Stockham.cu"
+          ],
+          "executable": "build/fft_stockham_c2c",
+          "cuda_argv": [
+            "nvcc",
+            "-x",
+            "cu",
+            "-arch=sm_70",
+            "-O2",
+            "--use_fast_math",
+            "-std=c++17",
+            "-DTESTING",
+            "-ISMFFT_Stockham_C2C",
+            "SMFFT_Stockham_C2C/FFT.c",
+            "SMFFT_Stockham_C2C/FFT-GPU-32bit-Stockham.cu",
+            "-lcufft",
+            "-lcuda",
+            "-o",
+            "build/fft_stockham_c2c"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "--gpu-max-threads-per-block=1024",
+            "-x",
+            "hip",
+            "-O2",
+            "-std=c++17",
+            "-DTESTING",
+            "-ISMFFT_Stockham_C2C",
+            "SMFFT_Stockham_C2C/FFT.c",
+            "SMFFT_Stockham_C2C/FFT-GPU-32bit-Stockham.cu",
+            "-lhipfft",
+            "-o",
+            "build/fft_stockham_c2c"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Original mandatory FFT executable and corresponding unmodified custom GPU implementation plus cuFFT reference"
+          ],
+          "staged": {}
+        },
+        {
+          "name": "fft_stockham_r2c_c2r",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "SMFFT_Stockham_R2C_C2R/FFT.c",
+            "SMFFT_Stockham_R2C_C2R/FFT-GPU-32bit-Stockham.cu"
+          ],
+          "executable": "build/fft_stockham_r2c_c2r",
+          "cuda_argv": [
+            "nvcc",
+            "-x",
+            "cu",
+            "-arch=sm_70",
+            "-O2",
+            "--use_fast_math",
+            "-std=c++17",
+            "-DTESTING",
+            "-ISMFFT_Stockham_R2C_C2R",
+            "SMFFT_Stockham_R2C_C2R/FFT.c",
+            "SMFFT_Stockham_R2C_C2R/FFT-GPU-32bit-Stockham.cu",
+            "-lcufft",
+            "-lcuda",
+            "-o",
+            "build/fft_stockham_r2c_c2r"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "--gpu-max-threads-per-block=1024",
+            "-x",
+            "hip",
+            "-O2",
+            "-std=c++17",
+            "-DTESTING",
+            "-ISMFFT_Stockham_R2C_C2R",
+            "SMFFT_Stockham_R2C_C2R/FFT.c",
+            "SMFFT_Stockham_R2C_C2R/FFT-GPU-32bit-Stockham.cu",
+            "-lhipfft",
+            "-o",
+            "build/fft_stockham_r2c_c2r"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Original mandatory FFT executable and corresponding unmodified custom GPU implementation plus cuFFT reference"
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "SMFFT_CooleyTukey_C2C/timer.h",
+        "SMFFT_CooleyTukey_C2C/utils_cuda.h",
+        "SMFFT_Stockham_C2C/timer.h",
+        "SMFFT_Stockham_C2C/utils_cuda.h",
+        "SMFFT_Stockham_R2C_C2R/timer.h",
+        "SMFFT_Stockham_R2C_C2R/utils_cuda.h"
+      ],
+      "sha256": "08263105ac7fb2de3e52adc49b9de047367ee0a8b37d46f610046f9a8850e778"
+    },
+    "tests": [
+      {
+        "name": "fft_cooleytukey_c2c_checked",
+        "target": "fft_cooleytukey_c2c",
+        "arguments": [
+          "256",
+          "100",
+          "1",
+          "0",
+          "1"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      },
+      {
+        "name": "fft_stockham_c2c_checked",
+        "target": "fft_stockham_c2c",
+        "arguments": [
+          "256",
+          "100",
+          "1"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      },
+      {
+        "name": "fft_stockham_r2c_c2r_checked",
+        "target": "fft_stockham_r2c_c2r",
+        "arguments": [
+          "512",
+          "100",
+          "1"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "cea946826d8154275e8983147b2a564c2e04a21163e0e0619606b9950ed1f09d"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

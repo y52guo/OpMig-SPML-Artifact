@@ -1,0 +1,278 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "pilot07-smoke-01",
+  "sample_id": "07_CUDA-3D-poisson-solver",
+  "repo_id": "07_CUDA-3D-poisson-solver",
+  "condition": "hipify",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "b2dd4a4c70072c2f261c23864fbf304479ec740387421a771dedc68755f167bb",
+  "manifest_sha256": "bd3f7390c7398599b8a16959c66e0913e41f5c299630cd38b67f91c87c427beb",
+  "inventory_sha256": "facac97e4ad78e8919e8230d5cdc59fd051e96ec42d45480d3ac6f5743c7f1dc",
+  "plan_sha256": "39171489b223bef08e493e2577a3f45b84d603195ffb3d9d7cbafcd9f06b3d15",
+  "tests_sha256": "0f660a243cda7761fc4a407d7ec92613f9a1bd068f4083e0edce8766b07c1d99",
+  "git_commit": "0092b89133cb2a2d92cce2ff5423eef2e23d6966",
+  "model": null,
+  "temperature": null,
+  "max_tokens": null,
+  "prompt_template_sha256": null,
+  "hipify_methods": [
+    "hipify-remote"
+  ],
+  "cuda_files": [
+    "src/poisson_cuda_gs_rb.cu",
+    "src/poisson_cuda_gs_rb_float.cu",
+    "src/poisson_cuda_jacobi.cu",
+    "src/poisson_cuda_jacobi_float.cu",
+    "src/poisson_cuda_jacobi_share.cu"
+  ],
+  "targets": [
+    {
+      "target": "cuda_jacobi_exec",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot07-smoke-01.07_CUDA-3D-poisson-solver.hipify.cuda_jacobi_exec.b1-228edb604f06",
+      "command": "hipcc -x hip -o cuda_jacobi_exec src/poisson_cuda_jacobi.cu",
+      "returncode": 0,
+      "elapsed_ms": 3328,
+      "at": "2026-10-13T06:16:52+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/poisson_cuda_jacobi.cu"
+      ],
+      "executable": "cuda_jacobi_exec",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "cuda_jacobi_exec",
+        "src/poisson_cuda_jacobi.cu"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "cuda_gs_rb_exec",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot07-smoke-01.07_CUDA-3D-poisson-solver.hipify.cuda_gs_rb_exec.b1-78fb5839214d",
+      "command": "hipcc -x hip -o cuda_gs_rb_exec src/poisson_cuda_gs_rb.cu",
+      "returncode": 0,
+      "elapsed_ms": 3438,
+      "at": "2026-10-13T06:16:55+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/poisson_cuda_gs_rb.cu"
+      ],
+      "executable": "cuda_gs_rb_exec",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "cuda_gs_rb_exec",
+        "src/poisson_cuda_gs_rb.cu"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "cuda_jacobi_float_exec",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot07-smoke-01.07_CUDA-3D-poisson-solver.hipify.cuda_jacobi_float_exec.b1-6e6c26eb16ef",
+      "command": "hipcc -x hip -o cuda_jacobi_float_exec src/poisson_cuda_jacobi_float.cu",
+      "returncode": 0,
+      "elapsed_ms": 3459,
+      "at": "2026-10-13T06:16:59+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/poisson_cuda_jacobi_float.cu"
+      ],
+      "executable": "cuda_jacobi_float_exec",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "cuda_jacobi_float_exec",
+        "src/poisson_cuda_jacobi_float.cu"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "cuda_gs_rb_float_exec",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot07-smoke-01.07_CUDA-3D-poisson-solver.hipify.cuda_gs_rb_float_exec.b1-16e3c897583f",
+      "command": "hipcc -x hip -o cuda_gs_rb_float_exec src/poisson_cuda_gs_rb_float.cu",
+      "returncode": 0,
+      "elapsed_ms": 3626,
+      "at": "2026-10-13T06:17:02+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/poisson_cuda_gs_rb_float.cu"
+      ],
+      "executable": "cuda_gs_rb_float_exec",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "cuda_gs_rb_float_exec",
+        "src/poisson_cuda_gs_rb_float.cu"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "cuda_jacobi_share_exec",
+      "mandatory": false,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot07-smoke-01.07_CUDA-3D-poisson-solver.hipify.cuda_jacobi_share_exec.b1-eb09378338d6",
+      "command": "hipcc -x hip -o cuda_jacobi_share_exec src/poisson_cuda_jacobi_share.cu",
+      "returncode": 0,
+      "elapsed_ms": 3602,
+      "at": "2026-10-13T06:17:06+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/poisson_cuda_jacobi_share.cu"
+      ],
+      "executable": "cuda_jacobi_share_exec",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "cuda_jacobi_share_exec",
+        "src/poisson_cuda_jacobi_share.cu"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_PASS",
+  "mandatory_targets": [
+    "cuda_jacobi_exec",
+    "cuda_gs_rb_exec",
+    "cuda_jacobi_float_exec",
+    "cuda_gs_rb_float_exec"
+  ],
+  "tests": [
+    {
+      "name": "cuda_jacobi_default",
+      "target": "cuda_jacobi_exec",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 1878 bytes including 'relative error:'; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 23886,
+      "stdout_sha256": "ffa90e9d9d0d22448a03993e93a5c5347942d34f3ca97eae82a8c06cc201f4a0",
+      "stdout_bytes": 1878
+    },
+    {
+      "name": "cuda_gs_rb_default",
+      "target": "cuda_gs_rb_exec",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 1655 bytes including 'relative error:'; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 26191,
+      "stdout_sha256": "dbfa6d762b1ac623064d694bd695e362a07965e5e0e001bbafcbb13da04b8fdf",
+      "stdout_bytes": 1655
+    },
+    {
+      "name": "cuda_jacobi_float_default",
+      "target": "cuda_jacobi_float_exec",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 1883 bytes including 'relative error:'; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 23190,
+      "stdout_sha256": "218dbe29372cc027ff3d20c578998b18438aa335ee6e3b71c0f01b358b626a07",
+      "stdout_bytes": 1883
+    },
+    {
+      "name": "cuda_gs_rb_float_default",
+      "target": "cuda_gs_rb_float_exec",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 1665 bytes including 'relative error:'; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 23014,
+      "stdout_sha256": "b638f6c4501bcd2d4aa54b2865064690f279166ecf40911dcc00173e3fb88a2c",
+      "stdout_bytes": 1665
+    },
+    {
+      "name": "cuda_jacobi_share_default",
+      "target": "cuda_jacobi_share_exec",
+      "mandatory_target": false,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 1897 bytes including 'relative error:'; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 25753,
+      "stdout_sha256": "2099ecef9e3eeecdba2a08ee6cb9c46e6fa62a5952c84fc06535f27a311fd6b9",
+      "stdout_bytes": 1897
+    }
+  ],
+  "functional_verdict": "SMOKE_PASS",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": null,
+  "failure_class": null,
+  "failure_detail": null,
+  "started_at": "2026-10-13T06:16:07+00:00",
+  "finished_at": "2026-10-13T06:19:12+00:00",
+  "duration_seconds": 184.628,
+  "candidate_zip_sha256": "1e291b208247a5bd497d0420ed697d806e5c1c2e630c6131e8ea284dd6abdd82",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 4,
+  "optional_targets_built": 1
+}

@@ -1,0 +1,306 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/063_DIDSR_MCGPU/build_01/MCGPU
+command=["nice", "-n", "19", "make", "-j1", "HIP_TOOLCHAIN_ROOT=/public/software/compiler/dtk/dtk-22.10.1"]
+hipcc --rocm-path=/public/software/compiler/dtk/dtk-22.10.1 --offload-arch=gfx906 --offload-arch=gfx926 -O3 -ffast-math -m64 -DUSING_CUDA -DUSING_HIP  -I./ -lz -x hip MC-GPU_v1.3.cu -o MC-GPU_v1.3.x
+In file included from MC-GPU_v1.3.cu:368:
+./MC-GPU_kernel_v1.3.cu:430:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int DX = 1 + (int)(dose_ROI_x_max_CONST - dose_ROI_x_min_CONST);
+  ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:431:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int num_voxel = (int)(voxel_coord->x-dose_ROI_x_min_CONST) + ((int)(voxel_coord->y-dose_ROI_y_min_CONST))*DX + ((int)(voxel_coord->z-dose_ROI_z_min_CONST))*DX*(1 + (int)(dose_ROI_y_max_CONST-dose_ROI_y_min_CONST));
+  ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:504:5: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+    register float cos_angle = direction->x * source_data_SHARED->direction.x +
+    ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:652:5: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+    register float phi_sampled = source_data_SHARED->phi_low + ranecu(seed)*source_data_SHARED->D_phi;
+    ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:653:5: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+    register float sin_theta_sampled = sqrtf(1.0f - direction->z*direction->z);
+    ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:672:5: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+    register float direction_x_tmp = direction->x;
+    ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:673:5: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+    register float direction_y_tmp = direction->y;
+    ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1047:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int voxel_coord_x, voxel_coord_y, voxel_coord_z;
+  ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1047:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int voxel_coord_x, voxel_coord_y, voxel_coord_z;
+  ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1047:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int voxel_coord_x, voxel_coord_y, voxel_coord_z;
+  ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1209:11: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+          register int k = (i__ + j)>>1;     // >>1 == /2 
+          ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1316:8: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+       register float temp = cgco_SHARED->uico[*mat + i__*MAX_MATERIALS];
+       ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1319:10: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+         register float aux = *energy * (*energy - temp) * 2.f;
+         ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1360:9: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register float temp = cgco_SHARED->uico[*mat + i__*MAX_MATERIALS];
+        ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1363:11: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+          register float aux = (*energy) * (*energy - temp) * ((float)cdt1);
+          ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1409:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register float temp = s*ranecu(seed);
+      ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1481:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register float t, b1, b2, temp;
+      ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1481:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register float t, b1, b2, temp;
+      ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1481:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register float t, b1, b2, temp;
+      ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1481:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register float t, b1, b2, temp;
+      ^~~~~~~~~
+MC-GPU_v1.3.cu:2042:3: warning: add explicit braces to avoid dangling else [-Wdangling-else]
+  else
+  ^
+MC-GPU_v1.3.cu:2564:4: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+   register int GPU_cores = deviceProp.multiProcessorCount;    // HIP: _ConvertSMVer2Cores is not available; use multiProcessorCount as a conservative core count
+   ^~~~~~~~~
+MC-GPU_v1.3.cu:2842:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register double total_energy_pixel = energy_noScatter + energy_compton + energy_rayleigh + energy_multiscatter;   // Find and report the pixel with maximum signal
+      ^~~~~~~~~
+MC-GPU_v1.3.cu:3031:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int i, j, k, voxel=0;
+  ^~~~~~~~~
+MC-GPU_v1.3.cu:3031:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int i, j, k, voxel=0;
+  ^~~~~~~~~
+MC-GPU_v1.3.cu:3031:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int i, j, k, voxel=0;
+  ^~~~~~~~~
+MC-GPU_v1.3.cu:3031:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int i, j, k, voxel=0;
+  ^~~~~~~~~
+MC-GPU_v1.3.cu:3056:9: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register int voxel_geometry = (i+dose_ROI_x_min) + (j+dose_ROI_y_min)*voxel_data->num_voxels.x + (k+dose_ROI_z_min)*voxel_data->num_voxels.x*voxel_data->num_voxels.y;
+        ^~~~~~~~~
+MC-GPU_v1.3.cu:3057:9: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register double inv_voxel_mass = 1.0 / (voxel_mat_dens[voxel_geometry].y*voxel_volume);
+        ^~~~~~~~~
+MC-GPU_v1.3.cu:3059:9: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register int mat_number = (int)(voxel_mat_dens[voxel_geometry].x) - 1 ;  // Material number, starting at 0.
+        ^~~~~~~~~
+MC-GPU_v1.3.cu:3082:9: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register double voxel_std_dev = (((double)voxels_Edep[voxel].y) * inv_N - voxel_dose*voxel_dose) * inv_N * inv_voxel_mass;   // [sigma_Edep^2 = (<Edep^2> - <Edep>^2) / N_hist] ; [sigma_dose^2 = sigma_Edep/mass] (not using SCALE_eV for std_dev to prevent overflow)  
+        ^~~~~~~~~
+MC-GPU_v1.3.cu:3538:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int i;
+  ^~~~~~~~~
+MC-GPU_v1.3.cu:3655:4: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+   register int I;
+   ^~~~~~~~~
+33 warnings generated when compiling for gfx906.
+In file included from MC-GPU_v1.3.cu:368:
+./MC-GPU_kernel_v1.3.cu:430:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int DX = 1 + (int)(dose_ROI_x_max_CONST - dose_ROI_x_min_CONST);
+  ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:431:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int num_voxel = (int)(voxel_coord->x-dose_ROI_x_min_CONST) + ((int)(voxel_coord->y-dose_ROI_y_min_CONST))*DX + ((int)(voxel_coord->z-dose_ROI_z_min_CONST))*DX*(1 + (int)(dose_ROI_y_max_CONST-dose_ROI_y_min_CONST));
+  ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:504:5: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+    register float cos_angle = direction->x * source_data_SHARED->direction.x +
+    ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:652:5: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+    register float phi_sampled = source_data_SHARED->phi_low + ranecu(seed)*source_data_SHARED->D_phi;
+    ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:653:5: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+    register float sin_theta_sampled = sqrtf(1.0f - direction->z*direction->z);
+    ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:672:5: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+    register float direction_x_tmp = direction->x;
+    ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:673:5: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+    register float direction_y_tmp = direction->y;
+    ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1047:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int voxel_coord_x, voxel_coord_y, voxel_coord_z;
+  ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1047:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int voxel_coord_x, voxel_coord_y, voxel_coord_z;
+  ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1047:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int voxel_coord_x, voxel_coord_y, voxel_coord_z;
+  ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1209:11: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+          register int k = (i__ + j)>>1;     // >>1 == /2 
+          ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1316:8: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+       register float temp = cgco_SHARED->uico[*mat + i__*MAX_MATERIALS];
+       ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1319:10: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+         register float aux = *energy * (*energy - temp) * 2.f;
+         ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1360:9: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register float temp = cgco_SHARED->uico[*mat + i__*MAX_MATERIALS];
+        ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1363:11: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+          register float aux = (*energy) * (*energy - temp) * ((float)cdt1);
+          ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1409:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register float temp = s*ranecu(seed);
+      ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1481:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register float t, b1, b2, temp;
+      ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1481:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register float t, b1, b2, temp;
+      ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1481:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register float t, b1, b2, temp;
+      ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1481:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register float t, b1, b2, temp;
+      ^~~~~~~~~
+MC-GPU_v1.3.cu:2042:3: warning: add explicit braces to avoid dangling else [-Wdangling-else]
+  else
+  ^
+MC-GPU_v1.3.cu:2564:4: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+   register int GPU_cores = deviceProp.multiProcessorCount;    // HIP: _ConvertSMVer2Cores is not available; use multiProcessorCount as a conservative core count
+   ^~~~~~~~~
+MC-GPU_v1.3.cu:2842:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register double total_energy_pixel = energy_noScatter + energy_compton + energy_rayleigh + energy_multiscatter;   // Find and report the pixel with maximum signal
+      ^~~~~~~~~
+MC-GPU_v1.3.cu:3031:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int i, j, k, voxel=0;
+  ^~~~~~~~~
+MC-GPU_v1.3.cu:3031:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int i, j, k, voxel=0;
+  ^~~~~~~~~
+MC-GPU_v1.3.cu:3031:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int i, j, k, voxel=0;
+  ^~~~~~~~~
+MC-GPU_v1.3.cu:3031:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int i, j, k, voxel=0;
+  ^~~~~~~~~
+MC-GPU_v1.3.cu:3056:9: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register int voxel_geometry = (i+dose_ROI_x_min) + (j+dose_ROI_y_min)*voxel_data->num_voxels.x + (k+dose_ROI_z_min)*voxel_data->num_voxels.x*voxel_data->num_voxels.y;
+        ^~~~~~~~~
+MC-GPU_v1.3.cu:3057:9: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register double inv_voxel_mass = 1.0 / (voxel_mat_dens[voxel_geometry].y*voxel_volume);
+        ^~~~~~~~~
+MC-GPU_v1.3.cu:3059:9: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register int mat_number = (int)(voxel_mat_dens[voxel_geometry].x) - 1 ;  // Material number, starting at 0.
+        ^~~~~~~~~
+MC-GPU_v1.3.cu:3082:9: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register double voxel_std_dev = (((double)voxels_Edep[voxel].y) * inv_N - voxel_dose*voxel_dose) * inv_N * inv_voxel_mass;   // [sigma_Edep^2 = (<Edep^2> - <Edep>^2) / N_hist] ; [sigma_dose^2 = sigma_Edep/mass] (not using SCALE_eV for std_dev to prevent overflow)  
+        ^~~~~~~~~
+MC-GPU_v1.3.cu:3538:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int i;
+  ^~~~~~~~~
+MC-GPU_v1.3.cu:3655:4: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+   register int I;
+   ^~~~~~~~~
+33 warnings generated when compiling for gfx926.
+In file included from MC-GPU_v1.3.cu:368:
+./MC-GPU_kernel_v1.3.cu:430:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int DX = 1 + (int)(dose_ROI_x_max_CONST - dose_ROI_x_min_CONST);
+  ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:431:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int num_voxel = (int)(voxel_coord->x-dose_ROI_x_min_CONST) + ((int)(voxel_coord->y-dose_ROI_y_min_CONST))*DX + ((int)(voxel_coord->z-dose_ROI_z_min_CONST))*DX*(1 + (int)(dose_ROI_y_max_CONST-dose_ROI_y_min_CONST));
+  ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:504:5: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+    register float cos_angle = direction->x * source_data_SHARED->direction.x +
+    ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:652:5: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+    register float phi_sampled = source_data_SHARED->phi_low + ranecu(seed)*source_data_SHARED->D_phi;
+    ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:653:5: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+    register float sin_theta_sampled = sqrtf(1.0f - direction->z*direction->z);
+    ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:672:5: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+    register float direction_x_tmp = direction->x;
+    ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:673:5: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+    register float direction_y_tmp = direction->y;
+    ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1047:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int voxel_coord_x, voxel_coord_y, voxel_coord_z;
+  ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1047:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int voxel_coord_x, voxel_coord_y, voxel_coord_z;
+  ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1047:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int voxel_coord_x, voxel_coord_y, voxel_coord_z;
+  ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1209:11: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+          register int k = (i__ + j)>>1;     // >>1 == /2 
+          ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1316:8: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+       register float temp = cgco_SHARED->uico[*mat + i__*MAX_MATERIALS];
+       ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1319:10: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+         register float aux = *energy * (*energy - temp) * 2.f;
+         ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1360:9: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register float temp = cgco_SHARED->uico[*mat + i__*MAX_MATERIALS];
+        ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1363:11: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+          register float aux = (*energy) * (*energy - temp) * ((float)cdt1);
+          ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1409:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register float temp = s*ranecu(seed);
+      ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1481:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register float t, b1, b2, temp;
+      ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1481:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register float t, b1, b2, temp;
+      ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1481:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register float t, b1, b2, temp;
+      ^~~~~~~~~
+./MC-GPU_kernel_v1.3.cu:1481:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register float t, b1, b2, temp;
+      ^~~~~~~~~
+MC-GPU_v1.3.cu:2042:3: warning: add explicit braces to avoid dangling else [-Wdangling-else]
+  else
+  ^
+MC-GPU_v1.3.cu:2564:4: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+   register int GPU_cores = deviceProp.multiProcessorCount;    // HIP: _ConvertSMVer2Cores is not available; use multiProcessorCount as a conservative core count
+   ^~~~~~~~~
+MC-GPU_v1.3.cu:2842:7: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+      register double total_energy_pixel = energy_noScatter + energy_compton + energy_rayleigh + energy_multiscatter;   // Find and report the pixel with maximum signal
+      ^~~~~~~~~
+MC-GPU_v1.3.cu:3031:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int i, j, k, voxel=0;
+  ^~~~~~~~~
+MC-GPU_v1.3.cu:3031:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int i, j, k, voxel=0;
+  ^~~~~~~~~
+MC-GPU_v1.3.cu:3031:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int i, j, k, voxel=0;
+  ^~~~~~~~~
+MC-GPU_v1.3.cu:3031:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int i, j, k, voxel=0;
+  ^~~~~~~~~
+MC-GPU_v1.3.cu:3056:9: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register int voxel_geometry = (i+dose_ROI_x_min) + (j+dose_ROI_y_min)*voxel_data->num_voxels.x + (k+dose_ROI_z_min)*voxel_data->num_voxels.x*voxel_data->num_voxels.y;
+        ^~~~~~~~~
+MC-GPU_v1.3.cu:3057:9: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register double inv_voxel_mass = 1.0 / (voxel_mat_dens[voxel_geometry].y*voxel_volume);
+        ^~~~~~~~~
+MC-GPU_v1.3.cu:3059:9: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register int mat_number = (int)(voxel_mat_dens[voxel_geometry].x) - 1 ;  // Material number, starting at 0.
+        ^~~~~~~~~
+MC-GPU_v1.3.cu:3082:9: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register double voxel_std_dev = (((double)voxels_Edep[voxel].y) * inv_N - voxel_dose*voxel_dose) * inv_N * inv_voxel_mass;   // [sigma_Edep^2 = (<Edep^2> - <Edep>^2) / N_hist] ; [sigma_dose^2 = sigma_Edep/mass] (not using SCALE_eV for std_dev to prevent overflow)  
+        ^~~~~~~~~
+MC-GPU_v1.3.cu:3538:3: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+  register int i;
+  ^~~~~~~~~
+MC-GPU_v1.3.cu:3655:4: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+   register int I;
+   ^~~~~~~~~
+33 warnings generated when compiling for host.

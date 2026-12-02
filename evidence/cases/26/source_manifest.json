@@ -1,0 +1,72 @@
+{
+  "github_url": "https://github.com/derekeverett/gpu-vh",
+  "commit": "01ef2fd59f1dec92bdd83f45cb98e0aeb8056a76",
+  "repo_id": "reuse004_gpu_vh",
+  "zip": "reuse004_original_cuda.zip",
+  "zip_sha256": "98cb884cc60dd10766352c0983bd3996651e7277844c883f81077675c85d5cb4",
+  "tests": [
+    {
+      "name": "finite_GPU_hydrodynamics",
+      "target": "gpu-vh",
+      "arguments": [],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "BOUNDX_GPUVH_GPU_PASS"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/config/lattice.properties",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse004_gnu_eval_20261026T194925/assets/lattice.properties",
+      "sha256": "5fd69aecca094873bae43ae5ae85e4a4fa9d0141af7635ad17349bbf92ed5a8e"
+    },
+    {
+      "path": ".boundx_paper/harness/config/ic.properties",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse004_gnu_eval_20261026T194925/assets/ic.properties",
+      "sha256": "cdf03f4abfdcb364c3fd18a5253450027e3a86ea037dd3e54e89dd8f1925b2aa"
+    },
+    {
+      "path": ".boundx_paper/harness/config/hydro.properties",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse004_gnu_eval_20261026T194925/assets/hydro.properties",
+      "sha256": "60652ad4d407762bc381cb09aaed7116546ba1caee5ae0908cee7f411e79f657"
+    },
+    {
+      "path": ".boundx_paper/harness/gpuvh_smoke.py",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse004_gnu_eval_20261026T194925/assets/gpuvh_smoke.py",
+      "sha256": "41783d22d95eddd5537541b322d102e372b9c5e48cf203e7c968d71aba7de631"
+    },
+    {
+      "path": ".boundx_paper/harness/gpuvh_launcher.cpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse004_gnu_eval_20261026T194925/assets/gpuvh_launcher.cpp",
+      "sha256": "1bef04244cd4efe4251078bfadb71c7ded00e4c6b0dd54d06a01fa3b38deb968"
+    }
+  ],
+  "source_adaptations": [
+    {
+      "path": "rhic/include/CommandLineArguments.h",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse004_gnu_eval_20261026T194925/assets/CommandLineArguments.macro_isolation.h",
+      "sha256": "683d34eb4410283da1f1c074ad89e5be2205424f2a9b9262fb5e731b57012279",
+      "original_sha256": "c24032f756d8b43d3665514e6f25c36ac22516096c85066ee64752f957444d79",
+      "reason": "Same project-local system argp attribute-macro isolation as existing C. Preserve the surrounding compiler macro state in both CUDA and HIP; no simulation code changes."
+    },
+    {
+      "path": "rhic/src/RunHydroWrapper.cpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse004_gnu_eval_20261026T194925/assets/RunHydroWrapper.checked_before_migration.cpp",
+      "sha256": "4acc2c94c0c4c5eb0b85a7b41e5aec91ae949509bab59c2077e7e4d4abffccc5",
+      "original_sha256": "e96eb40ca9a8e9eab7c14d20d7b79c4028799793580dd09299555b80f6b7fc43",
+      "reason": "Test-only explicit device synchronization/error status after original complete hydro invocation. All original GPU kernels, time steps and freezeout sequence unchanged."
+    }
+  ],
+  "evaluation_reuse": {
+    "run_id": "reuse004-abonly-env-20261026T190547-d13177",
+    "reason": "Use GNU C++ for the original12 host translation units, with verified hip::host platform/includes, and HIP for the unchanged18 GPU translation units. Mixed driver modes previously introduced CUDA-wrapper host annotation errors. All saved HIPIFY/Direct candidate files and provider tokens are reused byte-identically; no new model calls or semantic repairs."
+  },
+  "adaptations": [
+    "Both original shared library and executable mandatory, complete30-source build graph.",
+    "Same existing C5x5x1/two-time-point constant-density hydro inputs.",
+    "Explicit post-hydro GPU status and finite-positive original e/p field output checks; not numerical equivalence.",
+    "Only existing system argp macro isolation and user-private GSL dependency supplied before migration.",
+    "User-prefix GSL dependent-library search path is provided only in the isolated test child environment.",
+    "Mandatory shared library Build remains enforced; runtime Smoke is exercised through its original complete hydro consumer program."
+  ]
+}

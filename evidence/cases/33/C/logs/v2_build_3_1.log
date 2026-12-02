@@ -1,0 +1,225 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60
+command=["/public/software/compiler/cmake/3.24.1/bin/cmake", "--build", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3", "--parallel", "1", "--verbose"]
+/public/software/compiler/cmake/3.24.1/bin/cmake -S[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma -B[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3 --check-build-system CMakeFiles/Makefile.cmake 0
+/public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_progress_start [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3/CMakeFiles [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3//CMakeFiles/progress.marks
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/Makefile2 all
+gmake[1]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/mma.dir/build.make CMakeFiles/mma.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3 && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3/CMakeFiles/mma.dir/DependInfo.cmake --color=
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3/CMakeFiles/mma.dir/DependInfo.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3/CMakeFiles/mma.dir/depend.internal".
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3/CMakeFiles/mma.dir/depend.internal".
+Scanning dependencies of target mma
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/mma.dir/build.make CMakeFiles/mma.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3'
+[ 16%] Building CXX object CMakeFiles/mma.dir/mmaOpt.cpp.o
+/public/software/compiler/gcc-11.2.0/bin/g++ -D_EXPORT_MMAOPT -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -Dmma_EXPORTS -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/deps/install/include/eigen3 -O0 -gdwarf-4 -fPIC   -w -std=gnu++17 -MD -MT CMakeFiles/mma.dir/mmaOpt.cpp.o -MF CMakeFiles/mma.dir/mmaOpt.cpp.o.d -o CMakeFiles/mma.dir/mmaOpt.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/mmaOpt.cpp
+[ 33%] Building HIP object CMakeFiles/mma.dir/mmaOpt.cu.o
+/public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -D_EXPORT_MMAOPT -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -Dmma_EXPORTS -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -isystem /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0 -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/deps/install/include/eigen3 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 --offload-arch=gfx928 --offload-arch=gfx936 -fPIC   -w -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -std=gnu++17 -o CMakeFiles/mma.dir/mmaOpt.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/mmaOpt.cu
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/mmaOpt.cu:4:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:743:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipGetDeviceCount(&device_count));
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:769:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipDeviceGetAttribute(&computeMode, hipDeviceAttributeComputeMode, devID));
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:770:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipDeviceGetAttribute(&major, hipDeviceAttributeComputeCapabilityMajor, devID));
+  ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/mmaOpt.cu:4:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:743:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipGetDeviceCount(&device_count));
+  ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/mmaOpt.cu:4:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:743:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipGetDeviceCount(&device_count));
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:771:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipDeviceGetAttribute(&minor, hipDeviceAttributeComputeCapabilityMinor, devID));
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:784:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipSetDevice(devID));
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:769:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipDeviceGetAttribute(&computeMode, hipDeviceAttributeComputeMode, devID));
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h::769798::33::  error: error: use of undeclared identifier 'checkCudaErrors'use of undeclared identifier 'checkCudaErrors'
+
+  checkCudaErrors(hipGetDeviceCount(&device_count));  checkCudaErrors(hipDeviceGetAttribute(&computeMode, hipDeviceAttributeComputeMode, devID));
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:770:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipDeviceGetAttribute(&major, hipDeviceAttributeComputeCapabilityMajor, devID));
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:812:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&computeMode, hipDeviceAttributeComputeMode, current_device));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:813:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&major, hipDeviceAttributeComputeCapabilityMajor, current_device));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:770:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipDeviceGetAttribute(&major, hipDeviceAttributeComputeCapabilityMajor, devID));
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:814:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&minor, hipDeviceAttributeComputeCapabilityMinor, current_device));
+    ^[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h
+:771:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipDeviceGetAttribute(&minor, hipDeviceAttributeComputeCapabilityMinor, devID));
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:826:7: error: use of undeclared identifier 'checkCudaErrors'
+      checkCudaErrors(hipDeviceGetAttribute(&multiProcessorCount, hipDeviceAttributeMultiprocessorCount, current_device));
+      ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:771:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipDeviceGetAttribute(&minor, hipDeviceAttributeComputeCapabilityMinor, devID));
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:784:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipSetDevice(devID));
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:836:48: error: use of undeclared identifier '_cudaGetErrorEnum'
+            static_cast<unsigned int>(result), _cudaGetErrorEnum(result));
+                                               ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:885:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipSetDevice(devID));
+    ^
+:784:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipSetDevice(devID));
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h::887798::53::  error: error: use of undeclared identifier 'checkCudaErrors'use of undeclared identifier 'checkCudaErrors'
+
+  checkCudaErrors(hipGetDeviceCount(&device_count));    checkCudaErrors(hipDeviceGetAttribute(&major, hipDeviceAttributeComputeCapabilityMajor, devID));
+
+  ^    ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:888:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&minor, hipDeviceAttributeComputeCapabilityMinor, devID));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:798:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipGetDeviceCount(&device_count));
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:902:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipGetDeviceCount(&device_count));[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h
+:  ^812
+:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&computeMode, hipDeviceAttributeComputeMode, current_device));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:912:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&computeMode, hipDeviceAttributeComputeMode, current_device));
+    ^
+812:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&computeMode, hipDeviceAttributeComputeMode, current_device));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:913:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&integrated, hipDeviceAttributeIntegrated, current_device));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:813:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&major, hipDeviceAttributeComputeCapabilityMajor, current_device));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:813:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&major, hipDeviceAttributeComputeCapabilityMajor, current_device));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:917:7: error: use of undeclared identifier 'checkCudaErrors'
+      checkCudaErrors(hipSetDevice(current_device));
+      ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:920:7: error: use of undeclared identifier 'checkCudaErrors'
+      checkCudaErrors(hipDeviceGetAttribute(&major, hipDeviceAttributeComputeCapabilityMajor, current_device));
+      ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:814:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&minor, hipDeviceAttributeComputeCapabilityMinor, current_device));
+    ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:814:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&minor, hipDeviceAttributeComputeCapabilityMinor, current_device));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:826:7: error: use of undeclared identifier 'checkCudaErrors'
+      checkCudaErrors(hipDeviceGetAttribute(&multiProcessorCount, hipDeviceAttributeMultiprocessorCount, current_device));
+      ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:826:7: error: use of undeclared identifier 'checkCudaErrors'
+      checkCudaErrors(hipDeviceGetAttribute(&multiProcessorCount, hipDeviceAttributeMultiprocessorCount, current_device));
+      ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:836:48: error: use of undeclared identifier '_cudaGetErrorEnum'
+            static_cast<unsigned int>(result), _cudaGetErrorEnum(result));
+                                               ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:836:48: error: use of undeclared identifier '_cudaGetErrorEnum'
+            static_cast<unsigned int>(result), _cudaGetErrorEnum(result));
+                                               ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:885:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipSetDevice(devID));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:885:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipSetDevice(devID));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:887:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&major, hipDeviceAttributeComputeCapabilityMajor, devID));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:887:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&major, hipDeviceAttributeComputeCapabilityMajor, devID));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:888:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&minor, hipDeviceAttributeComputeCapabilityMinor, devID));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:888:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&minor, hipDeviceAttributeComputeCapabilityMinor, devID));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:902:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipGetDeviceCount(&device_count));
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:902:3: error: use of undeclared identifier 'checkCudaErrors'
+  checkCudaErrors(hipGetDeviceCount(&device_count));
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:912:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&computeMode, hipDeviceAttributeComputeMode, current_device));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:912:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&computeMode, hipDeviceAttributeComputeMode, current_device));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:913:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&integrated, hipDeviceAttributeIntegrated, current_device));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:917:7: error: use of undeclared identifier 'checkCudaErrors'
+      checkCudaErrors(hipSetDevice(current_device));
+      ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:913:5: error: use of undeclared identifier 'checkCudaErrors'
+    checkCudaErrors(hipDeviceGetAttribute(&integrated, hipDeviceAttributeIntegrated, current_device));
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:920:7: error: use of undeclared identifier 'checkCudaErrors'
+      checkCudaErrors(hipDeviceGetAttribute(&major, hipDeviceAttributeComputeCapabilityMajor, current_device));
+      ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:917:7: error: use of undeclared identifier 'checkCudaErrors'
+      checkCudaErrors(hipSetDevice(current_device));
+      ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_cuda.h:920:7: error: use of undeclared identifier 'checkCudaErrors'
+      checkCudaErrors(hipDeviceGetAttribute(&major, hipDeviceAttributeComputeCapabilityMajor, current_device));
+      ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+20 errors generated when compiling for gfx906.
+20 error20s error generateds when compiling for  generatedgfx928 when compiling for .
+gfx926.
+gmake[2]: *** [CMakeFiles/mma.dir/build.make:92: CMakeFiles/mma.dir/mmaOpt.cu.o] Error 1
+[ 50%] Building HIP object CMakeFiles/mma.dir/lib.cu.o
+/public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -D_EXPORT_MMAOPT -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -Dmma_EXPORTS -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -isystem /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0 -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/deps/install/include/eigen3 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 --offload-arch=gfx928 --offload-arch=gfx936 -fPIC   -w -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -std=gnu++17 -o CMakeFiles/mma.dir/lib.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cu
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cu:2:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:8:9: fatal error: 'nvfunctional' file not found
+#include<nvfunctional>
+        ^~~~~~~~~~~~~~
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cu:2:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:8:9: fatal error: 'nvfunctional' file not found
+#include<nvfunctional>
+        ^~~~~~~~~~~~~~
+1 error generated when compiling for gfx906.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cu:2:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:8:9: fatal error: 'nvfunctional' file not found
+#include<nvfunctional>
+        ^~~~~~~~~~~~~~
+1 error generated when compiling for gfx926.
+1 error generated when compiling for gfx928.
+gmake[2]: *** [CMakeFiles/mma.dir/build.make:105: CMakeFiles/mma.dir/lib.cu.o] Error 1
+gmake[2]: Target 'CMakeFiles/mma.dir/build' not remade because of errors.
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3'
+gmake[1]: *** [CMakeFiles/Makefile2:88: CMakeFiles/mma.dir/all] Error 2
+gmake[1]: Target 'all' not remade because of errors.
+gmake[1]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-3'
+gmake: *** [Makefile:94: all] Error 2
+gmake: Target 'default_target' not remade because of errors.

@@ -1,0 +1,606 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60
+command=["/public/software/compiler/cmake/3.24.1/bin/cmake", "--build", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4", "--parallel", "1", "--verbose"]
+/public/software/compiler/cmake/3.24.1/bin/cmake -S[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma -B[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4 --check-build-system CMakeFiles/Makefile.cmake 0
+/public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_progress_start [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4/CMakeFiles [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4//CMakeFiles/progress.marks
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/Makefile2 all
+gmake[1]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/mma.dir/build.make CMakeFiles/mma.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4 && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4/CMakeFiles/mma.dir/DependInfo.cmake --color=
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4/CMakeFiles/mma.dir/DependInfo.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4/CMakeFiles/mma.dir/depend.internal".
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4/CMakeFiles/mma.dir/depend.internal".
+Scanning dependencies of target mma
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/mma.dir/build.make CMakeFiles/mma.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4'
+[ 16%] Building CXX object CMakeFiles/mma.dir/mmaOpt.cpp.o
+/public/software/compiler/gcc-11.2.0/bin/g++ -D_EXPORT_MMAOPT -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -Dmma_EXPORTS -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/deps/install/include/eigen3 -O0 -gdwarf-4 -fPIC   -w -std=gnu++17 -MD -MT CMakeFiles/mma.dir/mmaOpt.cpp.o -MF CMakeFiles/mma.dir/mmaOpt.cpp.o.d -o CMakeFiles/mma.dir/mmaOpt.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/mmaOpt.cpp
+[ 33%] Building HIP object CMakeFiles/mma.dir/mmaOpt.cu.o
+/public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -D_EXPORT_MMAOPT -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -Dmma_EXPORTS -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -isystem /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0 -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/deps/install/include/eigen3 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 --offload-arch=gfx928 --offload-arch=gfx936 -fPIC   -w -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -std=gnu++17 -o CMakeFiles/mma.dir/mmaOpt.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/mmaOpt.cu
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/mmaOpt.cu:5:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1455:30: error: use of overloaded operator '/' is ambiguous (with operand types 'float2' (aka 'HIP_vector_type<float, 2>') and 'float2')
+    float2 y = clamp((x - a) / (b - a), 0.0f, 1.0f);
+                     ~~~~~~~ ^ ~~~~~~~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:585:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator/(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:980:35: note: candidate function
+inline __host__ __device__ float2 operator/(float2 a, float2 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1456:14: error: use of overloaded operator '*' is ambiguous (with operand types 'float2' (aka 'HIP_vector_type<float, 2>') and 'float2')
+    return (y*y*(make_float2(3.0f) - (make_float2(2.0f)*y)));
+            ~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:751:35: note: candidate function
+inline __host__ __device__ float2 operator*(float2 a, float2 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1456:56: error: use of overloaded operator '*' is ambiguous (with operand types 'float2' (aka 'HIP_vector_type<float, 2>') and 'float2')
+    return (y*y*(make_float2(3.0f) - (make_float2(2.0f)*y)));
+                                      ~~~~~~~~~~~~~~~~~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:751:35: note: candidate function
+inline __host__ __device__ float2 operator*(float2 a, float2 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1460:30: error: use of overloaded operator '/' is ambiguous (with operand types 'float3' (aka 'HIP_vector_type<float, 3>') and 'float3')
+    float3 y = clamp((x - a) / (b - a), 0.0f, 1.0f);
+                     ~~~~~~~ ^ ~~~~~~~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:585:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator/(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1003:35: note: candidate function
+inline __host__ __device__ float3 operator/(float3 a, float3 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1461:14: error: use of overloaded operator '*' is ambiguous (with operand types 'float3' (aka 'HIP_vector_type<float, 3>') and 'float3')
+    return (y*y*(make_float3(3.0f) - (make_float3(2.0f)*y)));
+            ~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:820:35: note: candidate function
+inline __host__ __device__ float3 operator*(float3 a, float3 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1461:56: error: use of overloaded operator '*' is ambiguous (with operand types 'float3' (aka 'HIP_vector_type<float, 3>') and 'float3')
+    return (y*y*(make_float3(3.0f) - (make_float3(2.0f)*y)));
+                                      ~~~~~~~~~~~~~~~~~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:820:35: note: candidate function
+inline __host__ __device__ float3 operator*(float3 a, float3 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1465:30: error: use of overloaded operator '/' is ambiguous (with operand types 'float4' (aka 'HIP_vector_type<float, 4>') and 'float4')
+    float4 y = clamp((x - a) / (b - a), 0.0f, 1.0f);
+                     ~~~~~~~ ^ ~~~~~~~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:585:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator/(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1028:35: note: candidate function
+inline __host__ __device__ float4 operator/(float4 a, float4 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1466:14: error: use of overloaded operator '*' is ambiguous (with operand types 'float4' (aka 'HIP_vector_type<float, 4>') and 'float4')
+    return (y*y*(make_float4(3.0f) - (make_float4(2.0f)*y)));
+            ~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:895:35: note: candidate function
+inline __host__ __device__ float4 operator*(float4 a, float4 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1466:56: error: use of overloaded operator '*' is ambiguous (with operand types 'float4' (aka 'HIP_vector_type<float, 4>') and 'float4')
+    return (y*y*(make_float4(3.0f) - (make_float4(2.0f)*y)));
+                                      ~~~~~~~~~~~~~~~~~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:895:35: note: candidate function
+inline __host__ __device__ float4 operator*(float4 a, float4 b)
+                                  ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/mmaOpt.cu:6:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:425:62: error: expected expression
+                        block_sum_kernel<T, blockSize> << <grid_dim, block_dim >> > (block_dump2, block_dump2, n);
+                                                                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:433:2: error: expected 'while' in do/while loop
+        template<typename T>
+        ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:416:3: note: to match this 'do'
+                do {
+                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:675:55: error: expected expression
+                        replace_filter_kernel << <grid_size, block_size >> > (pdata, expr_dim, filter, replval);
+                                                                           ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:678:4: error: expected '}'
+                }
+                 ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:665:79: note: to match this '{'
+                        void set_filter_value(const expr_t& exprfilter, const expr_repl& repl_val) {
+                                                                                                   ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:688:41: error: expected expression
+                        gv::map << <grid_size, block_size >> > (_size, kernel);
+                                                             ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:688:4: error: no member named 'map' in namespace 'gv::gv'; did you mean simply 'map'?
+                        gv::map << <grid_size, block_size >> > (_size, kernel);
+                        ^~~~~~~
+                        map
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:122:18: note: 'map' declared here
+        __global__ void map(int n, Lam func) {
+                        ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:691:4: error: expected '}'
+                }
+                 ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:680:26: note: to match this '{'
+                void lambda_test(void) {
+                                       ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:1137:3: error: use of undeclared identifier 'traverse_noret'
+                traverse_noret << <gridSize, blockSize >> > (v1.size(), merge);
+                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:1137:45: error: expected expression
+                traverse_noret << <gridSize, blockSize >> > (v1.size(), merge);
+                                                          ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:1678:1: error: expected expression
+template<typename Scalar, typename subExp_t>
+^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+20 errors generated when compiling for gfx906.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/mmaOpt.cu:5:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1455:30: error: use of overloaded operator '/' is ambiguous (with operand types 'float2' (aka 'HIP_vector_type<float, 2>') and 'float2')
+    float2 y = clamp((x - a) / (b - a), 0.0f, 1.0f);
+                     ~~~~~~~ ^ ~~~~~~~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:585:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator/(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:980:35: note: candidate function
+inline __host__ __device__ float2 operator/(float2 a, float2 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1456:14: error: use of overloaded operator '*' is ambiguous (with operand types 'float2' (aka 'HIP_vector_type<float, 2>') and 'float2')
+    return (y*y*(make_float2(3.0f) - (make_float2(2.0f)*y)));
+            ~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:751:35: note: candidate function
+inline __host__ __device__ float2 operator*(float2 a, float2 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1456:56: error: use of overloaded operator '*' is ambiguous (with operand types 'float2' (aka 'HIP_vector_type<float, 2>') and 'float2')
+    return (y*y*(make_float2(3.0f) - (make_float2(2.0f)*y)));
+                                      ~~~~~~~~~~~~~~~~~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:751:35: note: candidate function
+inline __host__ __device__ float2 operator*(float2 a, float2 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1460:30: error: use of overloaded operator '/' is ambiguous (with operand types 'float3' (aka 'HIP_vector_type<float, 3>') and 'float3')
+    float3 y = clamp((x - a) / (b - a), 0.0f, 1.0f);
+                     ~~~~~~~ ^ ~~~~~~~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:585:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator/(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1003:35: note: candidate function
+inline __host__ __device__ float3 operator/(float3 a, float3 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1461:14: error: use of overloaded operator '*' is ambiguous (with operand types 'float3' (aka 'HIP_vector_type<float, 3>') and 'float3')
+    return (y*y*(make_float3(3.0f) - (make_float3(2.0f)*y)));
+            ~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:820:35: note: candidate function
+inline __host__ __device__ float3 operator*(float3 a, float3 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1461:56: error: use of overloaded operator '*' is ambiguous (with operand types 'float3' (aka 'HIP_vector_type<float, 3>') and 'float3')
+    return (y*y*(make_float3(3.0f) - (make_float3(2.0f)*y)));
+                                      ~~~~~~~~~~~~~~~~~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:820:35: note: candidate function
+inline __host__ __device__ float3 operator*(float3 a, float3 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1465:30: error: use of overloaded operator '/' is ambiguous (with operand types 'float4' (aka 'HIP_vector_type<float, 4>') and 'float4')
+    float4 y = clamp((x - a) / (b - a), 0.0f, 1.0f);
+                     ~~~~~~~ ^ ~~~~~~~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:585:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator/(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1028:35: note: candidate function
+inline __host__ __device__ float4 operator/(float4 a, float4 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1466:14: error: use of overloaded operator '*' is ambiguous (with operand types 'float4' (aka 'HIP_vector_type<float, 4>') and 'float4')
+    return (y*y*(make_float4(3.0f) - (make_float4(2.0f)*y)));
+            ~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:895:35: note: candidate function
+inline __host__ __device__ float4 operator*(float4 a, float4 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1466:56: error: use of overloaded operator '*' is ambiguous (with operand types 'float4' (aka 'HIP_vector_type<float, 4>') and 'float4')
+    return (y*y*(make_float4(3.0f) - (make_float4(2.0f)*y)));
+                                      ~~~~~~~~~~~~~~~~~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:895:35: note: candidate function
+inline __host__ __device__ float4 operator*(float4 a, float4 b)
+                                  ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/mmaOpt.cu:5:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1455:30: error: use of overloaded operator '/' is ambiguous (with operand types 'float2' (aka 'HIP_vector_type<float, 2>') and 'float2')
+    float2 y = clamp((x - a) / (b - a), 0.0f, 1.0f);
+                     ~~~~~~~ ^ ~~~~~~~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:585:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator/(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:980:35: note: candidate function
+inline __host__ __device__ float2 operator/(float2 a, float2 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1456:14: error: use of overloaded operator '*' is ambiguous (with operand types 'float2' (aka 'HIP_vector_type<float, 2>') and 'float2')
+    return (y*y*(make_float2(3.0f) - (make_float2(2.0f)*y)));
+            ~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:751:35: note: candidate function
+inline __host__ __device__ float2 operator*(float2 a, float2 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1456:56: error: use of overloaded operator '*' is ambiguous (with operand types 'float2' (aka 'HIP_vector_type<float, 2>') and 'float2')
+    return (y*y*(make_float2(3.0f) - (make_float2(2.0f)*y)));
+                                      ~~~~~~~~~~~~~~~~~^~
+In file included from /public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/mmaOpt.cu::5696::
+65[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:: 425note: :candidate function62
+: error:         friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(expected expression
+
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:                        block_sum_kernel<T, blockSize> << <grid_dim, block_dim >> > (block_dump2, block_dump2, n);751
+:                                                                                  ^35
+: note: candidate function
+inline __host__ __device__ float2 operator*(float2 a, float2 b)
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh                                  ^:
+433:2: error: expected 'while' in do/while loop
+        template<typename T>
+        ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:416:3: note: to match this 'do'
+                do {
+                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1460:30: error: use of overloaded operator '/' is ambiguous (with operand types 'float3' (aka 'HIP_vector_type<float, 3>') and 'float3')
+    float3 y = clamp((x - a) / (b - a), 0.0f, 1.0f);
+                     ~~~~~~~ ^ ~~~~~~~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:585:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator/(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1003:35: note: candidate function
+inline __host__ __device__ float3 operator/(float3 a, float3 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1461:14: error: use of overloaded operator '*' is ambiguous (with operand types 'float3' (aka 'HIP_vector_type<float, 3>') and 'float3')
+    return (y*y*(make_float3(3.0f) - (make_float3(2.0f)*y)));
+            ~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:820:35: note: candidate function
+inline __host__ __device__ float3 operator*(float3 a, float3 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1461:56: error: use of overloaded operator '*' is ambiguous (with operand types 'float3' (aka 'HIP_vector_type<float, 3>') and 'float3')
+    return (y*y*(make_float3(3.0f) - (make_float3(2.0f)*y)));
+                                      ~~~~~~~~~~~~~~~~~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:820:35: note: candidate function
+inline __host__ __device__ float3 operator*(float3 a, float3 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:675:55: error: expected expression
+                        replace_filter_kernel << <grid_size, block_size >> > (pdata, expr_dim, filter, replval);
+                                                                           ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:678:4: error: expected '}'
+                }
+                 ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:665:79: note: to match this '{'
+                        void set_filter_value(const expr_t& exprfilter, const expr_repl& repl_val) {
+                                                                                                   ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1465:30: error: use of overloaded operator '/' is ambiguous (with operand types 'float4' (aka 'HIP_vector_type<float, 4>') and 'float4')
+    float4 y = clamp((x - a) / (b - a), 0.0f, 1.0f);
+                     ~~~~~~~ ^ ~~~~~~~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:585:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator/(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1028:35: note: candidate function
+inline __host__ __device__ float4 operator/(float4 a, float4 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1466:14: error: use of overloaded operator '*' is ambiguous (with operand types 'float4' (aka 'HIP_vector_type<float, 4>') and 'float4')
+    return (y*y*(make_float4(3.0f) - (make_float4(2.0f)*y)));
+            ~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:895:35: note: candidate function
+inline __host__ __device__ float4 operator*(float4 a, float4 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:1466:56: error: use of overloaded operator '*' is ambiguous (with operand types 'float4' (aka 'HIP_vector_type<float, 4>') and 'float4')
+    return (y*y*(make_float4(3.0f) - (make_float4(2.0f)*y)));
+                                      ~~~~~~~~~~~~~~~~~^~
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_vector_types.h:569:65: note: candidate function
+        friend __HOST_DEVICE__ inline constexpr HIP_vector_type operator*(
+                                                                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/Common/helper_math.h:895:35: note: candidate function
+inline __host__ __device__ float4 operator*(float4 a, float4 b)
+                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:688:41: error: expected expression
+                        gv::map << <grid_size, block_size >> > (_size, kernel);
+                                                             ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:688:4: error: no member named 'map' in namespace 'gv::gv'; did you mean simply 'map'?
+                        gv::map << <grid_size, block_size >> > (_size, kernel);
+                        ^~~~~~~
+                        map
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:122:18: note: 'map' declared here
+        __global__ void map(int n, Lam func) {
+                        ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:691:4: error: expected '}'
+                }
+                 ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:680:26: note: to match this '{'
+                void lambda_test(void) {
+                                       ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/mmaOpt.cu:6:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:425:62: error: expected expression
+                        block_sum_kernel<T, blockSize> << <grid_dim, block_dim >> > (block_dump2, block_dump2, n);
+                                                                                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:433:2: error: expected 'while' in do/while loop
+        template<typename T>
+        ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:416:3: note: to match this 'do'
+                do {
+                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:675:55: error: expected expression
+                        replace_filter_kernel << <grid_size, block_size >> > (pdata, expr_dim, filter, replval);
+                                                                           ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:678:4: error: expected '}'
+                }
+                 ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:665:79: note: to match this '{'
+                        void set_filter_value(const expr_t& exprfilter, const expr_repl& repl_val) {
+                                                                                                   ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:1137:3: error: use of undeclared identifier 'traverse_noret'
+                traverse_noret << <gridSize, blockSize >> > (v1.size(), merge);
+                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:1137:45: error: expected expression
+                traverse_noret << <gridSize, blockSize >> > (v1.size(), merge);
+                                                          ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:1678:1: error: expected expression
+template<typename Scalar, typename subExp_t>
+^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:688:41: error: expected expression
+                        gv::map << <grid_size, block_size >> > (_size, kernel);
+                                                             ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:688:4: error: no member named 'map' in namespace 'gv::gv'; did you mean simply 'map'?
+                        gv::map << <grid_size, block_size >> > (_size, kernel);
+                        ^~~~~~~
+                        map
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:122:18: note: 'map' declared here
+        __global__ void map(int n, Lam func) {
+                        ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:691:4: error: expected '}'
+                }
+                 ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:680:26: note: to match this '{'
+                void lambda_test(void) {
+                                       ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:1137:3: error: use of undeclared identifier 'traverse_noret'
+                traverse_noret << <gridSize, blockSize >> > (v1.size(), merge);
+                ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:1137:45: error: expected expression
+                traverse_noret << <gridSize, blockSize >> > (v1.size(), merge);
+                                                          ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/gpuVector.cuh:1678:1: error: expected expression
+template<typename Scalar, typename subExp_t>
+^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+20 errors generated when compiling for gfx926.
+20 errors generated when compiling for gfx928.
+gmake[2]: *** [CMakeFiles/mma.dir/build.make:92: CMakeFiles/mma.dir/mmaOpt.cu.o] Error 1
+[ 50%] Building HIP object CMakeFiles/mma.dir/lib.cu.o
+/public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -D_EXPORT_MMAOPT -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -Dmma_EXPORTS -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -isystem /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0 -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/deps/install/include/eigen3 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 --offload-arch=gfx928 --offload-arch=gfx936 -fPIC   -w -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -std=gnu++17 -o CMakeFiles/mma.dir/lib.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cu
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cu:2:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:356:49: error: expected expression
+                block_sum_kernel << <block_num, block_size >> > (dev_array, dev_result, rest_num);
+                                                              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:376:1: error: expected expression
+template<typename T, unsigned int blockSize>
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:824:1: error: expected expression
+template<typename T, typename Lambda, int blockSize = 512>
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:1342:1: error: expected expression
+template<typename T>
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:1349:1: error: expected expression
+template<>
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:1358:1: error: expected expression
+template<>
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:1367:1: error: expected expression
+template<typename T>
+^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cu:3:
+In file included from /public/software/compiler/dtk/dtk-25.04.3/include/hipsolver/hipsolver.h:20:
+In file included from /public/software/compiler/dtk/dtk-25.04.3/include/hipsolver/internal/hipsolver-types.h:12:
+In file included from /public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/hip_complex.h:31:
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:44:66: error: function definition is not allowed here
+__HOST_DEVICE__ static inline float hipCrealf(hipFloatComplex z) { return z.x; }
+                                                                 ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:46:66: error: function definition is not allowed here
+__HOST_DEVICE__ static inline float hipCimagf(hipFloatComplex z) { return z.y; }
+                                                                 ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:48:86: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex make_hipFloatComplex(float a, float b) {
+                                                                                     ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:55:75: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex hipConjf(hipFloatComplex z) {
+                                                                          ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:62:67: error: function definition is not allowed here
+__HOST_DEVICE__ static inline float hipCsqabsf(hipFloatComplex z) {
+                                                                  ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:66:94: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex hipCaddf(hipFloatComplex p, hipFloatComplex q) {
+                                                                                             ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:70:94: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex hipCsubf(hipFloatComplex p, hipFloatComplex q) {
+                                                                                             ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:74:94: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex hipCmulf(hipFloatComplex p, hipFloatComplex q) {
+                                                                                             ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:78:94: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex hipCdivf(hipFloatComplex p, hipFloatComplex q) {
+                                                                                             ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:86:65: error: function definition is not allowed here
+__HOST_DEVICE__ static inline float hipCabsf(hipFloatComplex z) { return sqrtf(hipCsqabsf(z)); }
+                                                                ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:91:67: error: function definition is not allowed here
+__HOST_DEVICE__ static inline double hipCreal(hipDoubleComplex z) { return z.x; }
+                                                                  ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:93:67: error: function definition is not allowed here
+__HOST_DEVICE__ static inline double hipCimag(hipDoubleComplex z) { return z.y; }
+                                                                  ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+20 errors generated when compiling for gfx926.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cu:2:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:356:49: error: expected expression
+                block_sum_kernel << <block_num, block_size >> > (dev_array, dev_result, rest_num);
+                                                              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:376:1: error: expected expression
+template<typename T, unsigned int blockSize>
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:824:1: error: expected expression
+template<typename T, typename Lambda, int blockSize = 512>
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:1342:1: error: expected expression
+template<typename T>
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:1349:1: error: expected expression
+template<>
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:1358:1: error: expected expression
+template<>
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:1367:1: error: expected expression
+template<typename T>
+^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cu:3:
+In file included from /public/software/compiler/dtk/dtk-25.04.3/include/hipsolver/hipsolver.h:20:
+In file included from /public/software/compiler/dtk/dtk-25.04.3/include/hipsolver/internal/hipsolver-types.h:12:
+In file included from /public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/hip_complex.h:31:
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:44:66: error: function definition is not allowed here
+__HOST_DEVICE__ static inline float hipCrealf(hipFloatComplex z) { return z.x; }
+                                                                 ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:46:66: error: function definition is not allowed here
+__HOST_DEVICE__ static inline float hipCimagf(hipFloatComplex z) { return z.y; }
+                                                                 ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:48:86: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex make_hipFloatComplex(float a, float b) {
+                                                                                     ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:55:75: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex hipConjf(hipFloatComplex z) {
+                                                                          ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:62:67: error: function definition is not allowed here
+__HOST_DEVICE__ static inline float hipCsqabsf(hipFloatComplex z) {
+                                                                  ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:66:94: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex hipCaddf(hipFloatComplex p, hipFloatComplex q) {
+                                                                                             ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:70:94: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex hipCsubf(hipFloatComplex p, hipFloatComplex q) {
+                                                                                             ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:74:94: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex hipCmulf(hipFloatComplex p, hipFloatComplex q) {
+                                                                                             ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:78:94: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex hipCdivf(hipFloatComplex p, hipFloatComplex q) {
+                                                                                             ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:86:65: error: function definition is not allowed here
+__HOST_DEVICE__ static inline float hipCabsf(hipFloatComplex z) { return sqrtf(hipCsqabsf(z)); }
+                                                                ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:91:67: error: function definition is not allowed here
+__HOST_DEVICE__ static inline double hipCreal(hipDoubleComplex z) { return z.x; }
+                                                                  ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:93:67: error: function definition is not allowed here
+__HOST_DEVICE__ static inline double hipCimag(hipDoubleComplex z) { return z.y; }
+                                                                  ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cu:2:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:356:49: error: expected expression
+                block_sum_kernel << <block_num, block_size >> > (dev_array, dev_result, rest_num);
+                                                              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:376:1: error: expected expression
+template<typename T, unsigned int blockSize>
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:824:1: error: expected expression
+template<typename T, typename Lambda, int blockSize = 512>
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:1342:1: error: expected expression
+template<typename T>
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:1349:1: error: expected expression
+template<>
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:1358:1: error: expected expression
+template<>
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cuh:1367:1: error: expected expression
+template<typename T>
+^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/lib.cu:3:
+In file included from /public/software/compiler/dtk/dtk-25.04.3/include/hipsolver/hipsolver.h:20:
+In file included from /public/software/compiler/dtk/dtk-25.04.3/include/hipsolver/internal/hipsolver-types.h:12:
+In file included from /public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/hip_complex.h:31:
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:44:66: error: function definition is not allowed here
+__HOST_DEVICE__ static inline float hipCrealf(hipFloatComplex z) { return z.x; }
+                                                                 ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:46:66: error: function definition is not allowed here
+__HOST_DEVICE__ static inline float hipCimagf(hipFloatComplex z) { return z.y; }
+                                                                 ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:48:86: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex make_hipFloatComplex(float a, float b) {
+                                                                                     ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:55:75: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex hipConjf(hipFloatComplex z) {
+                                                                          ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:62:67: error: function definition is not allowed here
+__HOST_DEVICE__ static inline float hipCsqabsf(hipFloatComplex z) {
+                                                                  ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:66:94: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex hipCaddf(hipFloatComplex p, hipFloatComplex q) {
+                                                                                             ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:70:94: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex hipCsubf(hipFloatComplex p, hipFloatComplex q) {
+                                                                                             ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:74:94: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex hipCmulf(hipFloatComplex p, hipFloatComplex q) {
+                                                                                             ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:78:94: error: function definition is not allowed here
+__HOST_DEVICE__ static inline hipFloatComplex hipCdivf(hipFloatComplex p, hipFloatComplex q) {
+                                                                                             ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:86:65: error: function definition is not allowed here
+__HOST_DEVICE__ static inline float hipCabsf(hipFloatComplex z) { return sqrtf(hipCsqabsf(z)); }
+                                                                ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:91:67: error: function definition is not allowed here
+__HOST_DEVICE__ static inline double hipCreal(hipDoubleComplex z) { return z.x; }
+                                                                  ^
+/public/software/compiler/dtk/dtk-25.04.3/hip/include/hip/amd_detail/amd_hip_complex.h:93:67: error: function definition is not allowed here
+__HOST_DEVICE__ static inline double hipCimag(hipDoubleComplex z) { return z.y; }
+                                                                  ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+20 errors generated when compiling for gfx906.
+20 errors generated when compiling for gfx928.
+gmake[2]: *** [CMakeFiles/mma.dir/build.make:105: CMakeFiles/mma.dir/lib.cu.o] Error 1
+gmake[2]: Target 'CMakeFiles/mma.dir/build' not remade because of errors.
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4'
+gmake[1]: *** [CMakeFiles/Makefile2:88: CMakeFiles/mma.dir/all] Error 2
+gmake[1]: Target 'all' not remade because of errors.
+gmake[1]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-4'
+gmake: *** [Makefile:94: all] Error 2
+gmake: Target 'default_target' not remade because of errors.

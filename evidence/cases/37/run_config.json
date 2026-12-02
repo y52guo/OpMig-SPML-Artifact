@@ -1,0 +1,126 @@
+{
+  "run_id": "reuse068-abonly-20261026T163703-509406",
+  "created_at": "2026-10-26T08:37:04+00:00",
+  "conditions": [
+    "hipify",
+    "direct"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "reuse068_Poisson_Solver",
+    "zip_sha256": "38b178a474302457294f016aff401a0dab3438e67c2f53c685f4a18963d49f58",
+    "manifest_sha256": "833b91d0abd61aed458fa8e3e62ace29809196ae1cae2f99076cd1643fe93446",
+    "inventory_sha256": "ba1bd90b0bb49cfe30752a4a351bff783023658a93eae70098547e905423655b",
+    "file_count": 8,
+    "cuda_files": [
+      "cublas_wrapper.h",
+      "misc.h",
+      "preconditioner.h",
+      "solver.h",
+      "test.cu"
+    ],
+    "build_plan": {
+      "build_file": "makefile",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "poisson_test",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "test.cu"
+          ],
+          "executable": "build/poisson_test",
+          "cuda_argv": [
+            "nvcc",
+            "-std=c++14",
+            "-include",
+            ".boundx_paper/harness/legacy_gtsv2_nopivot.hpp",
+            "-o",
+            "build/poisson_test",
+            "test.cu",
+            "-lcublas",
+            "-lcusparse"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "--gpu-max-threads-per-block=1024",
+            "-std=c++14",
+            "-include",
+            ".boundx_paper/harness/legacy_gtsv2_nopivot.hpp",
+            "-x",
+            "hip",
+            "-o",
+            "build/poisson_test",
+            "test.cu",
+            "-lhipblas",
+            "-lhipsparse"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Explicit expansion of the frozen upstream build/source graph; see reviewed_build_basis"
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "cublas_wrapper.h",
+        "misc.h",
+        "preconditioner.h",
+        "solver.h"
+      ],
+      "sha256": "d9112e60361cbd119ea657ac8668885e3b622fd10c12caee2b025a83e5c120ea"
+    },
+    "tests": [
+      {
+        "name": "four_original_solver_gpu_residuals",
+        "target": "poisson_test",
+        "arguments": [
+          "--boundx-smoke"
+        ],
+        "atol": 1e-05,
+        "rtol": 0.0001,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "7e81241a8adedfa2731210ec87e807b1c094a78407bb4c2e049b993f80e54461",
+    "paper_files": [
+      {
+        "path": ".boundx_paper/harness/legacy_gtsv2_nopivot.hpp",
+        "sha256": "f4b853fc48ea66e1da90193eca96d466291190ead047b651730af5fb691d6599"
+      },
+      {
+        "path": ".boundx_paper/harness/poisson_checked.hpp",
+        "sha256": "56c4f46a46549da37b7334afd1b29a306047893d62cd816c9ae82209fd9dbb00"
+      }
+    ]
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

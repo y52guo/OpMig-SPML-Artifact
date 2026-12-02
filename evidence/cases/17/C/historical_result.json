@@ -1,0 +1,116 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "pilot20-unbounded-01",
+  "sample_id": "20_gpu_finite_element",
+  "repo_id": "20_gpu_finite_element",
+  "condition": "rag-repair",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "7c8807dfdae57d9f9d17d40b846199d4c05c077cd2dad43c4775a1fe45fb55dc",
+  "manifest_sha256": "af251e3af05ca968e0d23075139558c320799a16c39bc892de6f99f7706ca15f",
+  "inventory_sha256": "275e61aa81993b475b10d9cf37a1de37e3a5be69e5a4b5006f196c41558b10bb",
+  "plan_sha256": "71cede1b1c0ae043b909d16515fc3198993cd2c9c95937e3d1294fcd288c5145",
+  "tests_sha256": "287eaf49ca476fda4b5df947dc96643a16cf7249f18ed48e1bc8917ac2f51e68",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": "deepseek-v4-pro-0813",
+  "temperature": 0.1,
+  "max_tokens": 65536,
+  "prompt_template_sha256": "e137f1eb0f7fb72cfece3ee8be6aa02ffdad00f9e169b0da863cd77a8d05cd87",
+  "hipify_methods": [],
+  "cuda_files": [
+    "src/cuda.c",
+    "src/solver.c",
+    "src/solver.h"
+  ],
+  "targets": [
+    {
+      "target": "gpu",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 4,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot20-unbounded-01.20_gpu_finite_element.rag-repair.gpu.b4-0324af17d4dc",
+      "command": "hipcc -O3 -DGPU_COMPUTE -o src/a.out -x c src/cuda.c src/elements.c src/hash_table.c src/linear_algebra.c .boundx_paper/harness/20_conjugate_gradient.c src/solver.c src/visualize.c -lc -lm -lhipblas -lhipsparse",
+      "returncode": 1,
+      "elapsed_ms": 1282,
+      "at": "2026-10-22T00:24:00+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/cuda.c",
+        "src/elements.c",
+        "src/hash_table.c",
+        "src/linear_algebra.c",
+        "src/main.c",
+        "src/solver.c",
+        "src/visualize.c",
+        ".boundx_paper/harness/20_conjugate_gradient.c"
+      ],
+      "executable": "src/a.out",
+      "hip_command": [
+        "hipcc",
+        "-O3",
+        "-DGPU_COMPUTE",
+        "-o",
+        "src/a.out",
+        "-x",
+        "c",
+        "src/cuda.c",
+        "src/elements.c",
+        "src/hash_table.c",
+        "src/linear_algebra.c",
+        ".boundx_paper/harness/20_conjugate_gradient.c",
+        "src/solver.c",
+        "src/visualize.c",
+        "-lc",
+        "-lm",
+        "-lhipblas",
+        "-lhipsparse"
+      ],
+      "build_attempts": 4
+    }
+  ],
+  "build_verdict": "BUILD_FAIL",
+  "mandatory_targets": [
+    "gpu"
+  ],
+  "tests": [
+    {
+      "name": "finite_gpu_cg",
+      "target": "gpu",
+      "mandatory_target": true,
+      "arguments": [
+        ".boundx_paper/out/finite_gpu_cg.out"
+      ],
+      "atol": 1e-08,
+      "rtol": 1e-08,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    }
+  ],
+  "functional_verdict": "NOT_RUN",
+  "repair_enabled": true,
+  "max_repair_rounds": 3,
+  "repair_trigger": "hip_compile_failure",
+  "repair_rounds": 3,
+  "repair_stop_reason": "BUDGET_EXHAUSTED",
+  "post_compile_repair_rounds": 0,
+  "failure_stage": "compile",
+  "failure_class": "COMPILE_ERROR",
+  "failure_detail": "mandatory target gpu did not build",
+  "started_at": "2026-10-21T22:45:19+00:00",
+  "finished_at": "2026-10-22T00:24:02+00:00",
+  "duration_seconds": 5922.87,
+  "candidate_zip_sha256": "90e8c47298efef5bfa546699ee659a60c6bf46f3734c18080c5bc42c71bd886b",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 0,
+  "optional_targets_built": 0
+}

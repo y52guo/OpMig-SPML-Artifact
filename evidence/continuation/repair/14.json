@@ -1,0 +1,20 @@
+{
+  "stage": "controlled first mandatory build attempts and historical terminal result",
+  "archive_id": 14,
+  "mandatory_targets": [
+    "cuda_3Dheat"
+  ],
+  "first_attempts": {
+    "cuda_3Dheat": [
+      {
+        "target": "cuda_3Dheat",
+        "attempt": 1,
+        "ok": false,
+        "returncode": 1,
+        "mandatory": true
+      }
+    ]
+  },
+  "optional_first_attempts_failed": [],
+  "historical_terminal_build": "PASS"
+}

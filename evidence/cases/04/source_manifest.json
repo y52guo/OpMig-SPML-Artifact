@@ -1,0 +1,19 @@
+{
+  "github_url": "https://github.com/lulu223366/cuda-euler-solver",
+  "commit": "2d592b7d592ece4dc394b1bb6ead6f227eb888df",
+  "repo_id": "04_cuda-euler-solver",
+  "zip": "04_cuda-euler-solver.zip",
+  "zip_sha256": "f8e38b9e227cefb07263af8255c764e982525749ca2603c00c85c76d3b959d81",
+  "tests": [
+    {
+      "name": "default_100x40",
+      "target": "euler_bench",
+      "arguments": [],
+      "output_file": "result_gpu.csv",
+      "output_alternatives": [
+        "result_hip.csv"
+      ],
+      "timeout_seconds": 120
+    }
+  ]
+}

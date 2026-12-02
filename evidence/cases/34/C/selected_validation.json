@@ -1,0 +1,237 @@
+{
+  "BUILD": "PASS",
+  "LINK": "PASS",
+  "GPU_SMOKE": "PASS",
+  "stage": "SMOKE",
+  "validation_flow_version": "h419-repair-v2",
+  "reason": "",
+  "coverage": {
+    "expected": [
+      "cuda-to-sycl-nbody/src/simulator.cu"
+    ],
+    "compiled": [
+      "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/src/simulator.cu"
+    ],
+    "missing": []
+  },
+  "attempts": [
+    {
+      "cmd": [
+        "/public/software/compiler/cmake/3.24.1/bin/cmake",
+        "-S",
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody",
+        "-B",
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-3",
+        "-DCMAKE_CXX_COMPILER=/public/software/compiler/gcc-11.2.0/bin/g++",
+        "-DCMAKE_C_COMPILER=/public/software/compiler/gcc-11.2.0/bin/gcc",
+        "-DCMAKE_HIP_COMPILER=/public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++",
+        "-DCMAKE_HIP_COMPILER_ROCM_ROOT=/public/software/compiler/dtk/dtk-25.04.3",
+        "-DCMAKE_PREFIX_PATH=/public/software/compiler/dtk/dtk-25.04.3;/public/software/compiler/dtk/dtk-25.04.3/lib64/cmake/amd_comgr",
+        "-DCMAKE_HIP_ARCHITECTURES=gfx906;gfx926",
+        "-DCMAKE_HIP_FLAGS=-nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib",
+        "-DCMAKE_EXE_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux",
+        "-DCMAKE_SHARED_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux",
+        "-DCMAKE_BUILD_TYPE=Debug",
+        "-DCMAKE_CXX_FLAGS_DEBUG=-O0 -gdwarf-4",
+        "-DCMAKE_HIP_FLAGS_DEBUG=-O0 -gdwarf-4",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_FIND_USE_PACKAGE_REGISTRY=FALSE",
+        "-DCMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY=TRUE"
+      ],
+      "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60",
+      "exit_code": 0,
+      "seconds": 5.52,
+      "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/v2_build_3_0.log"
+    },
+    {
+      "cmd": [
+        "/public/software/compiler/cmake/3.24.1/bin/cmake",
+        "--build",
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-3",
+        "--parallel",
+        "1",
+        "--verbose"
+      ],
+      "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60",
+      "exit_code": 2,
+      "seconds": 12.79,
+      "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/v2_build_3_1.log"
+    },
+    {
+      "cmd": [
+        "/public/software/compiler/cmake/3.24.1/bin/cmake",
+        "-S",
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody",
+        "-B",
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4",
+        "-DCMAKE_CXX_COMPILER=/public/software/compiler/gcc-11.2.0/bin/g++",
+        "-DCMAKE_C_COMPILER=/public/software/compiler/gcc-11.2.0/bin/gcc",
+        "-DCMAKE_HIP_COMPILER=/public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++",
+        "-DCMAKE_HIP_COMPILER_ROCM_ROOT=/public/software/compiler/dtk/dtk-25.04.3",
+        "-DCMAKE_PREFIX_PATH=/public/software/compiler/dtk/dtk-25.04.3;/public/software/compiler/dtk/dtk-25.04.3/lib64/cmake/amd_comgr",
+        "-DCMAKE_HIP_ARCHITECTURES=gfx906;gfx926",
+        "-DCMAKE_HIP_FLAGS=-nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib",
+        "-DCMAKE_EXE_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux",
+        "-DCMAKE_SHARED_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux",
+        "-DCMAKE_BUILD_TYPE=Debug",
+        "-DCMAKE_CXX_FLAGS_DEBUG=-O0 -gdwarf-4",
+        "-DCMAKE_HIP_FLAGS_DEBUG=-O0 -gdwarf-4",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_FIND_USE_PACKAGE_REGISTRY=FALSE",
+        "-DCMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY=TRUE",
+        "-DCMAKE_EXE_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux -B/public/software/compiler/dtk/dtk-25.04.3/llvm/bin -fuse-ld=lld -Wl,-rpath-link,/usr/lib64 -Wl,-rpath-link,/lib64",
+        "-DCMAKE_SHARED_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux -B/public/software/compiler/dtk/dtk-25.04.3/llvm/bin -fuse-ld=lld -Wl,-rpath-link,/usr/lib64 -Wl,-rpath-link,/lib64"
+      ],
+      "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60",
+      "exit_code": 0,
+      "seconds": 5.52,
+      "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/v2_build_4_0.log"
+    },
+    {
+      "cmd": [
+        "/public/software/compiler/cmake/3.24.1/bin/cmake",
+        "--build",
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/h419-build-v2-4",
+        "--parallel",
+        "1",
+        "--verbose"
+      ],
+      "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60",
+      "exit_code": 0,
+      "seconds": 13.89,
+      "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/v2_build_4_1.log"
+    }
+  ],
+  "repair_attempts": 3,
+  "repair_types": [
+    "BUILD_FIX",
+    "ENV_FIX"
+  ],
+  "smoke": {
+    "rank": 41,
+    "job": "22600220",
+    "GPU_SMOKE": "PASS",
+    "reason": "Build/link did not pass.",
+    "cmd": [
+      "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/nbody_hip",
+      "1",
+      "1",
+      "0.999998",
+      "0.005",
+      "0.01",
+      "2.0",
+      "3",
+      "256"
+    ],
+    "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody",
+    "exit_code": 0,
+    "seconds": 0.22,
+    "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/smoke.log",
+    "checks": {
+      "required_patterns": [
+        "H419_NBODY_DEVICE_STATE_PASS"
+      ],
+      "profile": {
+        "executables": [
+          "nbody_hip"
+        ],
+        "args": [
+          "1",
+          "1",
+          "0.999998",
+          "0.005",
+          "0.01",
+          "2.0",
+          "3",
+          "256"
+        ],
+        "cwd": ".",
+        "required_patterns": [
+          "H419_NBODY_DEVICE_STATE_PASS"
+        ],
+        "description": "Upstream RENDER=OFF, full HIP simulator. Three 256-body GPU steps with synchronized finite evolving device results. Optional GUI not tested."
+      }
+    }
+  },
+  "metadata": {
+    "job": "22600220",
+    "host": "g13r2n17",
+    "allocation": "JobId=22600220 JobName=b60-41-headless1\n   UserId=wangludi(4677) GroupId=wangludi(11497) MCS_label=N/A\n   Priority=1147 Nice=0 Account=wangludi QOS=user_wangludi\n   JobState=RUNNING Reason=None Dependency=(null)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   DerivedExitCode=0:0\n   RunTime=00:00:01 TimeLimit=00:30:00 TimeMin=00:15:00\n   SubmitTime=2026-10-26T14:25:59 EligibleTime=2026-10-26T14:25:59\n   AccrueTime=2026-10-26T14:25:59\n   StartTime=2026-10-26T14:26:01 EndTime=2026-10-26T14:41:01 Deadline=N/A\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-10-26T14:26:01 Scheduler=Main\n   Partition=aibasepro AllocNode:Sid=g11r4n02:26773\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList=g13r2n17\n   BatchHost=g13r2n17\n   NumNodes=1 NumCPUs=2 NumTasks=1 CPUs/Task=2 ReqB:S:C:T=0:0:*:*\n   TRES=cpu=2,mem=8G,node=1,billing=2,gres/dcu=1\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   JOB_GRES=dcu:Hygon:1\n     Nodes=g13r2n17 CPU_IDs=0-1 Mem=8192 GRES=dcu:Hygon:1(IDX:0)\n   MinCPUsNode=3 MinMemoryNode=8G MinTmpDiskNode=0\n   Features=(null) DelayBoot=00:00:00\n   OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null)\n   Command=(null)\n   WorkDir=[RESEARCH_HOME]\n   StdErr=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/review14_41_headless1_22600220.log\n   StdIn=/dev/null\n   StdOut=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/review14_41_headless1_22600220.log\n   Power=\n   GresEnforceBind=Yes\n   TresPerNode=gres:dcu:1\n   \n\n",
+    "hipflags": "-nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib",
+    "environment": {
+      "PATH": "/public/software/compiler/dtk/dtk-25.04.3/bin:/public/software/compiler/gcc-11.2.0/bin:[RESEARCH_HOME]/bin:/opt/hpc/software/mpi/pmix/bin:/opt/hpc/software/mpi/pmix/sbin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/bin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/sbin:/opt/hpc/nodequal/bin:/opt/gridview/slurm/bin:/opt/gridview/slurm/sbin:/opt/gridview/munge/bin:/opt/gridview/munge/sbin:/opt/clusconf/sbin:/opt/clusconf/bin:/public/software/apps/conda-2023.09/bin:/public/software/apps/conda-2023.09/condabin:[RESEARCH_HOME]/bin:/public/software/mpi/intelmpi/2017.4.239/intel64/bin:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/bin/intel64:/public/software/compiler/dtk/dtk-22.10.1/bin:/public/software/compiler/dtk/dtk-22.10.1/llvm/bin:/public/software/compiler/dtk/dtk-22.10.1/hip/bin:/public/software/compiler/dtk/dtk-22.10.1/miopen/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/gcc-7.3.1/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/hcoll/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/ucx_without_rocm/bin:/opt/rh/devtoolset-7/root/usr/bin:/usr/lib64/qt-3.3/bin:/opt/hpc/software/mpi/pmix/bin:/opt/hpc/software/mpi/pmix/sbin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/bin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/sbin:[RESEARCH_HOME]/perl5/bin:/opt/hpc/nodequal/bin:/opt/gridview/slurm/bin:/opt/gridview/slurm/sbin:/opt/gridview/munge/bin:/opt/gridview/munge/sbin:/opt/clusconf/sbin:/opt/clusconf/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:[RESEARCH_HOME]/.local/bin:[RESEARCH_HOME]/bin:[RESEARCH_HOME]/.local/bin:[RESEARCH_HOME]/bin",
+      "HIP_PLATFORM": "amd",
+      "HIP_PATH": "/public/software/compiler/dtk/dtk-25.04.3/hip",
+      "ROCM_PATH": "/public/software/compiler/dtk/dtk-25.04.3",
+      "LD_LIBRARY_PATH": "/public/software/compiler/gcc-11.2.0/lib:/public/software/compiler/dtk/dtk-25.04.3/lib:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/compiler/lib/intel64_lin/:/opt/hpc/software/mpi/pmix/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib/ucx:/opt/hpc/software/mathlib/blas/hygon/0831/lib/:/opt/gridview/slurm/lib:/opt/gridview/slurm/lib64:/opt/gridview/munge/lib:/public/software/mpi/intelmpi/2017.4.239/intel64/lib:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/compiler/lib/intel64_lin:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/mkl/lib/intel64_lin:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/tbb/lib/intel64_lin:/public/software/compiler/dtk/dtk-22.10.1/lib:/public/software/compiler/dtk/dtk-22.10.1/lib64:/public/software/compiler/dtk/dtk-22.10.1/hip/lib:/public/software/compiler/dtk/dtk-22.10.1/llvm/lib:/public/software/compiler/dtk/dtk-22.10.1/miopen/lib:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/compiler/lib/intel64_lin/:/opt/hpc/software/mpi/hpcx/v2.11.0/gcc-7.3.1/lib:/opt/hpc/software/mpi/hpcx/v2.11.0/sharp/lib:/opt/hpc/software/mpi/hpcx/v2.11.0/hcoll/lib:/opt/hpc/software/mpi/hpcx/v2.11.0/ucx_without_rocm/lib:/opt/rh/devtoolset-7/root/usr/lib64:/opt/rh/devtoolset-7/root/usr/lib:/opt/hpc/software/mpi/pmix/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib/ucx:/opt/hpc/software/mathlib/blas/hygon/0831/lib/:/opt/gridview/slurm/lib:/opt/gridview/slurm/lib64:/opt/gridview/munge/lib:",
+      "ROCR_VISIBLE_DEVICES": null,
+      "HIP_VISIBLE_DEVICES": "0"
+    },
+    "hip_version": "dcc version: 25.08.0-0\nclang version 17.0.0 ([REDACTED_URL] d21995155f60c427e7df118689262a073369149a)\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: /public/software/compiler/dtk/dtk-25.04.3/llvm/bin\n",
+    "architectures": "gfx000\ngfx906\ngfx926\ngfx928\ngfx936\n",
+    "gxx_version": "g++ (conda-forge gcc 11.2.0-16) 11.2.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+    "cmake_path": "/public/software/compiler/cmake/3.24.1/bin/cmake",
+    "validation_flow_version": "h419-repair-v2"
+  },
+  "spec": {
+    "rank": 41,
+    "folder": "041_codeplaysoftware_cuda-to-sycl-nbody",
+    "repository": "codeplaysoftware/cuda-to-sycl-nbody",
+    "commit": "c8f013a7b554faeabc6c39107b742916c66b7cd4",
+    "task": "02c87df7ea8f",
+    "sha256": "47998cbf7ff4d31c7d11fd35bac77e044d928f387c9fddcd853d2a8aa8ebe348",
+    "upload_name": "new_41_02c87df7ea8f.zip",
+    "cuda_targets": [
+      "cuda-to-sycl-nbody/src/simulator.cu"
+    ],
+    "output_unavailable": false,
+    "original_status": "succeeded",
+    "evidence_path": "projects\\041_codeplaysoftware_cuda-to-sycl-nbody\\current\\02c87df7ea8f",
+    "smoke_profiles_name": "smoke_profile_41_02c4a18210d12268.json",
+    "extra_inputs": [
+      {
+        "name": "eigen-3.4.0.zip",
+        "sha256": "eba3f3d414d2f8cba2919c78ec6daab08fc71ba2ba4ae502b7e5d4d99fc02cda"
+      },
+      {
+        "name": "h419_repair_engine_v2.py",
+        "sha256": "8321c8b218f67125bbffd1bf89406c900f58bba3e743c87c845cff89272aeda2"
+      },
+      {
+        "name": "h419_source_repair.py",
+        "sha256": "c630cbd9bc80d86bfa91d2cb5ae362d86588ae6f84e4f06927526b5582cdedef"
+      },
+      {
+        "name": "collection_v3.py",
+        "sha256": "a042687f7a8071cd313bbbca098215f208dbe07952e15cd3b6d8a5445eb522f8"
+      },
+      {
+        "name": "hipify-perl",
+        "sha256": "3205165f9d6cef8ce19d05ab923d9f3f7e9bf67946ecf0eac6858c567ce65993"
+      },
+      {
+        "name": "hipify-perl.provenance.json",
+        "sha256": "33b75f0f2f834bf41d7e9468e7f63513b4043f977e6357f1b752ac21883e2d6a"
+      },
+      {
+        "name": "smoke_profile_41_02c4a18210d12268.json",
+        "sha256": "02c4a18210d122680480244a04a248c4a6c224af65c0a733083b5703e56ef5e8"
+      }
+    ],
+    "validation_environment": "[RESEARCH_HOST]/wangludi",
+    "repair_policy": {
+      "max_rounds": null,
+      "budget_minutes": 30,
+      "minimum_rounds_when_feasible": 2,
+      "code_repair": true,
+      "complete_round": true,
+      "old_vm_repairs": false
+    },
+    "validation_flow_version": "h419-repair-v2",
+    "validator_sha256": "b28a376fe7275e8d760fa7f5b99bbd7ec01e9332503f4282fade5becfd9da709"
+  },
+  "stop_reason": "",
+  "final_status": "TARGET_SMOKE_PASS",
+  "terminal": true,
+  "failure_class": ""
+}

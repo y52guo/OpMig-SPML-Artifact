@@ -1,0 +1,13 @@
+{
+  "exact_result_version": 17,
+  "scoped_november02_environment_context_only": 6,
+  "remaining_without_linked_same_batch_environment": 94,
+  "original_100_same_route_counts": {
+    "original route observed": 100,
+    "outside recorded process lifetime": 24,
+    "within recorded process lifetime": 76
+  },
+  "process_start_utc": "2026-10-20T10:07:05+00:00",
+  "preflight_captured_utc": "2026-11-02T05:00:54+00:00",
+  "scope": "process lifetime correlation only; route history does not prove worker binding or compiler at a particular request"
+}

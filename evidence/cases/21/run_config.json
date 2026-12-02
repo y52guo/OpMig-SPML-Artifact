@@ -1,0 +1,117 @@
+{
+  "run_id": "bench29-throughput-v1-20261023T170227-e36ea7",
+  "created_at": "2026-10-23T09:02:56+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "29_lbvh",
+    "zip_sha256": "b934717f05ee57a87ed4d604f41d4d9ef75e463666e4670616f6eee50b81c906",
+    "manifest_sha256": "2317b011da24b65af9bce2c8dc382134b41a5a93af88262b9bba59986fc53ce1",
+    "inventory_sha256": "d77b3d16e4515ff85263de41784509d9979358e4e5b94b9fa5cbf59138ad718e",
+    "file_count": 12,
+    "cuda_files": [
+      "lbvh/aabb.cuh",
+      "lbvh/bvh.cuh",
+      "lbvh/morton_code.cuh",
+      "lbvh/predicator.cuh",
+      "lbvh/query.cuh",
+      "lbvh/utility.cuh",
+      "main.cu"
+    ],
+    "build_plan": {
+      "build_file": "Makefile",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "lbvh",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "main.cu"
+          ],
+          "executable": "build/lbvh",
+          "cuda_argv": [
+            "nvcc",
+            "-include",
+            "thrust/unique.h",
+            "-std=c++14",
+            "-O2",
+            "--expt-extended-lambda",
+            "-o",
+            "build/lbvh",
+            "main.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-include",
+            "thrust/unique.h",
+            "-x",
+            "hip",
+            "-std=c++14",
+            "-O2",
+            "-o",
+            "build/lbvh",
+            "main.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Explicit expansion of the frozen upstream build/source graph; see reviewed_build_basis"
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "lbvh/aabb.cuh",
+        "lbvh/bvh.cuh",
+        "lbvh/morton_code.cuh",
+        "lbvh/predicator.cuh",
+        "lbvh/query.cuh",
+        "lbvh/utility.cuh"
+      ],
+      "sha256": "89a96aae39f77009781cd5c170c4e3da670775dc0133469cc88a577599d4eb11"
+    },
+    "tests": [
+      {
+        "name": "lbvh_finite",
+        "target": "lbvh",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "8f772bfdfe7695d5873bfe345caa21d9bce252ed8774f650acf21de0343a2cd8"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

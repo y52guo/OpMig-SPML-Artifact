@@ -1,0 +1,115 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "bench23-throughput-v1-20261023T180242-cc0831",
+  "sample_id": "23_SPH-CUDA",
+  "repo_id": "23_SPH-CUDA",
+  "condition": "direct",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "b92a8d4e5e3ab1d7b16b1da10b566271d5ebcb8038cb6184f882061d01534436",
+  "manifest_sha256": "b834632b261940a009d2980c8ccbd1c87ee3101b2f23bc456508b24593c06477",
+  "inventory_sha256": "6de0abc3d918829aae2789733168a60c4ce2f668559976855b404301debb85b3",
+  "plan_sha256": "56fbc4cb5f3e571648707abdb12f5cd5627353a50c93c777faad8539c5dadb48",
+  "tests_sha256": "38b2a6099071fe8b5640d6ede01322f8e7d70b5d97466c3a4a38a9485d54b46b",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": "deepseek-v4-pro-0813",
+  "temperature": 0.1,
+  "max_tokens": 65536,
+  "prompt_template_sha256": "e137f1eb0f7fb72cfece3ee8be6aa02ffdad00f9e169b0da863cd77a8d05cd87",
+  "hipify_methods": [],
+  "cuda_files": [
+    "include/grid.h",
+    "include/kernels.h",
+    "include/particle.h",
+    "src/kernels.cu",
+    "src/main.cu"
+  ],
+  "targets": [
+    {
+      "target": "SPH_CUDA",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "bench23-throughput-v1-20261023T180242-cc0831.23_SPH-CUDA.direct.SPH_CUDA.b1-703a248c7e8e",
+      "command": "hipcc -x hip -std=c++20 -Iinclude -I.boundx_paper/harness/deps/raylib/include -fgpu-rdc -o build/SPH_CUDA src/kernels.cu src/main.cu src/renderer.cu .boundx_paper/harness/deps/raylib/lib/libraylib.a -ldl -lpthread -lm -lrt -L.boundx_paper/harness/deps/raylib/lib -lGL -lX11",
+      "returncode": 1,
+      "elapsed_ms": 5510,
+      "at": "2026-10-23T10:06:10+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/kernels.cu",
+        "src/main.cu",
+        "src/renderer.cu"
+      ],
+      "executable": "build/SPH_CUDA",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-std=c++20",
+        "-Iinclude",
+        "-I.boundx_paper/harness/deps/raylib/include",
+        "-fgpu-rdc",
+        "-o",
+        "build/SPH_CUDA",
+        "src/kernels.cu",
+        "src/main.cu",
+        "src/renderer.cu",
+        ".boundx_paper/harness/deps/raylib/lib/libraylib.a",
+        "-ldl",
+        "-lpthread",
+        "-lm",
+        "-lrt",
+        "-L.boundx_paper/harness/deps/raylib/lib",
+        "-lGL",
+        "-lX11"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_FAIL",
+  "mandatory_targets": [
+    "SPH_CUDA"
+  ],
+  "tests": [
+    {
+      "name": "finite_original_sph_gpu_physics",
+      "target": "SPH_CUDA",
+      "mandatory_target": true,
+      "arguments": [
+        "--boundx-smoke"
+      ],
+      "atol": 0.0001,
+      "rtol": 0.001,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    }
+  ],
+  "functional_verdict": "NOT_RUN",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": "compile",
+  "failure_class": "COMPILE_ERROR",
+  "failure_detail": "mandatory target SPH_CUDA did not build",
+  "started_at": "2026-10-23T10:03:21+00:00",
+  "finished_at": "2026-10-23T10:06:22+00:00",
+  "duration_seconds": 180.496,
+  "candidate_zip_sha256": "680cbb039c12b2cc49ae293c666180820af9216535c4db8455e4d26717d4fd64",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 0,
+  "optional_targets_built": 0
+}

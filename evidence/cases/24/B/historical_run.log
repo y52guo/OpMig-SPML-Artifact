@@ -1,0 +1,10 @@
+===== fdtd_finite (fdtd) =====
+cmd: ./build/fdtd --cpu --Nx=8 --Ny=6 --Nz=4 --timesteps=4 --it_batch=2
+ran: True exit: 0 elapsed_ms: 212
+----- stdout -----
+Running CPU version
+Running Baseline version
+gpu,2aa9ebdee7b76c94216334ff9540dc6f5cc5d511, nograph, 4, 2, 8, 6, 4, 5.000000e-02, 4.000000e-02, 3.000000e-02, 0.131717, 0.000684
+
+----- stderr -----
+

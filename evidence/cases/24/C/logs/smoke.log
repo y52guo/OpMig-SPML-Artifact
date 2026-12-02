@@ -1,0 +1,7 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/015_Jonah-E_FDTD/work_b60/FDTD
+command=["[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/015_Jonah-E_FDTD/work_b60/FDTD/fdtd", "--cpu", "--Nx=8", "--Ny=6", "--Nz=4", "--timesteps=4", "--it_batch=2"]
+Launch params (8, 8, 8) are larger than launch bounds (256) for kernel _Z14update_hfields6fields please add __launch_bounds__ to kernel define or use --gpu-max-threads-per-block recompile program ! 
+Running CPU version
+Running Baseline version
+H419_FDTD_CPU_GPU_MATCH tolerance=1e-7
+gpu,96e6a332, nograph, 4, 2, 8, 6, 4, 5.000000e-02, 4.000000e-02, 3.000000e-02, 0.047074, 0.000975

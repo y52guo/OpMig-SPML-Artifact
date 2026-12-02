@@ -1,0 +1,28 @@
+===== barneshut_10_bodies (barneshut_cuda) =====
+cmd: ./build/barnes-hut-cuda tests/10_bodies.csv 0 0.02 0.01 .boundx_paper/out/barneshut_10_bodies.out
+ran: True exit: 0 elapsed_ms: 270
+----- stdout -----
+FREE MEM: 33923092480
+LEN NODES: 302884754
+Initialization completed
+opt_grid: 1 1024
+STARTING LOOP
+number of steps: 2
+loop 1
+loop 2
+Elapsed wall time: 0.001172 s
+
+----- stderr -----
+Launch params (64, 7, 1) are larger than launch bounds (256) for kernel _Z8set_treeP7Octtree please add __launch_bounds__ to kernel define or use --gpu-max-threads-per-block recompile program ! 
+
+
+===== exhaustive_10_bodies (exhaustive_cuda) =====
+cmd: ./build/exhaustive-cuda tests/10_bodies.csv 0 0.02 0.01 .boundx_paper/out/exhaustive_10_bodies.out 1 128
+ran: True exit: 0 elapsed_ms: 227
+----- stdout -----
+Start: 0.000000, end: 0.020000, delta time: 0.010000, time steps: 2, ents: 10
+Completed. Output file: .boundx_paper/out/exhaustive_10_bodies.out
+Elapsed wall time: 0.143502 s
+
+----- stderr -----
+

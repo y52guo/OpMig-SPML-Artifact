@@ -1,0 +1,105 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "pilot17-unbounded-01",
+  "sample_id": "17_cuda_3Dheat",
+  "repo_id": "17_cuda_3Dheat",
+  "condition": "direct",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "b973bea4546b5f551fc1233672c8c1cf8be563b09a52a88a8f5f84ce8e61de71",
+  "manifest_sha256": "c3fc5204f14cd62d8244f5389a2e2c9a5d585995a1951879b2f5cd6662a2839a",
+  "inventory_sha256": "7a582acd623f481d6ce316d26bd575b734895f05053a2e49ae8fcb5d7693981b",
+  "plan_sha256": "09fddc5636840c89594f6e3320f63cf20fc4037c23679d8ecc9b7b9f15ee8d77",
+  "tests_sha256": "068e4fdb6c2a5b9c95e5be448e29294a3a5979449a61b306aad713889f8aac51",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": "deepseek-v4-pro-0813",
+  "temperature": 0.1,
+  "max_tokens": 65536,
+  "prompt_template_sha256": "e137f1eb0f7fb72cfece3ee8be6aa02ffdad00f9e169b0da863cd77a8d05cd87",
+  "hipify_methods": [],
+  "cuda_files": [
+    "src/cuda_3Dheat.cu",
+    "src/include/3D_heat_kernel.cu"
+  ],
+  "targets": [
+    {
+      "target": "cuda_3Dheat",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "MISSING_HEADER",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot17-unbounded-01.17_cuda_3Dheat.direct.cuda_3Dheat.b1-b9ab64703876",
+      "command": "hipcc -D_GLIBCXX_USE_CXX11_ABI=0 -I.boundx_paper/harness/deps/yaml051/include -I.boundx_paper/harness/deps/boost155 -x hip -I src/include -o bin/cuda_3Dheat.bin .boundx_paper/harness/17_heat.cu -x none lib/libyaml-cpp.a",
+      "returncode": 1,
+      "elapsed_ms": 2773,
+      "at": "2026-10-22T02:08:43+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/cuda_3Dheat.cu",
+        ".boundx_paper/harness/17_heat.cu"
+      ],
+      "executable": "bin/cuda_3Dheat.bin",
+      "hip_command": [
+        "hipcc",
+        "-D_GLIBCXX_USE_CXX11_ABI=0",
+        "-I.boundx_paper/harness/deps/yaml051/include",
+        "-I.boundx_paper/harness/deps/boost155",
+        "-x",
+        "hip",
+        "-I",
+        "src/include",
+        "-o",
+        "bin/cuda_3Dheat.bin",
+        ".boundx_paper/harness/17_heat.cu",
+        "-x",
+        "none",
+        "lib/libyaml-cpp.a"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_FAIL",
+  "mandatory_targets": [
+    "cuda_3Dheat"
+  ],
+  "tests": [
+    {
+      "name": "finite_gpu_heat",
+      "target": "cuda_3Dheat",
+      "mandatory_target": true,
+      "arguments": [
+        ".boundx_paper/out/finite_gpu_heat.out"
+      ],
+      "atol": 1e-05,
+      "rtol": 1e-05,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    }
+  ],
+  "functional_verdict": "NOT_RUN",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": "compile",
+  "failure_class": "MISSING_HEADER",
+  "failure_detail": "mandatory target cuda_3Dheat did not build",
+  "started_at": "2026-10-22T02:07:23+00:00",
+  "finished_at": "2026-10-22T02:08:49+00:00",
+  "duration_seconds": 85.736,
+  "candidate_zip_sha256": "563d35ad3e950403c247bc31af9e625234257935ba552346b80c47817feff088",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 0,
+  "optional_targets_built": 0
+}

@@ -1,0 +1,47 @@
+{
+  "github_url": "https://github.com/eschnett/beamforming",
+  "commit": "5ec3788e4dda7f7ba628c5270d4a90e63372b6a1",
+  "repo_id": "12_beamforming",
+  "zip": "12_beamforming.zip",
+  "zip_sha256": "ab6ed3341df68dcef825b3083d4d01cd50368a72c85393e5c421cf1785383ad6",
+  "tests": [
+    {
+      "name": "cuda_default",
+      "target": "cuda",
+      "arguments": [],
+      "expected_exit_code": 1,
+      "stdout_contains": "\nExpected: 0x00000000\nERROR -- CHECKSUM MISMATCH\n"
+    },
+    {
+      "name": "cuda3_default",
+      "target": "cuda3",
+      "arguments": [],
+      "expected_exit_code": 1,
+      "stdout_contains": "\nExpected: 0x00000000\nERROR -- CHECKSUM MISMATCH\n"
+    },
+    {
+      "name": "cuda4_default",
+      "target": "cuda4",
+      "arguments": [],
+      "stdout_contains": "with 100 iterations)\nDone."
+    },
+    {
+      "name": "fragment_default",
+      "target": "fragment",
+      "arguments": [],
+      "stdout_contains": "Done."
+    },
+    {
+      "name": "fragment2_default",
+      "target": "fragment2",
+      "arguments": [],
+      "stdout_contains": "Done."
+    },
+    {
+      "name": "matmul_default",
+      "target": "matmul",
+      "arguments": [],
+      "stdout_contains": "Done."
+    }
+  ]
+}

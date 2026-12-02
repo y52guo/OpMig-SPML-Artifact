@@ -1,0 +1,195 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/015_Jonah-E_FDTD/work_b60/FDTD
+command=["make", "-j1", "-B", "HIPCC=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/015_Jonah-E_FDTD/work_b60/hipcc-h419", "HIP_TOOLCHAIN_ROOT=/public/software/compiler/dtk/dtk-25.04.3"]
+which: no bear in (/public/software/compiler/cmake/3.24.1/bin:/public/software/compiler/dtk/dtk-25.04.3/bin:/public/software/compiler/gcc-11.2.0/bin:[RESEARCH_HOME]/bin:/opt/hpc/software/mpi/pmix/bin:/opt/hpc/software/mpi/pmix/sbin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/bin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/sbin:/opt/hpc/nodequal/bin:/opt/gridview/slurm/bin:/opt/gridview/slurm/sbin:/opt/gridview/munge/bin:/opt/gridview/munge/sbin:/opt/clusconf/sbin:/opt/clusconf/bin:/public/software/apps/conda-2023.09/bin:/public/software/apps/conda-2023.09/condabin:[RESEARCH_HOME]/bin:/public/software/mpi/intelmpi/2017.4.239/intel64/bin:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/bin/intel64:/public/software/compiler/dtk/dtk-22.10.1/bin:/public/software/compiler/dtk/dtk-22.10.1/llvm/bin:/public/software/compiler/dtk/dtk-22.10.1/hip/bin:/public/software/compiler/dtk/dtk-22.10.1/miopen/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/gcc-7.3.1/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/hcoll/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/ucx_without_rocm/bin:/opt/rh/devtoolset-7/root/usr/bin:/usr/lib64/qt-3.3/bin:/opt/hpc/software/mpi/pmix/bin:/opt/hpc/software/mpi/pmix/sbin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/bin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/sbin:[RESEARCH_HOME]/perl5/bin:/opt/hpc/nodequal/bin:/opt/gridview/slurm/bin:/opt/gridview/slurm/sbin:/opt/gridview/munge/bin:/opt/gridview/munge/sbin:/opt/clusconf/sbin:/opt/clusconf/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:[RESEARCH_HOME]/.local/bin:[RESEARCH_HOME]/bin:[RESEARCH_HOME]/.local/bin:[RESEARCH_HOME]/bin)
+cc -DBUILD_VERSION="\"96e6a332\"" -I./inc -g -c src/host.c -o obj/host_c.o
+cc -DBUILD_VERSION="\"96e6a332\"" -I./inc -g -c src/options.c -o obj/options_c.o
+cc -DBUILD_VERSION="\"96e6a332\"" -I./inc -g -c src/utils.c -o obj/utils_c.o
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/015_Jonah-E_FDTD/work_b60/hipcc-h419 -DBUILD_VERSION="\"96e6a332\""  -I./inc -g -c src/fdtd.cu -o obj/fdtd_cu.o --rocm-path=/public/software/compiler/dtk/dtk-25.04.3 --offload-arch=gfx906
+dcc: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/usr/lib64: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/lib64: 'linker' input unused [-Wunused-command-line-argument]
+src/fdtd.cusrc/fdtd.cu::6262::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    device_graph_setup(opt, d_fields);    device_graph_setup(opt, d_fields);
+
+    ^~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~    ^~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~
+
+src/fdtd.cusrc/fdtd.cu::6363::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    device_graph_run(opt);    device_graph_run(opt);
+
+    ^~~~~~~~~~~~~~~~ ~~~    ^~~~~~~~~~~~~~~~ ~~~
+
+22 warning warningss generated generated when compiling for  when compiling for gfx906gfx926.
+.
+src/fdtd.cu:62:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    device_graph_setup(opt, d_fields);
+    ^~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~
+src/fdtd.cu:63:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    device_graph_run(opt);
+    ^~~~~~~~~~~~~~~~ ~~~
+2 warnings generated when compiling for host.
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/015_Jonah-E_FDTD/work_b60/hipcc-h419 -DBUILD_VERSION="\"96e6a332\""  -I./inc -g -c src/device.cu -o obj/device_cu.o --rocm-path=/public/software/compiler/dtk/dtk-25.04.3 --offload-arch=gfx906
+dcc: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/usr/lib64: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/lib64: 'linker' input unused [-Wunused-command-line-argument]
+src/device.cusrc/device.cu::7878::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+src/device.cusrc/device.cu::136136::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+src/device.cusrc/device.cu::196196::33::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+  hipFree(gd_fields.Hx);  hipFree(gd_fields.Hx);
+
+  ^~~~~~~ ~~~~~~~~~~~~  ^~~~~~~ ~~~~~~~~~~~~
+
+src/device.cusrc/device.cu::197197::33::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+  hipFree(gd_fields.Hy);  hipFree(gd_fields.Hy);
+
+  ^~~~~~~ ~~~~~~~~~~~~  ^~~~~~~ ~~~~~~~~~~~~
+
+src/device.cusrc/device.cu::198:1983::3 :warning:  ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+  hipFree(gd_fields.Hz);  hipFree(gd_fields.Hz);
+
+  ^~~~~~~ ~~~~~~~~~~~~  ^~~~~~~ ~~~~~~~~~~~~
+
+src/device.cusrc/device.cu::200200::33::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+  hipFree(gd_fields.Ex);  hipFree(gd_fields.Ex);
+
+  ^~~~~~~ ~~~~~~~~~~~~  ^~~~~~~ ~~~~~~~~~~~~
+
+src/device.cusrc/device.cu::201201::33::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+  hipFree(gd_fields.Ey);  hipFree(gd_fields.Ey);
+
+  ^~~~~~~ ~~~~~~~~~~~~  ^~~~~~~ ~~~~~~~~~~~~
+
+src/device.cusrc/device.cu::202202::33::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+  hipFree(gd_fields.Ez);  hipFree(gd_fields.Ez);
+
+  ^~~~~~~ ~~~~~~~~~~~~  ^~~~~~~ ~~~~~~~~~~~~
+
+src/device.cusrc/device.cu::203203::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+src/device.cusrc/device.cu::224224::33::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+  hipDeviceSynchronize();
+  hipDeviceSynchronize();  ^~~~~~~~~~~~~~~~~~~~
+
+  ^~~~~~~~~~~~~~~~~~~~
+src/device.cusrc/device.cu::266266::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+src/device.cusrc/device.cu::340340::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipGraphLaunch(g_exec_work_graph, g_stream_for_cuda_graph);    hipGraphLaunch(g_exec_work_graph, g_stream_for_cuda_graph);
+
+    ^~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~    ^~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+src/device.cusrc/device.cu::343343::33::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+  hipStreamSynchronize(g_stream_for_cuda_graph);  hipStreamSynchronize(g_stream_for_cuda_graph);
+
+  ^~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~  ^~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~
+
+src/device.cusrc/device.cu::349349::33::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+  hipStreamDestroy(g_stream_for_cuda_graph);  hipStreamDestroy(g_stream_for_cuda_graph);
+
+  ^~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~  ^~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~
+
+src/device.cusrc/device.cu::350350::33::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+  hipGraphExecDestroy(g_exec_work_graph);
+  hipGraphExecDestroy(g_exec_work_graph);  ^~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~
+
+  ^~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~
+src/device.cusrc/device.cu::351351::33::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+  hipGraphDestroy(g_main_graph);  hipGraphDestroy(g_main_graph);
+
+  ^~~~~~~~~~~~~~~ ~~~~~~~~~~~~  ^~~~~~~~~~~~~~~ ~~~~~~~~~~~~
+
+src/device.cusrc/device.cu::352352::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+1717 warning warnings generateds when compiling for  generatedgfx926 when compiling for .
+gfx906.
+src/device.cu:78:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/device.cu:136:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/device.cu:196:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+  hipFree(gd_fields.Hx);
+  ^~~~~~~ ~~~~~~~~~~~~
+src/device.cu:197:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+  hipFree(gd_fields.Hy);
+  ^~~~~~~ ~~~~~~~~~~~~
+src/device.cu:198:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+  hipFree(gd_fields.Hz);
+  ^~~~~~~ ~~~~~~~~~~~~
+src/device.cu:200:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+  hipFree(gd_fields.Ex);
+  ^~~~~~~ ~~~~~~~~~~~~
+src/device.cu:201:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+  hipFree(gd_fields.Ey);
+  ^~~~~~~ ~~~~~~~~~~~~
+src/device.cu:202:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+  hipFree(gd_fields.Ez);
+  ^~~~~~~ ~~~~~~~~~~~~
+src/device.cu:203:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/device.cu:224:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+  hipDeviceSynchronize();
+  ^~~~~~~~~~~~~~~~~~~~
+src/device.cu:266:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/device.cu:340:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipGraphLaunch(g_exec_work_graph, g_stream_for_cuda_graph);
+    ^~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/device.cu:343:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+  hipStreamSynchronize(g_stream_for_cuda_graph);
+  ^~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~
+src/device.cu:349:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+  hipStreamDestroy(g_stream_for_cuda_graph);
+  ^~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~
+src/device.cu:350:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+  hipGraphExecDestroy(g_exec_work_graph);
+  ^~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~
+src/device.cu:351:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+  hipGraphDestroy(g_main_graph);
+  ^~~~~~~~~~~~~~~ ~~~~~~~~~~~~
+src/device.cu:352:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+17 warnings generated when compiling for host.
+echo obj/host_c.o obj/options_c.o obj/utils_c.o obj/fdtd_cu.o obj/device_cu.o
+obj/host_c.o obj/options_c.o obj/utils_c.o obj/fdtd_cu.o obj/device_cu.o
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/015_Jonah-E_FDTD/work_b60/hipcc-h419 -DBUILD_VERSION="\"96e6a332\""  -I./inc -g  -o fdtd obj/host_c.o obj/options_c.o obj/utils_c.o obj/fdtd_cu.o obj/device_cu.o --rocm-path=/public/software/compiler/dtk/dtk-25.04.3 --offload-arch=gfx906
+dcc: warning: argument unused during compilation: '-nostdinc++' [-Wunused-command-line-argument]

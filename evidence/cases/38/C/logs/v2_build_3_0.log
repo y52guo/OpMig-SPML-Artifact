@@ -1,0 +1,47 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/072_pkestene_cuda-proj-tmpl/work_b60
+command=["bash", "-x", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/072_pkestene_cuda-proj-tmpl/work_b60/boundx-build.sh"]
++ set -euo pipefail
++++ dirname -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/072_pkestene_cuda-proj-tmpl/work_b60/boundx-build.sh
+++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/072_pkestene_cuda-proj-tmpl/work_b60
+++ pwd
++ BOUNDX_ROOT=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/072_pkestene_cuda-proj-tmpl/work_b60
++ HIPCC=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/072_pkestene_cuda-proj-tmpl/work_b60/hipcc-h419
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/072_pkestene_cuda-proj-tmpl/work_b60/cuda-proj-tmpl
++ mkdir -p -- .hip-build/hipCommon/src/common
++ rm -f -- .hip-build/hipCommon/src/common/my_cuda_utils.cu.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/072_pkestene_cuda-proj-tmpl/work_b60/hipcc-h419 -I src/common -std=c++11 -x hip -c src/common/my_cuda_utils.cu -o .hip-build/hipCommon/src/common/my_cuda_utils.cu.o
+dcc: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/usr/lib64: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/lib64: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-25.04.3/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -lomp: 'linker' input unused [-Wunused-command-line-argument]
+src/common/my_cuda_utils.cu:54:1: warning: void function is missing a return statement [-Wreturn-type]
+} // checkErrors
+^
+src/common/my_cuda_utils.cu:54:1: warning: void function is missing a return statement [-Wreturn-type]
+} // checkErrors
+^
+11 warning warning generated generated when compiling for  when compiling for gfx906gfx926.
+.
+src/common/my_cuda_utils.cu:54:1: warning: void function is missing a return statement [-Wreturn-type]
+} // checkErrors
+^
+1 warning generated when compiling for host.
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/072_pkestene_cuda-proj-tmpl/work_b60/cuda-proj-tmpl
++ mkdir -p -- .hip-build/hipCommon/src/common
++ rm -f -- .hip-build/hipCommon/src/common/OpenMPTimer.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/072_pkestene_cuda-proj-tmpl/work_b60/hipcc-h419 -I src/common -std=c++11 -c src/common/OpenMPTimer.cpp -o .hip-build/hipCommon/src/common/OpenMPTimer.cpp.o
+dcc: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/usr/lib64: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/lib64: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-25.04.3/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -lomp: 'linker' input unused [-Wunused-command-line-argument]
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/072_pkestene_cuda-proj-tmpl/work_b60/cuda-proj-tmpl
++ mkdir -p -- .hip-build/hipCommon/src/common
++ rm -f -- .hip-build/hipCommon/src/common/SimpleTimer.cpp.o
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/072_pkestene_cuda-proj-tmpl/work_b60/hipcc-h419 -I src/common -std=c++11 -c src/common/SimpleTimer.cpp -o .hip-build/hipCommon/src/common/SimpleTimer.cpp.o
+dcc: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/usr/lib64: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/lib64: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath,/public/software/compiler/dtk/dtk-25.04.3/llvm/lib: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -lomp: 'linker' input unused [-Wunused-command-line-argument]

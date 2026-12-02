@@ -1,0 +1,32 @@
+{
+  "github_url": "https://github.com/jakobtorben/GPU-LBMsim",
+  "commit": "e9d708e962de1f6fd7a363844a1caa0e5b05e33f",
+  "repo_id": "24_GPU-LBMsim",
+  "zip": "24_GPU-LBMsim.zip",
+  "zip_sha256": "dd004e5304f238c75ebafdc074bd875008f8a7329080274b8477741db21ed682",
+  "tests": [
+    {
+      "name": "GPU_target_finite",
+      "target": "GPU_target",
+      "arguments": [
+        ".boundx_paper/harness/lbm_smoke.in"
+      ],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "Elapsed runtime"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/lbm_smoke.in",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/throughput40_20261022T172940/assets/24-lbm_smoke.in",
+      "sha256": "87453d765bfbc8b2835d2ef45df166aa2aa88cb567b011196f83c5a53b9ef09e"
+    }
+  ],
+  "adaptations": [
+    "Same source bytes, mutable-file surface and smoke definition for CUDA and A/B/C.",
+    "Explicit Linux compiler/source graph expansion; CUDA architecture flags do not pass to HIP.",
+    "CUDA libraries map to corresponding HIP libraries, never stubs or CPU algorithm replacements.",
+    "Finite parameter file uses the original parser; LES/MRT remain upstream defaults. No algorithm source modified. Native and A/B/C share exact input."
+  ]
+}

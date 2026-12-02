@@ -1,0 +1,7 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/008_ENV_20261023T033617Z_22524109/tree/CUDA-optimization
+argv=["/public/software/compiler/dtk/dtk-25.04.3/bin/hipcc", "--version"]
+dcc version: 25.08.0-0
+clang version 17.0.0 ([REDACTED_URL] d21995155f60c427e7df118689262a073369149a)
+Target: x86_64-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /public/software/compiler/dtk/dtk-25.04.3/llvm/bin

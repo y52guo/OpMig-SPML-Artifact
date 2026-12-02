@@ -1,0 +1,202 @@
+{
+  "run_id": "pilot06-smoke-02",
+  "created_at": "2026-10-13T04:49:11+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 16000,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 2,
+    "max_pair_attempts": 3
+  },
+  "repository": {
+    "repo_id": "06_poissonCUDA",
+    "zip_sha256": "db309ade48710a21fa2845f10b601efdb274050fe7df99e3cd4803a89182ae3d",
+    "manifest_sha256": "9d725450f8f531e83aad3113309d4ea5d32f77379ad3f3d4471318bab586297e",
+    "inventory_sha256": "ae5212fa31e5e8d4d21b9448dbb0f1f1db0bbea49d7fd85c2bcd738760e56d85",
+    "file_count": 48,
+    "cuda_files": [
+      "data break tests/break.cu",
+      "differentiate tests/diff_fxns.cu",
+      "poisson3D tests/poisson3d.cu",
+      "src/poissonCUDA.cu"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "pCUDA",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/poissonCUDA.cu"
+          ],
+          "executable": "src/pCUDA",
+          "cuda_argv": [
+            "nvcc",
+            "src/poissonCUDA.cu",
+            "-o",
+            "src/pCUDA"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "src/poissonCUDA.cu",
+            "-o",
+            "src/pCUDA"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: The main program (README 'Usage'; the committed binary is src/pCUDA.exe and src/run.py runs ./pCUDA.exe). Single file, seven kernels. The README gives no exact command; 'nvcc poissonCUDA.cu -o pCUDA' is the form the repository's own helpers use for the other programs."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "df",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "differentiate tests/diff_fxns.cu"
+          ],
+          "executable": ".boundx_paper/stage/differentiate_tests/df",
+          "cuda_argv": [
+            "nvcc",
+            ".boundx_paper/stage/differentiate_tests/diff_fxns.cu",
+            "-o",
+            ".boundx_paper/stage/differentiate_tests/df"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            ".boundx_paper/stage/differentiate_tests/diff_fxns.cu",
+            "-o",
+            ".boundx_paper/stage/differentiate_tests/df"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: 'differentiate tests/diff_run.py' builds it with 'nvcc diff_fxns.cu -o df.exe'. Single file, one kernel (first difference of a 2048-element array, timed against a CPU loop).",
+            "path(s) with whitespace staged without it, contents unchanged: differentiate tests/df -> .boundx_paper/stage/differentiate_tests/df, differentiate tests/diff_fxns.cu -> .boundx_paper/stage/differentiate_tests/diff_fxns.cu"
+          ],
+          "staged": {
+            "differentiate tests/diff_fxns.cu": ".boundx_paper/stage/differentiate_tests/diff_fxns.cu"
+          }
+        },
+        {
+          "name": "break",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "data break tests/break.cu"
+          ],
+          "executable": ".boundx_paper/stage/data_break_tests/break",
+          "cuda_argv": [
+            "nvcc",
+            ".boundx_paper/stage/data_break_tests/break.cu",
+            "-o",
+            ".boundx_paper/stage/data_break_tests/break"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            ".boundx_paper/stage/data_break_tests/break.cu",
+            "-o",
+            ".boundx_paper/stage/data_break_tests/break"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: No script builds it; the committed a.exe / a.lib / a.exp beside it are the default output of a plain 'nvcc break.cu'. Single file: lists the properties of every GPU through the CUDA device API and declares a __device__ function and a class that calls cudaMalloc. The output is named 'break' instead of the default 'a'.",
+            "path(s) with whitespace staged without it, contents unchanged: data break tests/break -> .boundx_paper/stage/data_break_tests/break, data break tests/break.cu -> .boundx_paper/stage/data_break_tests/break.cu"
+          ],
+          "staged": {
+            "data break tests/break.cu": ".boundx_paper/stage/data_break_tests/break.cu"
+          }
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "staged_path",
+          "target": "df",
+          "detail": "path(s) with whitespace staged without it, contents unchanged: differentiate tests/df -> .boundx_paper/stage/differentiate_tests/df, differentiate tests/diff_fxns.cu -> .boundx_paper/stage/differentiate_tests/diff_fxns.cu"
+        },
+        {
+          "kind": "staged_path",
+          "target": "break",
+          "detail": "path(s) with whitespace staged without it, contents unchanged: data break tests/break -> .boundx_paper/stage/data_break_tests/break, data break tests/break.cu -> .boundx_paper/stage/data_break_tests/break.cu"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [
+        {
+          "name": "p3d",
+          "reason": "'poisson3D tests/p3d_run.py' builds 'poisson3D tests/poisson3d.cu' with 'nvcc poisson3d.cu -o p3d.exe', but the file as committed cannot compile with any compiler: main() calls free(temp) and no variable 'temp' is in scope. The committed p3d.exe predates that line. Requiring it would fail every arm on a defect of the original, or reward an arm for rewriting the original. The file is still migrated by every arm; it is not built."
+        },
+        {
+          "name": "test",
+          "reason": "'data break tests/test.cu' has the .cu suffix but no CUDA construct (Hello World with an OpenACC pragma). It is not a CUDA file, is not migrated, and building it would test nothing about migration."
+        }
+      ],
+      "unbuilt_cuda_files": [
+        "poisson3D tests/poisson3d.cu"
+      ],
+      "sha256": "015770afd7fe48797bf84e91f522c605b0537e157ac574a49d07272e053141e6"
+    },
+    "tests": [
+      {
+        "name": "pCUDA_1_10_10_10",
+        "target": "pCUDA",
+        "arguments": [
+          "1",
+          "10",
+          "10",
+          "10"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": 300
+      },
+      {
+        "name": "df_order_1",
+        "target": "df",
+        "arguments": [
+          "1"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": 120
+      },
+      {
+        "name": "break_default",
+        "target": "break",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": 120
+      }
+    ],
+    "tests_sha256": "f4ea278acdc5b5e3ed1fafa6d20414ba0d4cbac0fa6ebc0fd04f928a7586caeb"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

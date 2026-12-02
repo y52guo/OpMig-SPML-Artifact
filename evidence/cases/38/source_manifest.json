@@ -1,0 +1,29 @@
+{
+  "github_url": "https://github.com/pkestene/cuda-proj-tmpl",
+  "commit": "6944a52a581097e9b43beb4dfb05aa1ee2f7762a",
+  "repo_id": "reuse072_cuda_proj_tmpl",
+  "zip": "reuse072_original_cuda.zip",
+  "zip_sha256": "700dd0c228b4335522687d059a7917a703f6f050977f5ea0c952e0250930d619",
+  "tests": [
+    {
+      "name": "saxpy_gpu_numerical",
+      "target": "saxpy_verify",
+      "arguments": [],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "SAXPY_ORIGINAL_KERNEL_AND_BLAS_CPU_MATCH n=1024 tolerance=1e-6"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/saxpy_verify.cu",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse072_20261026T153544/assets/saxpy_verify.cu",
+      "sha256": "56e88ea096bebecec2c6d7e41ecb8793078f378b02316ad7dd3671cf22f5d51a"
+    }
+  ],
+  "adaptations": [
+    "Explicit upstream mandatory executable and common library source graph.",
+    "Protected test calls the original GPU kernel and BLAS with original 1024-element data; CPU reference for both readbacks; no migration-code edit.",
+    "Project-local matching OpenMP headers and runtime; no system changes."
+  ]
+}

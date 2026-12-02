@@ -1,0 +1,8 @@
+{
+  "exit_zero": true,
+  "completion_marker": true,
+  "output_fetched": true,
+  "rows_15000": true,
+  "columns_7": true,
+  "finite": true
+}

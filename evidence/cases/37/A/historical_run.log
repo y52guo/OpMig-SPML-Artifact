@@ -1,0 +1,10 @@
+===== four_original_solver_gpu_residuals (poisson_test) =====
+cmd: ./build/poisson_test --boundx-smoke
+ran: True exit: -6 elapsed_ms: 5880
+----- stdout -----
+54 iterations
+BOUNDX_POISSON_CASE_CHECKED case=0 rms=8.07629800012e-08 count=1024
+Cublas error in function hipblasDgeam: 3
+
+----- stderr -----
+

@@ -1,0 +1,30 @@
+{
+  "stage": "controlled first mandatory build attempts and historical terminal result",
+  "archive_id": 20,
+  "mandatory_targets": [
+    "test_grid",
+    "test_poisson"
+  ],
+  "first_attempts": {
+    "test_grid": [
+      {
+        "target": "test_grid",
+        "attempt": 1,
+        "ok": false,
+        "returncode": 1,
+        "mandatory": true
+      }
+    ],
+    "test_poisson": [
+      {
+        "target": "test_poisson",
+        "attempt": 1,
+        "ok": false,
+        "returncode": 1,
+        "mandatory": true
+      }
+    ]
+  },
+  "optional_first_attempts_failed": [],
+  "historical_terminal_build": "PASS"
+}

@@ -1,0 +1,32 @@
+{
+  "GPU_SMOKE": "PASS",
+  "job": "22599112",
+  "reason": "Build/link did not pass.",
+  "cmd": [
+    "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/034_lavenklau_mma/work_b60/mma/h419-build-v2-8/test_mma",
+    "--smoke"
+  ],
+  "checks": {
+    "required_patterns": [
+      "MMA_SMOKE_PASS",
+      "MMA_SMOKE_RESULT objective=",
+      "H419_GPU_ARCH=gfx"
+    ],
+    "profile": {
+      "executables": [
+        "test_mma"
+      ],
+      "args": [
+        "--smoke"
+      ],
+      "cwd": ".",
+      "required_patterns": [
+        "MMA_SMOKE_PASS",
+        "MMA_SMOKE_RESULT objective=",
+        "H419_GPU_ARCH=gfx"
+      ],
+      "basis": "Existing beam2 example calls GPU mmasub_g; verify finite bounded variables, constraint feasibility and objective within 1 percent of the analytic optimum; require HIP synchronization success."
+    }
+  },
+  "exit_code": 0
+}

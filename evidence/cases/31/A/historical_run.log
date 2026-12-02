@@ -1,0 +1,8 @@
+===== physics_cpu (physics_cpu) =====
+cmd: ./build/physics_cpu
+ran: True exit: 0 elapsed_ms: 65
+----- stdout -----
+WAVE_ORIGINAL_CPU_STEP_PASS center=0.9995498657 neighbor=9.999498434e-05
+
+----- stderr -----
+

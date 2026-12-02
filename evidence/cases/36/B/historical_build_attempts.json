@@ -1,0 +1,16 @@
+[
+  {
+    "target": "MC-GPU_v1.3",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse063-ab-stream-resume-v2-20261026T194659-927e67.reuse063_MCGPU.direct.MC-GPU_v1.3.b1-7c3930dc9753",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -ffast-math -std=c++14 -O3 -DUSING_CUDA -I. -Ipaper_deps/cuda_samples_v12_5 MC-GPU_v1.3.cu -lz -lm -o build/MC-GPU_v1.3.x",
+    "returncode": 1,
+    "elapsed_ms": 1475,
+    "at": "2026-10-26T11:56:35+00:00"
+  }
+]

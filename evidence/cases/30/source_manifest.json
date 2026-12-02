@@ -1,0 +1,44 @@
+{
+  "github_url": "https://github.com/DavidDiazGuerra/gpuRIR",
+  "commit": "06da27dd2621d0598bc63f5b279b96e96c501eb8",
+  "repo_id": "reuse018_gpuRIR",
+  "zip": "reuse018_original_cuda.zip",
+  "zip_sha256": "31b15d2c7f0bfd2ed1dc3b33fc2d8738b1257682ed001dd7d7fb768b06bbe93c",
+  "tests": [
+    {
+      "name": "finite_gpu_RIR",
+      "target": "gpuRIR_bind",
+      "arguments": [],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "BOUNDX_GPU_RIR_PASS"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/gpu_rir_smoke.py",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse018_20261026T181035/assets/gpu_rir_smoke.py",
+      "sha256": "f953f15143b30a0d061758e1b82f5fa0e731b1ac2fd4dd3ea165ec358b09bfd6"
+    },
+    {
+      "path": ".boundx_paper/harness/gpu_rir_launcher.cpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse018_20261026T181035/assets/gpu_rir_launcher.cpp",
+      "sha256": "560c8c4fbfe1a8d50dccd93cd8ffb642dd554501ba3dea6990d0a849ecbe559c"
+    }
+  ],
+  "source_adaptations": [
+    {
+      "path": "src/python_bind.cpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse018_20261026T181035/assets/python_bind.checked_before_migration.cpp",
+      "sha256": "701f4da10ab26e3c2bb5a9f49873ffd976017127267b2c96bb821aaee1643754",
+      "original_sha256": "f361a13000043f06eea7676748424406fd0d821bb55d1311bdcf6d6f48fd9c65",
+      "reason": "Original pybind11 ndim is a method. The same minimal API accessor correction is applied before A/B generation and matches the existing C correction; no GPU algorithm changes."
+    }
+  ],
+  "adaptations": [
+    "Both original library targets mandatory; explicit host C++ binding compilation and no cross-toolchain IPO/LTO.",
+    "Same original C GPU RIR test, one source/receiver, 3x3x3 images, 20ms at 8kHz.",
+    "Actual PyInit export checked at runtime; no CPU-only substitute.",
+    "Project-private official NumPy2.2.6/SciPy1.15.3; native and HIP host bindings use CPython3.13."
+  ]
+}

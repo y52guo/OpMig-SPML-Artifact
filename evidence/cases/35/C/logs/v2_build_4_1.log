@@ -1,0 +1,179 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/SMFFT/SMFFT_Stockham_C2C
+command=["make", "-j1", "-B", "HIPCC=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/hipcc-h419", "HIP_TOOLCHAIN_ROOT=/public/software/compiler/dtk/dtk-25.04.3"]
+rm -f *.o *.~ FFT.exe
+g++ -c FFT.c -O3 -Wall -Wextra -D__HIP_PLATFORM_AMD__ 
+FFT.c: In function 'int main(int, char**)':
+FFT.c:148:23: warning: ignoring returned value of type 'hipError_t', declared with attribute 'nodiscard' [-Wunused-result]
+  148 | [source excerpt withheld]
+      | [source excerpt withheld]
+In file included from /public/software/compiler/dtk/dtk-25.04.3/include/hip/hip_runtime.h:113,
+                 from FFT.c:7:
+/public/software/compiler/dtk/dtk-25.04.3/include/hip/hip_runtime_api.h:1456:12: note: in call to 'hipError_t hipDeviceReset()', declared here
+ 1456 | [source excerpt withheld]
+      |            ^~~~~~~~~~~~~~
+In file included from /public/software/compiler/dtk/dtk-25.04.3/include/hip/hip_runtime_api.h:38,
+                 from /public/software/compiler/dtk/dtk-25.04.3/include/hip/hip_runtime.h:113,
+                 from FFT.c:7:
+/public/software/compiler/dtk/dtk-25.04.3/include/hip/hip_runtime_defines.h:477:3: note: 'hipError_t' declared here
+  477 | [source excerpt withheld]
+      |   ^~~~~~~~~~
+FFT.c:144:18: warning: 'void operator delete [](void*)' called on pointer returned from a mismatched allocation function [-Wmismatched-new-delete]
+  144 | [source excerpt withheld]
+      |                  ^~~~~~~
+FFT.c:109:50: note: returned from 'void* malloc(size_t)'
+  109 | [source excerpt withheld]
+      | [source excerpt withheld]
+FFT.c:145:18: warning: 'void operator delete [](void*)' called on pointer returned from a mismatched allocation function [-Wmismatched-new-delete]
+  145 | [source excerpt withheld]
+      |                  ^~~~~~~~~~~~~~
+FFT.c:110:50: note: returned from 'void* malloc(size_t)'
+  110 | [source excerpt withheld]
+      | [source excerpt withheld]
+FFT.c:146:18: warning: 'void operator delete [](void*)' called on pointer returned from a mismatched allocation function [-Wmismatched-new-delete]
+  146 | [source excerpt withheld]
+      |                  ^~~~~~~~~~~~~~
+FFT.c:111:50: note: returned from 'void* malloc(size_t)'
+  111 | [source excerpt withheld]
+      | [source excerpt withheld]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/hipcc-h419 -x hip -c FFT-GPU-32bit-Stockham.cu -O2 -ffast-math -Wall -Wextra -g  --rocm-path=/public/software/compiler/dtk/dtk-25.04.3 --offload-arch=gfx906
+dcc: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/usr/lib64: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/lib64: 'linker' input unused [-Wunused-command-line-argument]
+In file included from FFT-GPU-32bit-Stockham.cu:7:
+./timer.h:13:In file included from 5FFT-GPU-32bit-Stockham.cu:: 7warning: :
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]./timer.h
+:13:5: warning:     hipEventCreate(&start);ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    ^~~~~~~~~~~~~~ ~~~~~~
+    hipEventCreate(&start);
+./timer.h    ^~~~~~~~~~~~~~ ~~~~~~:
+14:5: warning: ./timer.hignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+14:    hipEventCreate(&stop);5
+:    ^~~~~~~~~~~~~~ ~~~~~ 
+warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventCreate(&stop);
+    ^~~~~~~~~~~~~~ ~~~~~
+./timer.h:19./timer.h::519:: 5warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result] 
+warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]    hipEventDestroy(start);
+
+    ^~~~~~~~~~~~~~~ ~~~~~    hipEventDestroy(start);
+
+    ^~~~~~~~~~~~~~~ ~~~~~
+./timer.h:./timer.h20::205::5 :warning:  ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventDestroy(stop);    hipEventDestroy(stop);
+
+    ^~~~~~~~~~~~~~~ ~~~~    ^~~~~~~~~~~~~~~ ~~~~
+
+./timer.h./timer.h::2525::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventRecord(start, 0);    hipEventRecord(start, 0);
+    ^~~~~~~~~~~~~~ ~~~~~~~~
+
+    ^~~~~~~~~~~~~~ ~~~~~~~~
+./timer.h:26:3:./timer.h :warning: 26void function is missing a return statement [-Wreturn-type]:
+3  }:
+   ^warning: 
+void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+./timer.h:30:5:./timer.h :warning: 30ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+5:    hipEventRecord(stop, 0); 
+warning:     ^~~~~~~~~~~~~~ ~~~~~~~ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventRecord(stop, 0);./timer.h
+:    ^~~~~~~~~~~~~~ ~~~~~~~31
+:3:./timer.h :warning: 31void function is missing a return statement [-Wreturn-type]:
+3  }:
+   ^warning: 
+void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+./timer.h:36:5./timer.h:: 36warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]5
+:     hipEventSynchronize(stop);warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]    ^~~~~~~~~~~~~~~~~~~ ~~~~
+
+    hipEventSynchronize(stop);
+    ^~~~~~~~~~~~~~~~~~~ ~~~~
+./timer.h:37./timer.h::537:: 5warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result] 
+warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]    hipEventElapsedTime(&elapsed, start, stop);
+
+    ^~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~    hipEventElapsedTime(&elapsed, start, stop);
+
+    ^~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::2525::99::  warning: warning: 'checkCudaErrors' macro redefined [-Wmacro-redefined]'checkCudaErrors' macro redefined [-Wmacro-redefined]
+
+#define checkCudaErrors(expr) boundx_hip_check((expr), #expr, __FILE__, __LINE__)#define checkCudaErrors(expr) boundx_hip_check((expr), #expr, __FILE__, __LINE__)
+
+        ^        ^
+
+./utils_cuda.h./utils_cuda.h::1010::99::  note: note: previous definition is hereprevious definition is here
+
+#define checkCudaErrors(val) check( (val), #val, __FILE__, __LINE__)#define checkCudaErrors(val) check( (val), #val, __FILE__, __LINE__)
+
+        ^        ^
+
+FFT-GPU-32bit-Stockham.cu:103:10: error: use of undeclared identifier '__shfl_sync'
+FFT-GPU-32bit-Stockham.cu                return(__shfl_sync(0xffffffff, (*value), par));:
+103                       ^:
+10: error: use of undeclared identifier '__shfl_sync'
+                return(__shfl_sync(0xffffffff, (*value), par));
+                       ^
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::311311::22::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipMemGetInfo(&free_mem,&total_mem);        hipMemGetInfo(&free_mem,&total_mem);
+
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::302302::5252::  warning: warning: unused parameter 'nFFTs' [-Wunused-parameter]unused parameter 'nFFTs' [-Wunused-parameter]
+
+int Max_columns_in_memory_shared(int FFT_size, int nFFTs) {int Max_columns_in_memory_shared(int FFT_size, int nFFTs) {
+
+                                                   ^                                                   ^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::322322::22::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipDeviceSetCacheConfig(hipFuncCachePreferShared);        hipDeviceSetCacheConfig(hipFuncCachePreferShared);
+
+        ^~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~        ^~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::323323::22::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipDeviceSetSharedMemConfig(hipSharedMemBankSizeEightByte);        hipDeviceSetSharedMemConfig(hipSharedMemBankSizeEightByte);
+
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~        ^~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::418418::22::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipMemGetInfo(&free_mem,&total_mem);        hipMemGetInfo(&free_mem,&total_mem);
+
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~
+
+FFT-GPU-32bit-Stockham.cu:FFT-GPU-32bit-Stockham.cu462::4622::2 :warning:  ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();        hipDeviceSynchronize();
+
+        ^~~~~~~~~~~~~~~~~~~~        ^~~~~~~~~~~~~~~~~~~~
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::410410::7979::  warning: warning: unused parameter 'nRuns' [-Wunused-parameter]unused parameter 'nRuns' [-Wunused-parameter]
+
+int GPU_cuFFT(float2 *h_input, float2 *h_output, int FFT_size, int nFFTs, int nRuns, double *single_ex_time){int GPU_cuFFT(float2 *h_input, float2 *h_output, int FFT_size, int nFFTs, int nRuns, double *single_ex_time){
+
+                                                                              ^                                                                              ^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::410410::9494::  warning: warning: unused parameter 'single_ex_time' [-Wunused-parameter]unused parameter 'single_ex_time' [-Wunused-parameter]
+
+int GPU_cuFFT(float2 *h_input, float2 *h_output, int FFT_size, int nFFTs, int nRuns, double *single_ex_time){int GPU_cuFFT(float2 *h_input, float2 *h_output, int FFT_size, int nFFTs, int nRuns, double *single_ex_time){
+
+                                                                                             ^                                                                                             ^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::486486::22::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipMemGetInfo(&free_mem,&total_mem);        hipMemGetInfo(&free_mem,&total_mem);
+
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~
+
+2020 warning warningss and  and 11 error error generated generated when compiling for  when compiling for gfx906.
+gfx926.
+make: *** [Makefile:29: FFT-GPU-32bit-Stockham.o] Error 1
+make: Target 'all' not remade because of errors.

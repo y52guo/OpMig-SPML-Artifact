@@ -1,0 +1,70 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023
+command=["/public/software/apps/qiskit/bin/cmake", "-S", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR", "-B", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r4", "-DCMAKE_CXX_COMPILER=/public/software/compiler/gcc-11.2.0/bin/g++", "-DCMAKE_HIP_COMPILER=/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++", "-DCMAKE_HIP_COMPILER_ROCM_ROOT=/public/software/compiler/dtk/dtk-22.10.1", "-DCMAKE_PREFIX_PATH=/public/software/compiler/dtk/dtk-22.10.1;/public/software/apps/conda-2023.09", "-DCMAKE_HIP_ARCHITECTURES=gfx906;gfx926", "-DCMAKE_HIP_FLAGS=-nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib", "-DCMAKE_BUILD_TYPE=Debug", "-DCMAKE_POLICY_VERSION_MINIMUM=3.5", "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON", "-DCMAKE_EXE_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux", "-DCMAKE_SHARED_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux", "-DCMAKE_CXX_FLAGS=-gdwarf-4", "-DCMAKE_HIP_FLAGS=-nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -gdwarf-4 -fuse-ld=lld"]
+-- The CXX compiler identification is GNU 11.2.0
+-- The HIP compiler identification is Clang 14.0.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /public/software/compiler/gcc-11.2.0/bin/g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting HIP compiler ABI info
+-- Detecting HIP compiler ABI info - done
+-- Check for working HIP compiler: /public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++ - skipped
+-- Detecting HIP compile features
+-- Detecting HIP compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - found
+-- Found Threads: TRUE
+-- System architecture is x86_64
+-- System architecture is x86_64
+CMake Deprecation Warning at /public/software/compiler/dtk/dtk-22.10.1/lib/cmake/hipfft/hipfft-targets.cmake:7 (cmake_policy):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /public/software/compiler/dtk/dtk-22.10.1/lib/cmake/hipfft/hipfft-config.cmake:92 (include)
+  CMakeLists.txt:11 (find_package)
+
+
+CMake Deprecation Warning at /public/software/compiler/dtk/dtk-22.10.1/hiprand/lib/cmake/hiprand/hiprand-targets.cmake:7 (cmake_policy):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  /public/software/compiler/dtk/dtk-22.10.1/hiprand/lib/cmake/hiprand/hiprand-config.cmake:125 (include)
+  CMakeLists.txt:12 (find_package)
+
+
+CMake Deprecation Warning at third_party/pybind11/CMakeLists.txt:14 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- pybind11 v2.13.6 
+CMake Warning at third_party/pybind11/tools/pybind11Common.cmake:190 (message):
+  USE -DCMAKE_CXX_STANDARD=11 instead of PYBIND11_CPP_STANDARD
+Call Stack (most recent call first):
+  third_party/pybind11/CMakeLists.txt:252 (include)
+
+
+-- Found PythonInterp: /public/software/apps/conda-2023.09/bin/python (found suitable version "3.11.5", minimum required is "3.7")
+-- Found PythonLibs: /public/software/apps/conda-2023.09/lib/libpython3.11.so
+-- Performing Test HAS_FLTO
+-- Performing Test HAS_FLTO - Success
+-- Configuring done (6.2s)
+-- Generating done (0.2s)
+-- Build files have been written to: [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r4

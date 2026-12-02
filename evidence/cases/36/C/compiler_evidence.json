@@ -1,0 +1,5 @@
+{
+  "job_id": "22505654",
+  "hip_version": "HIP version: 5.2.23066-47359852\nclang version 14.0.0 ([REDACTED_URL] bdeeab053a8bf72a56bdf54d056a43ecb9dc2748)\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: /public/software/compiler/dtk/dtk-22.10.1/llvm/bin\n",
+  "gpu_arch": "gfx000\ngfx906\ngfx926\n"
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "target": "fdtd",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench22-throughput-v1-abonly-20261026T151628-e420af.22_FDTD.direct.fdtd.b1-ec51e37e5a9e",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -g -Iinc -o build/fdtd src/fdtd.cu src/device.cu -x none .boundx_paper/harness/deps/libfdtd_host.a -lm",
+    "returncode": 0,
+    "elapsed_ms": 5522,
+    "at": "2026-10-26T07:18:25+00:00"
+  }
+]

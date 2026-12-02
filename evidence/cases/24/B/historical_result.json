@@ -1,0 +1,116 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "bench22-throughput-v1-abonly-20261026T151628-e420af",
+  "sample_id": "22_FDTD",
+  "repo_id": "22_FDTD",
+  "condition": "direct",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "b72f5400132245bd9339f64fb74448739be1b737dc8871af53cd0728fe96a670",
+  "manifest_sha256": "c64a8b8d0a3ae2203a6d6dc8ed32234350ef5fcc0138de8f78da28408e230123",
+  "inventory_sha256": "6c26dc8bf4f00edec89af31531137af9aa63600bcc8e642bb090176e58af1a84",
+  "plan_sha256": "08756419c4de7b242ff3a1013de6b8e857758205eb7a0553a0f8b976630a96e3",
+  "tests_sha256": "cbeb3517f1a3482949662ebdf0a5c31ab2beeff70c4fd7948a48f8a78d5e42d8",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": "deepseek-v4-pro-0813",
+  "temperature": 0.1,
+  "max_tokens": 65536,
+  "prompt_template_sha256": "e137f1eb0f7fb72cfece3ee8be6aa02ffdad00f9e169b0da863cd77a8d05cd87",
+  "hipify_methods": [],
+  "cuda_files": [
+    "inc/device.h",
+    "src/device.cu"
+  ],
+  "targets": [
+    {
+      "target": "fdtd",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "bench22-throughput-v1-abonly-20261026T151628-e420af.22_FDTD.direct.fdtd.b1-ec51e37e5a9e",
+      "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -g -Iinc -o build/fdtd src/fdtd.cu src/device.cu -x none .boundx_paper/harness/deps/libfdtd_host.a -lm",
+      "returncode": 0,
+      "elapsed_ms": 5522,
+      "at": "2026-10-26T07:18:25+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/fdtd.cu",
+        "src/device.cu"
+      ],
+      "executable": "build/fdtd",
+      "hip_command": [
+        "hipcc",
+        "--gpu-max-threads-per-block=1024",
+        "-x",
+        "hip",
+        "-g",
+        "-Iinc",
+        "-o",
+        "build/fdtd",
+        "src/fdtd.cu",
+        "src/device.cu",
+        "-x",
+        "none",
+        ".boundx_paper/harness/deps/libfdtd_host.a",
+        "-lm"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_PASS",
+  "mandatory_targets": [
+    "fdtd"
+  ],
+  "tests": [
+    {
+      "name": "fdtd_finite",
+      "target": "fdtd",
+      "mandatory_target": true,
+      "arguments": [
+        "--cpu",
+        "--Nx=8",
+        "--Ny=6",
+        "--Nz=4",
+        "--timesteps=4",
+        "--it_batch=2"
+      ],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 176 bytes including 'Running Baseline'; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 212,
+      "run_limit_requested": null,
+      "run_limit_applied": null,
+      "stdout_sha256": "5fa005b31f1ea3d16b920ffb8135bd3ad86a5377c142cf86f643acb5c2c1e5d5",
+      "stdout_bytes": 176
+    }
+  ],
+  "functional_verdict": "SMOKE_PASS",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": null,
+  "failure_class": null,
+  "failure_detail": null,
+  "started_at": "2026-10-26T07:16:41+00:00",
+  "finished_at": "2026-10-26T07:18:31+00:00",
+  "duration_seconds": 109.902,
+  "candidate_zip_sha256": "58099a928423bd24ffc86dd6f0b767ac9407d8245912b66ac88be3db5b08ba50",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 1,
+  "optional_targets_built": 0
+}

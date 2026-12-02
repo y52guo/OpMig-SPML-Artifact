@@ -1,0 +1,30 @@
+[
+  {
+    "target": "saxpy",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "MISSING_HEADER",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse072-abonly-20261026T153652-54b10b.reuse072_cuda_proj_tmpl.direct.saxpy.b1-f448ff78fa4a",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -std=c++14 -Isrc/common -I. -isystem [RESEARCH_HOME]/dtk-25.04/llvm/lib/clang/15.0.0/include -fopenmp src/saxpy.cu src/common/my_cuda_utils.cu src/common/OpenMPTimer.cpp src/common/SimpleTimer.cpp -lhipblas -o build/saxpy",
+    "returncode": 1,
+    "elapsed_ms": 1567,
+    "at": "2026-10-26T07:41:24+00:00"
+  },
+  {
+    "target": "saxpy_verify",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "MISSING_HEADER",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse072-abonly-20261026T153652-54b10b.reuse072_cuda_proj_tmpl.direct.saxpy_verify.b1-dd37469ade5b",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -std=c++14 -Isrc/common -I. -isystem [RESEARCH_HOME]/dtk-25.04/llvm/lib/clang/15.0.0/include -fopenmp .boundx_paper/harness/saxpy_verify.cu src/common/my_cuda_utils.cu src/common/OpenMPTimer.cpp src/common/SimpleTimer.cpp -lhipblas -o build/saxpy_verify",
+    "returncode": 1,
+    "elapsed_ms": 1631,
+    "at": "2026-10-26T07:41:25+00:00"
+  }
+]

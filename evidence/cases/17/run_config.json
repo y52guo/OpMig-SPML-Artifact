@@ -1,0 +1,138 @@
+{
+  "run_id": "pilot20-unbounded-01",
+  "created_at": "2026-10-21T22:42:26+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 5,
+    "max_pair_attempts": 3,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 5
+  },
+  "repository": {
+    "repo_id": "20_gpu_finite_element",
+    "zip_sha256": "7c8807dfdae57d9f9d17d40b846199d4c05c077cd2dad43c4775a1fe45fb55dc",
+    "manifest_sha256": "af251e3af05ca968e0d23075139558c320799a16c39bc892de6f99f7706ca15f",
+    "inventory_sha256": "275e61aa81993b475b10d9cf37a1de37e3a5be69e5a4b5006f196c41558b10bb",
+    "file_count": 30,
+    "cuda_files": [
+      "src/cuda.c",
+      "src/solver.c",
+      "src/solver.h"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "gpu",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/cuda.c",
+            "src/elements.c",
+            "src/hash_table.c",
+            "src/linear_algebra.c",
+            "src/main.c",
+            "src/solver.c",
+            "src/visualize.c",
+            ".boundx_paper/harness/20_conjugate_gradient.c"
+          ],
+          "executable": "src/a.out",
+          "cuda_argv": [
+            "nvcc",
+            "-O3",
+            "-DGPU_COMPUTE",
+            "-o",
+            "src/a.out",
+            "src/cuda.c",
+            "src/elements.c",
+            "src/hash_table.c",
+            "src/linear_algebra.c",
+            ".boundx_paper/harness/20_conjugate_gradient.c",
+            "src/solver.c",
+            "src/visualize.c",
+            "-lc",
+            "-lm",
+            "-lcublas",
+            "-lcusparse"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-O3",
+            "-DGPU_COMPUTE",
+            "-o",
+            "src/a.out",
+            "-x",
+            "c",
+            "src/cuda.c",
+            "src/elements.c",
+            "src/hash_table.c",
+            "src/linear_algebra.c",
+            ".boundx_paper/harness/20_conjugate_gradient.c",
+            "src/solver.c",
+            "src/visualize.c",
+            "-lc",
+            "-lm",
+            "-lhipblas",
+            "-lhipsparse"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: src/Makefile goal 'gpu' (README: 'make gpu: depends on existing CUDA installation (nvcc) and NVIDIA graphics card for GPU acceleration'): all seven src/*.c compiled with nvcc -O3 -DGPU_COMPUTE and linked into src/a.out with -lc -lm -lcublas -lcusparse. Restated as one command from the archive root. HIP command: hipcc with the same flags and sources, all compiled as C ('-x c'), -lcublas -> -lhipblas, -lcusparse -> -lhipsparse. Paper smoke-v1: the original main is included unchanged under a renamed symbol; a separate entry point calls the real finite GPU operation and validates its output before exit 0."
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "src/solver.h"
+      ],
+      "sha256": "71cede1b1c0ae043b909d16515fc3198993cd2c9c95937e3d1294fcd288c5145"
+    },
+    "tests": [
+      {
+        "name": "finite_gpu_cg",
+        "target": "gpu",
+        "arguments": [
+          ".boundx_paper/out/finite_gpu_cg.out"
+        ],
+        "atol": 1e-08,
+        "rtol": 1e-08,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "287eaf49ca476fda4b5df947dc96643a16cf7249f18ed48e1bc8917ac2f51e68",
+    "paper_files": [
+      {
+        "path": ".boundx_paper/harness/20_conjugate_gradient.c",
+        "sha256": "3e4ef6dc1cee9904a42e916d61acb4e00fe07ce3b556297f12c5cbe8af260bcf"
+      }
+    ]
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

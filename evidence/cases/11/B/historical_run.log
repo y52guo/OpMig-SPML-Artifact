@@ -1,0 +1,20 @@
+===== test_default (test) =====
+cmd: ./code/test
+ran: True exit: 0 elapsed_ms: 301869
+----- stdout -----
+PARAMETERS
+- Number reference points : 16384
+- Number query points     : 4096
+- Dimension of points     : 128
+- Number of neighbors     : 16
+
+Ground truth computation in progress...
+
+TESTS
+- knn_c             : PASSED in 82.74182 seconds (averaged over   2 iterations)
+- knn_cuda_global   : PASSED in  0.03817 seconds (averaged over 100 iterations)
+- knn_cuda_texture  : PASSED in  0.05467 seconds (averaged over 100 iterations)
+- knn_cublas        : PASSED in  0.07298 seconds (averaged over 100 iterations)
+
+----- stderr -----
+

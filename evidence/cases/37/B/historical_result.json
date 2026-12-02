@@ -1,0 +1,105 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "reuse068-abonly-20261026T163703-509406",
+  "sample_id": "reuse068_Poisson_Solver",
+  "repo_id": "reuse068_Poisson_Solver",
+  "condition": "direct",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "38b178a474302457294f016aff401a0dab3438e67c2f53c685f4a18963d49f58",
+  "manifest_sha256": "833b91d0abd61aed458fa8e3e62ace29809196ae1cae2f99076cd1643fe93446",
+  "inventory_sha256": "ba1bd90b0bb49cfe30752a4a351bff783023658a93eae70098547e905423655b",
+  "plan_sha256": "d9112e60361cbd119ea657ac8668885e3b622fd10c12caee2b025a83e5c120ea",
+  "tests_sha256": "7e81241a8adedfa2731210ec87e807b1c094a78407bb4c2e049b993f80e54461",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": "deepseek-v4-pro-0813",
+  "temperature": 0.1,
+  "max_tokens": 65536,
+  "prompt_template_sha256": "e137f1eb0f7fb72cfece3ee8be6aa02ffdad00f9e169b0da863cd77a8d05cd87",
+  "hipify_methods": [],
+  "cuda_files": [
+    "cublas_wrapper.h",
+    "misc.h",
+    "preconditioner.h",
+    "solver.h",
+    "test.cu"
+  ],
+  "targets": [
+    {
+      "target": "poisson_test",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "MISSING_HEADER",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "reuse068-abonly-20261026T163703-509406.reuse068_Poisson_Solver.direct.poisson_test.b1-49043f60750c",
+      "command": "hipcc --gpu-max-threads-per-block=1024 -std=c++14 -include .boundx_paper/harness/legacy_gtsv2_nopivot.hpp -x hip -o build/poisson_test test.cu -lhipblas -lhipsparse",
+      "returncode": 1,
+      "elapsed_ms": 1801,
+      "at": "2026-10-26T08:40:42+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "test.cu"
+      ],
+      "executable": "build/poisson_test",
+      "hip_command": [
+        "hipcc",
+        "--gpu-max-threads-per-block=1024",
+        "-std=c++14",
+        "-include",
+        ".boundx_paper/harness/legacy_gtsv2_nopivot.hpp",
+        "-x",
+        "hip",
+        "-o",
+        "build/poisson_test",
+        "test.cu",
+        "-lhipblas",
+        "-lhipsparse"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_FAIL",
+  "mandatory_targets": [
+    "poisson_test"
+  ],
+  "tests": [
+    {
+      "name": "four_original_solver_gpu_residuals",
+      "target": "poisson_test",
+      "mandatory_target": true,
+      "arguments": [
+        "--boundx-smoke"
+      ],
+      "atol": 1e-05,
+      "rtol": 0.0001,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    }
+  ],
+  "functional_verdict": "NOT_RUN",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": "compile",
+  "failure_class": "MISSING_HEADER",
+  "failure_detail": "mandatory target poisson_test did not build",
+  "started_at": "2026-10-26T08:37:56+00:00",
+  "finished_at": "2026-10-26T08:40:44+00:00",
+  "duration_seconds": 168.383,
+  "candidate_zip_sha256": "0a7ef5a9660808c1d08092f35ad1ead892729be44e997ff73c35deff4edf5c09",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 0,
+  "optional_targets_built": 0
+}

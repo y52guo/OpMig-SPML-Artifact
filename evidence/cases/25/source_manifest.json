@@ -1,0 +1,46 @@
+{
+  "github_url": "https://github.com/shamekhing/cfd-sim",
+  "commit": "41b16f2173e20c1f926f7ad51e716784d406f92a",
+  "repo_id": "reuse002_cfd_sim",
+  "zip": "reuse002_original_cuda.zip",
+  "zip_sha256": "db4143f7547b32ae2ed054fa34a1389e0618af6c29991d7365c4b473bb246308",
+  "tests": [
+    {
+      "name": "finite_GPU_cylinder_flow",
+      "target": "original_CFD_project",
+      "arguments": [],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "BOUNDX_CFD_GPU_PASS"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/cfd_smoke.py",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse002_20261026T191916/assets/cfd_smoke.py",
+      "sha256": "736f5b711bb40844b6214c3bd7f0887ebcc9dc1d8498220c8c31ead65f151607"
+    },
+    {
+      "path": ".boundx_paper/harness/cfd_launcher.cpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse002_20261026T191916/assets/cfd_launcher.cpp",
+      "sha256": "5e2cb3174f0204a8fa6b094b62e35128ce23b57a0837e455982d8ab3d81dfde9"
+    }
+  ],
+  "source_adaptations": [
+    {
+      "path": "src/linear/AdaptiveSolver.cpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse002_20261026T191916/assets/AdaptiveSolver.parameter_attribute.cpp",
+      "sha256": "45814a132f6e540765281a57a2384f97ca153c1156029d08b685eea681201e5d",
+      "original_sha256": "c1960fd36541924f4b5225789615850d0589ea5c2e2e388bc066eed8ef7707e1",
+      "reason": "Relocate two maybe_unused parameter attributes to standard syntax accepted by CUDA frontend; all numerical statements and solver behavior unchanged."
+    }
+  ],
+  "adaptations": [
+    "Full original src/core is preserved. No isolation-copy filter drops a directory named core.",
+    "Select the CUDA/HIP frontend for original callers of GPU/Thrust public headers; the original CUDA CMake graph was actually rebuilt successfully.",
+    "Every original default library and executable is compiled/linked. Optional full MMS/Ghia numerical regression runs are not claimed by this finite project GPU smoke.",
+    "Same existing C16x16 cylinder,Re100,two steps; require actual GPU backend plus finite nonzero physical VTS fields.",
+    "No CPU-only fallback and no claim of numerical equivalence from Smoke.",
+    "Inventory excludes only generated CMake compiler-identification sources from the separate native build directory; the frozen original ZIP contains no build directory. Every original source and shared compatibility header remains included."
+  ]
+}

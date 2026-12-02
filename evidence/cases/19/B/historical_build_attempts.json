@@ -1,0 +1,16 @@
+[
+  {
+    "target": "GPU_target",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench24-throughput-v1-20261022T191652-e1b743.24_GPU-LBMsim.direct.GPU_target.b1-d375172bf81d",
+    "command": "hipcc -x hip -O3 -std=c++11 -Iinclude -DLES=1 -DMRT=1 -o build/GPU_target src/main_gpu.cu src/core_gpu.cu src/init_gpu.cu src/utils.cpp",
+    "returncode": 0,
+    "elapsed_ms": 9702,
+    "at": "2026-10-22T11:22:59+00:00"
+  }
+]

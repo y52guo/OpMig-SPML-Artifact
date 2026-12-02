@@ -1,0 +1,43 @@
+===== default_100x40 (euler_bench) =====
+cmd: ./euler_bench
+ran: True exit: 0 elapsed_ms: 479
+----- stdout -----
+GPU        : Z100L
+Grid       : 100 x 40
+stop_time  : 0.3
+
+running CPU reference (single-threaded)...
+  done: 0.2110 s  (158 steps)
+running GPU...
+  done: 0.0214 s  (158 steps)
+
+================== BENCHMARK ==================
+  grid                  : 100 x 40
+  CPU (single-threaded) :   0.2110 s
+  GPU (Z100L           ):   0.0214 s
+  speedup               :     9.88x
+===============================================
+
+=== CPU vs GPU (primitive variables, interior cells) ===
+  rho   abs L_inf =  2.44249e-15   rel L_inf =  1.34035e-15
+  vx    abs L_inf =  2.84217e-13   rel L_inf =  1.41914e-15
+  vy    abs L_inf =  2.87770e-13   rel L_inf =  6.34435e-15
+  p     abs L_inf =  1.45519e-10   rel L_inf =  8.80531e-16
+
+=== sanity check: CPU result ===
+  min density  =  5.23710e-01   (non-positive cells: 0)
+  min pressure =  1.01325e+05   (non-positive cells: 0)
+  NaN cells    = 0
+  PASSED
+
+=== sanity check: GPU result ===
+  min density  =  5.23710e-01   (non-positive cells: 0)
+  min pressure =  1.01325e+05   (non-positive cells: 0)
+  NaN cells    = 0
+  PASSED
+wrote result_cpu.csv
+wrote result_gpu.csv
+
+----- stderr -----
+Launch params (32, 32, 1) are larger than launch bounds (256) for kernel _Z17GPU_initial_u_pri4Gridddddi please add __launch_bounds__ to kernel define or use --gpu-max-threads-per-block recompile program ! 
+

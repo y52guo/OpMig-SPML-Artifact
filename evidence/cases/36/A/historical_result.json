@@ -1,0 +1,99 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "reuse063-ab-stream-resume-v2-20261026T194659-927e67",
+  "sample_id": "reuse063_MCGPU",
+  "repo_id": "reuse063_MCGPU",
+  "condition": "hipify",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "45dec88cd3542c3eb5c1cbb109123251175d17738b50aa89869cc17a4048676e",
+  "manifest_sha256": "146fe15aa984d23c6c3942a0b0475a2b1956555a42c08f391a61478a705b57ae",
+  "inventory_sha256": "5c3e446e4cc3d174b2a9db7ab9e62910208de9559dc02e98235f8cc960690682",
+  "plan_sha256": "9f8891c4d5e7f06236254685b7440158ef695288c506acaa328a100c65749509",
+  "tests_sha256": "96d69a034ff7f9e55f22cc626226dbafd8b25adf8d41d9b6549dc29fdec2e3bd",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": null,
+  "temperature": null,
+  "max_tokens": null,
+  "prompt_template_sha256": null,
+  "hipify_methods": [
+    "hipify-remote"
+  ],
+  "cuda_files": [
+    "MC-GPU_kernel_v1.3.cu",
+    "MC-GPU_v1.3.cu",
+    "MC-GPU_v1.3.h",
+    "paper_deps/cuda_samples_v12_5/helper_cuda.h"
+  ],
+  "targets": [
+    {
+      "target": "MC-GPU_v1.3",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "reuse063-ab-stream-resume-v2-20261026T194659-927e67.reuse063_MCGPU.hipify.MC-GPU_v1.3.b1-a59a8404ac95",
+      "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -ffast-math -std=c++14 -O3 -DUSING_CUDA -I. -Ipaper_deps/cuda_samples_v12_5 MC-GPU_v1.3.cu -lz -lm -o build/MC-GPU_v1.3.x",
+      "returncode": 1,
+      "elapsed_ms": 1645,
+      "at": "2026-10-26T11:47:00+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "MC-GPU_v1.3.cu",
+        ".boundx_paper/harness/mcgpu_launcher.cpp"
+      ],
+      "executable": "build/MCGPU_smoke",
+      "hip_command": [
+        "g++",
+        "-std=c++14",
+        "-O2",
+        ".boundx_paper/harness/mcgpu_launcher.cpp",
+        "-o",
+        "build/MCGPU_smoke"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_FAIL",
+  "mandatory_targets": [
+    "MC-GPU_v1.3"
+  ],
+  "tests": [
+    {
+      "name": "finite_GPU_photon_transport",
+      "target": "MC-GPU_v1.3",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    }
+  ],
+  "functional_verdict": "NOT_RUN",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": "compile",
+  "failure_class": "COMPILE_ERROR",
+  "failure_detail": "mandatory target MC-GPU_v1.3 did not build",
+  "started_at": "2026-10-26T11:47:00+00:00",
+  "finished_at": "2026-10-26T11:47:03+00:00",
+  "duration_seconds": 3.068,
+  "candidate_zip_sha256": "c7d64b62c746e5acc224a97cc041ca03e1b52a6b15bcce4ef851ad7a6e0fd727",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 0,
+  "optional_targets_built": 0
+}

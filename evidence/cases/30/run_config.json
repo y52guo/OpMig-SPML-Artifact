@@ -1,0 +1,149 @@
+{
+  "run_id": "reuse018-abonly-20261026T181047-4b3ea1",
+  "created_at": "2026-10-26T10:10:49+00:00",
+  "conditions": [
+    "hipify",
+    "direct"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "reuse018_gpuRIR",
+    "zip_sha256": "31b15d2c7f0bfd2ed1dc3b33fc2d8738b1257682ed001dd7d7fb768b06bbe93c",
+    "manifest_sha256": "82928af41a0acc62c1238bb9fa1a5550dce463d4a6d813c1a52a1b4ee0e474cc",
+    "inventory_sha256": "647207bb5077850be9a7300ef064b169874d5a9e1a18ade9080d207a1d39c76e",
+    "file_count": 291,
+    "cuda_files": [
+      "src/gpuRIR_cuda.cu"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "gpuRIRcu",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/gpuRIR_cuda.cu"
+          ],
+          "executable": "build/libgpuRIRcu.a",
+          "cuda_argv": [
+            "nvcc",
+            "-arch=sm_80",
+            "-std=c++14",
+            "-O2",
+            "-Xcompiler",
+            "-fPIC",
+            "-D_FORCE_INLINES",
+            "--lib",
+            "src/gpuRIR_cuda.cu",
+            "-o",
+            "build/libgpuRIRcu.a"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "--gpu-max-threads-per-block=1024",
+            "-x",
+            "hip",
+            "-std=c++14",
+            "-O2",
+            "-fPIC",
+            "-D_FORCE_INLINES",
+            "--emit-static-lib",
+            "src/gpuRIR_cuda.cu",
+            "-o",
+            "build/libgpuRIRcu.a"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Original mandatory static GPU simulation library"
+          ],
+          "staged": {}
+        },
+        {
+          "name": "gpuRIR_bind",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/python_bind.cpp",
+            "src/gpuRIR_cuda.cu",
+            ".boundx_paper/harness/gpu_rir_launcher.cpp"
+          ],
+          "executable": "build/gpuRIR_smoke",
+          "cuda_argv": [
+            "g++",
+            "-std=c++14",
+            "-O2",
+            ".boundx_paper/harness/gpu_rir_launcher.cpp",
+            "-o",
+            "build/gpuRIR_smoke"
+          ],
+          "hip_argv": [
+            "g++",
+            "-std=c++14",
+            "-O2",
+            ".boundx_paper/harness/gpu_rir_launcher.cpp",
+            "-o",
+            "build/gpuRIR_smoke"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Original mandatory Python extension plus finite GPU simulation launcher in the same remote build project"
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [],
+      "sha256": "2e3aa718902d0846f385f7f10806a4aefe92c3580b2ca988f8b1ea498828b468"
+    },
+    "tests": [
+      {
+        "name": "finite_gpu_RIR",
+        "target": "gpuRIR_bind",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "a64c5430b1e67b9a309bf59b9c3c279de9ec7810781875b1ac797aae07e1d7bb",
+    "paper_files": [
+      {
+        "path": ".boundx_paper/harness/gpu_rir_smoke.py",
+        "sha256": "f953f15143b30a0d061758e1b82f5fa0e731b1ac2fd4dd3ea165ec358b09bfd6"
+      },
+      {
+        "path": ".boundx_paper/harness/gpu_rir_launcher.cpp",
+        "sha256": "560c8c4fbfe1a8d50dccd93cd8ffb642dd554501ba3dea6990d0a849ecbe559c"
+      }
+    ]
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

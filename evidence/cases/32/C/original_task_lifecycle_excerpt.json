@@ -1,0 +1,63 @@
+{
+  "scope": "different project lifecycle; statuses not interchangeable with selected H419 mandatory-target build",
+  "task_id": "b25199147299",
+  "events": [
+    {
+      "original_log_index": 104,
+      "event": "project-precompile-gate",
+      "observed": {
+        "compile_allowed": true
+      }
+    },
+    {
+      "original_log_index": 107,
+      "event": "project-revision-compiled",
+      "observed": {
+        "attempted": true,
+        "verdict": "FAIL",
+        "ok": false,
+        "status": "FAIL",
+        "compile_number": 0
+      }
+    },
+    {
+      "original_log_index": 108,
+      "event": "project-compile",
+      "observed": {
+        "attempted": true,
+        "verdict": "FAIL",
+        "ok": false,
+        "compile_number": 0
+      }
+    },
+    {
+      "original_log_index": 147,
+      "event": "repair-attempt-started",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 154,
+      "event": "repair-candidate-rejected",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 155,
+      "event": "repair-attempt-abandoned",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 166,
+      "event": "integration-build-result",
+      "observed": {
+        "status": "BLOCKED",
+        "conclusive": false
+      }
+    }
+  ]
+}

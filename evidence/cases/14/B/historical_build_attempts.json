@@ -1,0 +1,16 @@
+[
+  {
+    "target": "cuda_3Dheat",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "MISSING_HEADER",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot17-unbounded-01.17_cuda_3Dheat.direct.cuda_3Dheat.b1-b9ab64703876",
+    "command": "hipcc -D_GLIBCXX_USE_CXX11_ABI=0 -I.boundx_paper/harness/deps/yaml051/include -I.boundx_paper/harness/deps/boost155 -x hip -I src/include -o bin/cuda_3Dheat.bin .boundx_paper/harness/17_heat.cu -x none lib/libyaml-cpp.a",
+    "returncode": 1,
+    "elapsed_ms": 2773,
+    "at": "2026-10-22T02:08:43+00:00"
+  }
+]

@@ -1,0 +1,247 @@
+{
+  "run_id": "pilot08-smoke-01",
+  "created_at": "2026-10-10T08:38:13+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 32000,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 2,
+    "max_pair_attempts": 3
+  },
+  "repository": {
+    "repo_id": "08_N-Body-simulation",
+    "zip_sha256": "b764ed7c0d67c75733943e2d831f41a7b21d1cb9365006fe440ca3db128fb950",
+    "manifest_sha256": "1d72dc7f60fd299e30fa60ee2ed8fc3e66192d6b3712f287083a5420291c234e",
+    "inventory_sha256": "45fb3a62f89c44ea31e8c27ccc1ec98218f095753bfcc0aecb809b2beadb337f",
+    "file_count": 44,
+    "cuda_files": [
+      "common/get_devices.cu",
+      "cuda/barnes-hut.cu",
+      "cuda/exhaustive.cu"
+    ],
+    "build_plan": {
+      "build_file": "Makefile",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "barneshut_cuda",
+          "mandatory": true,
+          "origin": "Makefile:55",
+          "sources": [
+            "cuda/barnes-hut.cu"
+          ],
+          "executable": "build/barnes-hut-cuda",
+          "cuda_argv": [
+            "nvcc",
+            "-o",
+            "build/barnes-hut-cuda",
+            "cuda/barnes-hut.cu",
+            "-lm"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-o",
+            "build/barnes-hut-cuda",
+            "cuda/barnes-hut.cu",
+            "-lm"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "compiler translated by native_build: nvcc -o build/barnes-hut-cuda cuda/barnes-hut.cu -lm -> hipcc -x hip -o build/barnes-hut-cuda cuda/barnes-hut.cu -lm"
+          ]
+        },
+        {
+          "name": "exhaustive_cuda",
+          "mandatory": true,
+          "origin": "Makefile:61",
+          "sources": [
+            "cuda/exhaustive.cu"
+          ],
+          "executable": "build/exhaustive-cuda",
+          "cuda_argv": [
+            "nvcc",
+            "-DRESULTS",
+            "-o",
+            "build/exhaustive-cuda",
+            "cuda/exhaustive.cu",
+            "-lm"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-DRESULTS",
+            "-x",
+            "hip",
+            "-o",
+            "build/exhaustive-cuda",
+            "cuda/exhaustive.cu",
+            "-lm"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "compiler translated by native_build: nvcc -o build/exhaustive-cuda cuda/exhaustive.cu -lm -> hipcc -x hip -o build/exhaustive-cuda cuda/exhaustive.cu -lm",
+            "extra define(s) RESULTS on both the CUDA reference and every HIP build: cuda/exhaustive.cu only writes its output file under #ifdef RESULTS, and the Makefile's exhaustive_cuda target does not define it (the Makefile uses -DRESULTS for the serial *_debug targets). Without it the program prints nothing that can be verified. The define is applied identically to the CUDA reference and to every arm."
+          ]
+        },
+        {
+          "name": "get_devices",
+          "mandatory": false,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "common/get_devices.cu"
+          ],
+          "executable": "build/get_devices",
+          "cuda_argv": [
+            "nvcc",
+            "-o",
+            "build/get_devices",
+            "common/get_devices.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-o",
+            "build/get_devices",
+            "common/get_devices.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: common/get_devices.cu is a standalone device-information utility with its own main(); the Makefile never builds it. It is compiled so the migrated file is checked by a compiler, and it is not mandatory because the repository itself does not build it. It has no functional test: its output describes the device."
+          ]
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "extra_define",
+          "target": "exhaustive_cuda",
+          "detail": "extra define(s) RESULTS on both the CUDA reference and every HIP build: cuda/exhaustive.cu only writes its output file under #ifdef RESULTS, and the Makefile's exhaustive_cuda target does not define it (the Makefile uses -DRESULTS for the serial *_debug targets). Without it the program prints nothing that can be verified. The define is applied identically to the CUDA reference and to every arm."
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [
+        {
+          "name": "barneshutdebug_cuda",
+          "reason": "debug variant (-g -G) of barneshut_cuda: same source, same output path build/barnes-hut-cuda. Building it would overwrite the binary under test and adds no second program."
+        }
+      ],
+      "unbuilt_cuda_files": [],
+      "sha256": "bbcd28076eb98f040d99836d9e0e3bff8a42c30ff0725c63047f6b9357ccfceb"
+    },
+    "tests": [
+      {
+        "name": "exhaustive_10_bodies",
+        "target": "exhaustive_cuda",
+        "arguments": [
+          "tests/10_bodies.csv",
+          "0",
+          "0.02",
+          "0.01",
+          ".boundx_paper/out/exhaustive_10_bodies.out",
+          "1",
+          "128"
+        ],
+        "atol": 1e-05,
+        "rtol": 1e-06,
+        "timeout_seconds": 120
+      },
+      {
+        "name": "barneshut_10_bodies",
+        "target": "barneshut_cuda",
+        "arguments": [
+          "tests/10_bodies.csv",
+          "0",
+          "0.02",
+          "0.01",
+          ".boundx_paper/out/barneshut_10_bodies.out"
+        ],
+        "atol": 1e-05,
+        "rtol": 1e-06,
+        "timeout_seconds": 120
+      },
+      {
+        "name": "exhaustive_100_bodies",
+        "target": "exhaustive_cuda",
+        "arguments": [
+          "tests/100_bodies_g1.csv",
+          "0",
+          "1",
+          "0.0625",
+          ".boundx_paper/out/exhaustive_100_bodies.out",
+          "1",
+          "128"
+        ],
+        "atol": 1e-05,
+        "rtol": 1e-06,
+        "timeout_seconds": 120
+      },
+      {
+        "name": "exhaustive_1k_bodies",
+        "target": "exhaustive_cuda",
+        "arguments": [
+          "tests/1k_bodies.csv",
+          "0",
+          "1",
+          "0.0625",
+          ".boundx_paper/out/exhaustive_1k_bodies.out",
+          "4",
+          "256"
+        ],
+        "atol": 1e-05,
+        "rtol": 1e-06,
+        "timeout_seconds": 120
+      },
+      {
+        "name": "barneshut_100_bodies",
+        "target": "barneshut_cuda",
+        "arguments": [
+          "tests/100_bodies_g1.csv",
+          "0",
+          "1",
+          "0.0625",
+          ".boundx_paper/out/barneshut_100_bodies.out"
+        ],
+        "atol": 1e-05,
+        "rtol": 1e-06,
+        "timeout_seconds": 120
+      },
+      {
+        "name": "barneshut_1k_bodies",
+        "target": "barneshut_cuda",
+        "arguments": [
+          "tests/1k_bodies.csv",
+          "0",
+          "1",
+          "0.0625",
+          ".boundx_paper/out/barneshut_1k_bodies.out"
+        ],
+        "atol": 1e-05,
+        "rtol": 1e-06,
+        "timeout_seconds": 120
+      }
+    ],
+    "tests_sha256": "320a79d44f1b27d56fd4f2dbfb7df619d51e03700eeb22690338b3dec4af92bd"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

@@ -1,0 +1,33 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60
+command=["/public/software/compiler/cmake/3.24.1/bin/cmake", "-S", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda", "-B", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-7", "-DCMAKE_CXX_COMPILER=/public/software/compiler/gcc-11.2.0/bin/g++", "-DCMAKE_C_COMPILER=/public/software/compiler/gcc-11.2.0/bin/gcc", "-DCMAKE_HIP_COMPILER=/public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++", "-DCMAKE_HIP_COMPILER_ROCM_ROOT=/public/software/compiler/dtk/dtk-25.04.3", "-DCMAKE_PREFIX_PATH=/public/software/compiler/dtk/dtk-25.04.3;/public/software/compiler/dtk/dtk-25.04.3/lib64/cmake/amd_comgr", "-DCMAKE_HIP_ARCHITECTURES=gfx906;gfx926", "-DCMAKE_HIP_FLAGS=-nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib", "-DCMAKE_EXE_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux", "-DCMAKE_SHARED_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux", "-DCMAKE_BUILD_TYPE=Debug", "-DCMAKE_CXX_FLAGS_DEBUG=-O0 -gdwarf-4", "-DCMAKE_HIP_FLAGS_DEBUG=-O0 -gdwarf-4", "-DCMAKE_POLICY_VERSION_MINIMUM=3.5", "-DCMAKE_FIND_USE_PACKAGE_REGISTRY=FALSE", "-DCMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY=TRUE"]
+-- The CXX compiler identification is GNU 11.2.0
+-- The HIP compiler identification is Clang 17.0.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /public/software/compiler/gcc-11.2.0/bin/g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting HIP compiler ABI info
+-- Detecting HIP compiler ABI info - done
+-- Check for working HIP compiler: /public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ - skipped
+-- Detecting HIP compile features
+-- Detecting HIP compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - found
+-- Found Threads: TRUE  
+-- Found OpenGL: /usr/lib64/libOpenGL.so   
+-- Configuring done
+-- Generating done
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_C_COMPILER
+    CMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY
+    CMAKE_POLICY_VERSION_MINIMUM
+
+
+-- Build files have been written to: [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-7

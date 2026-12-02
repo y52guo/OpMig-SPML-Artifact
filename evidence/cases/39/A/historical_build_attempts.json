@@ -1,0 +1,16 @@
+[
+  {
+    "target": "original_Nbody_project",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse040-abonly-20261026T203346-fe441b.reuse040_Hsin_Hung_Nbody.hipify.original_Nbody_project.b1-18ba63a3d8c8",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -D__HIP_PLATFORM_AMD__ -x hip -std=c++17 -O2 -include cmath -nostdinc++ -isystem /usr/include/c++/11 -isystem /usr/include/x86_64-linux-gnu/c++/11 -isystem /usr/include/c++/11/backward -I[RESEARCH_HOME]/boundx-paper-ab-deps26/opencv/usr/include/opencv4 -I[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/include -fgpu-rdc -include memory src/gpu/BH/barnesHutCuda.cu src/gpu/BH/barnesHut_kernel.cu src/gpu/BH/main.cu -Wl,-rpath-link,[RESEARCH_HOME]/boundx-paper-ab-deps26/opencv/usr/lib/x86_64-linux-gnu:[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/lib/x86_64-linux-gnu:[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/lib:[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/lib/x86_64-linux-gnu:[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/lib/x86_64-linux-gnu/blas:[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/lib/x86_64-linux-gnu/lapack -L[RESEARCH_HOME]/boundx-paper-ab-deps26/opencv/usr/lib/x86_64-linux-gnu -lopencv_videoio -lopencv_imgcodecs -lopencv_imgproc -lopencv_core -Wl,-rpath,[RESEARCH_HOME]/boundx-paper-ab-deps26/opencv/usr/lib/x86_64-linux-gnu -o build/BarnesHut",
+    "returncode": 1,
+    "elapsed_ms": 5337,
+    "at": "2026-10-26T12:34:25+00:00"
+  }
+]

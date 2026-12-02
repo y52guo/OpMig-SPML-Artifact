@@ -1,0 +1,112 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "pilot18-unbounded-01",
+  "sample_id": "18_FNELEM-GPU",
+  "repo_id": "18_FNELEM-GPU",
+  "condition": "direct",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "b35f255bfc9f5e9991104ac31312bdad11733faa76536a056023d5d50dbb61c3",
+  "manifest_sha256": "a90803d909f91e629446362daa3b2140b3101b032b95bd400fbee257cc0fefb7",
+  "inventory_sha256": "34c3516956e42b0c119036fe8448e44cbc8d6a8becd20ed8d7181ab3cc1281cd",
+  "plan_sha256": "bc4af169019c2a849e892f4d675b6b6debd01969aa3889ca59f8205e90d88222",
+  "tests_sha256": "c7577f717f1d79c7f777df3aa1e5d024c2947262637a56ce066dfcfb829b70c4",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": "deepseek-v4-pro-0813",
+  "temperature": 0.1,
+  "max_tokens": 65536,
+  "prompt_template_sha256": "e137f1eb0f7fb72cfece3ee8be6aa02ffdad00f9e169b0da863cd77a8d05cd87",
+  "hipify_methods": [],
+  "cuda_files": [
+    "fnelem/math/matrix_inversion_cuda.cu",
+    "main.cu"
+  ],
+  "targets": [
+    {
+      "target": "FNELEM-GPU",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot18-unbounded-01.18_FNELEM-GPU.direct.FNELEM-GPU.b1-da56895821c5",
+      "command": "hipcc -x hip -o FNELEM-GPU .boundx_paper/harness/18_matrix_inverse.cpp",
+      "returncode": 0,
+      "elapsed_ms": 10275,
+      "at": "2026-10-21T22:32:19+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "main.cu",
+        ".boundx_paper/harness/18_matrix_inverse.cpp"
+      ],
+      "executable": "FNELEM-GPU",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "FNELEM-GPU",
+        ".boundx_paper/harness/18_matrix_inverse.cpp"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_PASS",
+  "mandatory_targets": [
+    "FNELEM-GPU"
+  ],
+  "tests": [
+    {
+      "name": "finite_gpu_inverse",
+      "target": "FNELEM-GPU",
+      "mandatory_target": true,
+      "arguments": [
+        ".boundx_paper/out/finite_gpu_inverse.out"
+      ],
+      "atol": 1e-08,
+      "rtol": 1e-08,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_output_file",
+      "detail": "exit code 0; output file .boundx_paper/out/finite_gpu_inverse.out has 16 rows (406 bytes); values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 204,
+      "run_limit_requested": null,
+      "run_limit_applied": null,
+      "output_files_checked": [
+        {
+          "path": ".boundx_paper/out/finite_gpu_inverse.out",
+          "status": "OK",
+          "rows": 16
+        }
+      ],
+      "output_file": ".boundx_paper/out/finite_gpu_inverse.out",
+      "output_sha256": "c503940ab6312b23991a38807e53657610dc47603d26c031943836dca0499148",
+      "output_bytes": 406,
+      "output_rows": 16
+    }
+  ],
+  "functional_verdict": "SMOKE_PASS",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": null,
+  "failure_class": null,
+  "failure_detail": null,
+  "started_at": "2026-10-21T22:31:10+00:00",
+  "finished_at": "2026-10-21T22:32:30+00:00",
+  "duration_seconds": 79.316,
+  "candidate_zip_sha256": "90b9d8c81adb0d3ed1c4c3a8dba748feabec164f6bbf2dda6c3f1b5552a9231d",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 1,
+  "optional_targets_built": 0
+}

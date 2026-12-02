@@ -1,0 +1,16 @@
+[
+  {
+    "target": "original_LennardJones_project",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse038-abonly-20261026T203424-f04ba3.reuse038_lennard_jones_cuda.hipify.original_LennardJones_project.b1-e3c331e45fe7",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -D__HIP_PLATFORM_AMD__ -DUSE_CUDA_TOOLKIT -std=c++11 -O2 -include limits -nostdinc++ -isystem /usr/include/c++/11 -isystem /usr/include/x86_64-linux-gnu/c++/11 -isystem /usr/include/c++/11/backward -I. -Isrc/library -Isrc/extra/sample-moments -Ithirdparty -Ithirdparty/QCustomPlot -Ipaper_deps/cuda_samples/common/inc -I[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/include -I[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/include/x86_64-linux-gnu -I[RESEARCH_HOME]/dtk-25.04/hip/include -I[RESEARCH_HOME]/dtk-25.04/include --emit-static-lib -x none build/mdsystem_host.o -x hip src/library/MDSystem.cu -o build/libmdsystem.a",
+    "returncode": 1,
+    "elapsed_ms": 1386,
+    "at": "2026-10-26T12:37:37+00:00"
+  }
+]

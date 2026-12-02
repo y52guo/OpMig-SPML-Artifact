@@ -1,0 +1,138 @@
+{
+  "scope": "different project lifecycle; statuses not interchangeable with selected H419 mandatory-target build",
+  "task_id": "6bec52bf6afa",
+  "events": [
+    {
+      "original_log_index": 73,
+      "event": "project-precompile-gate",
+      "observed": {
+        "compile_allowed": true
+      }
+    },
+    {
+      "original_log_index": 76,
+      "event": "project-revision-compiled",
+      "observed": {
+        "attempted": true,
+        "verdict": "FAIL",
+        "ok": false,
+        "status": "FAIL",
+        "compile_number": 0
+      }
+    },
+    {
+      "original_log_index": 77,
+      "event": "project-compile",
+      "observed": {
+        "attempted": true,
+        "verdict": "FAIL",
+        "ok": false,
+        "compile_number": 0
+      }
+    },
+    {
+      "original_log_index": 104,
+      "event": "repair-attempt-started",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 107,
+      "event": "repair-candidate-validated",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 110,
+      "event": "repair-candidate-adopted",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 113,
+      "event": "project-revision-compiled",
+      "observed": {
+        "attempted": true,
+        "verdict": "FAIL",
+        "ok": false,
+        "status": "FAIL",
+        "compile_number": 1
+      }
+    },
+    {
+      "original_log_index": 119,
+      "event": "repair-attempt-started",
+      "observed": {
+        "attempt": 2
+      }
+    },
+    {
+      "original_log_index": 122,
+      "event": "repair-candidate-validated",
+      "observed": {
+        "attempt": 2
+      }
+    },
+    {
+      "original_log_index": 125,
+      "event": "repair-candidate-adopted",
+      "observed": {
+        "attempt": 2
+      }
+    },
+    {
+      "original_log_index": 128,
+      "event": "project-revision-compiled",
+      "observed": {
+        "attempted": true,
+        "verdict": "FAIL",
+        "ok": false,
+        "status": "FAIL",
+        "compile_number": 2
+      }
+    },
+    {
+      "original_log_index": 134,
+      "event": "repair-attempt-started",
+      "observed": {
+        "attempt": 3
+      }
+    },
+    {
+      "original_log_index": 137,
+      "event": "repair-candidate-validated",
+      "observed": {
+        "attempt": 3
+      }
+    },
+    {
+      "original_log_index": 140,
+      "event": "repair-candidate-adopted",
+      "observed": {
+        "attempt": 3
+      }
+    },
+    {
+      "original_log_index": 143,
+      "event": "project-revision-compiled",
+      "observed": {
+        "attempted": true,
+        "verdict": "PASS",
+        "ok": true,
+        "status": "PASS",
+        "compile_number": 3
+      }
+    },
+    {
+      "original_log_index": 158,
+      "event": "integration-build-result",
+      "observed": {
+        "status": "PASS",
+        "conclusive": true
+      }
+    }
+  ]
+}

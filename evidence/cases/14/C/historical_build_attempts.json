@@ -1,0 +1,30 @@
+[
+  {
+    "target": "cuda_3Dheat",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot17-unbounded-01.17_cuda_3Dheat.rag-repair.cuda_3Dheat.b1-b8c1f9bfb734",
+    "command": "hipcc -D_GLIBCXX_USE_CXX11_ABI=0 -I.boundx_paper/harness/deps/yaml051/include -I.boundx_paper/harness/deps/boost155 -x hip -I src/include -o bin/cuda_3Dheat.bin .boundx_paper/harness/17_heat.cu -x none lib/libyaml-cpp.a",
+    "returncode": 1,
+    "elapsed_ms": 2518,
+    "at": "2026-10-22T02:12:06+00:00"
+  },
+  {
+    "target": "cuda_3Dheat",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 2,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot17-unbounded-01.17_cuda_3Dheat.rag-repair.cuda_3Dheat.b2-7a52aecfb73d",
+    "command": "hipcc -D_GLIBCXX_USE_CXX11_ABI=0 -I.boundx_paper/harness/deps/yaml051/include -I.boundx_paper/harness/deps/boost155 -x hip -I src/include -o bin/cuda_3Dheat.bin .boundx_paper/harness/17_heat.cu -x none lib/libyaml-cpp.a",
+    "returncode": 0,
+    "elapsed_ms": 7247,
+    "at": "2026-10-22T02:12:47+00:00"
+  }
+]

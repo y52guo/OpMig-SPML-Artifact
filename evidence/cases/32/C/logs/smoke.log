@@ -1,0 +1,11 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/Fat-Clouds
+command=["[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/Fat-Clouds/run_fluid", "--h419-smoke"]
+Allocated 0.75 MB on GPU
+Allocated 0.25 MB on GPU
+Allocated 0.25 MB on GPU
+Allocated 0.25 MB on GPU
+Step 1
+Render Time: 13.6716
+Simulation Time: 0.504808
+H419_FLUID_KERNELS_PASS mass=7423.26 motion=979.558
+CUDA: no error

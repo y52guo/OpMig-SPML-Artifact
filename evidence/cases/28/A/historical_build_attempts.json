@@ -1,0 +1,30 @@
+[
+  {
+    "target": "CPU",
+    "mandatory": false,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse008-ab-eval-gcc11-20261026T182151-fae459.reuse008_CUDA_optimization.hipify.CPU.b1-850e6eee2719",
+    "command": "g++ -fopenmp -std=c++20 -O2 -Iincludes -Iincludes/third_party/VCL -Iincludes/third_party/yaml-cpp/include -Iincludes/CPU CPU.cpp .boundx_paper/harness/deps/libyaml-cpp.a -o build/CPU",
+    "returncode": 0,
+    "elapsed_ms": 5272,
+    "at": "2026-10-26T10:31:54+00:00"
+  },
+  {
+    "target": "GPU_FORCE_SharedFlux_Euler",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse008-ab-eval-gcc11-20261026T182151-fae459.reuse008_CUDA_optimization.hipify.GPU_FORCE_SharedFlux_Euler.b1-290305758d81",
+    "command": "hipcc -nostdinc++ -isystem /usr/include/c++/11 -isystem /usr/include/x86_64-linux-gnu/c++/11 -isystem /usr/include/c++/11/backward --gpu-max-threads-per-block=1024 -x hip -std=c++20 -O2 -Iincludes -Iincludes/third_party/VCL -Iincludes/third_party/yaml-cpp/include -Iincludes/GPU GPU.cu -x none .boundx_paper/harness/deps/libyaml-cpp.a -o build/GPU_FORCE_SharedFlux_Euler",
+    "returncode": 1,
+    "elapsed_ms": 5870,
+    "at": "2026-10-26T10:32:01+00:00"
+  }
+]

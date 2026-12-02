@@ -1,0 +1,152 @@
+{
+  "run_id": "bench33-throughput-v1-20261023T100628-5f5b22",
+  "created_at": "2026-10-23T02:06:52+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "33_integrator2",
+    "zip_sha256": "37875e673e13154e575638d7b9e94def3c949e2a6594594d92cf2b7ff97948f5",
+    "manifest_sha256": "14f2dc14eedf22feb0ce07f6c021acf4501fcaf5ac30c17a7e249af37b0035eb",
+    "inventory_sha256": "4a83e5a9da145a41a744bcd4175bc13f5729473b69c1de0b0eba01e522a3f6a4",
+    "file_count": 348,
+    "cuda_files": [
+      "src/Mesh3d.cu",
+      "src/NumericalIntegrator3d.cu",
+      "src/NumericalIntegrator3d.cuh",
+      "src/common/cuda_helper.cu",
+      "src/common/cuda_helper.cuh",
+      "src/common/cuda_math.cu",
+      "src/common/cuda_math.cuh",
+      "src/common/cuda_memory.cuh",
+      "src/common/gpu_timer.cuh",
+      "src/evaluators/evaluator3d.cu",
+      "src/evaluators/evaluatorJ3DK.cu",
+      "src/evaluators/evaluatorJ3DK.cuh"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "integrator2test3D",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/Mesh3d.cu",
+            "src/NumericalIntegrator3d.cu",
+            "src/common/cuda_helper.cu",
+            "src/common/cuda_math.cu",
+            "src/evaluators/evaluator3d.cu",
+            "src/evaluators/evaluatorJ3DK.cu",
+            "tests/integrator3D/main.cu"
+          ],
+          "executable": "build/integrator2test3D",
+          "cuda_argv": [
+            "nvcc",
+            "-arch=sm_70",
+            "-std=c++17",
+            "-O3",
+            "-DUSE_CUDA",
+            "-rdc=true",
+            "-Isrc",
+            "-Isrc/common",
+            "-Isrc/evaluators",
+            "-o",
+            "build/integrator2test3D",
+            "src/Mesh3d.cu",
+            "src/NumericalIntegrator3d.cu",
+            "src/common/cuda_helper.cu",
+            "src/common/cuda_math.cu",
+            "src/evaluators/evaluator3d.cu",
+            "src/evaluators/evaluatorJ3DK.cu",
+            "tests/integrator3D/main.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-std=c++17",
+            "-O3",
+            "-DUSE_CUDA",
+            "-fgpu-rdc",
+            "-Isrc",
+            "-Isrc/common",
+            "-Isrc/evaluators",
+            "-o",
+            "build/integrator2test3D",
+            "src/Mesh3d.cu",
+            "src/NumericalIntegrator3d.cu",
+            "src/common/cuda_helper.cu",
+            "src/common/cuda_math.cu",
+            "src/evaluators/evaluator3d.cu",
+            "src/evaluators/evaluatorJ3DK.cu",
+            "tests/integrator3D/main.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Explicit expansion of the frozen upstream build/source graph; see reviewed_build_basis"
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "src/NumericalIntegrator3d.cuh",
+        "src/common/cuda_helper.cuh",
+        "src/common/cuda_math.cuh",
+        "src/common/cuda_memory.cuh",
+        "src/common/gpu_timer.cuh",
+        "src/evaluators/evaluatorJ3DK.cuh"
+      ],
+      "sha256": "712ac3e64c995292269fedac5c9bdacbad0be3240b3418b69301d4cb1235945f"
+    },
+    "tests": [
+      {
+        "name": "integrator2test3D_finite",
+        "target": "integrator2test3D",
+        "arguments": [
+          "--meshfile",
+          "examples/Case1.dat",
+          "--refine",
+          "0",
+          "--checkresults"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "429939a457404b2c2ff7d70249b452bdedf2516aefa2aef2c5ac4b3206e89791"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

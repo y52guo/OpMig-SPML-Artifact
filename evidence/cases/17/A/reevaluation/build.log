@@ -1,0 +1,332 @@
+cmd: gcc -O1 -o build/boundx_paper_emit .boundx_paper/emit.c
+returncode: 0
+stdout:
+
+stderr:
+
+cmd: hipcc -D__HIP_PLATFORM_AMD__=1 -I.boundx_revalidate/c_sdk_compat -O3 -DGPU_COMPUTE -o src/a.out -x c src/cuda.c src/elements.c src/hash_table.c src/linear_algebra.c .boundx_paper/harness/20_conjugate_gradient.c src/solver.c src/visualize.c -lc -lm -lhipblas -lhipsparse
+returncode: 1
+stdout:
+
+stderr:
+src/hash_table.c:33:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/hash_table.c:38:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:159:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:209:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:339:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:347:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:361:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:386:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:460:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:475:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+2 warnings generated.
+src/elements.c:548:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:561:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:574:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:582:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:599:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:631:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:650:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:728:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:745:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:845:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:864:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:877:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:885:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:915:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:987:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:1006:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:1084:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/elements.c:1101:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:71:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:111:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:118:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:158:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:203:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:319:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:335:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:354:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:368:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:387:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:396:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:405:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:413:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:420:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:427:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:434:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:441:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:456:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/linear_algebra.c:462:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/cuda.c:99:51: warning: implicit conversion from enumeration type 'hipblasDatatype_t' to different enumeration type 'hipDataType' (aka 'enum hipDataType') [-Wenum-conversion]
+                HIPSPARSE_INDEX_32I, HIPSPARSE_INDEX_BASE_ZERO, HIPBLAS_R_64F);
+                                                                ^~~~~~~~~~~~~
+src/cuda.c:104:41: warning: implicit conversion from enumeration type 'hipblasDatatype_t' to different enumeration type 'hipDataType' (aka 'enum hipDataType') [-Wenum-conversion]
+                &solver->descr_d, dim, solver->gpu_d, HIPBLAS_R_64F);
+                                                      ^~~~~~~~~~~~~
+src/cuda.c:109:45: warning: implicit conversion from enumeration type 'hipblasDatatype_t' to different enumeration type 'hipDataType' (aka 'enum hipDataType') [-Wenum-conversion]
+                &solver->descr_A_d, dim, solver->gpu_A_d, HIPBLAS_R_64F);
+                                                          ^~~~~~~~~~~~~
+src/cuda.c:125:3: warning: implicit conversion from enumeration type 'hipblasDatatype_t' to different enumeration type 'hipDataType' (aka 'enum hipDataType') [-Wenum-conversion]
+                HIPBLAS_R_64F,
+                ^~~~~~~~~~~~~
+src/cuda.c:188:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/cuda.c:226:4: warning: implicit conversion from enumeration type 'hipblasDatatype_t' to different enumeration type 'hipDataType' (aka 'enum hipDataType') [-Wenum-conversion]
+                        HIPBLAS_R_64F,
+                        ^~~~~~~~~~~~~
+6 warnings generated.
+In file included from .boundx_paper/harness/20_conjugate_gradient.c:8:
+.boundx_paper/harness/../../src/main.c:98:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+.boundx_paper/harness/../../src/main.c:112:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+2 warnings generated.
+19 warnings generated.
+In file included from src/visualize.c:18:
+src/ws_ctube.h:150:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:215:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:238:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:246:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:254:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:264:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:552:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:585:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:633:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:639:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:667:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:673:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:770:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:781:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:821:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:866:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:899:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:912:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:927:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:942:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:970:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:1070:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:1293:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:1353:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:1404:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:1416:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:1457:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:1463:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:1469:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:1551:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:1592:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:1657:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:1668:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:1733:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:1745:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/ws_ctube.h:1807:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/visualize.c:72:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/visualize.c:78:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/visualize.c:95:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/visualize.c:127:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/visualize.c:135:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/visualize.c:179:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/visualize.c:223:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/visualize.c:263:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/visualize.c:314:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/visualize.c:319:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+src/solver.c:38:6: error: call to undeclared function 'cuda_init'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+        if (cuda_init(solver) != 0) {
+            ^
+src/solver.c:61:2: error: call to undeclared function 'cuda_destroy'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+        cuda_destroy(solver);
+        ^
+src/solver.c:73:11: error: call to undeclared function 'gpu_conj_gradient'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+        retval = gpu_conj_gradient(solver, tolerance);
+                 ^
+3 errors generated.
+26 warnings generated.
+46 warnings generated.

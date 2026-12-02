@@ -1,0 +1,5 @@
+./build/SPH_CUDA --boundx-smoke
+stdout:
+BOUNDX_SPH_HEADLESS_DONE particles=15000 steps=10 seed=1729
+
+stderr:

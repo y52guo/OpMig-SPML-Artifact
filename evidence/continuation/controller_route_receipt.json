@@ -1,0 +1,8 @@
+{
+  "route_alias": "paper-hip-runner",
+  "session_endpoint_matches_preflight_health_target": true,
+  "controller_client_preflight_configured_endpoint": false,
+  "observed_http_health_status": true,
+  "snapshot_time": "2026-11-02T12:57:42+08:00",
+  "compiler_version_in_health_response": false
+}

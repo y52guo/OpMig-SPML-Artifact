@@ -1,0 +1,58 @@
+[
+  {
+    "target": "nbody-orig",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot05-smoke-01.05_mini-nbody.direct.nbody-orig.b1-8e2e1665be13",
+    "command": "hipcc -x hip -I. -DSHMOO -o cuda/nbody-orig cuda/nbody-orig.cu",
+    "returncode": 0,
+    "elapsed_ms": 3293,
+    "at": "2026-10-12T06:14:47+00:00"
+  },
+  {
+    "target": "nbody-soa",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot05-smoke-01.05_mini-nbody.direct.nbody-soa.b1-75e9fcc7e2bd",
+    "command": "hipcc -x hip -I. -DSHMOO -o cuda/nbody-soa cuda/nbody-soa.cu",
+    "returncode": 0,
+    "elapsed_ms": 3130,
+    "at": "2026-10-12T06:14:50+00:00"
+  },
+  {
+    "target": "nbody-block",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot05-smoke-01.05_mini-nbody.direct.nbody-block.b1-d4d2d3606c2c",
+    "command": "hipcc -x hip -I. -DSHMOO -o cuda/nbody-block cuda/nbody-block.cu",
+    "returncode": 0,
+    "elapsed_ms": 3314,
+    "at": "2026-10-12T06:14:53+00:00"
+  },
+  {
+    "target": "nbody-unroll",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot05-smoke-01.05_mini-nbody.direct.nbody-unroll.b1-c0ef193af350",
+    "command": "hipcc -x hip -I. -DSHMOO -o cuda/nbody-unroll cuda/nbody-unroll.cu",
+    "returncode": 0,
+    "elapsed_ms": 9858,
+    "at": "2026-10-12T06:14:57+00:00"
+  }
+]

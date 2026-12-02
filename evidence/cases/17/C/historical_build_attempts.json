@@ -1,0 +1,58 @@
+[
+  {
+    "target": "gpu",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot20-unbounded-01.20_gpu_finite_element.rag-repair.gpu.b1-26ac8dd6e9b7",
+    "command": "hipcc -O3 -DGPU_COMPUTE -o src/a.out -x c src/cuda.c src/elements.c src/hash_table.c src/linear_algebra.c .boundx_paper/harness/20_conjugate_gradient.c src/solver.c src/visualize.c -lc -lm -lhipblas -lhipsparse",
+    "returncode": 1,
+    "elapsed_ms": 1242,
+    "at": "2026-10-21T22:51:12+00:00"
+  },
+  {
+    "target": "gpu",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 2,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot20-unbounded-01.20_gpu_finite_element.rag-repair.gpu.b2-c77c1554e9b7",
+    "command": "hipcc -O3 -DGPU_COMPUTE -o src/a.out -x c src/cuda.c src/elements.c src/hash_table.c src/linear_algebra.c .boundx_paper/harness/20_conjugate_gradient.c src/solver.c src/visualize.c -lc -lm -lhipblas -lhipsparse",
+    "returncode": 1,
+    "elapsed_ms": 1205,
+    "at": "2026-10-21T22:52:13+00:00"
+  },
+  {
+    "target": "gpu",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 3,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot20-unbounded-01.20_gpu_finite_element.rag-repair.gpu.b3-a61f5e48df11",
+    "command": "hipcc -O3 -DGPU_COMPUTE -o src/a.out -x c src/cuda.c src/elements.c src/hash_table.c src/linear_algebra.c .boundx_paper/harness/20_conjugate_gradient.c src/solver.c src/visualize.c -lc -lm -lhipblas -lhipsparse",
+    "returncode": 1,
+    "elapsed_ms": 1168,
+    "at": "2026-10-22T00:13:59+00:00"
+  },
+  {
+    "target": "gpu",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 4,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot20-unbounded-01.20_gpu_finite_element.rag-repair.gpu.b4-0324af17d4dc",
+    "command": "hipcc -O3 -DGPU_COMPUTE -o src/a.out -x c src/cuda.c src/elements.c src/hash_table.c src/linear_algebra.c .boundx_paper/harness/20_conjugate_gradient.c src/solver.c src/visualize.c -lc -lm -lhipblas -lhipsparse",
+    "returncode": 1,
+    "elapsed_ms": 1282,
+    "at": "2026-10-22T00:24:00+00:00"
+  }
+]

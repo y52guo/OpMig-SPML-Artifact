@@ -1,0 +1,224 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "pilot11-unbounded-01",
+  "sample_id": "11_kNN-CUDA",
+  "repo_id": "11_kNN-CUDA",
+  "condition": "rag-repair",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "5255b6acb187c57daaa320e70b8aa893bb9525f67c5cf71ff003b90f37300d93",
+  "manifest_sha256": "f7d0176586d95f93d9d3d163ac38b141e85cfd0e5fbb8260add724e7a37e0fb7",
+  "inventory_sha256": "1f1b39d5bbbb4379b45d06de1ce2b07dbeaed06e9818be556da0499a381f62c9",
+  "plan_sha256": "ad644f0ddb9e52c1d2303e44972cc85f164582a64eb44cd464eae55564f32e4f",
+  "tests_sha256": "69dff265988c50d197ba3952e4906aba58ef41a64c823ea4966a999f1e07b926",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": "deepseek-v4-pro-0813",
+  "temperature": 0.1,
+  "max_tokens": 65536,
+  "prompt_template_sha256": "e137f1eb0f7fb72cfece3ee8be6aa02ffdad00f9e169b0da863cd77a8d05cd87",
+  "hipify_methods": [],
+  "cuda_files": [
+    "code/knncuda.cu",
+    "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.cu",
+    "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.cu",
+    "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.cu",
+    "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu"
+  ],
+  "targets": [
+    {
+      "target": "test",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot11-unbounded-01.11_kNN-CUDA.rag-repair.test.b1-ed9ba4f486a8",
+      "command": "hipcc -x hip -o code/test code/test.cpp code/knncuda.cu -lhipblas",
+      "returncode": 0,
+      "elapsed_ms": 5179,
+      "at": "2026-10-21T09:09:26+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "code/test.cpp",
+        "code/knncuda.cu"
+      ],
+      "executable": "code/test",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "code/test",
+        "code/test.cpp",
+        "code/knncuda.cu",
+        "-lhipblas"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "knn_cuda_with_indexes",
+      "mandatory": false,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot11-unbounded-01.11_kNN-CUDA.rag-repair.knn_cuda_with_indexes.b1-63c990960c97",
+      "command": "hipcc -x hip -o legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.exe legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.cu -D_CRT_SECURE_NO_DEPRECATE",
+      "returncode": 0,
+      "elapsed_ms": 3717,
+      "at": "2026-10-21T09:09:31+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.cu"
+      ],
+      "executable": "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.exe",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.exe",
+        "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.cu",
+        "-D_CRT_SECURE_NO_DEPRECATE"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "knn_cuda_without_indexes",
+      "mandatory": false,
+      "ok": true,
+      "attempt": 2,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot11-unbounded-01.11_kNN-CUDA.rag-repair.knn_cuda_without_indexes.b2-2de182bc53d0",
+      "command": "hipcc -x hip -o legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.exe legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu -D_CRT_SECURE_NO_DEPRECATE",
+      "returncode": 0,
+      "elapsed_ms": 3621,
+      "at": "2026-10-21T09:11:24+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu"
+      ],
+      "executable": "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.exe",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.exe",
+        "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu",
+        "-D_CRT_SECURE_NO_DEPRECATE"
+      ],
+      "build_attempts": 2
+    },
+    {
+      "target": "knn_cublas_with_indexes",
+      "mandatory": false,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot11-unbounded-01.11_kNN-CUDA.rag-repair.knn_cublas_with_indexes.b1-a0e9545f03a7",
+      "command": "hipcc -x hip -o legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.exe legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.cu -lhipblas -D_CRT_SECURE_NO_DEPRECATE",
+      "returncode": 0,
+      "elapsed_ms": 3636,
+      "at": "2026-10-21T09:09:36+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.cu"
+      ],
+      "executable": "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.exe",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.exe",
+        "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.cu",
+        "-lhipblas",
+        "-D_CRT_SECURE_NO_DEPRECATE"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "knn_cublas_without_indexes",
+      "mandatory": false,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot11-unbounded-01.11_kNN-CUDA.rag-repair.knn_cublas_without_indexes.b1-d2416f82d913",
+      "command": "hipcc -x hip -o legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.exe legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.cu -lhipblas -D_CRT_SECURE_NO_DEPRECATE",
+      "returncode": 0,
+      "elapsed_ms": 3737,
+      "at": "2026-10-21T09:09:40+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.cu"
+      ],
+      "executable": "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.exe",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.exe",
+        "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.cu",
+        "-lhipblas",
+        "-D_CRT_SECURE_NO_DEPRECATE"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_PASS",
+  "mandatory_targets": [
+    "test"
+  ],
+  "tests": [
+    {
+      "name": "test_default",
+      "target": "test",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 509 bytes including '- knn_cublas        : PASSED'; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 196957,
+      "run_limit_requested": null,
+      "run_limit_applied": null,
+      "stdout_sha256": "bb579324f6a942582acd4a0aa8a278407abbb9fd11dcc92af6644b99d6f33bc4",
+      "stdout_bytes": 509
+    }
+  ],
+  "functional_verdict": "SMOKE_PASS",
+  "repair_enabled": true,
+  "max_repair_rounds": 3,
+  "repair_trigger": "hip_compile_failure",
+  "repair_rounds": 1,
+  "repair_stop_reason": "COMPILED",
+  "post_compile_repair_rounds": 0,
+  "failure_stage": null,
+  "failure_class": null,
+  "failure_detail": null,
+  "started_at": "2026-10-21T08:36:54+00:00",
+  "finished_at": "2026-10-21T09:14:45+00:00",
+  "duration_seconds": 2271.453,
+  "candidate_zip_sha256": "4be3a6a1c0febaedee16738811a323634cea48069443b1257eacea04e7fa1a89",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 1,
+  "optional_targets_built": 4
+}

@@ -1,0 +1,4 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody
+command=["[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/nbody_hip", "1", "1", "0.999998", "0.005", "0.01", "2.0", "3", "256"]
+At step 3 kernel time is 5.47853 and mean is 5.47853 and stddev is: 0
+H419_NBODY_DEVICE_STATE_PASS steps=3 motion=45.1731

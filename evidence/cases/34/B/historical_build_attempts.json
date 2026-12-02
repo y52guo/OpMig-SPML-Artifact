@@ -1,0 +1,58 @@
+[
+  {
+    "target": "nbody_release",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse041-abonly-20261026T154819-2b2e73.reuse041_cuda_to_sycl_nbody.direct.nbody_release.b1-be9128976372",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -std=c++17 -Isrc -I. -DDISABLE_GL '-DCOMPILER_NAME=\\\"CUDA\\\"' -O3 -ffast-math src/nbody.cpp src/simulator.cu src/sim_param.cpp -o build/nbody_release",
+    "returncode": 1,
+    "elapsed_ms": 3835,
+    "at": "2026-10-26T07:51:40+00:00"
+  },
+  {
+    "target": "nbody_debug",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse041-abonly-20261026T154819-2b2e73.reuse041_cuda_to_sycl_nbody.direct.nbody_debug.b1-4728f023c2b0",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -std=c++17 -Isrc -I. -DDISABLE_GL '-DCOMPILER_NAME=\\\"CUDA\\\"' -g -O0 src/nbody.cpp src/simulator.cu src/sim_param.cpp -o build/nbody_debug",
+    "returncode": 1,
+    "elapsed_ms": 2977,
+    "at": "2026-10-26T07:51:44+00:00"
+  },
+  {
+    "target": "verify_release",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse041-abonly-20261026T154819-2b2e73.reuse041_cuda_to_sycl_nbody.direct.verify_release.b1-9476c545fccd",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -std=c++17 -Isrc -I. -DDISABLE_GL '-DCOMPILER_NAME=\\\"CUDA\\\"' -O3 -ffast-math .boundx_paper/harness/nbody_verify.cu src/simulator.cu src/sim_param.cpp -o build/verify_release",
+    "returncode": 1,
+    "elapsed_ms": 3567,
+    "at": "2026-10-26T07:51:47+00:00"
+  },
+  {
+    "target": "verify_debug",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse041-abonly-20261026T154819-2b2e73.reuse041_cuda_to_sycl_nbody.direct.verify_debug.b1-9a9e6087d02e",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -std=c++17 -Isrc -I. -DDISABLE_GL '-DCOMPILER_NAME=\\\"CUDA\\\"' -g -O0 .boundx_paper/harness/nbody_verify.cu src/simulator.cu src/sim_param.cpp -o build/verify_debug",
+    "returncode": 1,
+    "elapsed_ms": 2955,
+    "at": "2026-10-26T07:51:51+00:00"
+  }
+]

@@ -1,0 +1,150 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "bench30-throughput-v1-20261023T172327-d7fc26",
+  "sample_id": "30_GPUPrefixSums",
+  "repo_id": "30_GPUPrefixSums",
+  "condition": "direct",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "e93d34c206beb0b169f3c28ea429539fcc4eca6df661a35261526b15e0809acd",
+  "manifest_sha256": "ff2a779b86b0725ac19f6a87df74c27435b1e9fbcc8d767ea5ed90756fb92665",
+  "inventory_sha256": "02a6b8196f8a2ca63c3c0b4bfb75de017eda22a422d0e7d1d7d8ec59c8c06c03",
+  "plan_sha256": "b2454c2e1eed10e69b546c8ed99465d12c950d506f0c351ef084a5ee6bbeb369",
+  "tests_sha256": "0986bb11722bd0f6d99119b90fd1f556702d6f06f142d0b042ec86420d37e263",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": "deepseek-v4-pro-0813",
+  "temperature": 0.1,
+  "max_tokens": 65536,
+  "prompt_template_sha256": "e137f1eb0f7fb72cfece3ee8be6aa02ffdad00f9e169b0da863cd77a8d05cd87",
+  "hipify_methods": [],
+  "cuda_files": [
+    "GPUPrefixSumsCUDA/ChainedScanDecoupledLookback.cuh",
+    "GPUPrefixSumsCUDA/ChainedScanDecoupledLookbackDispatcher.cuh",
+    "GPUPrefixSumsCUDA/CubDispatcher.cuh",
+    "GPUPrefixSumsCUDA/EmulatedDeadlocking.cuh",
+    "GPUPrefixSumsCUDA/EmulatedDeadlockingDispatcher.cuh",
+    "GPUPrefixSumsCUDA/ReduceThenScan.cuh",
+    "GPUPrefixSumsCUDA/ReduceThenScanDispatcher.cuh",
+    "GPUPrefixSumsCUDA/ScanCommon.cuh",
+    "GPUPrefixSumsCUDA/UtilityKernels.cuh",
+    "GPUPrefixSumsCUDA/Utils.cuh"
+  ],
+  "targets": [
+    {
+      "target": "GPUPrefixSumsCUDA",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "bench30-throughput-v1-20261023T172327-d7fc26.30_GPUPrefixSums.direct.GPUPrefixSumsCUDA.b1-817ff696277c",
+      "command": "hipcc -x hip -std=c++17 -O3 -IGPUPrefixSumsCUDA -o build/GPUPrefixSumsCUDA GPUPrefixSumsCUDA/GPUPrefixSumsCUDA.cu",
+      "returncode": 1,
+      "elapsed_ms": 3242,
+      "at": "2026-10-23T09:34:14+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "GPUPrefixSumsCUDA/GPUPrefixSumsCUDA.cu"
+      ],
+      "executable": "build/GPUPrefixSumsCUDA",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-std=c++17",
+        "-O3",
+        "-IGPUPrefixSumsCUDA",
+        "-o",
+        "build/GPUPrefixSumsCUDA",
+        "GPUPrefixSumsCUDA/GPUPrefixSumsCUDA.cu"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "prefix_smoke",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "bench30-throughput-v1-20261023T172327-d7fc26.30_GPUPrefixSums.direct.prefix_smoke.b1-c55b8af0116e",
+      "command": "hipcc -x hip -std=c++17 -O3 -IGPUPrefixSumsCUDA -o build/prefix_smoke .boundx_paper/harness/prefix_smoke.cu",
+      "returncode": 1,
+      "elapsed_ms": 3415,
+      "at": "2026-10-23T09:34:17+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        ".boundx_paper/harness/prefix_smoke.cu"
+      ],
+      "executable": "build/prefix_smoke",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-std=c++17",
+        "-O3",
+        "-IGPUPrefixSumsCUDA",
+        "-o",
+        "build/prefix_smoke",
+        ".boundx_paper/harness/prefix_smoke.cu"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_FAIL",
+  "mandatory_targets": [
+    "GPUPrefixSumsCUDA",
+    "prefix_smoke"
+  ],
+  "tests": [
+    {
+      "name": "original_main_all_algorithms_finite",
+      "target": "GPUPrefixSumsCUDA",
+      "mandatory_target": true,
+      "arguments": [
+        "--boundx-smoke"
+      ],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    },
+    {
+      "name": "prefix_smoke_finite",
+      "target": "prefix_smoke",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    }
+  ],
+  "functional_verdict": "NOT_RUN",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": "compile",
+  "failure_class": "COMPILE_ERROR",
+  "failure_detail": "mandatory target GPUPrefixSumsCUDA did not build",
+  "started_at": "2026-10-23T09:24:30+00:00",
+  "finished_at": "2026-10-23T09:34:21+00:00",
+  "duration_seconds": 591.314,
+  "candidate_zip_sha256": "559956f3a8c8e5ccc82f6096ce0ad7032cf0b83a8458d020ae806181e85b8d43",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 0,
+  "optional_targets_built": 0
+}

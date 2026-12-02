@@ -1,0 +1,6 @@
+{
+  "hip": {
+    "exit": 0,
+    "output": "dcc version: 24.10.0-0\nclang version 15.0.0\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: [RESEARCH_HOME]/dtk-25.04/llvm/bin\n"
+  }
+}

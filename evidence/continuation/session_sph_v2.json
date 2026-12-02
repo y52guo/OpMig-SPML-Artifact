@@ -1,0 +1,8 @@
+{
+  "id": "harness_revalidation_20261102_v1",
+  "started": "2026-11-02T05:11:37.352662+00:00",
+  "kind": "frozen-candidate harness reevaluation",
+  "model_calls": 0,
+  "additional_repair_rounds": 0,
+  "service_alias": "paper-hip-runner"
+}

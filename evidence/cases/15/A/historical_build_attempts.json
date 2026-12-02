@@ -1,0 +1,16 @@
+[
+  {
+    "target": "FNELEM-GPU",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "MISSING_HEADER",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot18-unbounded-01.18_FNELEM-GPU.hipify.FNELEM-GPU.b1-5e27a7728f3d",
+    "command": "hipcc -x hip -o FNELEM-GPU .boundx_paper/harness/18_matrix_inverse.cpp",
+    "returncode": 1,
+    "elapsed_ms": 1219,
+    "at": "2026-10-21T22:31:09+00:00"
+  }
+]

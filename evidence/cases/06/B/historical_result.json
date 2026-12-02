@@ -1,0 +1,204 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "pilot06-smoke-02",
+  "sample_id": "06_poissonCUDA",
+  "repo_id": "06_poissonCUDA",
+  "condition": "direct",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "db309ade48710a21fa2845f10b601efdb274050fe7df99e3cd4803a89182ae3d",
+  "manifest_sha256": "9d725450f8f531e83aad3113309d4ea5d32f77379ad3f3d4471318bab586297e",
+  "inventory_sha256": "ae5212fa31e5e8d4d21b9448dbb0f1f1db0bbea49d7fd85c2bcd738760e56d85",
+  "plan_sha256": "015770afd7fe48797bf84e91f522c605b0537e157ac574a49d07272e053141e6",
+  "tests_sha256": "f4ea278acdc5b5e3ed1fafa6d20414ba0d4cbac0fa6ebc0fd04f928a7586caeb",
+  "git_commit": "cfc10aad3bdee3b3f43bc1b4241be6f0afa873a9",
+  "model": "deepseek-v4-pro-0813",
+  "temperature": 0.1,
+  "max_tokens": 16000,
+  "prompt_template_sha256": "e137f1eb0f7fb72cfece3ee8be6aa02ffdad00f9e169b0da863cd77a8d05cd87",
+  "hipify_methods": [],
+  "cuda_files": [
+    "data break tests/break.cu",
+    "differentiate tests/diff_fxns.cu",
+    "poisson3D tests/poisson3d.cu",
+    "src/poissonCUDA.cu"
+  ],
+  "targets": [
+    {
+      "target": "pCUDA",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot06-smoke-02.06_poissonCUDA.direct.pCUDA.b1-7537fda9d71b",
+      "command": "hipcc -x hip src/poissonCUDA.cu -o src/pCUDA",
+      "returncode": 0,
+      "elapsed_ms": 3831,
+      "at": "2026-10-13T04:53:02+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/poissonCUDA.cu"
+      ],
+      "executable": "src/pCUDA",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "src/poissonCUDA.cu",
+        "-o",
+        "src/pCUDA"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "df",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot06-smoke-02.06_poissonCUDA.direct.df.b1-aa1badc6be8c",
+      "command": "hipcc -x hip .boundx_paper/stage/differentiate_tests/diff_fxns.cu -o .boundx_paper/stage/differentiate_tests/df",
+      "returncode": 0,
+      "elapsed_ms": 3362,
+      "at": "2026-10-13T04:53:06+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "differentiate tests/diff_fxns.cu"
+      ],
+      "executable": ".boundx_paper/stage/differentiate_tests/df",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        ".boundx_paper/stage/differentiate_tests/diff_fxns.cu",
+        "-o",
+        ".boundx_paper/stage/differentiate_tests/df"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "break",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot06-smoke-02.06_poissonCUDA.direct.break.b1-6c7a06c70943",
+      "command": "hipcc -x hip .boundx_paper/stage/data_break_tests/break.cu -o .boundx_paper/stage/data_break_tests/break",
+      "returncode": 0,
+      "elapsed_ms": 3303,
+      "at": "2026-10-13T04:53:11+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "data break tests/break.cu"
+      ],
+      "executable": ".boundx_paper/stage/data_break_tests/break",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        ".boundx_paper/stage/data_break_tests/break.cu",
+        "-o",
+        ".boundx_paper/stage/data_break_tests/break"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_PASS",
+  "mandatory_targets": [
+    "pCUDA",
+    "df",
+    "break"
+  ],
+  "tests": [
+    {
+      "name": "pCUDA_1_10_10_10",
+      "target": "pCUDA",
+      "mandatory_target": true,
+      "arguments": [
+        "1",
+        "10",
+        "10",
+        "10"
+      ],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_output_file",
+      "detail": "exit code 0; output file data.csv has 1 rows (24 bytes); values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 14302,
+      "output_files_checked": [
+        {
+          "path": "data.csv",
+          "status": "OK",
+          "rows": 1
+        }
+      ],
+      "output_file": "data.csv",
+      "output_sha256": "49f32fc5a7ae3f7c7b0ab829cb205b120652cc5ebecc419d017629c5b4ef784b",
+      "output_bytes": 24,
+      "output_rows": 1
+    },
+    {
+      "name": "df_order_1",
+      "target": "df",
+      "mandatory_target": true,
+      "arguments": [
+        "1"
+      ],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 90 bytes including 'Order = 1'; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 318,
+      "stdout_sha256": "05dde7e538379c498505f889f79bd90cf7fd99e5f322d429ca84028d69d9c730",
+      "stdout_bytes": 90
+    },
+    {
+      "name": "break_default",
+      "target": "break",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 1179 bytes including '(512,512,512)'; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 156,
+      "stdout_sha256": "418dd68ea467c76a2d9c9a3a2d7f595ea139fef3f672de160a4df23b4c9ce2b0",
+      "stdout_bytes": 1179
+    }
+  ],
+  "functional_verdict": "SMOKE_PASS",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": null,
+  "failure_class": null,
+  "failure_detail": null,
+  "started_at": "2026-10-13T04:49:59+00:00",
+  "finished_at": "2026-10-13T04:53:30+00:00",
+  "duration_seconds": 211.65,
+  "candidate_zip_sha256": "4a0a8f2a003955250d5770ea582205c5b75a182433e14a225a103943be8c6474",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 3,
+  "optional_targets_built": 0
+}

@@ -1,0 +1,850 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60
+command=["/public/software/compiler/cmake/3.24.1/bin/cmake", "--build", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3", "--parallel", "1", "--verbose"]
+/public/software/compiler/cmake/3.24.1/bin/cmake -S[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda -B[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3 --check-build-system CMakeFiles/Makefile.cmake 0
+/public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_progress_start [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/CMakeFiles [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3//CMakeFiles/progress.marks
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/Makefile2 all
+gmake[1]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/library/CMakeFiles/mdsystem.dir/build.make src/library/CMakeFiles/mdsystem.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3 && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/library [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/library/CMakeFiles/mdsystem.dir/DependInfo.cmake --color=
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/library/CMakeFiles/mdsystem.dir/DependInfo.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/library/CMakeFiles/mdsystem.dir/depend.internal".
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/library/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/library/CMakeFiles/mdsystem.dir/depend.internal".
+Scanning dependencies of target mdsystem
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/library/CMakeFiles/mdsystem.dir/build.make src/library/CMakeFiles/mdsystem.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+[  5%] Building CXX object src/library/CMakeFiles/mdsystem.dir/MDSystem.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/library && /public/software/compiler/gcc-11.2.0/bin/g++ -DUSE_CUDA_TOOLKIT -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty -O0 -gdwarf-4 -std=gnu++11 -MD -MT src/library/CMakeFiles/mdsystem.dir/MDSystem.cpp.o -MF CMakeFiles/mdsystem.dir/MDSystem.cpp.o.d -o CMakeFiles/mdsystem.dir/MDSystem.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cpp
+[ 10%] Building CXX object src/library/CMakeFiles/mdsystem.dir/splinefunction.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/library && /public/software/compiler/gcc-11.2.0/bin/g++ -DUSE_CUDA_TOOLKIT -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty -O0 -gdwarf-4 -std=gnu++11 -MD -MT src/library/CMakeFiles/mdsystem.dir/splinefunction.cpp.o -MF CMakeFiles/mdsystem.dir/splinefunction.cpp.o.d -o CMakeFiles/mdsystem.dir/splinefunction.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/splinefunction.cpp
+[ 15%] Building HIP object src/library/CMakeFiles/mdsystem.dir/MDSystem.cu.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/library && /public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -DUSE_CUDA_TOOLKIT -D__HIP_ROCclr__=1 -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -isystem /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -std=gnu++11 -o CMakeFiles/mdsystem.dir/MDSystem.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu
+clang++: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu::7474::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu::156156::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu::183183::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu::191191::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu::197197::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu::202202::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu::210210::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu::215215::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu::228228::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu::234234::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }
+  }  ^
+
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu::239239::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu::244244::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu::246246::4747::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  void threadSync() { hipDeviceSynchronize(); }  void threadSync() { hipDeviceSynchronize(); }
+
+                                              ^                                              ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu::309309::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+  ^
+
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu:315[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu::3315:: 3warning: :void function is missing a return statement [-Wreturn-type] 
+warning:   }void function is missing a return statement [-Wreturn-type]
+
+  ^  }
+
+  ^
+15 warnings generated when compiling for gfx906.
+15 warnings generated when compiling for gfx926.
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu:74:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu:156:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu:183:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu:191:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu:197:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu:202:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu:210:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu:215:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu:228:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu:234:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu:239:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu:244:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu:246:47: warning: void function is missing a return statement [-Wreturn-type]
+  void threadSync() { hipDeviceSynchronize(); }
+                                              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu:309:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.cu:315:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+15 warnings generated when compiling for host.
+[ 21%] Linking HIP static library libmdsystem.a
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/library && /public/software/compiler/cmake/3.24.1/bin/cmake -P CMakeFiles/mdsystem.dir/cmake_clean_target.cmake
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/library && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_link_script CMakeFiles/mdsystem.dir/link.txt --verbose=1
+/opt/rh/devtoolset-7/root/usr/bin/ar qc libmdsystem.a CMakeFiles/mdsystem.dir/MDSystem.cpp.o CMakeFiles/mdsystem.dir/splinefunction.cpp.o CMakeFiles/mdsystem.dir/MDSystem.cu.o
+/opt/rh/devtoolset-7/root/usr/bin/ranlib libmdsystem.a
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+[ 21%] Built target mdsystem
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/gui/CMakeFiles/QtLennardJones_autogen.dir/build.make src/gui/CMakeFiles/QtLennardJones_autogen.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3 && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/gui [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/CMakeFiles/QtLennardJones_autogen.dir/DependInfo.cmake --color=
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/gui/CMakeFiles/QtLennardJones_autogen.dir/build.make src/gui/CMakeFiles/QtLennardJones_autogen.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+[ 26%] Automatic MOC for target QtLennardJones
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_autogen [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/CMakeFiles/QtLennardJones_autogen.dir/AutogenInfo.json Debug
+AutoGen: Refreshing parse cache because it doesn't exist.
+AutoMoc: Generating "SRC:/h419-build-v2-3/src/gui/QtLennardJones_autogen/moc_predefs.h", because it doesn't exist.
+/public/software/compiler/gcc-11.2.0/bin/g++ -dM -E -c /public/software/compiler/cmake/3.24.1/share/cmake-3.24/Modules/CMakeCXXCompilerABI.cpp -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLEXTENSIONS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB -DUSE_CUDA_TOOLKIT -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/QCustomPlot -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty -I/public/software/apps/conda-2023.09/include/qt -I/public/software/apps/conda-2023.09/include/qt/QtCore -I/public/software/apps/conda-2023.09/mkspecs/linux-g++ -I/public/software/apps/conda-2023.09/include/qt/QtWidgets -I/public/software/apps/conda-2023.09/include/qt/QtGui -I/public/software/apps/conda-2023.09/include/qt/QtPrintSupport -I/public/software/apps/conda-2023.09/include/qt/QtOpenGL -I/public/software/apps/conda-2023.09/include/qt/QtOpenGLExtensions -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments -I/public/software/compiler/gcc-11.2.0/lib/gcc/x86_64-conda-linux-gnu/11.2.0/include -I/public/software/compiler/gcc-11.2.0/lib/gcc/x86_64-conda-linux-gnu/11.2.0/include-fixed -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/sysroot/usr/include
+AutoGen: Parsing "SRC:/src/gui/MDSystemGL.h"
+AutoGen: Parsing "SRC:/src/gui/constants.h"
+AutoGen: Parsing "SRC:/src/gui/glwidget.h"
+AutoGen: Parsing "SRC:/src/gui/mainwindow.h"
+AutoGen: Parsing "SRC:/thirdparty/QCustomPlot/qcustomplot.h"
+AutoGen: Parsing "SRC:/src/gui/MDSystemGL.cpp"
+AutoGen: Parsing "SRC:/src/gui/glwidget.cpp"
+AutoGen: Parsing "SRC:/src/gui/main.cpp"
+AutoGen: Parsing "SRC:/thirdparty/QCustomPlot/qcustomplot.cpp"
+AutoGen: Parsing "SRC:/src/gui/mainwindow.cpp"
+AutoGen: Parsing "SRC:/src/gui/constants.cpp"
+AutoMoc: Generating "SRC:/h419-build-v2-3/src/gui/QtLennardJones_autogen/EWIEGA46WW/moc_glwidget.cpp", because it doesn't exist, from "SRC:/src/gui/glwidget.h"
+/public/software/apps/conda-2023.09/bin/moc -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLEXTENSIONS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB -DUSE_CUDA_TOOLKIT -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/QCustomPlot -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty -I/public/software/apps/conda-2023.09/include/qt -I/public/software/apps/conda-2023.09/include/qt/QtCore -I/public/software/apps/conda-2023.09/mkspecs/linux-g++ -I/public/software/apps/conda-2023.09/include/qt/QtWidgets -I/public/software/apps/conda-2023.09/include/qt/QtGui -I/public/software/apps/conda-2023.09/include/qt/QtPrintSupport -I/public/software/apps/conda-2023.09/include/qt/QtOpenGL -I/public/software/apps/conda-2023.09/include/qt/QtOpenGLExtensions -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments -I/public/software/compiler/gcc-11.2.0/lib/gcc/x86_64-conda-linux-gnu/11.2.0/include -I/public/software/compiler/gcc-11.2.0/lib/gcc/x86_64-conda-linux-gnu/11.2.0/include-fixed -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/sysroot/usr/include --include [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/moc_predefs.h --output-dep-file -o [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/EWIEGA46WW/moc_glwidget.cpp [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/gui/glwidget.h
+AutoMoc: Generating "SRC:/h419-build-v2-3/src/gui/QtLennardJones_autogen/WZAIXLKG4Q/moc_qcustomplot.cpp", because it doesn't exist, from "SRC:/thirdparty/QCustomPlot/qcustomplot.h"
+/public/software/apps/conda-2023.09/bin/moc -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLEXTENSIONS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB -DUSE_CUDA_TOOLKIT -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/QCustomPlot -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty -I/public/software/apps/conda-2023.09/include/qt -I/public/software/apps/conda-2023.09/include/qt/QtCore -I/public/software/apps/conda-2023.09/mkspecs/linux-g++ -I/public/software/apps/conda-2023.09/include/qt/QtWidgets -I/public/software/apps/conda-2023.09/include/qt/QtGui -I/public/software/apps/conda-2023.09/include/qt/QtPrintSupport -I/public/software/apps/conda-2023.09/include/qt/QtOpenGL -I/public/software/apps/conda-2023.09/include/qt/QtOpenGLExtensions -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments -I/public/software/compiler/gcc-11.2.0/lib/gcc/x86_64-conda-linux-gnu/11.2.0/include -I/public/software/compiler/gcc-11.2.0/lib/gcc/x86_64-conda-linux-gnu/11.2.0/include-fixed -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/sysroot/usr/include --include [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/moc_predefs.h --output-dep-file -o [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/WZAIXLKG4Q/moc_qcustomplot.cpp [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/QCustomPlot/qcustomplot.h
+AutoMoc: Generating "SRC:/h419-build-v2-3/src/gui/QtLennardJones_autogen/EWIEGA46WW/moc_mainwindow.cpp", because it doesn't exist, from "SRC:/src/gui/mainwindow.h"
+/public/software/apps/conda-2023.09/bin/moc -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLEXTENSIONS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB -DUSE_CUDA_TOOLKIT -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/QCustomPlot -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty -I/public/software/apps/conda-2023.09/include/qt -I/public/software/apps/conda-2023.09/include/qt/QtCore -I/public/software/apps/conda-2023.09/mkspecs/linux-g++ -I/public/software/apps/conda-2023.09/include/qt/QtWidgets -I/public/software/apps/conda-2023.09/include/qt/QtGui -I/public/software/apps/conda-2023.09/include/qt/QtPrintSupport -I/public/software/apps/conda-2023.09/include/qt/QtOpenGL -I/public/software/apps/conda-2023.09/include/qt/QtOpenGLExtensions -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments -I/public/software/compiler/gcc-11.2.0/lib/gcc/x86_64-conda-linux-gnu/11.2.0/include -I/public/software/compiler/gcc-11.2.0/lib/gcc/x86_64-conda-linux-gnu/11.2.0/include-fixed -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -I/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/sysroot/usr/include --include [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/moc_predefs.h --output-dep-file -o [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/EWIEGA46WW/moc_mainwindow.cpp [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/gui/mainwindow.h
+AutoMoc: Reading dependencies from "SRC:/h419-build-v2-3/src/gui/QtLennardJones_autogen/EWIEGA46WW/moc_glwidget.cpp.d"
+AutoMoc: Reading dependencies from "SRC:/h419-build-v2-3/src/gui/QtLennardJones_autogen/WZAIXLKG4Q/moc_qcustomplot.cpp.d"
+AutoMoc: Reading dependencies from "SRC:/h419-build-v2-3/src/gui/QtLennardJones_autogen/EWIEGA46WW/moc_mainwindow.cpp.d"
+AutoMoc: Generating MOC compilation "SRC:/h419-build-v2-3/src/gui/QtLennardJones_autogen/mocs_compilation.cpp"
+AutoGen: Writing the parse cache file "SRC:/h419-build-v2-3/src/gui/CMakeFiles/QtLennardJones_autogen.dir/ParseCache.txt"
+AutoGen: Writing the settings file "SRC:/h419-build-v2-3/src/gui/CMakeFiles/QtLennardJones_autogen.dir/AutogenUsed.txt"
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+[ 26%] Built target QtLennardJones_autogen
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/gui/CMakeFiles/QtLennardJones.dir/build.make src/gui/CMakeFiles/QtLennardJones.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3 && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/gui [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/CMakeFiles/QtLennardJones.dir/DependInfo.cmake --color=
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/gui/CMakeFiles/QtLennardJones.dir/build.make src/gui/CMakeFiles/QtLennardJones.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+[ 31%] Building CXX object src/gui/CMakeFiles/QtLennardJones.dir/QtLennardJones_autogen/mocs_compilation.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui && /public/software/compiler/gcc-11.2.0/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLEXTENSIONS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB -DUSE_CUDA_TOOLKIT -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/QCustomPlot -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty -isystem /public/software/apps/conda-2023.09/include/qt -isystem /public/software/apps/conda-2023.09/include/qt/QtCore -isystem /public/software/apps/conda-2023.09/./mkspecs/linux-g++ -isystem /public/software/apps/conda-2023.09/include/qt/QtWidgets -isystem /public/software/apps/conda-2023.09/include/qt/QtGui -isystem /public/software/apps/conda-2023.09/include/qt/QtPrintSupport -isystem /public/software/apps/conda-2023.09/include/qt/QtOpenGL -isystem /public/software/apps/conda-2023.09/include/qt/QtOpenGLExtensions -O0 -gdwarf-4 -fPIC -std=gnu++11 -MD -MT src/gui/CMakeFiles/QtLennardJones.dir/QtLennardJones_autogen/mocs_compilation.cpp.o -MF CMakeFiles/QtLennardJones.dir/QtLennardJones_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/QtLennardJones.dir/QtLennardJones_autogen/mocs_compilation.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/mocs_compilation.cpp
+In file included from /public/software/apps/conda-2023.09/include/qt/QtOpenGL/qgl.h:45,
+                 from /public/software/apps/conda-2023.09/include/qt/QtOpenGL/QGLWidget:1,
+                 from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/EWIEGA46WW/../../../../../src/gui/glwidget.h:4,
+                 from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/EWIEGA46WW/moc_glwidget.cpp:10,
+                 from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/mocs_compilation.cpp:2:
+/public/software/apps/conda-2023.09/include/qt/QtGui/qopengl.h:141:13: fatal error: GL/gl.h: No such file or directory
+  141 | [source excerpt withheld]
+      |             ^~~~~~~~~
+compilation terminated.
+gmake[2]: *** [src/gui/CMakeFiles/QtLennardJones.dir/build.make:76: src/gui/CMakeFiles/QtLennardJones.dir/QtLennardJones_autogen/mocs_compilation.cpp.o] Error 1
+[ 36%] Building CXX object src/gui/CMakeFiles/QtLennardJones.dir/constants.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui && /public/software/compiler/gcc-11.2.0/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLEXTENSIONS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB -DUSE_CUDA_TOOLKIT -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/QCustomPlot -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty -isystem /public/software/apps/conda-2023.09/include/qt -isystem /public/software/apps/conda-2023.09/include/qt/QtCore -isystem /public/software/apps/conda-2023.09/./mkspecs/linux-g++ -isystem /public/software/apps/conda-2023.09/include/qt/QtWidgets -isystem /public/software/apps/conda-2023.09/include/qt/QtGui -isystem /public/software/apps/conda-2023.09/include/qt/QtPrintSupport -isystem /public/software/apps/conda-2023.09/include/qt/QtOpenGL -isystem /public/software/apps/conda-2023.09/include/qt/QtOpenGLExtensions -O0 -gdwarf-4 -fPIC -std=gnu++11 -MD -MT src/gui/CMakeFiles/QtLennardJones.dir/constants.cpp.o -MF CMakeFiles/QtLennardJones.dir/constants.cpp.o.d -o CMakeFiles/QtLennardJones.dir/constants.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/gui/constants.cpp
+In file included from /public/software/apps/conda-2023.09/include/qt/QtOpenGL/qgl.h:45,
+                 from /public/software/apps/conda-2023.09/include/qt/QtOpenGL/QGLWidget:1,
+                 from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/gui/constants.cpp:2:
+/public/software/apps/conda-2023.09/include/qt/QtGui/qopengl.h:141:13: fatal error: GL/gl.h: No such file or directory
+  141 | [source excerpt withheld]
+      |             ^~~~~~~~~
+compilation terminated.
+gmake[2]: *** [src/gui/CMakeFiles/QtLennardJones.dir/build.make:90: src/gui/CMakeFiles/QtLennardJones.dir/constants.cpp.o] Error 1
+[ 42%] Building CXX object src/gui/CMakeFiles/QtLennardJones.dir/glwidget.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui && /public/software/compiler/gcc-11.2.0/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLEXTENSIONS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB -DUSE_CUDA_TOOLKIT -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/QCustomPlot -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty -isystem /public/software/apps/conda-2023.09/include/qt -isystem /public/software/apps/conda-2023.09/include/qt/QtCore -isystem /public/software/apps/conda-2023.09/./mkspecs/linux-g++ -isystem /public/software/apps/conda-2023.09/include/qt/QtWidgets -isystem /public/software/apps/conda-2023.09/include/qt/QtGui -isystem /public/software/apps/conda-2023.09/include/qt/QtPrintSupport -isystem /public/software/apps/conda-2023.09/include/qt/QtOpenGL -isystem /public/software/apps/conda-2023.09/include/qt/QtOpenGLExtensions -O0 -gdwarf-4 -fPIC -std=gnu++11 -MD -MT src/gui/CMakeFiles/QtLennardJones.dir/glwidget.cpp.o -MF CMakeFiles/QtLennardJones.dir/glwidget.cpp.o.d -o CMakeFiles/QtLennardJones.dir/glwidget.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/gui/glwidget.cpp
+In file included from /public/software/apps/conda-2023.09/include/qt/QtGui/QtGui:47,
+                 from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/gui/glwidget.cpp:1:
+/public/software/apps/conda-2023.09/include/qt/QtGui/qopengl.h:141:13: fatal error: GL/gl.h: No such file or directory
+  141 | [source excerpt withheld]
+      |             ^~~~~~~~~
+compilation terminated.
+gmake[2]: *** [src/gui/CMakeFiles/QtLennardJones.dir/build.make:104: src/gui/CMakeFiles/QtLennardJones.dir/glwidget.cpp.o] Error 1
+[ 47%] Building CXX object src/gui/CMakeFiles/QtLennardJones.dir/main.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui && /public/software/compiler/gcc-11.2.0/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLEXTENSIONS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB -DUSE_CUDA_TOOLKIT -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/QCustomPlot -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty -isystem /public/software/apps/conda-2023.09/include/qt -isystem /public/software/apps/conda-2023.09/include/qt/QtCore -isystem /public/software/apps/conda-2023.09/./mkspecs/linux-g++ -isystem /public/software/apps/conda-2023.09/include/qt/QtWidgets -isystem /public/software/apps/conda-2023.09/include/qt/QtGui -isystem /public/software/apps/conda-2023.09/include/qt/QtPrintSupport -isystem /public/software/apps/conda-2023.09/include/qt/QtOpenGL -isystem /public/software/apps/conda-2023.09/include/qt/QtOpenGLExtensions -O0 -gdwarf-4 -fPIC -std=gnu++11 -MD -MT src/gui/CMakeFiles/QtLennardJones.dir/main.cpp.o -MF CMakeFiles/QtLennardJones.dir/main.cpp.o.d -o CMakeFiles/QtLennardJones.dir/main.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/gui/main.cpp
+In file included from /public/software/apps/conda-2023.09/include/qt/QtGui/QtGui:47,
+                 from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/gui/mainwindow.h:5,
+                 from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/gui/main.cpp:2:
+/public/software/apps/conda-2023.09/include/qt/QtGui/qopengl.h:141:13: fatal error: GL/gl.h: No such file or directory
+  141 | [source excerpt withheld]
+      |             ^~~~~~~~~
+compilation terminated.
+gmake[2]: *** [src/gui/CMakeFiles/QtLennardJones.dir/build.make:118: src/gui/CMakeFiles/QtLennardJones.dir/main.cpp.o] Error 1
+[ 52%] Building CXX object src/gui/CMakeFiles/QtLennardJones.dir/mainwindow.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui && /public/software/compiler/gcc-11.2.0/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLEXTENSIONS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB -DUSE_CUDA_TOOLKIT -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/QCustomPlot -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty -isystem /public/software/apps/conda-2023.09/include/qt -isystem /public/software/apps/conda-2023.09/include/qt/QtCore -isystem /public/software/apps/conda-2023.09/./mkspecs/linux-g++ -isystem /public/software/apps/conda-2023.09/include/qt/QtWidgets -isystem /public/software/apps/conda-2023.09/include/qt/QtGui -isystem /public/software/apps/conda-2023.09/include/qt/QtPrintSupport -isystem /public/software/apps/conda-2023.09/include/qt/QtOpenGL -isystem /public/software/apps/conda-2023.09/include/qt/QtOpenGLExtensions -O0 -gdwarf-4 -fPIC -std=gnu++11 -MD -MT src/gui/CMakeFiles/QtLennardJones.dir/mainwindow.cpp.o -MF CMakeFiles/QtLennardJones.dir/mainwindow.cpp.o.d -o CMakeFiles/QtLennardJones.dir/mainwindow.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/gui/mainwindow.cpp
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/gui/mainwindow.cpp:1:10: fatal error: qt5/QtGui/QtGui: No such file or directory
+    1 | [source excerpt withheld]
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [src/gui/CMakeFiles/QtLennardJones.dir/build.make:132: src/gui/CMakeFiles/QtLennardJones.dir/mainwindow.cpp.o] Error 1
+[ 57%] Building CXX object src/gui/CMakeFiles/QtLennardJones.dir/MDSystemGL.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui && /public/software/compiler/gcc-11.2.0/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLEXTENSIONS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB -DUSE_CUDA_TOOLKIT -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/QCustomPlot -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty -isystem /public/software/apps/conda-2023.09/include/qt -isystem /public/software/apps/conda-2023.09/include/qt/QtCore -isystem /public/software/apps/conda-2023.09/./mkspecs/linux-g++ -isystem /public/software/apps/conda-2023.09/include/qt/QtWidgets -isystem /public/software/apps/conda-2023.09/include/qt/QtGui -isystem /public/software/apps/conda-2023.09/include/qt/QtPrintSupport -isystem /public/software/apps/conda-2023.09/include/qt/QtOpenGL -isystem /public/software/apps/conda-2023.09/include/qt/QtOpenGLExtensions -O0 -gdwarf-4 -fPIC -std=gnu++11 -MD -MT src/gui/CMakeFiles/QtLennardJones.dir/MDSystemGL.cpp.o -MF CMakeFiles/QtLennardJones.dir/MDSystemGL.cpp.o.d -o CMakeFiles/QtLennardJones.dir/MDSystemGL.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/gui/MDSystemGL.cpp
+In file included from /public/software/apps/conda-2023.09/include/qt/QtGui/qopenglfunctions.h:54,
+                 from /public/software/apps/conda-2023.09/include/qt/QtGui/QOpenGLFunctions:1,
+                 from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/gui/MDSystemGL.h:5,
+                 from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/gui/MDSystemGL.cpp:1:
+/public/software/apps/conda-2023.09/include/qt/QtGui/qopengl.h:141:13: fatal error: GL/gl.h: No such file or directory
+  141 | [source excerpt withheld]
+      |             ^~~~~~~~~
+compilation terminated.
+gmake[2]: *** [src/gui/CMakeFiles/QtLennardJones.dir/build.make:146: src/gui/CMakeFiles/QtLennardJones.dir/MDSystemGL.cpp.o] Error 1
+[ 63%] Building CXX object src/gui/CMakeFiles/QtLennardJones.dir/__/__/thirdparty/QCustomPlot/qcustomplot.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui && /public/software/compiler/gcc-11.2.0/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLEXTENSIONS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB -DUSE_CUDA_TOOLKIT -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/gui/QtLennardJones_autogen/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/QCustomPlot -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty -isystem /public/software/apps/conda-2023.09/include/qt -isystem /public/software/apps/conda-2023.09/include/qt/QtCore -isystem /public/software/apps/conda-2023.09/./mkspecs/linux-g++ -isystem /public/software/apps/conda-2023.09/include/qt/QtWidgets -isystem /public/software/apps/conda-2023.09/include/qt/QtGui -isystem /public/software/apps/conda-2023.09/include/qt/QtPrintSupport -isystem /public/software/apps/conda-2023.09/include/qt/QtOpenGL -isystem /public/software/apps/conda-2023.09/include/qt/QtOpenGLExtensions -O0 -gdwarf-4 -fPIC -std=gnu++11 -MD -MT src/gui/CMakeFiles/QtLennardJones.dir/__/__/thirdparty/QCustomPlot/qcustomplot.cpp.o -MF CMakeFiles/QtLennardJones.dir/__/__/thirdparty/QCustomPlot/qcustomplot.cpp.o.d -o CMakeFiles/QtLennardJones.dir/__/__/thirdparty/QCustomPlot/qcustomplot.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/QCustomPlot/qcustomplot.cpp
+In file included from /public/software/apps/conda-2023.09/include/qt/QtGui/QtGui:47,
+                 from /public/software/apps/conda-2023.09/include/qt/QtPrintSupport/QtPrintSupportDepends:4,
+                 from /public/software/apps/conda-2023.09/include/qt/QtPrintSupport/QtPrintSupport:3,
+                 from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/QCustomPlot/qcustomplot.h:53,
+                 from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/QCustomPlot/qcustomplot.cpp:26:
+/public/software/apps/conda-2023.09/include/qt/QtGui/qopengl.h:141:13: fatal error: GL/gl.h: No such file or directory
+  141 | [source excerpt withheld]
+      |             ^~~~~~~~~
+compilation terminated.
+gmake[2]: *** [src/gui/CMakeFiles/QtLennardJones.dir/build.make:160: src/gui/CMakeFiles/QtLennardJones.dir/__/__/thirdparty/QCustomPlot/qcustomplot.cpp.o] Error 1
+gmake[2]: Target 'src/gui/CMakeFiles/QtLennardJones.dir/build' not remade because of errors.
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+gmake[1]: *** [CMakeFiles/Makefile2:213: src/gui/CMakeFiles/QtLennardJones.dir/all] Error 2
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/tasks/semiGCEfluctuations/CMakeFiles/semiGCEfluctuations.dir/build.make src/tasks/semiGCEfluctuations/CMakeFiles/semiGCEfluctuations.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3 && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/semiGCEfluctuations [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/tasks/semiGCEfluctuations [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/tasks/semiGCEfluctuations/CMakeFiles/semiGCEfluctuations.dir/DependInfo.cmake --color=
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/tasks/semiGCEfluctuations/CMakeFiles/semiGCEfluctuations.dir/build.make src/tasks/semiGCEfluctuations/CMakeFiles/semiGCEfluctuations.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+[ 68%] Building CXX object src/tasks/semiGCEfluctuations/CMakeFiles/semiGCEfluctuations.dir/semiGCEfluctuations.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/tasks/semiGCEfluctuations && /public/software/compiler/gcc-11.2.0/bin/g++ -DUSE_CUDA_TOOLKIT -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty -O0 -gdwarf-4 -std=gnu++11 -MD -MT src/tasks/semiGCEfluctuations/CMakeFiles/semiGCEfluctuations.dir/semiGCEfluctuations.cpp.o -MF CMakeFiles/semiGCEfluctuations.dir/semiGCEfluctuations.cpp.o.d -o CMakeFiles/semiGCEfluctuations.dir/semiGCEfluctuations.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/semiGCEfluctuations/semiGCEfluctuations.cpp
+[ 73%] Linking HIP executable semiGCEfluctuations
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/tasks/semiGCEfluctuations && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_link_script CMakeFiles/semiGCEfluctuations.dir/link.txt --verbose=1
+/public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 -L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux CMakeFiles/semiGCEfluctuations.dir/semiGCEfluctuations.cpp.o -o semiGCEfluctuations   -L/public/software/compiler/gcc-11.2.0/lib/gcc/x86_64-conda-linux-gnu/11.2.0  -L/public/software/compiler/gcc-11.2.0/lib/gcc  -L/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/lib  -L/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/sysroot/lib  -L/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/sysroot/usr/lib  -Wl,-rpath,/public/software/compiler/dtk/dtk-25.04.3/hip/lib ../../library/libmdsystem.a /public/software/compiler/dtk/dtk-25.04.3/hip/lib/libgalaxyhip.so.5.2.25422.1551-0d9df77e /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux/libclang_rt.builtins-x86_64.a 
+clang++: warning: argument unused during compilation: '-nostdinc++' [-Wunused-command-line-argument]
+clang++: warning: argument unused during compilation: '--offload-arch=gfx906' [-Wunused-command-line-argument]
+clang++: warning: argument unused during compilation: '--offload-arch=gfx926' [-Wunused-command-line-argument]
+/opt/rh/devtoolset-7/root/usr/lib/gcc/x86_64-redhat-linux/7/../../../../bin/ld: CMakeFiles/semiGCEfluctuations.dir/semiGCEfluctuations.cpp.o: unable to initialize decompress status for section .debug_info
+/opt/rh/devtoolset-7/root/usr/lib/gcc/x86_64-redhat-linux/7/../../../../bin/ld: CMakeFiles/semiGCEfluctuations.dir/semiGCEfluctuations.cpp.o: unable to initialize decompress status for section .debug_info
+CMakeFiles/semiGCEfluctuations.dir/semiGCEfluctuations.cpp.o: file not recognized: File format not recognized
+clang++: error: linker command failed with exit code 1 (use -v to see invocation)
+gmake[2]: *** [src/tasks/semiGCEfluctuations/CMakeFiles/semiGCEfluctuations.dir/build.make:100: src/tasks/semiGCEfluctuations/semiGCEfluctuations] Error 1
+gmake[2]: Target 'src/tasks/semiGCEfluctuations/CMakeFiles/semiGCEfluctuations.dir/build' not remade because of errors.
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+gmake[1]: *** [CMakeFiles/Makefile2:265: src/tasks/semiGCEfluctuations/CMakeFiles/semiGCEfluctuations.dir/all] Error 2
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/tasks/run-fluctuations/CMakeFiles/run-fluctuations.dir/build.make src/tasks/run-fluctuations/CMakeFiles/run-fluctuations.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3 && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-fluctuations [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/tasks/run-fluctuations [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/tasks/run-fluctuations/CMakeFiles/run-fluctuations.dir/DependInfo.cmake --color=
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/tasks/run-fluctuations/CMakeFiles/run-fluctuations.dir/build.make src/tasks/run-fluctuations/CMakeFiles/run-fluctuations.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+[ 78%] Building CXX object src/tasks/run-fluctuations/CMakeFiles/run-fluctuations.dir/run-fluctuations.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/tasks/run-fluctuations && /public/software/compiler/gcc-11.2.0/bin/g++ -DUSE_CUDA_TOOLKIT -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty -O0 -gdwarf-4 -std=gnu++11 -MD -MT src/tasks/run-fluctuations/CMakeFiles/run-fluctuations.dir/run-fluctuations.cpp.o -MF CMakeFiles/run-fluctuations.dir/run-fluctuations.cpp.o.d -o CMakeFiles/run-fluctuations.dir/run-fluctuations.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-fluctuations/run-fluctuations.cpp
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-fluctuations/run-fluctuations.cpp:4:10: fatal error: hip/hip_runtime.h: No such file or directory
+    4 | [source excerpt withheld]
+      |          ^~~~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [src/tasks/run-fluctuations/CMakeFiles/run-fluctuations.dir/build.make:76: src/tasks/run-fluctuations/CMakeFiles/run-fluctuations.dir/run-fluctuations.cpp.o] Error 1
+gmake[2]: Target 'src/tasks/run-fluctuations/CMakeFiles/run-fluctuations.dir/build' not remade because of errors.
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+gmake[1]: *** [CMakeFiles/Makefile2:291: src/tasks/run-fluctuations/CMakeFiles/run-fluctuations.dir/all] Error 2
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/tasks/run-isotherm/CMakeFiles/run-isotherm.dir/build.make src/tasks/run-isotherm/CMakeFiles/run-isotherm.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3 && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/tasks/run-isotherm [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/tasks/run-isotherm/CMakeFiles/run-isotherm.dir/DependInfo.cmake --color=
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/tasks/run-isotherm/CMakeFiles/run-isotherm.dir/DependInfo.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/tasks/run-isotherm/CMakeFiles/run-isotherm.dir/depend.internal".
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/tasks/run-isotherm/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/tasks/run-isotherm/CMakeFiles/run-isotherm.dir/depend.internal".
+Scanning dependencies of target run-isotherm
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/tasks/run-isotherm/CMakeFiles/run-isotherm.dir/build.make src/tasks/run-isotherm/CMakeFiles/run-isotherm.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+[ 84%] Building HIP object src/tasks/run-isotherm/CMakeFiles/run-isotherm.dir/run-isotherm.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/tasks/run-isotherm && /public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -DUSE_CUDA_TOOLKIT -D__HIP_ROCclr__=1 -isystem /public/software/compiler/dtk/dtk-25.04.3/hip/include -isystem /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -std=gnu++11 -o CMakeFiles/run-isotherm.dir/run-isotherm.cpp.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp
+clang++: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+In file included from In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp::11:
+:
+In file included from In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h::2020:
+:
+In file included from In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.h::33:
+:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/splinefunction.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/splinefunction.h::2424::55::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+    }
+    }    ^
+
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/splinefunction.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/splinefunction.h::5858::55::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+    }    }
+
+    ^    ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/splinefunction.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/splinefunction.h::6262::55::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+    }    }
+
+    ^    ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/splinefunction.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/splinefunction.h::7171::55::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+    }    }
+
+    ^    ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/splinefunction.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/splinefunction.h::7777::55::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+    }    }
+
+    ^    ^
+
+In file included from In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp::11:
+:
+In file included from In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h::2020:
+:
+In file included from In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.h::44:
+:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::173173::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register uint32 *s = state;        register uint32 *s = state;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::174174::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register uint32 *r = state;        register uint32 *r = state;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::175175::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register int i = 1;        register int i = 1;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::182182::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::189189::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register uint32 *p = state;        register uint32 *p = state;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::190190::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register int i;        register int i;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::198198::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::205205::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::216216::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register int i = 1;
+        register int i = 1;        ^~~~~~~~~
+
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::217217::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register uint32 j = 0;        register uint32 j = 0;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::218218::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register int k = ( N > seedLength ? N : seedLength );        register int k = ( N > seedLength ? N : seedLength );
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::240240::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::263263::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::276276::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register const uint32 *t = o.state;        register const uint32 *t = o.state;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::277277::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register uint32 *s = state;        register uint32 *s = state;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::278278::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register int i = N;        register int i = N;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::292292::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register uint32 s1;        register uint32 s1;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::366366::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register const uint32 *s = state;        register const uint32 *s = state;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::367367::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register uint32 *sa = saveArray;        register uint32 *sa = saveArray;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::368368::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register int i = N;        register int i = N;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::371371::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::375375::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register uint32 *s = state;        register uint32 *s = state;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::376376::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register uint32 *la = loadArray;        register uint32 *la = loadArray;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::377377::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register int i = N;        register int i = N;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::381381::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::385385::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register const MTRand::uint32 *s = mtrand.state;        register const MTRand::uint32 *s = mtrand.state;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::386386::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register int i = mtrand.N;        register int i = mtrand.N;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::393393::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register MTRand::uint32 *s = mtrand.state;        register MTRand::uint32 *s = mtrand.state;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::394394::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register int i = mtrand.N;        register int i = mtrand.N;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::404404::22::  warning: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+
+        register const uint32 *t = o.state;        register const uint32 *t = o.state;
+
+        ^~~~~~~~~        ^~~~~~~~~
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h::405:4052::2 :warning:  'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]warning: 
+'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register uint32 *s = state;
+        register uint32 *s = state;        ^~~~~~~~~
+
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h406::4062::2 :warning:  'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]warning: 
+'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]        register int i = N;
+
+        register int i = N;        ^~~~~~~~~
+
+        ^~~~~~~~~
+In file included from In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp::11:
+:
+In file included from In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h::2020:
+:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.h::161161::7171::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  void setCanonical(bool canonical) { m_config.canonical = canonical; }  void setCanonical(bool canonical) { m_config.canonical = canonical; }
+
+                                                                      ^                                                                      ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.h::162162::9595::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  void setPeriodicBoundaryCondition(bool periodic) { m_config.boundaryConditions = !periodic; }  void setPeriodicBoundaryCondition(bool periodic) { m_config.boundaryConditions = !periodic; }
+
+                                                                                              ^                                                                                              ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.h::163163::7777::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  void setBoundaryCondition(int cond) { m_config.boundaryConditions = cond; }
+  void setBoundaryCondition(int cond) { m_config.boundaryConditions = cond; }                                                                            ^
+
+                                                                            ^
+In file included from In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp::11:
+:
+In file included from In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h::2121:
+:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments/NumberStatistics.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments/NumberStatistics.h::134134::55::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+    }    }
+
+    ^    ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments/NumberStatistics.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments/NumberStatistics.h::165165::55::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+    }    }
+
+    ^    ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments/NumberStatistics.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments/NumberStatistics.h::368368::55::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+    }    }
+
+    ^    ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments/NumberStatistics.h:617:5: warning: void function is missing a return statement [-Wreturn-type]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments/NumberStatistics.h    }:
+617    ^:
+5: warning: void function is missing a return statement [-Wreturn-type]
+    }
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments/NumberStatistics.h    ^:
+621:5: warning: void function is missing a return statement [-Wreturn-type]
+    }[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments/NumberStatistics.h
+:    ^621
+:5: warning: void function is missing a return statement [-Wreturn-type]
+    }
+    ^
+In file included from In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp::11:
+:
+In file included from In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h::2323:
+:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/../../auxiliary/time-average-aux.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/../../auxiliary/time-average-aux.h::4848::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/../../auxiliary/time-average-aux.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/../../auxiliary/time-average-aux.h::8888::22::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+        }        }
+
+        ^        ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/../../auxiliary/time-average-aux.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/../../auxiliary/time-average-aux.h::9898::22::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+        }        }
+
+        ^        ^
+
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/../../auxiliary/time-average-aux.h[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/../../auxiliary/time-average-aux.h::178178::22::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+        }        }
+
+        ^        ^
+
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp:1:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h:84:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp:1:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h:84:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h:98:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h:98:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+51 warnings generated when compiling for gfx906.
+51 warnings generated when compiling for gfx926.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp:1:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h:20:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.h:3:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/splinefunction.h:24:5: warning: void function is missing a return statement [-Wreturn-type]
+    }
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/splinefunction.h:58:5: warning: void function is missing a return statement [-Wreturn-type]
+    }
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/splinefunction.h:62:5: warning: void function is missing a return statement [-Wreturn-type]
+    }
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/splinefunction.h:71:5: warning: void function is missing a return statement [-Wreturn-type]
+    }
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/splinefunction.h:77:5: warning: void function is missing a return statement [-Wreturn-type]
+    }
+    ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp:1:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h:20:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.h:4:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:173:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register uint32 *s = state;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:174:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register uint32 *r = state;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:175:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register int i = 1;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:182:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:189:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register uint32 *p = state;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:190:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register int i;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:198:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:205:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:216:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register int i = 1;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:217:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register uint32 j = 0;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:218:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register int k = ( N > seedLength ? N : seedLength );
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:240:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:263:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:276:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register const uint32 *t = o.state;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:277:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register uint32 *s = state;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:278:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register int i = N;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:292:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register uint32 s1;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:366:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register const uint32 *s = state;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:367:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register uint32 *sa = saveArray;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:368:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register int i = N;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:371:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:375:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register uint32 *s = state;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:376:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register uint32 *la = loadArray;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:377:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register int i = N;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:381:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:385:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register const MTRand::uint32 *s = mtrand.state;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:386:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register int i = mtrand.N;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:393:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register MTRand::uint32 *s = mtrand.state;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:394:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register int i = mtrand.N;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:404:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register const uint32 *t = o.state;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:405:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register uint32 *s = state;
+        ^~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/thirdparty/MersenneTwister/MersenneTwister.h:406:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+        register int i = N;
+        ^~~~~~~~~
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp:1:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h:20:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.h:161:71: warning: void function is missing a return statement [-Wreturn-type]
+  void setCanonical(bool canonical) { m_config.canonical = canonical; }
+                                                                      ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.h:162:95: warning: void function is missing a return statement [-Wreturn-type]
+  void setPeriodicBoundaryCondition(bool periodic) { m_config.boundaryConditions = !periodic; }
+                                                                                              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/library/MDSystem.h:163:77: warning: void function is missing a return statement [-Wreturn-type]
+  void setBoundaryCondition(int cond) { m_config.boundaryConditions = cond; }
+                                                                            ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp:1:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h:21:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments/NumberStatistics.h:134:5: warning: void function is missing a return statement [-Wreturn-type]
+    }
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments/NumberStatistics.h:165:5: warning: void function is missing a return statement [-Wreturn-type]
+    }
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments/NumberStatistics.h:368:5: warning: void function is missing a return statement [-Wreturn-type]
+    }
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments/NumberStatistics.h:617:5: warning: void function is missing a return statement [-Wreturn-type]
+    }
+    ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/extra/sample-moments/NumberStatistics.h:621:5: warning: void function is missing a return statement [-Wreturn-type]
+    }
+    ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp:1:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h:23:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/../../auxiliary/time-average-aux.h:48:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/../../auxiliary/time-average-aux.h:88:2: warning: void function is missing a return statement [-Wreturn-type]
+        }
+        ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/../../auxiliary/time-average-aux.h:98:2: warning: void function is missing a return statement [-Wreturn-type]
+        }
+        ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/../../auxiliary/time-average-aux.h:178:2: warning: void function is missing a return statement [-Wreturn-type]
+        }
+        ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/run-isotherm.cpp:1:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h:84:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/src/tasks/run-isotherm/include/run-isotherm-aux.h:98:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+51 warnings generated when compiling for host.
+[ 89%] Linking HIP executable run-isotherm
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3/src/tasks/run-isotherm && /public/software/compiler/cmake/3.24.1/bin/cmake -E cmake_link_script CMakeFiles/run-isotherm.dir/link.txt --verbose=1
+/public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++ -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -O0 -gdwarf-4 --offload-arch=gfx906 --offload-arch=gfx926 -L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux --hip-link "CMakeFiles/run-isotherm.dir/run-isotherm.cpp.o" -o run-isotherm   -L/public/software/compiler/gcc-11.2.0/lib/gcc/x86_64-conda-linux-gnu/11.2.0  -L/public/software/compiler/gcc-11.2.0/lib/gcc  -L/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/lib  -L/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/sysroot/lib  -L/public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/sysroot/usr/lib  -Wl,-rpath,/public/software/compiler/dtk/dtk-25.04.3/hip/lib ../../library/libmdsystem.a /public/software/compiler/dtk/dtk-25.04.3/hip/lib/libgalaxyhip.so.5.2.25422.1551-0d9df77e /public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux/libclang_rt.builtins-x86_64.a 
+clang++: warning: argument unused during compilation: '-nostdinc++' [-Wunused-command-line-argument]
+/opt/rh/devtoolset-7/root/usr/lib/gcc/x86_64-redhat-linux/7/../../../../bin/ld: ../../library/libmdsystem.a(MDSystem.cpp.o): unable to initialize decompress status for section .debug_info
+/opt/rh/devtoolset-7/root/usr/lib/gcc/x86_64-redhat-linux/7/../../../../bin/ld: ../../library/libmdsystem.a(MDSystem.cpp.o): unable to initialize decompress status for section .debug_info
+../../library/libmdsystem.a: error adding symbols: File format not recognized
+clang++: error: linker command failed with exit code 1 (use -v to see invocation)
+gmake[2]: *** [src/tasks/run-isotherm/CMakeFiles/run-isotherm.dir/build.make:99: src/tasks/run-isotherm/run-isotherm] Error 1
+gmake[2]: Target 'src/tasks/run-isotherm/CMakeFiles/run-isotherm.dir/build' not remade because of errors.
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+gmake[1]: *** [CMakeFiles/Makefile2:317: src/tasks/run-isotherm/CMakeFiles/run-isotherm.dir/all] Error 2
+gmake[1]: Target 'all' not remade because of errors.
+gmake[1]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-3'
+gmake: *** [Makefile:91: all] Error 2
+gmake: Target 'default_target' not remade because of errors.

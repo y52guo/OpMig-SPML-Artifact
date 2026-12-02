@@ -1,0 +1,31 @@
+{
+  "github_url": "https://github.com/ppizarror/FNELEM-GPU",
+  "commit": "360d99eccaaf575a8e09464fdabba1a11c896317",
+  "repo_id": "18_FNELEM-GPU",
+  "zip": "18_FNELEM-GPU.zip",
+  "zip_sha256": "b35f255bfc9f5e9991104ac31312bdad11733faa76536a056023d5d50dbb61c3",
+  "tests": [
+    {
+      "name": "finite_gpu_inverse",
+      "target": "FNELEM-GPU",
+      "arguments": [
+        "{output}"
+      ],
+      "columns": 3,
+      "id_columns": [
+        0,
+        1
+      ],
+      "atol": 1e-08,
+      "rtol": 1e-08,
+      "stdout_contains": "BOUNDX_FINITE_GPU_PASS"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/18_matrix_inverse.cpp",
+      "source": "../smoke_harnesses/v1/18_matrix_inverse.cpp",
+      "sha256": "2ad10610c893f529c8e88d42d7f31b8c4b6b458dc725e3877218aa2c9d1322d6"
+    }
+  ]
+}

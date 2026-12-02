@@ -1,0 +1,44 @@
+[
+  {
+    "target": "clip_lib",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse006-abonly-v3-20261026T162233-a86328.reuse006_CLIP.direct.clip_lib.b1-fb891d87a2c7",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -std=c++17 -DENABLE_2D -I. -Iinclude -Iinclude/utils -Iinclude/input -Iinclude/equation -Iinclude/data -Iinclude/boundary -Iinclude/domain -Iinclude/solver -Iinclude/io -Iinclude/geometry --emit-static-lib -fPIC src/boundary/Boundary.cu src/data/DataArray.cu src/domain/Domain.cu src/equation/NsAllen.cu src/geometry/Geometry.cu src/input/InputData.cu src/io/CheckPointer.cu src/io/VTSwriter.cu src/solver/Solver.cu src/utils/Reporter.cu src/utils/TimeInfo.cu -o build/libclip.a",
+    "returncode": 1,
+    "elapsed_ms": 27745,
+    "at": "2026-10-26T08:28:40+00:00"
+  },
+  {
+    "target": "clip",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse006-abonly-v3-20261026T162233-a86328.reuse006_CLIP.direct.clip.b1-ac680bb4ad7f",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -std=c++17 -DENABLE_2D -I. -Iinclude -Iinclude/utils -Iinclude/input -Iinclude/equation -Iinclude/data -Iinclude/boundary -Iinclude/domain -Iinclude/solver -Iinclude/io -Iinclude/geometry src/main.cu src/boundary/Boundary.cu src/data/DataArray.cu src/domain/Domain.cu src/equation/NsAllen.cu src/geometry/Geometry.cu src/input/InputData.cu src/io/CheckPointer.cu src/io/VTSwriter.cu src/solver/Solver.cu src/utils/Reporter.cu src/utils/TimeInfo.cu -o build/clip",
+    "returncode": 1,
+    "elapsed_ms": 31253,
+    "at": "2026-10-26T08:29:08+00:00"
+  },
+  {
+    "target": "clip_physics",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse006-abonly-v3-20261026T162233-a86328.reuse006_CLIP.direct.clip_physics.b1-79181c09b92d",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -std=c++17 -DENABLE_2D -I. -Iinclude -Iinclude/utils -Iinclude/input -Iinclude/equation -Iinclude/data -Iinclude/boundary -Iinclude/domain -Iinclude/solver -Iinclude/io -Iinclude/geometry .boundx_paper/harness/clip_verify.cu src/boundary/Boundary.cu src/data/DataArray.cu src/domain/Domain.cu src/equation/NsAllen.cu src/geometry/Geometry.cu src/input/InputData.cu src/io/CheckPointer.cu src/io/VTSwriter.cu src/solver/Solver.cu src/utils/Reporter.cu src/utils/TimeInfo.cu -o build/clip_physics",
+    "returncode": 1,
+    "elapsed_ms": 31750,
+    "at": "2026-10-26T08:29:40+00:00"
+  }
+]

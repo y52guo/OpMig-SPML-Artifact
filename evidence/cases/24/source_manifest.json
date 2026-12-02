@@ -1,0 +1,39 @@
+{
+  "github_url": "https://github.com/Jonah-E/FDTD",
+  "commit": "2aa9ebdee7b76c94216334ff9540dc6f5cc5d511",
+  "repo_id": "22_FDTD",
+  "zip": "22_FDTD.zip",
+  "zip_sha256": "b72f5400132245bd9339f64fb74448739be1b737dc8871af53cd0728fe96a670",
+  "tests": [
+    {
+      "name": "fdtd_finite",
+      "target": "fdtd",
+      "arguments": [
+        "--cpu",
+        "--Nx=8",
+        "--Ny=6",
+        "--Nz=4",
+        "--timesteps=4",
+        "--it_batch=2"
+      ],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "Running Baseline"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/deps/libfdtd_host.a",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/throughput40_20261022T172940/assets/libfdtd_host.a",
+      "sha256": "322505dc14705429c8ebef26d638ea9e7664c27087705ef5acd0a6600e6fcc45"
+    }
+  ],
+  "adaptations": [
+    "Same source bytes, mutable-file surface and smoke definition for CUDA and A/B/C.",
+    "Explicit Linux compiler/source graph expansion; CUDA architecture flags do not pass to HIP.",
+    "CUDA libraries map to corresponding HIP libraries, never stubs or CPU algorithm replacements.",
+    "Original argp CLI selects 12^3 cells and 100 timesteps. Host C objects are built separately using original gcc recipe, as upstream Makefile requires.",
+    "Project-local build-argv correction: -x none before the unchanged original-host static library; kernels and generated HIP source are not manually altered.",
+    "Use the existing C finite CPU-reference mode inputs for new A/B; numerical equivalence is not inferred solely from a Smoke verdict."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "run_id": "reuse012-ab-eval-gnu-host-20261026T192703-ad3cf3",
+  "arm": "B",
+  "route_alias": "paper-hip-runner",
+  "controller_and_route_logged": true,
+  "started_at": "2026-10-26T11:27:33+00:00",
+  "finished_at": "2026-10-26T11:28:03+00:00",
+  "falls_in_observed_process_lifetime": true,
+  "compile_service_pid_logged_in_job_response": false,
+  "compiler_banner_logged_in_job_response": false
+}

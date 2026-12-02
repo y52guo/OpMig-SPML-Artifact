@@ -1,0 +1,72 @@
+[
+  {
+    "target": "cuda_jacobi_exec",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot07-smoke-01.07_CUDA-3D-poisson-solver.rag-repair.cuda_jacobi_exec.b1-79b02a2b6de0",
+    "command": "hipcc -x hip -o cuda_jacobi_exec src/poisson_cuda_jacobi.cu",
+    "returncode": 0,
+    "elapsed_ms": 3465,
+    "at": "2026-10-13T06:41:11+00:00"
+  },
+  {
+    "target": "cuda_gs_rb_exec",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot07-smoke-01.07_CUDA-3D-poisson-solver.rag-repair.cuda_gs_rb_exec.b1-8d697aba8ac5",
+    "command": "hipcc -x hip -o cuda_gs_rb_exec src/poisson_cuda_gs_rb.cu",
+    "returncode": 0,
+    "elapsed_ms": 3374,
+    "at": "2026-10-13T06:41:15+00:00"
+  },
+  {
+    "target": "cuda_jacobi_float_exec",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot07-smoke-01.07_CUDA-3D-poisson-solver.rag-repair.cuda_jacobi_float_exec.b1-fd1376018756",
+    "command": "hipcc -x hip -o cuda_jacobi_float_exec src/poisson_cuda_jacobi_float.cu",
+    "returncode": 0,
+    "elapsed_ms": 3609,
+    "at": "2026-10-13T06:41:18+00:00"
+  },
+  {
+    "target": "cuda_gs_rb_float_exec",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot07-smoke-01.07_CUDA-3D-poisson-solver.rag-repair.cuda_gs_rb_float_exec.b1-1526031f1522",
+    "command": "hipcc -x hip -o cuda_gs_rb_float_exec src/poisson_cuda_gs_rb_float.cu",
+    "returncode": 0,
+    "elapsed_ms": 3331,
+    "at": "2026-10-13T06:41:22+00:00"
+  },
+  {
+    "target": "cuda_jacobi_share_exec",
+    "mandatory": false,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot07-smoke-01.07_CUDA-3D-poisson-solver.rag-repair.cuda_jacobi_share_exec.b1-17c4704c09d9",
+    "command": "hipcc -x hip -o cuda_jacobi_share_exec src/poisson_cuda_jacobi_share.cu",
+    "returncode": 0,
+    "elapsed_ms": 3480,
+    "at": "2026-10-13T06:41:25+00:00"
+  }
+]

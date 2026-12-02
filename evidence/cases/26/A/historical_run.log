@@ -1,0 +1,47 @@
+===== finite_GPU_hydrodynamics (gpu-vh) =====
+cmd: ./build/gpuvh_smoke
+ran: True exit: 0 elapsed_ms: 445
+----- stdout -----
+configDirectory = [RESEARCH_HOME]/boundx-paper-hiprunner-work/projects/reuse004-ab-eval-gnu-host-20261026T194925-54059e.reuse004_gpu_vh.hipify.gpu-vh.b1-4adf73fad955/project/.boundx_paper/harness/config
+outputDirectory = [RESEARCH_HOME]/boundx-paper-hiprunner-work/projects/reuse004-ab-eval-gnu-host-20261026T194925-54059e.reuse004_gpu_vh.hipify.gpu-vh.b1-4adf73fad955/project/.boundx_paper/out/gpuvh
+runHydro = True
+runTest = False
+Grid size = 5 x 5 x 1
+spatial resolution = (0.150, 0.150, 0.100)
+freezeout temperature = 0.785 [fm^-1] (eF = 1.837 [fm^-4])
+eta/s = 0.200000
+===================================================
+blockSizeConvexComb= 64
+blockSizeInferredVars= 64
+blockSizeGhostI= 64
+blockSizeGhostJ= 64
+blockSizeGhostK= 64
+blockSizeReg= 64
+===================================================
+blockSizeEulerSource_3D= 64
+blockSizeEulerX_3D= 64
+blockSizeEulerY_3D= 64
+blockSizeEulerZ_3D= 64
+B = (16, 16, 2),	Total blocks = 512
+BX = (32, 8, 2),	Total blocks = 512
+BY = (32, 8, 2),	Total blocks = 512
+BZ = (32, 8, 2),	Total blocks = 512
+===================================================
+blockSizeEulerSource_1D= 64
+blockSizeEulerX_1D= 64
+blockSizeEulerY_1D= 64
+blockSizeEulerZ_1D= 64
+===================================================
+Setting initial conditions: constant energy density.
+Initialize \pi^\mu\nu to zero.
+n = 0:2 (t = 0.500),	 (e, p) = (18.393, 5.022) [GeV/fm^3],	 (T = 0.331 [GeV]),	(Elapsed time/step: 197.558 ms)
+Average time/step: 125.588 ms
+Done hydro.
+Hydro took 0.253116 seconds
+BOUNDX_GPUVH_KERNELS_PASS
+
+BOUNDX_GPUVH_GPU_PASS 2
+
+----- stderr -----
+
+

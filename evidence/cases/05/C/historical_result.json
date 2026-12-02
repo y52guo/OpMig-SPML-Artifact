@@ -1,0 +1,248 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "pilot05-smoke-01",
+  "sample_id": "05_mini-nbody",
+  "repo_id": "05_mini-nbody",
+  "condition": "rag-repair",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "4fd0174324e8c0cb56d7259d59de009ef0eba4825508d87480a2c1f08d8255b5",
+  "manifest_sha256": "bf116998c81b194b396e01bc05731914909ebe8527dbeed3499504f79ccb59ff",
+  "inventory_sha256": "16bc9ab8996feb659484fe824af2b441cbcf6857e2ae57266eba35088633c958",
+  "plan_sha256": "0bc97b3a4d207e64a468634ef8f2495d455c81aff6fe316727afbca1c94bf429",
+  "tests_sha256": "6b57b9bd441fd9a9144df090dada83a8b916044aaa5790438f243e9d36b490df",
+  "git_commit": "418c7f1175aaea74bbcfa99358820d8155309339",
+  "model": "deepseek-v4-pro-0813",
+  "temperature": 0.1,
+  "max_tokens": 16000,
+  "prompt_template_sha256": "e137f1eb0f7fb72cfece3ee8be6aa02ffdad00f9e169b0da863cd77a8d05cd87",
+  "hipify_methods": [],
+  "cuda_files": [
+    "cuda/nbody-block.cu",
+    "cuda/nbody-orig.cu",
+    "cuda/nbody-soa.cu",
+    "cuda/nbody-unroll.cu"
+  ],
+  "targets": [
+    {
+      "target": "nbody-orig",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot05-smoke-01.05_mini-nbody.rag-repair.nbody-orig.b1-a7e972a77c10",
+      "command": "hipcc -x hip -I. -DSHMOO -o cuda/nbody-orig cuda/nbody-orig.cu",
+      "returncode": 0,
+      "elapsed_ms": 3233,
+      "at": "2026-10-12T06:21:55+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "cuda/nbody-orig.cu"
+      ],
+      "executable": "cuda/nbody-orig",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-I.",
+        "-DSHMOO",
+        "-o",
+        "cuda/nbody-orig",
+        "cuda/nbody-orig.cu"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "nbody-soa",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot05-smoke-01.05_mini-nbody.rag-repair.nbody-soa.b1-4a6f0f80e7e2",
+      "command": "hipcc -x hip -I. -DSHMOO -o cuda/nbody-soa cuda/nbody-soa.cu",
+      "returncode": 0,
+      "elapsed_ms": 3100,
+      "at": "2026-10-12T06:21:58+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "cuda/nbody-soa.cu"
+      ],
+      "executable": "cuda/nbody-soa",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-I.",
+        "-DSHMOO",
+        "-o",
+        "cuda/nbody-soa",
+        "cuda/nbody-soa.cu"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "nbody-block",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot05-smoke-01.05_mini-nbody.rag-repair.nbody-block.b1-89c596431127",
+      "command": "hipcc -x hip -I. -DSHMOO -o cuda/nbody-block cuda/nbody-block.cu",
+      "returncode": 0,
+      "elapsed_ms": 3249,
+      "at": "2026-10-12T06:22:01+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "cuda/nbody-block.cu"
+      ],
+      "executable": "cuda/nbody-block",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-I.",
+        "-DSHMOO",
+        "-o",
+        "cuda/nbody-block",
+        "cuda/nbody-block.cu"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "nbody-unroll",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot05-smoke-01.05_mini-nbody.rag-repair.nbody-unroll.b1-c3fbe282903b",
+      "command": "hipcc -x hip -I. -DSHMOO -o cuda/nbody-unroll cuda/nbody-unroll.cu",
+      "returncode": 0,
+      "elapsed_ms": 9610,
+      "at": "2026-10-12T06:22:04+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "cuda/nbody-unroll.cu"
+      ],
+      "executable": "cuda/nbody-unroll",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-I.",
+        "-DSHMOO",
+        "-o",
+        "cuda/nbody-unroll",
+        "cuda/nbody-unroll.cu"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_PASS",
+  "mandatory_targets": [
+    "nbody-orig",
+    "nbody-soa",
+    "nbody-block",
+    "nbody-unroll"
+  ],
+  "tests": [
+    {
+      "name": "nbody-orig_1024",
+      "target": "nbody-orig",
+      "mandatory_target": true,
+      "arguments": [
+        "1024"
+      ],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 12 bytes including '1024, '; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 211,
+      "stdout_sha256": "cdfc58e5dd69550359b4c2e8796057bf9f749c05424c2151cc246b4c03f2ce9f",
+      "stdout_bytes": 12
+    },
+    {
+      "name": "nbody-soa_1024",
+      "target": "nbody-soa",
+      "mandatory_target": true,
+      "arguments": [
+        "1024"
+      ],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 12 bytes including '1024, '; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 229,
+      "stdout_sha256": "d7be2114b940ef313ebf0f26e530a8c8cc18185330873d50760634cfa7e7b007",
+      "stdout_bytes": 12
+    },
+    {
+      "name": "nbody-block_1024",
+      "target": "nbody-block",
+      "mandatory_target": true,
+      "arguments": [
+        "1024"
+      ],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 12 bytes including '1024, '; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 207,
+      "stdout_sha256": "b168c45e1508291ec581a7496b3a7806ae8d038d08895320f3cb07aa62e92805",
+      "stdout_bytes": 12
+    },
+    {
+      "name": "nbody-unroll_1024",
+      "target": "nbody-unroll",
+      "mandatory_target": true,
+      "arguments": [
+        "1024"
+      ],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 12 bytes including '1024, '; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 191,
+      "stdout_sha256": "a810a3212e83ac0c38250e0b463a63bf46d960ce7dad9668d77aeb38383e6ec6",
+      "stdout_bytes": 12
+    }
+  ],
+  "functional_verdict": "SMOKE_PASS",
+  "repair_enabled": true,
+  "max_repair_rounds": 3,
+  "repair_trigger": "hip_compile_failure",
+  "repair_rounds": 0,
+  "repair_stop_reason": "COMPILED",
+  "post_compile_repair_rounds": 0,
+  "failure_stage": null,
+  "failure_class": null,
+  "failure_detail": null,
+  "started_at": "2026-10-12T06:15:08+00:00",
+  "finished_at": "2026-10-12T06:22:15+00:00",
+  "duration_seconds": 427.6,
+  "candidate_zip_sha256": "5f1e00dcc4df5650bffce4591a819b93ca36ebe275a0a4892f0b30df06547d98",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 4,
+  "optional_targets_built": 0
+}

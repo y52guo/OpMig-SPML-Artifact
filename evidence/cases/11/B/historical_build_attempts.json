@@ -1,0 +1,72 @@
+[
+  {
+    "target": "test",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot11-unbounded-01.11_kNN-CUDA.direct.test.b1-9498a29295c0",
+    "command": "hipcc -x hip -o code/test code/test.cpp code/knncuda.cu -lhipblas",
+    "returncode": 0,
+    "elapsed_ms": 5328,
+    "at": "2026-10-21T08:31:31+00:00"
+  },
+  {
+    "target": "knn_cuda_with_indexes",
+    "mandatory": false,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot11-unbounded-01.11_kNN-CUDA.direct.knn_cuda_with_indexes.b1-21b38e5b1a47",
+    "command": "hipcc -x hip -o legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.exe legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.cu -D_CRT_SECURE_NO_DEPRECATE",
+    "returncode": 0,
+    "elapsed_ms": 3687,
+    "at": "2026-10-21T08:31:37+00:00"
+  },
+  {
+    "target": "knn_cuda_without_indexes",
+    "mandatory": false,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot11-unbounded-01.11_kNN-CUDA.direct.knn_cuda_without_indexes.b1-e00ddcb4ff55",
+    "command": "hipcc -x hip -o legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.exe legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu -D_CRT_SECURE_NO_DEPRECATE",
+    "returncode": 0,
+    "elapsed_ms": 3665,
+    "at": "2026-10-21T08:31:40+00:00"
+  },
+  {
+    "target": "knn_cublas_with_indexes",
+    "mandatory": false,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot11-unbounded-01.11_kNN-CUDA.direct.knn_cublas_with_indexes.b1-562af571f0bc",
+    "command": "hipcc -x hip -o legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.exe legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.cu -lhipblas -D_CRT_SECURE_NO_DEPRECATE",
+    "returncode": 0,
+    "elapsed_ms": 3787,
+    "at": "2026-10-21T08:31:44+00:00"
+  },
+  {
+    "target": "knn_cublas_without_indexes",
+    "mandatory": false,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot11-unbounded-01.11_kNN-CUDA.direct.knn_cublas_without_indexes.b1-e24b964e5ec1",
+    "command": "hipcc -x hip -o legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.exe legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.cu -lhipblas -D_CRT_SECURE_NO_DEPRECATE",
+    "returncode": 0,
+    "elapsed_ms": 3535,
+    "at": "2026-10-21T08:31:48+00:00"
+  }
+]

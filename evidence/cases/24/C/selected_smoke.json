@@ -1,0 +1,42 @@
+{
+  "GPU_SMOKE": "PASS",
+  "job": "22599485",
+  "reason": "Build/link did not pass.",
+  "cmd": [
+    "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/015_Jonah-E_FDTD/work_b60/FDTD/fdtd",
+    "--cpu",
+    "--Nx=8",
+    "--Ny=6",
+    "--Nz=4",
+    "--timesteps=4",
+    "--it_batch=2"
+  ],
+  "checks": {
+    "required_patterns": [
+      "Running CPU version",
+      "Running Baseline version",
+      "H419_FDTD_CPU_GPU_MATCH tolerance=1e-7"
+    ],
+    "profile": {
+      "executables": [
+        "fdtd"
+      ],
+      "args": [
+        "--cpu",
+        "--Nx=8",
+        "--Ny=6",
+        "--Nz=4",
+        "--timesteps=4",
+        "--it_batch=2"
+      ],
+      "required_patterns": [
+        "Running CPU version",
+        "Running Baseline version",
+        "H419_FDTD_CPU_GPU_MATCH tolerance=1e-7"
+      ],
+      "cwd": ".",
+      "description": "Existing CPU reference versus actual baseline GPU kernels on 8x6x4 cavity for 4 steps. Compare all six field arrays at original 1e-7 tolerance. Graph mode compiled but not run in this smoke."
+    }
+  },
+  "exit_code": 0
+}

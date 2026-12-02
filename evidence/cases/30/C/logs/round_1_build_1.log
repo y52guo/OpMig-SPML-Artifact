@@ -1,0 +1,150 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023
+command=["/public/software/apps/qiskit/bin/cmake", "--build", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1", "--parallel", "1", "--verbose"]
+Change Dir: '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1'
+
+Run Build Command(s): /public/software/apps/qiskit/bin/cmake -E env VERBOSE=1 /opt/rh/devtoolset-7/root/usr/bin/gmake -f Makefile -j1
+/public/software/apps/qiskit/bin/cmake -S[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR -B[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1 --check-build-system CMakeFiles/Makefile.cmake 0
+/public/software/apps/qiskit/bin/cmake -E cmake_progress_start [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1/CMakeFiles [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1//CMakeFiles/progress.marks
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/Makefile2 all
+gmake[1]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/gpuRIRcu.dir/build.make CMakeFiles/gpuRIRcu.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1 && /public/software/apps/qiskit/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1/CMakeFiles/gpuRIRcu.dir/DependInfo.cmake "--color="
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1/CMakeFiles/gpuRIRcu.dir/DependInfo.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1/CMakeFiles/gpuRIRcu.dir/depend.internal".
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1/CMakeFiles/gpuRIRcu.dir/depend.internal".
+Scanning dependencies of target gpuRIRcu
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/gpuRIRcu.dir/build.make CMakeFiles/gpuRIRcu.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1'
+[ 25%] Building HIP object CMakeFiles/gpuRIRcu.dir/src/gpuRIR_cuda.cu.o
+/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -I/public/software/compiler/dtk/dtk-22.10.1/rocrand/include -isystem /public/software/compiler/dtk/dtk-22.10.1/hiprand/include -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -D_FORCE_INLINES -g -O -std=c++17 --offload-arch=gfx906 --offload-arch=gfx926 -fPIC -fvisibility=hidden -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/gpuRIRcu.dir/src/gpuRIR_cuda.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:591:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocArray(cuArrayLut, &channelDesc, lut_len);
+    ^~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:592:5: warning: 'hipMemcpyToArray' is deprecated: This API is marked as deprecated and may not be supported in future releases. For more details please refer https://github.com/ROCm-Developer-Tools/HIP/blob/master/docs/markdown/hip_deprecated_api_list.md [-Wdeprecated-declarations]
+    hipMemcpyToArray(*cuArrayLut, 0, 0, sinc_lut_host, sizeof(float)*lut_len,
+    ^
+/public/software/compiler/dtk/dtk-22.10.1/include/hip/hsa_detail/hip_runtime_api.h:3324:1: note: 'hipMemcpyToArray' has been explicitly marked deprecated here
+DEPRECATED(DEPRECATED_MSG)
+^
+/public/software/compiler/dtk/dtk-22.10.1/include/hip/hsa_detail/hip_runtime_api.h:25:41: note: expanded from macro 'DEPRECATED'
+#define DEPRECATED(msg) __attribute__ ((deprecated(msg)))
+                                        ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:592:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMemcpyToArray(*cuArrayLut, 0, 0, sinc_lut_host, sizeof(float)*lut_len,
+    ^~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:611:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipCreateTextureObject(&texObjLut, &resDesc, &texDesc, NULL);
+    ^~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:639:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipDestroyTextureObject(sinc_lut);
+                ^~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:640:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFreeArray(cuArrayLut);
+                ^~~~~~~~~~~~ ~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:1026:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipGetDeviceProperties(&prop, 0);
+    ^~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~
+7 warnings generated when compiling for gfx906.
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:591:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocArray(cuArrayLut, &channelDesc, lut_len);
+    ^~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:592:5: warning: 'hipMemcpyToArray' is deprecated: This API is marked as deprecated and may not be supported in future releases. For more details please refer https://github.com/ROCm-Developer-Tools/HIP/blob/master/docs/markdown/hip_deprecated_api_list.md [-Wdeprecated-declarations]
+    hipMemcpyToArray(*cuArrayLut, 0, 0, sinc_lut_host, sizeof(float)*lut_len,
+    ^
+/public/software/compiler/dtk/dtk-22.10.1/include/hip/hsa_detail/hip_runtime_api.h:3324:1: note: 'hipMemcpyToArray' has been explicitly marked deprecated here
+DEPRECATED(DEPRECATED_MSG)
+^
+/public/software/compiler/dtk/dtk-22.10.1/include/hip/hsa_detail/hip_runtime_api.h:25:41: note: expanded from macro 'DEPRECATED'
+#define DEPRECATED(msg) __attribute__ ((deprecated(msg)))
+                                        ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:592:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMemcpyToArray(*cuArrayLut, 0, 0, sinc_lut_host, sizeof(float)*lut_len,
+    ^~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:611:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipCreateTextureObject(&texObjLut, &resDesc, &texDesc, NULL);
+    ^~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:639:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipDestroyTextureObject(sinc_lut);
+                ^~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:640:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFreeArray(cuArrayLut);
+                ^~~~~~~~~~~~ ~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:1026:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipGetDeviceProperties(&prop, 0);
+    ^~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~
+7 warnings generated when compiling for gfx926.
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:591:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocArray(cuArrayLut, &channelDesc, lut_len);
+    ^~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:592:5: warning: 'hipMemcpyToArray' is deprecated: This API is marked as deprecated and may not be supported in future releases. For more details please refer https://github.com/ROCm-Developer-Tools/HIP/blob/master/docs/markdown/hip_deprecated_api_list.md [-Wdeprecated-declarations]
+    hipMemcpyToArray(*cuArrayLut, 0, 0, sinc_lut_host, sizeof(float)*lut_len,
+    ^
+/public/software/compiler/dtk/dtk-22.10.1/include/hip/hsa_detail/hip_runtime_api.h:3324:1: note: 'hipMemcpyToArray' has been explicitly marked deprecated here
+DEPRECATED(DEPRECATED_MSG)
+^
+/public/software/compiler/dtk/dtk-22.10.1/include/hip/hsa_detail/hip_runtime_api.h:25:41: note: expanded from macro 'DEPRECATED'
+#define DEPRECATED(msg) __attribute__ ((deprecated(msg)))
+                                        ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:592:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMemcpyToArray(*cuArrayLut, 0, 0, sinc_lut_host, sizeof(float)*lut_len,
+    ^~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:611:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipCreateTextureObject(&texObjLut, &resDesc, &texDesc, NULL);
+    ^~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:639:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipDestroyTextureObject(sinc_lut);
+                ^~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:640:3: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFreeArray(cuArrayLut);
+                ^~~~~~~~~~~~ ~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/gpuRIR_cuda.cu:1026:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipGetDeviceProperties(&prop, 0);
+    ^~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~
+7 warnings generated when compiling for host.
+[ 50%] Linking HIP static library libgpuRIRcu.a
+/public/software/apps/qiskit/bin/cmake -P CMakeFiles/gpuRIRcu.dir/cmake_clean_target.cmake
+/public/software/apps/qiskit/bin/cmake -E cmake_link_script CMakeFiles/gpuRIRcu.dir/link.txt --verbose=1
+/opt/rh/devtoolset-7/root/usr/bin/ar qc libgpuRIRcu.a CMakeFiles/gpuRIRcu.dir/src/gpuRIR_cuda.cu.o
+/opt/rh/devtoolset-7/root/usr/bin/ranlib libgpuRIRcu.a
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1'
+[ 50%] Built target gpuRIRcu
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/gpuRIR_bind.dir/build.make CMakeFiles/gpuRIR_bind.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1 && /public/software/apps/qiskit/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1/CMakeFiles/gpuRIR_bind.dir/DependInfo.cmake "--color="
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/gpuRIR_bind.dir/build.make CMakeFiles/gpuRIR_bind.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1'
+[ 75%] Building CXX object CMakeFiles/gpuRIR_bind.dir/src/python_bind.cpp.o
+/public/software/compiler/gcc-11.2.0/bin/g++ -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -DgpuRIR_bind_EXPORTS -isystem /public/software/compiler/dtk/dtk-22.10.1/include -isystem /public/software/compiler/dtk/dtk-22.10.1/hiprand/include -isystem /public/software/compiler/dtk/dtk-22.10.1/hip/include -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/third_party/pybind11/include -isystem /public/software/apps/conda-2023.09/include/python3.11 -g -flto=auto -fno-fat-lto-objects -fPIC -fvisibility=hidden -MD -MT CMakeFiles/gpuRIR_bind.dir/src/python_bind.cpp.o -MF CMakeFiles/gpuRIR_bind.dir/src/python_bind.cpp.o.d -o CMakeFiles/gpuRIR_bind.dir/src/python_bind.cpp.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/python_bind.cpp
+In file included from /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/cassert:44,
+                 from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/third_party/pybind11/include/pybind11/gil_safe_call_once.h:8,
+                 from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/third_party/pybind11/include/pybind11/pybind11.h:17,
+                 from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/python_bind.cpp:5:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/python_bind.cpp: In member function 'pybind11::array gpuRIR_bind::simulateRIR_bind(std::vector<float>, std::vector<float>, pybind11::array_t<float, 1>, pybind11::array_t<float, 1>, pybind11::array_t<float, 1>, pybind11::array_t<float, 1>, polarPattern, polarPattern, std::vector<int>, float, float, float, float)':
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/python_bind.cpp:53:24: error: invalid use of member function 'pybind11::ssize_t pybind11::array::ndim() const' (did you forget the '()' ?)
+   53 | [source excerpt withheld]
+      | [source excerpt withheld]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/python_bind.cpp:54:24: error: invalid use of member function 'pybind11::ssize_t pybind11::array::ndim() const' (did you forget the '()' ?)
+   54 | [source excerpt withheld]
+      | [source excerpt withheld]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/python_bind.cpp:55:24: error: invalid use of member function 'pybind11::ssize_t pybind11::array::ndim() const' (did you forget the '()' ?)
+   55 | [source excerpt withheld]
+      | [source excerpt withheld]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/python_bind.cpp:56:24: error: invalid use of member function 'pybind11::ssize_t pybind11::array::ndim() const' (did you forget the '()' ?)
+   56 | [source excerpt withheld]
+      | [source excerpt withheld]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/python_bind.cpp: In member function 'pybind11::array gpuRIR_bind::gpu_conv(pybind11::array_t<float, 1>, pybind11::array_t<float, 1>)':
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/python_bind.cpp:98:32: error: invalid use of member function 'pybind11::ssize_t pybind11::array::ndim() const' (did you forget the '()' ?)
+   98 | [source excerpt withheld]
+      | [source excerpt withheld]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/src/python_bind.cpp:99:20: error: invalid use of member function 'pybind11::ssize_t pybind11::array::ndim() const' (did you forget the '()' ?)
+   99 | [source excerpt withheld]
+      | [source excerpt withheld]
+gmake[2]: *** [CMakeFiles/gpuRIR_bind.dir/build.make:79: CMakeFiles/gpuRIR_bind.dir/src/python_bind.cpp.o] Error 1
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1'
+gmake[1]: *** [CMakeFiles/Makefile2:144: CMakeFiles/gpuRIR_bind.dir/all] Error 2
+gmake[1]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419-fix10-r1'
+gmake: *** [Makefile:91: all] Error 2
+

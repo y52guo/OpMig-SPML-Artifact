@@ -1,0 +1,180 @@
+{
+  "run_id": "reuse072-abonly-20261026T153652-54b10b",
+  "created_at": "2026-10-26T07:36:53+00:00",
+  "conditions": [
+    "hipify",
+    "direct"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "reuse072_cuda_proj_tmpl",
+    "zip_sha256": "700dd0c228b4335522687d059a7917a703f6f050977f5ea0c952e0250930d619",
+    "manifest_sha256": "4b6c6ebee2586312dc34b62f6d803bf5c409f342daedb7431faac372fac7f536",
+    "inventory_sha256": "5bb6d67a0d8bce5bcf5c99df8f04aeee2efeb2657ed52df6440e5949aba7e9b3",
+    "file_count": 22,
+    "cuda_files": [
+      "src/common/CudaTimer.h",
+      "src/common/cuda_error.h",
+      "src/common/my_cuda_utils.cu",
+      "src/saxpy.cu"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "saxpy",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/saxpy.cu",
+            "src/common/my_cuda_utils.cu",
+            "src/common/OpenMPTimer.cpp",
+            "src/common/SimpleTimer.cpp"
+          ],
+          "executable": "build/saxpy",
+          "cuda_argv": [
+            "nvcc",
+            "-std=c++14",
+            "-Isrc/common",
+            "-I.",
+            "-Xcompiler",
+            "-fopenmp",
+            "src/saxpy.cu",
+            "src/common/my_cuda_utils.cu",
+            "src/common/OpenMPTimer.cpp",
+            "src/common/SimpleTimer.cpp",
+            "-lcublas",
+            "-o",
+            "build/saxpy"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "--gpu-max-threads-per-block=1024",
+            "-x",
+            "hip",
+            "-std=c++14",
+            "-Isrc/common",
+            "-I.",
+            "-isystem",
+            "[RESEARCH_HOME]/dtk-25.04/llvm/lib/clang/15.0.0/include",
+            "-fopenmp",
+            "src/saxpy.cu",
+            "src/common/my_cuda_utils.cu",
+            "src/common/OpenMPTimer.cpp",
+            "src/common/SimpleTimer.cpp",
+            "-lhipblas",
+            "-o",
+            "build/saxpy"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Original mandatory SAXPY executable and protected numerical verification using the unchanged original kernel and host reference"
+          ],
+          "staged": {}
+        },
+        {
+          "name": "saxpy_verify",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            ".boundx_paper/harness/saxpy_verify.cu",
+            "src/common/my_cuda_utils.cu",
+            "src/common/OpenMPTimer.cpp",
+            "src/common/SimpleTimer.cpp"
+          ],
+          "executable": "build/saxpy_verify",
+          "cuda_argv": [
+            "nvcc",
+            "-std=c++14",
+            "-Isrc/common",
+            "-I.",
+            "-Xcompiler",
+            "-fopenmp",
+            ".boundx_paper/harness/saxpy_verify.cu",
+            "src/common/my_cuda_utils.cu",
+            "src/common/OpenMPTimer.cpp",
+            "src/common/SimpleTimer.cpp",
+            "-lcublas",
+            "-o",
+            "build/saxpy_verify"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "--gpu-max-threads-per-block=1024",
+            "-x",
+            "hip",
+            "-std=c++14",
+            "-Isrc/common",
+            "-I.",
+            "-isystem",
+            "[RESEARCH_HOME]/dtk-25.04/llvm/lib/clang/15.0.0/include",
+            "-fopenmp",
+            ".boundx_paper/harness/saxpy_verify.cu",
+            "src/common/my_cuda_utils.cu",
+            "src/common/OpenMPTimer.cpp",
+            "src/common/SimpleTimer.cpp",
+            "-lhipblas",
+            "-o",
+            "build/saxpy_verify"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Original mandatory SAXPY executable and protected numerical verification using the unchanged original kernel and host reference"
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "src/common/CudaTimer.h",
+        "src/common/cuda_error.h"
+      ],
+      "sha256": "b9cb7815485a2a9b50d87a8f72b3d1ca997b0f8cb6efe33e73de59e4f757f19e"
+    },
+    "tests": [
+      {
+        "name": "saxpy_gpu_numerical",
+        "target": "saxpy_verify",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "a0e80213ccc88c9ccbb17a477271163d7c13a2296af4d03b03ab4839acaba4ae",
+    "paper_files": [
+      {
+        "path": ".boundx_paper/harness/saxpy_verify.cu",
+        "sha256": "56e88ea096bebecec2c6d7e41ecb8793078f378b02316ad7dd3671cf22f5d51a"
+      }
+    ]
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

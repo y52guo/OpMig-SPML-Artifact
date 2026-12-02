@@ -1,0 +1,898 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023
+command=["/public/software/apps/qiskit/bin/cmake", "--build", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1", "--parallel", "1", "--verbose"]
+Change Dir: '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1'
+
+Run Build Command(s): /public/software/apps/qiskit/bin/cmake -E env VERBOSE=1 /opt/rh/devtoolset-7/root/usr/bin/gmake -f Makefile -j1
+/public/software/apps/qiskit/bin/cmake -S[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP -B[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1 --check-build-system CMakeFiles/Makefile.cmake 0
+/public/software/apps/qiskit/bin/cmake -E cmake_progress_start [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1/CMakeFiles [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1//CMakeFiles/progress.marks
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/Makefile2 all
+gmake[1]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/clip_lib.dir/build.make CMakeFiles/clip_lib.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1 && /public/software/apps/qiskit/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1/CMakeFiles/clip_lib.dir/DependInfo.cmake "--color="
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1/CMakeFiles/clip_lib.dir/DependInfo.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1/CMakeFiles/clip_lib.dir/depend.internal".
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1/CMakeFiles/clip_lib.dir/depend.internal".
+Scanning dependencies of target clip_lib
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/clip_lib.dir/build.make CMakeFiles/clip_lib.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1'
+[  7%] Building HIP object CMakeFiles/clip_lib.dir/src/data/DataArray.cu.o
+/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DENABLE_2D -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/utils -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/input -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/boundary -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/domain -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/geometry -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++20 --offload-arch=gfx906 --offload-arch=gfx926 -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/clip_lib.dir/src/data/DataArray.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:17:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:50:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_f);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:51:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_f_post);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:52:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_g);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:53:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_g_post);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:54:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_rho);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:55:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_p);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:56:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_c);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:57:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_dc);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:58:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_vel);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:59:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_mu);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:60:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_normal);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:61:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_f_prev);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:62:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_g_prev);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:85:19: note: in instantiation of function template specialization 'clip::DataArray::allocateOnDevice<double>' requested here
+            this->allocateOnDevice(deviceDA.dev_f_prev, "dev_f_prev", Q);
+                  ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:17:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:125:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemcpy(devPtr, hostPtr, ndof * m_domain->domainSize * sizeof(T), hipMemcpyHostToDevice);
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:127:9: note: in instantiation of function template specialization 'clip::DataArray::copyToDevice<double>' requested here
+        copyToDevice(deviceDA.dev_c, hostDA.host_c, "dev_c", SCALAR_FIELD);
+        ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:17:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:140:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemcpy(hostPtr, devPtr, ndof * m_domain->domainSize * sizeof(T), hipMemcpyDeviceToHost);
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:134:9: note: in instantiation of function template specialization 'clip::DataArray::copyFromDevice<double>' requested here
+        copyFromDevice(hostDA.host_c, deviceDA.dev_c, "host_c", SCALAR_FIELD);
+        ^
+21 warnings generated when compiling for gfx906.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:17:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:50:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_f);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:51:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_f_post);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:52:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_g);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:53:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_g_post);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:54:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_rho);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:55:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_p);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:56:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_c);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:57:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_dc);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:58:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_vel);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:59:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_mu);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:60:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_normal);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:61:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_f_prev);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:62:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_g_prev);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:85:19: note: in instantiation of function template specialization 'clip::DataArray::allocateOnDevice<double>' requested here
+            this->allocateOnDevice(deviceDA.dev_f_prev, "dev_f_prev", Q);
+                  ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:17:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:125:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemcpy(devPtr, hostPtr, ndof * m_domain->domainSize * sizeof(T), hipMemcpyHostToDevice);
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:127:9: note: in instantiation of function template specialization 'clip::DataArray::copyToDevice<double>' requested here
+        copyToDevice(deviceDA.dev_c, hostDA.host_c, "dev_c", SCALAR_FIELD);
+        ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:17:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:140:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemcpy(hostPtr, devPtr, ndof * m_domain->domainSize * sizeof(T), hipMemcpyDeviceToHost);
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:134:9: note: in instantiation of function template specialization 'clip::DataArray::copyFromDevice<double>' requested here
+        copyFromDevice(hostDA.host_c, deviceDA.dev_c, "host_c", SCALAR_FIELD);
+        ^
+21 warnings generated when compiling for gfx926.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:17:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:50:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_f);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:51:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_f_post);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:52:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_g);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:53:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_g_post);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:54:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_rho);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:55:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_p);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:56:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_c);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:57:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_dc);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:58:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_vel);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:59:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_mu);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:60:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_normal);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:61:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_f_prev);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:62:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        SAFE_CUDA_FREE(deviceDA.dev_g_prev);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:48:40: note: expanded from macro 'SAFE_CUDA_FREE'
+#define SAFE_CUDA_FREE(ptr) if (ptr) { hipFree(ptr); ptr = nullptr; }
+                                       ^~~~~~~ ~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:85:19: note: in instantiation of function template specialization 'clip::DataArray::allocateOnDevice<double>' requested here
+            this->allocateOnDevice(deviceDA.dev_f_prev, "dev_f_prev", Q);
+                  ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:17:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:125:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemcpy(devPtr, hostPtr, ndof * m_domain->domainSize * sizeof(T), hipMemcpyHostToDevice);
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:127:9: note: in instantiation of function template specialization 'clip::DataArray::copyToDevice<double>' requested here
+        copyToDevice(deviceDA.dev_c, hostDA.host_c, "dev_c", SCALAR_FIELD);
+        ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:17:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:140:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemcpy(hostPtr, devPtr, ndof * m_domain->domainSize * sizeof(T), hipMemcpyDeviceToHost);
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/data/DataArray.cu:134:9: note: in instantiation of function template specialization 'clip::DataArray::copyFromDevice<double>' requested here
+        copyFromDevice(hostDA.host_c, deviceDA.dev_c, "host_c", SCALAR_FIELD);
+        ^
+21 warnings generated when compiling for host.
+[ 14%] Building HIP object CMakeFiles/clip_lib.dir/src/utils/TimeInfo.cu.o
+/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DENABLE_2D -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/utils -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/input -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/boundary -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/domain -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/geometry -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++20 --offload-arch=gfx906 --offload-arch=gfx926 -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/clip_lib.dir/src/utils/TimeInfo.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/utils/TimeInfo.cu
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+[ 21%] Building HIP object CMakeFiles/clip_lib.dir/src/utils/Reporter.cu.o
+/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DENABLE_2D -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/utils -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/input -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/boundary -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/domain -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/geometry -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++20 --offload-arch=gfx906 --offload-arch=gfx926 -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/clip_lib.dir/src/utils/Reporter.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/utils/Reporter.cu
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/utils/Reporter.cu:24:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/utils/Reporter.cuh:10:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/utils/Reporter.cu:102:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc(&dev_partialSums, blocks * sizeof(double));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/utils/Reporter.cu:107:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMemcpy(h_partialSums.data(), dev_partialSums, blocks * sizeof(CLIP_REAL), hipMemcpyDeviceToHost);
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/utils/Reporter.cu:108:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(dev_partialSums);
+        ^~~~~~~ ~~~~~~~~~~~~~~~
+7 warnings generated when compiling for gfx906.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/utils/Reporter.cu:24:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/utils/Reporter.cuh:10:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/utils/Reporter.cu:102:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc(&dev_partialSums, blocks * sizeof(double));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/utils/Reporter.cu:107:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMemcpy(h_partialSums.data(), dev_partialSums, blocks * sizeof(CLIP_REAL), hipMemcpyDeviceToHost);
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/utils/Reporter.cu:108:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(dev_partialSums);
+        ^~~~~~~ ~~~~~~~~~~~~~~~
+7 warnings generated when compiling for gfx926.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/utils/Reporter.cu:24:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/utils/Reporter.cuh:10:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/utils/Reporter.cu:102:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc(&dev_partialSums, blocks * sizeof(double));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/utils/Reporter.cu:107:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMemcpy(h_partialSums.data(), dev_partialSums, blocks * sizeof(CLIP_REAL), hipMemcpyDeviceToHost);
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/utils/Reporter.cu:108:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(dev_partialSums);
+        ^~~~~~~ ~~~~~~~~~~~~~~~
+7 warnings generated when compiling for host.
+[ 28%] Building HIP object CMakeFiles/clip_lib.dir/src/input/InputData.cu.o
+/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DENABLE_2D -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/utils -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/input -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/boundary -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/domain -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/geometry -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++20 --offload-arch=gfx906 --offload-arch=gfx926 -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/clip_lib.dir/src/input/InputData.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/input/InputData.cu
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+[ 35%] Building HIP object CMakeFiles/clip_lib.dir/src/solver/Solver.cu.o
+/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DENABLE_2D -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/utils -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/input -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/boundary -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/domain -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/geometry -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++20 --offload-arch=gfx906 --offload-arch=gfx926 -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/clip_lib.dir/src/solver/Solver.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/solver/Solver.cu
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/solver/Solver.cu:31:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver/Solver.cuh:24:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+4 warnings generated when compiling for gfx906.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/solver/Solver.cu:31:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver/Solver.cuh:24:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+4 warnings generated when compiling for gfx926.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/solver/Solver.cu:31:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver/Solver.cuh:24:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+4 warnings generated when compiling for host.
+[ 42%] Building HIP object CMakeFiles/clip_lib.dir/src/equation/NsAllen.cu.o
+/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DENABLE_2D -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/utils -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/input -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/boundary -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/domain -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/geometry -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++20 --offload-arch=gfx906 --offload-arch=gfx926 -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/clip_lib.dir/src/equation/NsAllen.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:38:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation/NsAllen.cuh:24:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver/Solver.cuh:24:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:845:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:863:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:879:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:895:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:924:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:936:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:948:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:960:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:38:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation/NsAllen.cuh:24:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver/Solver.cuh:24:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:155:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemcpy(destPtr, sourcePtr, ndof * m_domain->domainSize * sizeof(T), hipMemcpyDeviceToDevice);
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:856:19: note: in instantiation of function template specialization 'clip::DataArray::copyDevice<double>' requested here
+            m_DA->copyDevice(m_DA->deviceDA.dev_g_prev, m_DA->deviceDA.dev_g_post, "dev_g_prev", Q);
+                  ^
+13 warnings generated when compiling for gfx906.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:38:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation/NsAllen.cuh:24:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver/Solver.cuh:24:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:845:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:863:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:879:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:895:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:924:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:936:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:948:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:960:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:38:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation/NsAllen.cuh:24:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver/Solver.cuh:24:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:155:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemcpy(destPtr, sourcePtr, ndof * m_domain->domainSize * sizeof(T), hipMemcpyDeviceToDevice);
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:856:19: note: in instantiation of function template specialization 'clip::DataArray::copyDevice<double>' requested here
+            m_DA->copyDevice(m_DA->deviceDA.dev_g_prev, m_DA->deviceDA.dev_g_post, "dev_g_prev", Q);
+                  ^
+13 warnings generated when compiling for gfx926.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:38:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation/NsAllen.cuh:24:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver/Solver.cuh:24:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:845:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:863:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:879:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:895:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:924:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:936:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:948:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:960:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:38:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation/NsAllen.cuh:24:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver/Solver.cuh:24:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:155:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemcpy(destPtr, sourcePtr, ndof * m_domain->domainSize * sizeof(T), hipMemcpyDeviceToDevice);
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/equation/NsAllen.cu:856:19: note: in instantiation of function template specialization 'clip::DataArray::copyDevice<double>' requested here
+            m_DA->copyDevice(m_DA->deviceDA.dev_g_prev, m_DA->deviceDA.dev_g_post, "dev_g_prev", Q);
+                  ^
+13 warnings generated when compiling for host.
+[ 50%] Building HIP object CMakeFiles/clip_lib.dir/src/boundary/Boundary.cu.o
+/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DENABLE_2D -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/utils -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/input -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/boundary -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/domain -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/geometry -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++20 --offload-arch=gfx906 --offload-arch=gfx926 -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/clip_lib.dir/src/boundary/Boundary.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/boundary/Boundary.cu
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/boundary/Boundary.cu:297:21: warning: enumeration values 'DoNothing', 'Unknown', and 'MAX' not handled in switch [-Wswitch]
+            switch (bc.BCtype)
+                    ^~~~~~~~~
+1 warning generated when compiling for gfx906.
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/boundary/Boundary.cu:297:21: warning: enumeration values 'DoNothing', 'Unknown', and 'MAX' not handled in switch [-Wswitch]
+            switch (bc.BCtype)
+                    ^~~~~~~~~
+1 warning generated when compiling for gfx926.
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/boundary/Boundary.cu:297:21: warning: enumeration values 'DoNothing', 'Unknown', and 'MAX' not handled in switch [-Wswitch]
+            switch (bc.BCtype)
+                    ^~~~~~~~~
+1 warning generated when compiling for host.
+[ 57%] Building HIP object CMakeFiles/clip_lib.dir/src/domain/Domain.cu.o
+/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DENABLE_2D -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/utils -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/input -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/boundary -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/domain -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/geometry -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++20 --offload-arch=gfx906 --offload-arch=gfx926 -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/clip_lib.dir/src/domain/Domain.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/domain/Domain.cu
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+[ 64%] Building HIP object CMakeFiles/clip_lib.dir/src/io/VTSwriter.cu.o
+/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DENABLE_2D -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/utils -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/input -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/boundary -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/domain -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/geometry -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++20 --offload-arch=gfx906 --offload-arch=gfx926 -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/clip_lib.dir/src/io/VTSwriter.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/VTSwriter.cu
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/VTSwriter.cu:26:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io/VTSwriter.cuh:23:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+4 warnings generated when compiling for gfx906.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/VTSwriter.cu:26:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io/VTSwriter.cuh:23:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+4 warnings generated when compiling for gfx926.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/VTSwriter.cu:26:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io/VTSwriter.cuh:23:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+4 warnings generated when compiling for host.
+[ 71%] Building HIP object CMakeFiles/clip_lib.dir/src/io/CheckPointer.cu.o
+/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DENABLE_2D -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/utils -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/input -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/boundary -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/domain -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/geometry -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++20 --offload-arch=gfx906 --offload-arch=gfx926 -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/clip_lib.dir/src/io/CheckPointer.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:28:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io/CheckPointer.cuh:21:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:140:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemcpy(hostPtr, devPtr, ndof * m_domain->domainSize * sizeof(T), hipMemcpyDeviceToHost);
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:170:15: note: in instantiation of function template specialization 'clip::DataArray::copyFromDevice<double>' requested here
+        m_DA->copyFromDevice(hostPtr, devPtr, name, ndof);
+              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:63:13: note: in instantiation of function template specialization 'clip::CheckPointer::saveToFile<double>' requested here
+            saveToFile(m_DA->hostDA.host_g_post, m_DA->deviceDA.dev_g_post, Q, "Checkpoint", "dev_g_post");
+            ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:28:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io/CheckPointer.cuh:21:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:125:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemcpy(devPtr, hostPtr, ndof * m_domain->domainSize * sizeof(T), hipMemcpyHostToDevice);
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:154:15: note: in instantiation of function template specialization 'clip::DataArray::copyToDevice<double>' requested here
+        m_DA->copyToDevice(devPtr, hostPtr, name, ndof);
+              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:88:9: note: in instantiation of function template specialization 'clip::CheckPointer::loadFromFile<double>' requested here
+        loadFromFile(m_DA->deviceDA.dev_g_post, m_DA->hostDA.host_g_post, Q, "Checkpoint", "dev_g_post");
+        ^
+6 warnings generated when compiling for gfx906.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:28:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io/CheckPointer.cuh:21:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:140:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemcpy(hostPtr, devPtr, ndof * m_domain->domainSize * sizeof(T), hipMemcpyDeviceToHost);
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:170:15: note: in instantiation of function template specialization 'clip::DataArray::copyFromDevice<double>' requested here
+        m_DA->copyFromDevice(hostPtr, devPtr, name, ndof);
+              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:63:13: note: in instantiation of function template specialization 'clip::CheckPointer::saveToFile<double>' requested here
+            saveToFile(m_DA->hostDA.host_g_post, m_DA->deviceDA.dev_g_post, Q, "Checkpoint", "dev_g_post");
+            ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:28:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io/CheckPointer.cuh:21:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:125:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemcpy(devPtr, hostPtr, ndof * m_domain->domainSize * sizeof(T), hipMemcpyHostToDevice);
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:154:15: note: in instantiation of function template specialization 'clip::DataArray::copyToDevice<double>' requested here
+        m_DA->copyToDevice(devPtr, hostPtr, name, ndof);
+              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:88:9: note: in instantiation of function template specialization 'clip::CheckPointer::loadFromFile<double>' requested here
+        loadFromFile(m_DA->deviceDA.dev_g_post, m_DA->hostDA.host_g_post, Q, "Checkpoint", "dev_g_post");
+        ^
+6 warnings generated when compiling for gfx926.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:28:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io/CheckPointer.cuh:21:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:140:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemcpy(hostPtr, devPtr, ndof * m_domain->domainSize * sizeof(T), hipMemcpyDeviceToHost);
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:170:15: note: in instantiation of function template specialization 'clip::DataArray::copyFromDevice<double>' requested here
+        m_DA->copyFromDevice(hostPtr, devPtr, name, ndof);
+              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:63:13: note: in instantiation of function template specialization 'clip::CheckPointer::saveToFile<double>' requested here
+            saveToFile(m_DA->hostDA.host_g_post, m_DA->deviceDA.dev_g_post, Q, "Checkpoint", "dev_g_post");
+            ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:28:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io/CheckPointer.cuh:21:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:125:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemcpy(devPtr, hostPtr, ndof * m_domain->domainSize * sizeof(T), hipMemcpyHostToDevice);
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:154:15: note: in instantiation of function template specialization 'clip::DataArray::copyToDevice<double>' requested here
+        m_DA->copyToDevice(devPtr, hostPtr, name, ndof);
+              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/io/CheckPointer.cu:88:9: note: in instantiation of function template specialization 'clip::CheckPointer::loadFromFile<double>' requested here
+        loadFromFile(m_DA->deviceDA.dev_g_post, m_DA->hostDA.host_g_post, Q, "Checkpoint", "dev_g_post");
+        ^
+6 warnings generated when compiling for host.
+[ 78%] Building HIP object CMakeFiles/clip_lib.dir/src/geometry/Geometry.cu.o
+/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DENABLE_2D -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/utils -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/input -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/boundary -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/domain -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/geometry -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++20 --offload-arch=gfx906 --offload-arch=gfx926 -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/clip_lib.dir/src/geometry/Geometry.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/geometry/Geometry.cu
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+[ 85%] Linking HIP static library libclip_lib.a
+/public/software/apps/qiskit/bin/cmake -P CMakeFiles/clip_lib.dir/cmake_clean_target.cmake
+/public/software/apps/qiskit/bin/cmake -E cmake_link_script CMakeFiles/clip_lib.dir/link.txt --verbose=1
+/opt/rh/devtoolset-7/root/usr/bin/ar qc libclip_lib.a CMakeFiles/clip_lib.dir/src/data/DataArray.cu.o CMakeFiles/clip_lib.dir/src/utils/TimeInfo.cu.o CMakeFiles/clip_lib.dir/src/utils/Reporter.cu.o CMakeFiles/clip_lib.dir/src/input/InputData.cu.o CMakeFiles/clip_lib.dir/src/solver/Solver.cu.o CMakeFiles/clip_lib.dir/src/equation/NsAllen.cu.o CMakeFiles/clip_lib.dir/src/boundary/Boundary.cu.o CMakeFiles/clip_lib.dir/src/domain/Domain.cu.o CMakeFiles/clip_lib.dir/src/io/VTSwriter.cu.o CMakeFiles/clip_lib.dir/src/io/CheckPointer.cu.o CMakeFiles/clip_lib.dir/src/geometry/Geometry.cu.o
+/opt/rh/devtoolset-7/root/usr/bin/ranlib libclip_lib.a
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1'
+[ 85%] Built target clip_lib
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/clip.dir/build.make CMakeFiles/clip.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1 && /public/software/apps/qiskit/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1/CMakeFiles/clip.dir/DependInfo.cmake "--color="
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1/CMakeFiles/clip.dir/DependInfo.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1/CMakeFiles/clip.dir/depend.internal".
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1/CMakeFiles/clip.dir/depend.internal".
+Scanning dependencies of target clip
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/clip.dir/build.make CMakeFiles/clip.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1'
+[ 92%] Building HIP object CMakeFiles/clip.dir/src/main.cu.o
+/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DENABLE_2D -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/utils -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/input -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/boundary -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/domain -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/io -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/geometry -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++20 --offload-arch=gfx906 --offload-arch=gfx926 -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/clip.dir/src/main.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/main.cu
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/main.cu:31:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation/NsAllen.cuh:24:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver/Solver.cuh:24:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+4 warnings generated when compiling for gfx906.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/main.cu:31:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation/NsAllen.cuh:24:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver/Solver.cuh:24:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+4 warnings generated when compiling for gfx926.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/src/main.cu:31:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/equation/NsAllen.cuh:24:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/solver/Solver.cuh:24:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:91:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMalloc((void **)&devPtr, ndof * m_domain->domainSize * sizeof(T));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:93:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:172:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/include/data/DataArray.cuh:187:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+4 warnings generated when compiling for host.
+[100%] Linking HIP executable clip
+/public/software/apps/qiskit/bin/cmake -E cmake_link_script CMakeFiles/clip.dir/link.txt --verbose=1
+clang-14: warning: argument unused during compilation: '-nostdinc++' [-Wunused-command-line-argument]
+/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++ -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O --offload-arch=gfx906 --offload-arch=gfx926 -L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux --hip-link CMakeFiles/clip.dir/src/main.cu.o -o clip  -Wl,-rpath,/public/software/compiler/dtk/dtk-22.10.1/hip/lib libclip_lib.a /public/software/compiler/dtk/dtk-22.10.1/hip/lib/libgalaxyhip.so.5.2.23066.1458-47359852 /public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux/libclang_rt.builtins-x86_64.a /public/software/compiler/dtk/dtk-22.10.1/hip/lib/libgalaxyhip.so.5.2.23066.1458-47359852 -L"/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/../lib/linux" -lclang_rt.builtins-x86_64 -lpthread
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1'
+[100%] Built target clip
+gmake[1]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1'
+/public/software/apps/qiskit/bin/cmake -E cmake_progress_start [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1/CMakeFiles 0
+

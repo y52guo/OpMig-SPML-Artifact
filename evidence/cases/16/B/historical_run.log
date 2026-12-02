@@ -1,0 +1,19 @@
+===== finite_gpu_hashtable (test) =====
+cmd: ./build/test .boundx_paper/out/finite_gpu_hashtable.out
+ran: True exit: 0 elapsed_ms: 247
+----- stdout -----
+    GPU inserted 4096 items in 0.069760 ms (58.715593 million keys/second)
+    GPU delete 1366 items in 0.044320 ms (30.821302 million keys/second)
+Testing that there are no duplicate keys...
+    Verifying 0/2730
+Building unordered_map from original list...
+    Inserting 0/4096
+    Deleting 0/1366
+Testing that each key/value in hashtable is in the original list...
+    Verifying 0/2730
+Deleting std::unordered_map and std::unique_set...
+BOUNDX_FINITE_GPU_PASS inserted=4096 removed=1366 remaining=2730
+
+----- stderr -----
+Launch params (1024, 1, 1) are larger than launch bounds (256) for kernel _Z20gpu_hashtable_insertP8KeyValuePKS_j please add __launch_bounds__ to kernel define or use --gpu-max-threads-per-block recompile program ! 
+

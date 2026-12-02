@@ -1,0 +1,44 @@
+[
+  {
+    "target": "pCUDA",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot06-smoke-02.06_poissonCUDA.rag-repair.pCUDA.b1-6677ae0b1e05",
+    "command": "hipcc -x hip src/poissonCUDA.cu -o src/pCUDA",
+    "returncode": 0,
+    "elapsed_ms": 3906,
+    "at": "2026-10-13T04:59:11+00:00"
+  },
+  {
+    "target": "df",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot06-smoke-02.06_poissonCUDA.rag-repair.df.b1-dc2b7940b170",
+    "command": "hipcc -x hip .boundx_paper/stage/differentiate_tests/diff_fxns.cu -o .boundx_paper/stage/differentiate_tests/df",
+    "returncode": 0,
+    "elapsed_ms": 3409,
+    "at": "2026-10-13T04:59:16+00:00"
+  },
+  {
+    "target": "break",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot06-smoke-02.06_poissonCUDA.rag-repair.break.b1-d33d009f83fc",
+    "command": "hipcc -x hip .boundx_paper/stage/data_break_tests/break.cu -o .boundx_paper/stage/data_break_tests/break",
+    "returncode": 0,
+    "elapsed_ms": 3350,
+    "at": "2026-10-13T04:59:21+00:00"
+  }
+]

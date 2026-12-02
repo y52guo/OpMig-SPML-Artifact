@@ -1,0 +1,16 @@
+[
+  {
+    "target": "poisson_test",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse068-abonly-20261026T163703-509406.reuse068_Poisson_Solver.hipify.poisson_test.b1-6c36f2ace527",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -std=c++14 -include .boundx_paper/harness/legacy_gtsv2_nopivot.hpp -x hip -o build/poisson_test test.cu -lhipblas -lhipsparse",
+    "returncode": 0,
+    "elapsed_ms": 4901,
+    "at": "2026-10-26T08:37:45+00:00"
+  }
+]

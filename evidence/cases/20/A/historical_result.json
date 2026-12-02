@@ -1,0 +1,153 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "bench26-throughput-v1-20261022T193100-6d5482",
+  "sample_id": "26_cuda-multigrid",
+  "repo_id": "26_cuda-multigrid",
+  "condition": "hipify",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "6eaff8301ed7259d7aaeb604ac05ef9f7d16dfb73d2cde0fda6c091adc99bb91",
+  "manifest_sha256": "969e49e029da9c32a5eaf54cd2253c9c3ef4f52ec20c7ae5c43b0271499079f8",
+  "inventory_sha256": "4f91b2c7da777437d0b8d979b6b835d26396f540c2fb7e42e767fa08063bd4db",
+  "plan_sha256": "30f51578d5d2e7e0f5f742138edc98c6db0879b9bbf0b00b17843536bc189a3e",
+  "tests_sha256": "a175983e3606705b3218f38abab544cc6de95b302eaaf76b024ef58158ba2c45",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": null,
+  "temperature": null,
+  "max_tokens": null,
+  "prompt_template_sha256": null,
+  "hipify_methods": [
+    "hipify-remote"
+  ],
+  "cuda_files": [
+    "src/definitions.cuh",
+    "src/grid.cuh",
+    "src/poisson.cuh",
+    "test/test_grid.cu",
+    "test/test_poisson.cu"
+  ],
+  "targets": [
+    {
+      "target": "test_grid",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "bench26-throughput-v1-20261022T193100-6d5482.26_cuda-multigrid.hipify.test_grid.b1-7a2f6c285dcb",
+      "command": "hipcc -x hip -O3 -g -ffast-math -fopenmp -std=c++11 -Isrc -Itest -o build/test_grid test/test_grid.cu",
+      "returncode": 1,
+      "elapsed_ms": 1025,
+      "at": "2026-10-22T11:31:36+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "test/test_grid.cu"
+      ],
+      "executable": "build/test_grid",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-O3",
+        "-g",
+        "-ffast-math",
+        "-fopenmp",
+        "-std=c++11",
+        "-Isrc",
+        "-Itest",
+        "-o",
+        "build/test_grid",
+        "test/test_grid.cu"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "test_poisson",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "bench26-throughput-v1-20261022T193100-6d5482.26_cuda-multigrid.hipify.test_poisson.b1-8896e6004f34",
+      "command": "hipcc -x hip -O3 -g -ffast-math -fopenmp -std=c++11 -Isrc -Itest -o build/test_poisson test/test_poisson.cu",
+      "returncode": 1,
+      "elapsed_ms": 1417,
+      "at": "2026-10-22T11:31:37+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "test/test_poisson.cu"
+      ],
+      "executable": "build/test_poisson",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-O3",
+        "-g",
+        "-ffast-math",
+        "-fopenmp",
+        "-std=c++11",
+        "-Isrc",
+        "-Itest",
+        "-o",
+        "build/test_poisson",
+        "test/test_poisson.cu"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_FAIL",
+  "mandatory_targets": [
+    "test_grid",
+    "test_poisson"
+  ],
+  "tests": [
+    {
+      "name": "test_grid_finite",
+      "target": "test_grid",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    },
+    {
+      "name": "test_poisson_finite",
+      "target": "test_poisson",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    }
+  ],
+  "functional_verdict": "NOT_RUN",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": "compile",
+  "failure_class": "COMPILE_ERROR",
+  "failure_detail": "mandatory target test_grid did not build",
+  "started_at": "2026-10-22T11:31:10+00:00",
+  "finished_at": "2026-10-22T11:31:39+00:00",
+  "duration_seconds": 29.454,
+  "candidate_zip_sha256": "383b17294325cc23caad3728833c3c17a8d75acfdb44ff5770cd1aa6afbec472",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 0,
+  "optional_targets_built": 0
+}

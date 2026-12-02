@@ -1,0 +1,133 @@
+===== pCUDA_1_10_10_10 (pCUDA) =====
+cmd: ./src/pCUDA 1 10 10 10
+ran: True exit: 0 elapsed_ms: 14312
+----- stdout -----
+Threads: 1
+Blocks: 65
+
+X10 Y10 Z10 Total Capacity⇒1000
+1000 loops 0.000049 max error
+2000 loops 0.000048 max error
+3000 loops 0.000047 max error
+4000 loops 0.000046 max error
+5000 loops 0.000045 max error
+6000 loops 0.000044 max error
+7000 loops 0.000044 max error
+8000 loops 0.000043 max error
+9000 loops 0.000042 max error
+10000 loops 0.000041 max error
+11000 loops 0.000040 max error
+12000 loops 0.000040 max error
+13000 loops 0.000039 max error
+14000 loops 0.000038 max error
+15000 loops 0.000037 max error
+16000 loops 0.000037 max error
+17000 loops 0.000036 max error
+18000 loops 0.000035 max error
+19000 loops 0.000035 max error
+20000 loops 0.000034 max error
+21000 loops 0.000034 max error
+22000 loops 0.000033 max error
+23000 loops 0.000032 max error
+24000 loops 0.000032 max error
+25000 loops 0.000031 max error
+26000 loops 0.000031 max error
+27000 loops 0.000030 max error
+28000 loops 0.000030 max error
+29000 loops 0.000029 max error
+30000 loops 0.000029 max error
+31000 loops 0.000028 max error
+32000 loops 0.000028 max error
+33000 loops 0.000027 max error
+34000 loops 0.000027 max error
+35000 loops 0.000026 max error
+36000 loops 0.000026 max error
+37000 loops 0.000026 max error
+38000 loops 0.000025 max error
+39000 loops 0.000025 max error
+40000 loops 0.000024 max error
+41000 loops 0.000024 max error
+42000 loops 0.000024 max error
+43000 loops 0.000023 max error
+44000 loops 0.000023 max error
+45000 loops 0.000022 max error
+46000 loops 0.000022 max error
+47000 loops 0.000022 max error
+48000 loops 0.000021 max error
+49000 loops 0.000021 max error
+50000 loops 0.000021 max error
+51000 loops 0.000020 max error
+52000 loops 0.000020 max error
+53000 loops 0.000020 max error
+54000 loops 0.000020 max error
+55000 loops 0.000019 max error
+56000 loops 0.000019 max error
+57000 loops 0.000019 max error
+58000 loops 0.000018 max error
+59000 loops 0.000018 max error
+60000 loops 0.000018 max error
+61000 loops 0.000018 max error
+62000 loops 0.000017 max error
+63000 loops 0.000017 max error
+64000 loops 0.000017 max error
+65000 loops 0.000017 max error
+66000 loops 0.000016 max error
+67000 loops 0.000016 max error
+68000 loops 0.000016 max error
+69000 loops 0.000016 max error
+70000 loops 0.000016 max error
+71000 loops 0.000015 max error
+72000 loops 0.000015 max error
+73000 loops 0.000015 max error
+74000 loops 0.000015 max error
+75000 loops 0.000015 max error
+76000 loops 0.000014 max error
+77000 loops 0.000014 max error
+78000 loops 0.000014 max error
+79000 loops 0.000014 max error
+80000 loops 0.000014 max error
+81000 loops 0.000014 max error
+82000 loops 0.000013 max error
+83000 loops 0.000013 max error
+84000 loops 0.000013 max error
+85000 loops 0.000013 max error
+86000 loops 0.000013 max error
+87000 loops 0.000013 max error
+88000 loops 0.000012 max error
+89000 loops 0.000012 max error
+90000 loops 0.000012 max error
+91000 loops 0.000012 max error
+92000 loops 0.000012 max error
+93000 loops 0.000012 max error
+94000 loops 0.000012 max error
+95000 loops 0.000011 max error
+96000 loops 0.000011 max error
+97000 loops 0.000011 max error
+98000 loops 0.000011 max error
+99000 loops 0.000011 max error
+100000 loops 0.000011 max error
+101000 loops 0.000011 max error
+102000 loops 0.000011 max error
+103000 loops 0.000010 max error
+104000 loops 0.000010 max error
+105000 loops 0.000010 max error
+106000 loops 0.000010 max error
+Duration: 14.1096
+
+
+Converged in 106631 loops
+
+
+----- stderr -----
+
+
+===== df_order_1 (df) =====
+cmd: ./.boundx_paper/stage/differentiate_tests/df 1
+ran: True exit: 0 elapsed_ms: 316
+----- stdout -----
+Duration : 0.003795
+Duration of GPU = 0.000111 cpy + 0.084270 op + 0.017335 res
+Order = 1
+
+----- stderr -----
+

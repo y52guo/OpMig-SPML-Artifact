@@ -1,0 +1,30 @@
+[
+  {
+    "target": "GPUPrefixSumsCUDA",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "MISSING_HEADER",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench30-throughput-v1-20261023T172327-d7fc26.30_GPUPrefixSums.hipify.GPUPrefixSumsCUDA.b1-dd87eda22090",
+    "command": "hipcc -x hip -std=c++17 -O3 -IGPUPrefixSumsCUDA -o build/GPUPrefixSumsCUDA GPUPrefixSumsCUDA/GPUPrefixSumsCUDA.cu",
+    "returncode": 1,
+    "elapsed_ms": 1740,
+    "at": "2026-10-23T09:24:26+00:00"
+  },
+  {
+    "target": "prefix_smoke",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "MISSING_HEADER",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench30-throughput-v1-20261023T172327-d7fc26.30_GPUPrefixSums.hipify.prefix_smoke.b1-db5c66c0a357",
+    "command": "hipcc -x hip -std=c++17 -O3 -IGPUPrefixSumsCUDA -o build/prefix_smoke .boundx_paper/harness/prefix_smoke.cu",
+    "returncode": 1,
+    "elapsed_ms": 1193,
+    "at": "2026-10-23T09:24:28+00:00"
+  }
+]

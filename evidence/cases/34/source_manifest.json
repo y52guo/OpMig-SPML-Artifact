@@ -1,0 +1,71 @@
+{
+  "github_url": "https://github.com/codeplaysoftware/cuda-to-sycl-nbody",
+  "commit": "c8f013a7b554faeabc6c39107b742916c66b7cd4",
+  "repo_id": "reuse041_cuda_to_sycl_nbody",
+  "zip": "reuse041_original_cuda.zip",
+  "zip_sha256": "575a749fce696b07a098578f7b1d743d3c7d9eef5910ca835b861a9266e9a1c2",
+  "tests": [
+    {
+      "name": "nbody_release_gpu_smoke",
+      "target": "nbody_release",
+      "arguments": [
+        "1",
+        "1",
+        "0.999998",
+        "0.005",
+        "0.01",
+        "2.0",
+        "3",
+        "256"
+      ],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "At step 3"
+    },
+    {
+      "name": "nbody_debug_gpu_smoke",
+      "target": "nbody_debug",
+      "arguments": [
+        "1",
+        "1",
+        "0.999998",
+        "0.005",
+        "0.01",
+        "2.0",
+        "3",
+        "256"
+      ],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "At step 3"
+    },
+    {
+      "name": "verify_release_gpu_smoke",
+      "target": "verify_release",
+      "arguments": [],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "NBODY_ORIGINAL_GPU_STATE_PASS"
+    },
+    {
+      "name": "verify_debug_gpu_smoke",
+      "target": "verify_debug",
+      "arguments": [],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "NBODY_ORIGINAL_GPU_STATE_PASS"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/nbody_verify.cu",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse041_20261026T154717/assets/nbody_verify.cu",
+      "sha256": "bf3e678406ffd273e68051071578fecf69268c3b216394217bcb9d1ede9b6d23"
+    }
+  ],
+  "adaptations": [
+    "Upstream RENDER=OFF source graph, both release/debug executables.",
+    "Original finite CLI arguments select 256 particles and three GPU timesteps.",
+    "Protected test uses public original simulator getters to verify finite evolving device-computed states. No replacement kernel or generated-source repair."
+  ]
+}

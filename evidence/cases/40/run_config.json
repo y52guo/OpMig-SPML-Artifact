@@ -1,0 +1,141 @@
+{
+  "run_id": "reuse038-abonly-20261026T203424-f04ba3",
+  "created_at": "2026-10-26T12:36:37+00:00",
+  "conditions": [
+    "hipify",
+    "direct"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "reuse038_lennard_jones_cuda",
+    "zip_sha256": "5f5702a4b35c1a86d869c0aee435f8ea3f0c47b5a86035f6207f9f7a2ad31701",
+    "manifest_sha256": "00dac57ae53442e6e79bf94f5e77c8c96c5241695b662eb5034cec3003fea2af",
+    "inventory_sha256": "961fc4d219869101b30302dc8729304b0d87033eb4ad62938a48227116cd7134",
+    "file_count": 48,
+    "cuda_files": [
+      "paper_deps/cuda_samples/common/inc/helper_cuda.h",
+      "src/gui/mainwindow.cpp",
+      "src/library/MDSystem.cu",
+      "src/tasks/run-fluctuations/run-fluctuations.cpp",
+      "src/tasks/run-isotherm/run-isotherm.cpp"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "original_LennardJones_project",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/library/MDSystem.cpp",
+            "src/library/splinefunction.cpp",
+            "src/library/MDSystem.cu",
+            "src/gui/constants.cpp",
+            "src/gui/glwidget.cpp",
+            "src/gui/main.cpp",
+            "src/gui/mainwindow.cpp",
+            "src/gui/MDSystemGL.cpp",
+            "thirdparty/QCustomPlot/qcustomplot.cpp",
+            ".boundx_paper/harness/paper_deps/qt_moc/moc_glwidget.cpp",
+            ".boundx_paper/harness/paper_deps/qt_moc/moc_mainwindow.cpp",
+            ".boundx_paper/harness/paper_deps/qt_moc/moc_qcustomplot.cpp",
+            "src/tasks/run-fluctuations/run-fluctuations.cpp",
+            "src/tasks/run-isotherm/run-isotherm.cpp",
+            "src/tasks/semiGCEfluctuations/semiGCEfluctuations.cpp",
+            ".boundx_paper/harness/lj_launcher.cpp"
+          ],
+          "executable": "build/lj_smoke",
+          "cuda_argv": [
+            "g++",
+            "-std=c++11",
+            ".boundx_paper/harness/lj_launcher.cpp",
+            "-o",
+            "build/lj_smoke"
+          ],
+          "hip_argv": [
+            "g++",
+            "-std=c++11",
+            ".boundx_paper/harness/lj_launcher.cpp",
+            "-o",
+            "build/lj_smoke"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Original mdsystem GPU/static library, all three CLI programs and complete Qt GUI build. Smoke executes actual original GPU MD integration; GUI rendering not claimed."
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "paper_deps/cuda_samples/common/inc/helper_cuda.h"
+      ],
+      "sha256": "6df34c99b4ab378b4d42f41054b165d693e1a8fe4da0562728d62022b2d5b31f"
+    },
+    "tests": [
+      {
+        "name": "finite_original_GPU_MD",
+        "target": "original_LennardJones_project",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "e6d4829b227139ccbf405c4c463d11dc975a4f5383392f9172d7e2ff2927f35f",
+    "paper_files": [
+      {
+        "path": ".boundx_paper/harness/h419_smoke.in",
+        "sha256": "baf8894194e30b5d540c2a3c30f098db6834b15312efe3f113019b96c26277fa"
+      },
+      {
+        "path": ".boundx_paper/harness/paper_deps/qt_moc/moc_glwidget.cpp",
+        "sha256": "6d53a56a600d6fadbdd00ea0f60921b513e065b2618da3f63dc37380fc2f069a"
+      },
+      {
+        "path": ".boundx_paper/harness/paper_deps/qt_moc/moc_mainwindow.cpp",
+        "sha256": "d0ef5f54b6bbc72f91f3589f1202a2b36c701a9b0167cb0ecc5958c23b3e08f4"
+      },
+      {
+        "path": ".boundx_paper/harness/paper_deps/qt_moc/moc_qcustomplot.cpp",
+        "sha256": "a4ad609fda476cbc5b69ebe6539839f1475e750a8b56d8b5794878b3daecb9b4"
+      },
+      {
+        "path": ".boundx_paper/harness/lj_smoke.py",
+        "sha256": "2b65d6dcc831e8b857a19c90d663350f3b849c1538604c4cbd3cab0e2a9b98e0"
+      },
+      {
+        "path": ".boundx_paper/harness/lj_launcher.cpp",
+        "sha256": "56bb45650c3acfaae539fb5e5138bfa724443485342c52942c8a74543888da30"
+      }
+    ]
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

@@ -1,0 +1,16 @@
+{
+  "scope": "November 2 Harness controller route and VM24 named SDK probe; per-job hipcc resolved path absent",
+  "runner_preflight_captured_at": "2026-11-02T13:00:54+08:00",
+  "runner_elapsed_seconds": 1104829,
+  "derived_process_start_utc": "2026-10-20T10:07:05+00:00",
+  "same_runner_pid_and_command_in_preflight_and_postflight": true,
+  "captured_final_at": "2026-11-02T05:29:53.504403+00:00",
+  "probe_dcc": "24.10.0-0",
+  "probe_clang": "15.0.0",
+  "probe_invocation": "explicit named SDK hipcc --version on worker host",
+  "sdk_package_release_independently_proven": false,
+  "runner_hipcc_env_present": false,
+  "runner_path_captured": false,
+  "original_sdk_header_unchanged": true,
+  "statement": "arbitrary same-route snapshots do not prove deployed compiler version at each historical build"
+}

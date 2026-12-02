@@ -1,0 +1,17 @@
+[
+  {
+    "file": "src/grid.cuh",
+    "attempt_for_file": 1,
+    "error_type": "COMPILE_ERROR",
+    "error_message": "[compile] cmd=hipcc -x hip -O3 -g -ffast-math -fopenmp -std=c++11 -Isrc -Itest -o build/test_grid test/test_grid.cu rc=1 elapsed=1034ms\n[COMPLETE COMPILER ERROR SET]\n1 unique error(s) from this compile (6 reported; 5 exact duplicate(s) merged) in 1 file(s): src/grid.cuh; 5 related warning(s) kept, 0 unrelated warning(s) not shown.\nEvery unique error is listed. Several may share one root cause; a repair may address several groups and several files at once.\nLikely causal groups:\n- G1 FILE_REGION: src/grid.cuh:216-216 -- E1 (src/grid.cuh)\nErrors:\nE1 [G1] src/grid.cuh:216:16: error: use of undeclared identifier '__shfl_down_sync' (included from test/test_grid.cu:5) [6 occurrences]\n    note: src/grid.cuh:239: in instantiation of function template specialization 'norm_kernel<L1NORM, double>' requested here\n    note: test/test_grid.cu:297: in instantiation of function template specialization 'test_gridpoints<double>' requested here\n    note: src/grid.cuh:258: in instantiation of function template specialization 'norm_H<L1NORM, double>' requested here\n    note: test/test_grid.cu:98: in instantiation of member function 'CUDANorm<L1NORM>::operator()' requested here\n    note: test/test_grid.cu:304: in instantiation of function template specialization 'cuda_test_gridnorm<double>' requested here\n    note: src/grid.cuh:239: in instantiation of function template specialization 'norm_kernel<L2NORM, double>' requested here\n    note: src/grid.cuh:258: in instantiation of function template specialization 'norm_H<L2NORM, double>' requested here\n    note: test/test_grid.cu:102: in instantiation of member function 'CUDANorm<L2NORM>::operator()' requested here\nRelated warnings:\nW1 src/definitions.cuh:6:9: warning: 'HIPCHECK' macro redefined [-Wmacro-redefined] (included from test/test_grid.cu:7) [3 occurrences]\nW2 src/grid.hpp:16:1: warning: void function is missing a return statement [-Wreturn-type] (included from test/test_grid.cu:4) [3 occurrences]\nW3 src/assertions.hpp:56:1: warning: void function is missing a return statement [-Wreturn-type] (included from test/test_grid.cu:6) [2 occurrences]\nW4 src/grid.hpp:27:1: warning: void function is missing a return statement [-Wreturn-type] (included from test/test_grid.cu:4) [3 occurrences]\nW5 src/grid.hpp:38:1: warning: void function is missing a return statement [-Wreturn-type] (included from test/test_grid.cu:4) [3 occurrences]",
+    "diagnosis_summary": "The previous CUDA name `__shfl_down_sync` has no declaration in this HIP/DTK environment.",
+    "repair_strategy": "Minimal API translation: `__shfl_down_sync(0xffffffff, val, i)` -> `__shfl_down(val, i, warpSize)`.",
+    "modification_summary": "Changed only the warp shuffle call in `norm_kernel`, and guarded the `HIPCHECK` macro definition to avoid redefinition warnings.",
+    "result": "FAILED",
+    "next_compiler_result": "",
+    "code_before_sha256": "b2358b7ad7e08a63c9e33cf0ea6b652309faa66b1856e47dcedcae8db6238338",
+    "code_after_sha256": "53396133f2fca6704f396c8c87b13bffff04ba483e5d87066823a192231f8ebb",
+    "started_at": "2026-10-22T11:47:16+00:00",
+    "finished_at": "2026-10-22T11:48:48+00:00"
+  }
+]

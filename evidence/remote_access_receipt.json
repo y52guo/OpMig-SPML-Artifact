@@ -1,0 +1,22 @@
+[
+  {
+    "status": "unavailable",
+    "error_class": "RuntimeError",
+    "reason": "no transport response"
+  },
+  {
+    "status": "unavailable",
+    "error_class": "RuntimeError",
+    "reason": "no transport response"
+  },
+  {
+    "status": "unavailable",
+    "error_class": "RuntimeError",
+    "reason": "no transport response"
+  },
+  {
+    "status": "unavailable",
+    "error_class": "RuntimeError",
+    "reason": "no transport response"
+  }
+]

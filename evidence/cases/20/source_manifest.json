@@ -1,0 +1,30 @@
+{
+  "github_url": "https://github.com/ooreilly/cuda-multigrid",
+  "commit": "35339eb7222d891a5fd31c6b8a5c5b0099798e10",
+  "repo_id": "26_cuda-multigrid",
+  "zip": "26_cuda-multigrid.zip",
+  "zip_sha256": "6eaff8301ed7259d7aaeb604ac05ef9f7d16dfb73d2cde0fda6c091adc99bb91",
+  "tests": [
+    {
+      "name": "test_grid_finite",
+      "target": "test_grid",
+      "arguments": [],
+      "timeout_seconds": null,
+      "expected_exit_code": 0
+    },
+    {
+      "name": "test_poisson_finite",
+      "target": "test_poisson",
+      "arguments": [],
+      "timeout_seconds": null,
+      "expected_exit_code": 0
+    }
+  ],
+  "paper_files": [],
+  "adaptations": [
+    "Same source bytes, mutable-file surface and smoke definition for CUDA and A/B/C.",
+    "Explicit Linux compiler/source graph expansion; CUDA architecture flags do not pass to HIP.",
+    "CUDA libraries map to corresponding HIP libraries, never stubs or CPU algorithm replacements.",
+    "Pre-execution harness correction: preserve upstream CUDA architecture; route host pthread flag through NVCC; preserve upstream quoted version macros. Original source bytes unchanged."
+  ]
+}

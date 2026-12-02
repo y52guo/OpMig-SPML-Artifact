@@ -1,0 +1,263 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023
+command=["/public/software/apps/qiskit/bin/cmake", "--build", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2", "--parallel", "1", "--verbose"]
+Change Dir: '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2'
+
+Run Build Command(s): /public/software/apps/qiskit/bin/cmake -E env VERBOSE=1 /opt/rh/devtoolset-7/root/usr/bin/gmake -f Makefile -j1
+/public/software/apps/qiskit/bin/cmake -S[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim -B[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2 --check-build-system CMakeFiles/Makefile.cmake 0
+/public/software/apps/qiskit/bin/cmake -E cmake_progress_start [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2/CMakeFiles [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2//CMakeFiles/progress.marks
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/Makefile2 all
+gmake[1]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/linear/CMakeFiles/linear.dir/build.make src/linear/CMakeFiles/linear.dir/depend
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2'
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2 && /public/software/apps/qiskit/bin/cmake -E cmake_depends "Unix Makefiles" [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2 [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2/src/linear [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2/src/linear/CMakeFiles/linear.dir/DependInfo.cmake "--color="
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2/src/linear/CMakeFiles/linear.dir/DependInfo.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2/src/linear/CMakeFiles/linear.dir/depend.internal".
+Dependee "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2/src/linear/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2/src/linear/CMakeFiles/linear.dir/depend.internal".
+Scanning dependencies of target linear
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2'
+/opt/rh/devtoolset-7/root/usr/bin/gmake  -f src/linear/CMakeFiles/linear.dir/build.make src/linear/CMakeFiles/linear.dir/build
+gmake[2]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2'
+[  3%] Building HIP object src/linear/CMakeFiles/linear.dir/Vector.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2/src/linear && /public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DCFD_BACKEND=1 -DCFD_BACKEND_HIP=1 -DCFD_ENABLE_CUDA=1 -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_HIP -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../backend/cuda/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../backend -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/_h419_deps/eigen_install/include/eigen3 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++17 --offload-arch=gfx906 --offload-arch=gfx926 -O0 -g -Wall -Wextra -Wpedantic -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/linear.dir/Vector.cpp.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/Vector.cpp
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+[  6%] Building HIP object src/linear/CMakeFiles/linear.dir/Matrix.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2/src/linear && /public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DCFD_BACKEND=1 -DCFD_BACKEND_HIP=1 -DCFD_ENABLE_CUDA=1 -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_HIP -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../backend/cuda/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../backend -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/_h419_deps/eigen_install/include/eigen3 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++17 --offload-arch=gfx906 --offload-arch=gfx926 -O0 -g -Wall -Wextra -Wpedantic -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/linear.dir/Matrix.cpp.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/Matrix.cpp
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+[  9%] Building HIP object src/linear/CMakeFiles/linear.dir/Solver.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2/src/linear && /public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DCFD_BACKEND=1 -DCFD_BACKEND_HIP=1 -DCFD_ENABLE_CUDA=1 -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_HIP -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../backend/cuda/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../backend -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/_h419_deps/eigen_install/include/eigen3 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++17 --offload-arch=gfx906 --offload-arch=gfx926 -O0 -g -Wall -Wextra -Wpedantic -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/linear.dir/Solver.cpp.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/Solver.cpp
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+[ 12%] Building HIP object src/linear/CMakeFiles/linear.dir/BiCGSTAB.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2/src/linear && /public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DCFD_BACKEND=1 -DCFD_BACKEND_HIP=1 -DCFD_ENABLE_CUDA=1 -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_HIP -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../backend/cuda/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../backend -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/_h419_deps/eigen_install/include/eigen3 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++17 --offload-arch=gfx906 --offload-arch=gfx926 -O0 -g -Wall -Wextra -Wpedantic -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/linear.dir/BiCGSTAB.cpp.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/BiCGSTAB.cpp
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+[ 15%] Building HIP object src/linear/CMakeFiles/linear.dir/CG.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2/src/linear && /public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DCFD_BACKEND=1 -DCFD_BACKEND_HIP=1 -DCFD_ENABLE_CUDA=1 -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_HIP -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../backend/cuda/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../backend -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/_h419_deps/eigen_install/include/eigen3 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++17 --offload-arch=gfx906 --offload-arch=gfx926 -O0 -g -Wall -Wextra -Wpedantic -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/linear.dir/CG.cpp.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/CG.cpp
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+[ 18%] Building HIP object src/linear/CMakeFiles/linear.dir/LU.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2/src/linear && /public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DCFD_BACKEND=1 -DCFD_BACKEND_HIP=1 -DCFD_ENABLE_CUDA=1 -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_HIP -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../backend/cuda/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../backend -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/_h419_deps/eigen_install/include/eigen3 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++17 --offload-arch=gfx906 --offload-arch=gfx926 -O0 -g -Wall -Wextra -Wpedantic -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/linear.dir/LU.cpp.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/LU.cpp
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/LU.cpp:1:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/LU.hpp:23:31: warning: unused parameter 'maxIter' [-Wunused-parameter]
+    void setMaxIterations(int maxIter) override {}  // ignored for direct solver
+                              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/LU.hpp:24:30: warning: unused parameter 'tol' [-Wunused-parameter]
+    void setTolerance(Scalar tol) override {}        // ignored for direct solver
+                             ^
+2 warnings generated when compiling for gfx906.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/LU.cpp:1:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/LU.hpp:23:31: warning: unused parameter 'maxIter' [-Wunused-parameter]
+    void setMaxIterations(int maxIter) override {}  // ignored for direct solver
+                              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/LU.hpp:24:30: warning: unused parameter 'tol' [-Wunused-parameter]
+    void setTolerance(Scalar tol) override {}        // ignored for direct solver
+                             ^
+2 warnings generated when compiling for gfx926.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/LU.cpp:1:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/LU.hpp:23:31: warning: unused parameter 'maxIter' [-Wunused-parameter]
+    void setMaxIterations(int maxIter) override {}  // ignored for direct solver
+                              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/LU.hpp:24:30: warning: unused parameter 'tol' [-Wunused-parameter]
+    void setTolerance(Scalar tol) override {}        // ignored for direct solver
+                             ^
+2 warnings generated when compiling for host.
+[ 21%] Building HIP object src/linear/CMakeFiles/linear.dir/AdaptiveSolver.cpp.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2/src/linear && /public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DCFD_BACKEND=1 -DCFD_BACKEND_HIP=1 -DCFD_ENABLE_CUDA=1 -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_HIP -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../backend/cuda/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../backend -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/_h419_deps/eigen_install/include/eigen3 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++17 --offload-arch=gfx906 --offload-arch=gfx926 -O0 -g -Wall -Wextra -Wpedantic -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/linear.dir/AdaptiveSolver.cpp.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/AdaptiveSolver.cpp
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/AdaptiveSolver.cpp:1:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/AdaptiveSolver.hpp:6:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/LU.hpp:23:31: warning: unused parameter 'maxIter' [-Wunused-parameter]
+    void setMaxIterations(int maxIter) override {}  // ignored for direct solver
+                              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/LU.hpp:24:30: warning: unused parameter 'tol' [-Wunused-parameter]
+    void setTolerance(Scalar tol) override {}        // ignored for direct solver
+                             ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/AdaptiveSolver.cpp:1:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/AdaptiveSolver.hpp:38:11: warning: field 'solverType_' will be initialized after field 'underlying_' [-Wreorder-ctor]
+        : solverType_(type), underlying_(nullptr) {}
+          ^~~~~~~~~~~~~~~~~  ~~~~~~~~~~~~~~~~~~~~
+          underlying_(nullptr) solverType_(type)
+3 warnings generated when compiling for gfx906.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/AdaptiveSolver.cpp:1:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/AdaptiveSolver.hpp:6:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/LU.hpp:23:31: warning: unused parameter 'maxIter' [-Wunused-parameter]
+    void setMaxIterations(int maxIter) override {}  // ignored for direct solver
+                              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/LU.hpp:24:30: warning: unused parameter 'tol' [-Wunused-parameter]
+    void setTolerance(Scalar tol) override {}        // ignored for direct solver
+                             ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/AdaptiveSolver.cpp:1:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/AdaptiveSolver.hpp:38:11: warning: field 'solverType_' will be initialized after field 'underlying_' [-Wreorder-ctor]
+        : solverType_(type), underlying_(nullptr) {}
+          ^~~~~~~~~~~~~~~~~  ~~~~~~~~~~~~~~~~~~~~
+          underlying_(nullptr) solverType_(type)
+3 warnings generated when compiling for gfx926.
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/AdaptiveSolver.cpp:1:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/AdaptiveSolver.hpp:6:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/LU.hpp:23:31: warning: unused parameter 'maxIter' [-Wunused-parameter]
+    void setMaxIterations(int maxIter) override {}  // ignored for direct solver
+                              ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/LU.hpp:24:30: warning: unused parameter 'tol' [-Wunused-parameter]
+    void setTolerance(Scalar tol) override {}        // ignored for direct solver
+                             ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/AdaptiveSolver.cpp:1:
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../include/linear/AdaptiveSolver.hpp:38:11: warning: field 'solverType_' will be initialized after field 'underlying_' [-Wreorder-ctor]
+        : solverType_(type), underlying_(nullptr) {}
+          ^~~~~~~~~~~~~~~~~  ~~~~~~~~~~~~~~~~~~~~
+          underlying_(nullptr) solverType_(type)
+3 warnings generated when compiling for host.
+[ 24%] Building HIP object src/linear/CMakeFiles/linear.dir/__/__/backend/cuda/src/CudaBackend.cu.o
+cd [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2/src/linear && /public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++  -DCFD_BACKEND=1 -DCFD_BACKEND_HIP=1 -DCFD_ENABLE_CUDA=1 -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_HIP -D__HIP_PLATFORM_AMD__=1 -D__HIP_PLATFORM_HCC__=1 -D__HIP_ROCclr__=1 -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../backend/cuda/include -I[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/src/linear/../../backend -isystem [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/_h419_deps/eigen_install/include/eigen3 -nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -g -O -std=gnu++17 --offload-arch=gfx906 --offload-arch=gfx926 -O0 -g -Wall -Wextra -Wpedantic -mllvm -amdgpu-early-inline-all=true -mllvm -amdgpu-function-calls=false -o CMakeFiles/linear.dir/__/__/backend/cuda/src/CudaBackend.cu.o -x hip -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/CudaBackend.cu
+clang-14: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/CudaBackend.cu:255:20: error: no matching function for call to 'hipsparseCreateCsr'
+    CUSPARSE_CHECK(hipsparseCreateCsr(
+                   ^~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/CudaBackend.cu:25:30: note: expanded from macro 'CUSPARSE_CHECK'
+    hipsparseStatus_t err = (call); \
+                             ^~~~
+/public/software/compiler/dtk/dtk-22.10.1/include/hipsparse/hipsparse.h:8931:19: note: candidate function not viable: no known conversion from 'hipblasDatatype_t' to 'hipDataType' for 11th argument
+hipsparseStatus_t hipsparseCreateCsr(hipsparseSpMatDescr_t* spMatDescr,
+                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/CudaBackend.cu:264:20: error: no matching function for call to 'hipsparseCreateDnVec'
+    CUSPARSE_CHECK(hipsparseCreateDnVec(
+                   ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/CudaBackend.cu:25:30: note: expanded from macro 'CUSPARSE_CHECK'
+    hipsparseStatus_t err = (call); \
+                             ^~~~
+/public/software/compiler/dtk/dtk-22.10.1/include/hipsparse/hipsparse.h:9156:19: note: candidate function not viable: no known conversion from 'hipblasDatatype_t' to 'hipDataType' for 4th argument
+hipsparseStatus_t hipsparseCreateDnVec(hipsparseDnVecDescr_t* dnVecDescr,
+                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/CudaBackend.cu:266:20: error: no matching function for call to 'hipsparseCreateDnVec'
+    CUSPARSE_CHECK(hipsparseCreateDnVec(
+                   ^~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/CudaBackend.cu:25:30: note: expanded from macro 'CUSPARSE_CHECK'
+    hipsparseStatus_t err = (call); \
+                             ^~~~
+/public/software/compiler/dtk/dtk-22.10.1/include/hipsparse/hipsparse.h:9156:19: note: candidate function not viable: no known conversion from 'hipblasDatatype_t' to 'hipDataType' for 4th argument
+hipsparseStatus_t hipsparseCreateDnVec(hipsparseDnVecDescr_t* dnVecDescr,
+                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/CudaBackend.cu:271:20: error: no matching function for call to 'hipsparseSpMV_bufferSize'
+    CUSPARSE_CHECK(hipsparseSpMV_bufferSize(
+                   ^~~~~~~~~~~~~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/CudaBackend.cu:25:30: note: expanded from macro 'CUSPARSE_CHECK'
+    hipsparseStatus_t err = (call); \
+                             ^~~~
+/public/software/compiler/dtk/dtk-22.10.1/include/hipsparse/hipsparse.h:9360:19: note: candidate function not viable: no known conversion from 'hipblasDatatype_t' to 'hipDataType' for 8th argument
+hipsparseStatus_t hipsparseSpMV_bufferSize(hipsparseHandle_t           handle,
+                  ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/CudaBackend.cu:279:20: error: no matching function for call to 'hipsparseSpMV'
+    CUSPARSE_CHECK(hipsparseSpMV(
+                   ^~~~~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/CudaBackend.cu:25:30: note: expanded from macro 'CUSPARSE_CHECK'
+    hipsparseStatus_t err = (call); \
+                             ^~~~
+/public/software/compiler/dtk/dtk-22.10.1/include/hipsparse/hipsparse.h:9390:19: note: candidate function not viable: no known conversion from 'hipblasDatatype_t' to 'hipDataType' for 8th argument
+hipsparseStatus_t hipsparseSpMV(hipsparseHandle_t           handle,
+                  ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/CudaBackend.cu:8:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/../include/CudaBackend.hpp:6:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/device_vector.h:26:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/vector_base.h:30:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/contiguous_storage.h:235:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/contiguous_storage.inl:24:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/allocator/default_construct_range.h:34:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/allocator/default_construct_range.inl:22:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/uninitialized_fill.h:272:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/uninitialized_fill.inl:28:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/detail/adl/uninitialized_fill.h:44:
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/hip/detail/uninitialized_fill.h:62:13: error: no matching 'operator new' function for non-allocating placement new expression; include <new>
+            ::new(static_cast<void*>(&out)) value_type(value);
+            ^~
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/hip/detail/parallel_for.h:72:17: note: in instantiation of function template specialization 'thrust::hip_rocprim::__uninitialized_fill::functor<thrust::device_ptr<double>, double>::operator()<unsigned long>' requested here
+                f(offset + tile_base + idx);
+                ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/hip/detail/parallel_for.h:109:48: note: in instantiation of function template specialization 'thrust::hip_rocprim::__parallel_for::kernel<256U, thrust::hip_rocprim::__uninitialized_fill::functor<thrust::device_ptr<double>, double>, unsigned long, 1U>' requested here
+            hipLaunchKernelGGL(HIP_KERNEL_NAME(kernel<block_size, F, Size, items_per_thread>),
+                                               ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/hip/detail/parallel_for.h:147:50: note: in instantiation of function template specialization 'thrust::hip_rocprim::__parallel_for::parallel_for<thrust::hip_rocprim::__uninitialized_fill::functor<thrust::device_ptr<double>, double>, unsigned long>' requested here
+            hipError_t  status = __parallel_for::parallel_for(count, f, stream);
+                                                 ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/hip/detail/parallel_for.h:135:12: note: in instantiation of member function 'thrust::hip_rocprim::parallel_for(execution_policy<thrust::hip_rocprim::tag> &, thrust::hip_rocprim::__uninitialized_fill::functor<thrust::device_ptr<double>, double>, unsigned long)::workaround::par' requested here
+    struct workaround
+           ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/hip/detail/uninitialized_fill.h:76:18: note: in instantiation of function template specialization 'thrust::hip_rocprim::parallel_for<thrust::hip_rocprim::tag, thrust::hip_rocprim::__uninitialized_fill::functor<thrust::device_ptr<double>, double>, unsigned long>' requested here
+    hip_rocprim::parallel_for(policy, functor_t(first, x), count);
+                 ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/uninitialized_fill.inl:55:10: note: (skipping 3 contexts in backtrace; use -ftemplate-backtrace-limit=0 to see all)
+  return uninitialized_fill_n(thrust::detail::derived_cast(thrust::detail::strip_const(exec)), first, n, x);
+         ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/contiguous_storage.inl:262:3: note: in instantiation of function template specialization 'thrust::detail::fill_construct_range<thrust::device_allocator<double>, thrust::device_ptr<double>, unsigned long, double>' requested here
+  fill_construct_range(m_allocator, first.base(), n, x);
+  ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/vector_base.inl:233:15: note: in instantiation of member function 'thrust::detail::contiguous_storage<double, thrust::device_allocator<double>>::uninitialized_fill_n' requested here
+    m_storage.uninitialized_fill_n(begin(), size(), x);
+              ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/vector_base.inl:83:3: note: in instantiation of member function 'thrust::detail::vector_base<double, thrust::device_allocator<double>>::fill_init' requested here
+  fill_init(n,value);
+  ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/device_vector.h:105:8: note: in instantiation of member function 'thrust::detail::vector_base<double, thrust::device_allocator<double>>::vector_base' requested here
+      :Parent(n,value) {}
+       ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/CudaBackend.cu:50:50: note: in instantiation of member function 'thrust::device_vector<double>::device_vector' requested here
+Vector::Vector(int n) : host_data(n, Scalar(0)), device_data(n, Scalar(0)) {}
+                                                 ^
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/CudaBackend.cu:8:
+In file included from [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/../include/CudaBackend.hpp:6:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/device_vector.h:26:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/vector_base.h:30:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/contiguous_storage.h:235:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/contiguous_storage.inl:23:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/allocator/copy_construct_range.h:45:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/allocator/copy_construct_range.inl:21:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/copy.h:90:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/copy.inl:21:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/detail/generic/copy.h:57:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/detail/generic/copy.inl:23:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/transform.h:721:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/transform.inl:27:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/detail/generic/transform.h:104:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/detail/generic/transform.inl:19:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/for_each.h:277:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/for_each.inl:27:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/detail/adl/for_each.h:44:
+In file included from /public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/hip/detail/for_each.h:35:
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/hip/detail/parallel_for.h:157:17: error: no matching function for call to object of type 'thrust::hip_rocprim::__uninitialized_fill::functor<thrust::device_ptr<double>, double>'
+                f(idx);
+                ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/hip/detail/parallel_for.h:135:12: note: in instantiation of member function 'thrust::hip_rocprim::parallel_for(execution_policy<thrust::hip_rocprim::tag> &, thrust::hip_rocprim::__uninitialized_fill::functor<thrust::device_ptr<double>, double>, unsigned long)::workaround::seq' requested here
+    struct workaround
+           ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/hip/detail/uninitialized_fill.h:76:18: note: in instantiation of function template specialization 'thrust::hip_rocprim::parallel_for<thrust::hip_rocprim::tag, thrust::hip_rocprim::__uninitialized_fill::functor<thrust::device_ptr<double>, double>, unsigned long>' requested here
+    hip_rocprim::parallel_for(policy, functor_t(first, x), count);
+                 ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/uninitialized_fill.inl:55:10: note: in instantiation of function template specialization 'thrust::hip_rocprim::uninitialized_fill_n<thrust::hip_rocprim::tag, thrust::device_ptr<double>, unsigned long, double>' requested here
+  return uninitialized_fill_n(thrust::detail::derived_cast(thrust::detail::strip_const(exec)), first, n, x);
+         ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/allocator/fill_construct_range.inl:95:11: note: in instantiation of function template specialization 'thrust::uninitialized_fill_n<thrust::hip_rocprim::tag, thrust::device_ptr<double>, unsigned long, double>' requested here
+  thrust::uninitialized_fill_n(allocator_system<Allocator>::get(a), p, n, value);
+          ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/allocator/fill_construct_range.inl:106:35: note: in instantiation of function template specialization 'thrust::detail::allocator_traits_detail::fill_construct_range<thrust::device_allocator<double>, thrust::device_ptr<double>, unsigned long, double>' requested here
+  return allocator_traits_detail::fill_construct_range(a,p,n,value);
+                                  ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/contiguous_storage.inl:262:3: note: in instantiation of function template specialization 'thrust::detail::fill_construct_range<thrust::device_allocator<double>, thrust::device_ptr<double>, unsigned long, double>' requested here
+  fill_construct_range(m_allocator, first.base(), n, x);
+  ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/vector_base.inl:233:15: note: in instantiation of member function 'thrust::detail::contiguous_storage<double, thrust::device_allocator<double>>::uninitialized_fill_n' requested here
+    m_storage.uninitialized_fill_n(begin(), size(), x);
+              ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/detail/vector_base.inl:83:3: note: in instantiation of member function 'thrust::detail::vector_base<double, thrust::device_allocator<double>>::fill_init' requested here
+  fill_init(n,value);
+  ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/device_vector.h:105:8: note: in instantiation of member function 'thrust::detail::vector_base<double, thrust::device_allocator<double>>::vector_base' requested here
+      :Parent(n,value) {}
+       ^
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/backend/cuda/src/CudaBackend.cu:50:50: note: in instantiation of member function 'thrust::device_vector<double>::device_vector' requested here
+Vector::Vector(int n) : host_data(n, Scalar(0)), device_data(n, Scalar(0)) {}
+                                                 ^
+/public/software/compiler/dtk/dtk-22.10.1/include/thrust/system/hip/detail/uninitialized_fill.h:58:41: note: candidate template ignored: substitution failure [with Size = unsigned long]
+        void THRUST_HIP_DEVICE_FUNCTION operator()(Size idx)
+                                        ^
+7 errors generated when compiling for gfx906.
+gmake[2]: *** [src/linear/CMakeFiles/linear.dir/build.make:169: src/linear/CMakeFiles/linear.dir/__/__/backend/cuda/src/CudaBackend.cu.o] Error 1
+gmake[2]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2'
+gmake[1]: *** [CMakeFiles/Makefile2:404: src/linear/CMakeFiles/linear.dir/all] Error 2
+gmake[1]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r2'
+gmake: *** [Makefile:101: all] Error 2
+

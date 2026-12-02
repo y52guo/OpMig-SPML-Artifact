@@ -1,0 +1,222 @@
+{
+  "repositories": 39,
+  "method_rows": 117,
+  "historical_commit_verified": 39,
+  "selected_toolchains": {
+    "UNRESOLVED": 100,
+    "B": 10,
+    "A": 7
+  },
+  "historical_toolchains": {
+    "UNRESOLVED": 100,
+    "B": 10,
+    "A": 7
+  },
+  "continuation_toolchain_evidence": {
+    "HISTORICAL_ROUTE_MATCH_ONLY": 94,
+    "HARNESS_RUNNER_CONTEXT_NOT_EXECUTABLE": 6,
+    "EXACT_SELECTED_COMPILER": 17
+  },
+  "table3_frozen_original": {
+    "Small": [
+      13,
+      6,
+      6,
+      7,
+      7,
+      12,
+      12
+    ],
+    "Medium": [
+      15,
+      4,
+      3,
+      6,
+      6,
+      14,
+      10
+    ],
+    "Large": [
+      11,
+      1,
+      1,
+      1,
+      1,
+      8,
+      8
+    ],
+    "Total": [
+      39,
+      11,
+      10,
+      14,
+      14,
+      34,
+      30
+    ]
+  },
+  "table3_harness_reevaluation_view": {
+    "Small": [
+      13,
+      6,
+      6,
+      7,
+      7,
+      12,
+      12
+    ],
+    "Medium": [
+      15,
+      5,
+      4,
+      7,
+      7,
+      15,
+      11
+    ],
+    "Large": [
+      11,
+      1,
+      1,
+      1,
+      1,
+      8,
+      8
+    ],
+    "Total": [
+      39,
+      12,
+      11,
+      15,
+      15,
+      35,
+      31
+    ]
+  },
+  "table3_differences": {},
+  "table4_frozen_original": {
+    "A/B": {
+      "b": 3,
+      "c": 7,
+      "both_pass": 7,
+      "neither_pass": 22,
+      "exact_p": 0.34375,
+      "holm_p": 0.34375
+    },
+    "A/C": {
+      "b": 0,
+      "c": 20,
+      "both_pass": 10,
+      "neither_pass": 9,
+      "exact_p": 1.9073486328125e-06,
+      "holm_p": 5.7220458984375e-06
+    },
+    "B/C": {
+      "b": 1,
+      "c": 17,
+      "both_pass": 13,
+      "neither_pass": 8,
+      "exact_p": 0.00014495849609375,
+      "holm_p": 0.0002899169921875
+    }
+  },
+  "table4_harness_reevaluation_view": {
+    "A/B": {
+      "b": 3,
+      "c": 7,
+      "both_pass": 8,
+      "neither_pass": 21,
+      "exact_p": 0.34375,
+      "holm_p": 0.34375
+    },
+    "A/C": {
+      "b": 0,
+      "c": 20,
+      "both_pass": 11,
+      "neither_pass": 8,
+      "exact_p": 1.9073486328125e-06,
+      "holm_p": 5.7220458984375e-06
+    },
+    "B/C": {
+      "b": 1,
+      "c": 17,
+      "both_pass": 14,
+      "neither_pass": 7,
+      "exact_p": 0.00014495849609375,
+      "holm_p": 0.0002899169921875
+    }
+  },
+  "table4_differences": {},
+  "opmig_percentages": {
+    "build": 89.74358974358974,
+    "smoke": 79.48717948717949
+  },
+  "model_repair_rounds": 42,
+  "model_repair_histogram": {
+    "0": 19,
+    "1": 8,
+    "2": 2,
+    "3": 10
+  },
+  "trial_mandatory_initial_build": {
+    "observed": 22,
+    "pass": 10,
+    "fail": 12,
+    "recoveries_in_original_run": 7,
+    "cohort_only": true
+  },
+  "rest_missing_same_protocol_initial_build": 17,
+  "paper_initial_failure_claim_20_and_recovery_15": "not independently reproducible from same-protocol mandatory-target initial traces",
+  "archived_reevaluations": [
+    {
+      "repository": "bryance-oyang/gpu_finite_element",
+      "arm": "A",
+      "original": "FAIL/NOT_RUN",
+      "versioned": "FAIL/NOT_RUN",
+      "run": "harness-reval-20261102-v2-gfe-a"
+    },
+    {
+      "repository": "bryance-oyang/gpu_finite_element",
+      "arm": "B",
+      "original": "FAIL/NOT_RUN",
+      "versioned": "FAIL/NOT_RUN",
+      "run": "harness-reval-20261102-v2-gfe-b"
+    },
+    {
+      "repository": "bryance-oyang/gpu_finite_element",
+      "arm": "C",
+      "original": "FAIL/NOT_RUN",
+      "versioned": "FAIL/NOT_RUN",
+      "run": "harness-reval-20261102-v2-gfe-c"
+    },
+    {
+      "repository": "ProfessorNova/SPH-CUDA",
+      "arm": "A",
+      "original": "FAIL/NOT_RUN",
+      "versioned": "PASS/PASS",
+      "run": "harness-reval-20261102-v2-sph-a"
+    },
+    {
+      "repository": "ProfessorNova/SPH-CUDA",
+      "arm": "B",
+      "original": "FAIL/NOT_RUN",
+      "versioned": "PASS/PASS",
+      "run": "harness-reval-20261102-v2-sph-b"
+    },
+    {
+      "repository": "ProfessorNova/SPH-CUDA",
+      "arm": "C",
+      "original": "FAIL/NOT_RUN",
+      "versioned": "PASS/PASS",
+      "run": "harness-reval-20261102-v2-sph-c"
+    }
+  ],
+  "underlying_sidecars_checked": true,
+  "artifact_release_review": {
+    "root_notice_or_license_found": 25,
+    "root_notice_not_found": 14,
+    "third_party_source_bundled": false,
+    "private_manuscript_bundled_in_public_candidate": false,
+    "public_candidate_posted": false
+  }
+}

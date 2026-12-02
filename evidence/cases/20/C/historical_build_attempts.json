@@ -1,0 +1,58 @@
+[
+  {
+    "target": "test_grid",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench26-throughput-v1-20261022T193100-6d5482.26_cuda-multigrid.rag-repair.test_grid.b1-aff8b593a6a4",
+    "command": "hipcc -x hip -O3 -g -ffast-math -fopenmp -std=c++11 -Isrc -Itest -o build/test_grid test/test_grid.cu",
+    "returncode": 1,
+    "elapsed_ms": 1034,
+    "at": "2026-10-22T11:47:13+00:00"
+  },
+  {
+    "target": "test_poisson",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench26-throughput-v1-20261022T193100-6d5482.26_cuda-multigrid.rag-repair.test_poisson.b1-7a07cf8c39c3",
+    "command": "hipcc -x hip -O3 -g -ffast-math -fopenmp -std=c++11 -Isrc -Itest -o build/test_poisson test/test_poisson.cu",
+    "returncode": 1,
+    "elapsed_ms": 1051,
+    "at": "2026-10-22T11:47:15+00:00"
+  },
+  {
+    "target": "test_grid",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 2,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench26-throughput-v1-20261022T193100-6d5482.26_cuda-multigrid.rag-repair.test_grid.b2-51375eaa9823",
+    "command": "hipcc -x hip -O3 -g -ffast-math -fopenmp -std=c++11 -Isrc -Itest -o build/test_grid test/test_grid.cu",
+    "returncode": 0,
+    "elapsed_ms": 4576,
+    "at": "2026-10-22T11:48:48+00:00"
+  },
+  {
+    "target": "test_poisson",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 2,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench26-throughput-v1-20261022T193100-6d5482.26_cuda-multigrid.rag-repair.test_poisson.b2-ad31adad56b7",
+    "command": "hipcc -x hip -O3 -g -ffast-math -fopenmp -std=c++11 -Isrc -Itest -o build/test_poisson test/test_poisson.cu",
+    "returncode": 0,
+    "elapsed_ms": 4835,
+    "at": "2026-10-22T11:48:53+00:00"
+  }
+]

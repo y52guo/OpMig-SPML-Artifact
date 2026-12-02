@@ -1,0 +1,61 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work_fix10_20261023
+command=["/public/software/apps/qiskit/bin/cmake", "-S", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work_fix10_20261023/cuda-fluids", "-B", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work_fix10_20261023/cuda-fluids/h419-fix10-r1", "-DCMAKE_CXX_COMPILER=/public/software/compiler/gcc-11.2.0/bin/g++", "-DCMAKE_HIP_COMPILER=/public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++", "-DCMAKE_HIP_COMPILER_ROCM_ROOT=/public/software/compiler/dtk/dtk-22.10.1", "-DCMAKE_PREFIX_PATH=/public/software/compiler/dtk/dtk-22.10.1;/public/software/apps/conda-2023.09", "-DCMAKE_HIP_ARCHITECTURES=gfx906;gfx926", "-DCMAKE_HIP_FLAGS=-nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib", "-DCMAKE_BUILD_TYPE=Debug", "-DCMAKE_POLICY_VERSION_MINIMUM=3.5", "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON", "-DFETCHCONTENT_SOURCE_DIR_GLFW=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work_fix10_20261023/_h419_deps/glfw-3.3.9", "-DFETCHCONTENT_SOURCE_DIR_IMGUI=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work_fix10_20261023/_h419_deps/imgui-1.90.8", "-DGLEW_INCLUDE_DIR=/public/software/apps/occt/7.6.0/include", "-DGLEW_SHARED_LIBRARY_RELEASE=/public/software/apps/occt/7.6.0/lib/libGLEW.so", "-DCMAKE_EXE_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux", "-DCMAKE_SHARED_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux", "-DCMAKE_C_COMPILER=/opt/rh/devtoolset-7/root/usr/bin/gcc", "-DCMAKE_CXX_FLAGS=-idirafter /usr/include", "-DCMAKE_C_FLAGS=-gdwarf-4", "-DCMAKE_CXX_FLAGS=-idirafter /usr/include -gdwarf-4", "-DCMAKE_HIP_FLAGS=-nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib -gdwarf-4 -fuse-ld=lld", "-DCMAKE_EXE_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux -fuse-ld=lld", "-DCMAKE_SHARED_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux -fuse-ld=lld"]
+-- The HIP compiler identification is Clang 14.0.0
+-- The CXX compiler identification is GNU 11.2.0
+-- Detecting HIP compiler ABI info
+-- Detecting HIP compiler ABI info - done
+-- Check for working HIP compiler: /public/software/compiler/dtk/dtk-22.10.1/llvm/bin/clang++ - skipped
+-- Detecting HIP compile features
+-- Detecting HIP compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /public/software/compiler/gcc-11.2.0/bin/g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - found
+-- Found Threads: TRUE
+-- System architecture is x86_64
+-- The C compiler identification is GNU 7.3.1
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - failed
+-- Check for working C compiler: /opt/rh/devtoolset-7/root/usr/bin/gcc
+-- Check for working C compiler: /opt/rh/devtoolset-7/root/usr/bin/gcc - broken
+CMake Error at /public/software/apps/qiskit/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:67 (message):
+  The C compiler
+
+    "/opt/rh/devtoolset-7/root/usr/bin/gcc"
+
+  is not able to compile a simple test program.
+
+  It fails with the following output:
+
+    Change Dir: '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work_fix10_20261023/cuda-fluids/h419-fix10-r1/CMakeFiles/CMakeScratch/TryCompile-Tf4l7q'
+    
+    Run Build Command(s): /public/software/apps/qiskit/bin/cmake -E env VERBOSE=1 /opt/rh/devtoolset-7/root/usr/bin/gmake -f Makefile cmTC_6d332/fast
+    /opt/rh/devtoolset-7/root/usr/bin/gmake  -f CMakeFiles/cmTC_6d332.dir/build.make CMakeFiles/cmTC_6d332.dir/build
+    gmake[1]: Entering directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work_fix10_20261023/cuda-fluids/h419-fix10-r1/CMakeFiles/CMakeScratch/TryCompile-Tf4l7q'
+    Building C object CMakeFiles/cmTC_6d332.dir/testCCompiler.c.o
+    /opt/rh/devtoolset-7/root/usr/bin/gcc   -gdwarf-4  -o CMakeFiles/cmTC_6d332.dir/testCCompiler.c.o -c [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work_fix10_20261023/cuda-fluids/h419-fix10-r1/CMakeFiles/CMakeScratch/TryCompile-Tf4l7q/testCCompiler.c
+    Linking C executable cmTC_6d332
+    /public/software/apps/qiskit/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6d332.dir/link.txt --verbose=1
+    gcc: error: unrecognized command line option ‘-fuse-ld=lld’; did you mean ‘-fuse-ld=bfd’?
+    /opt/rh/devtoolset-7/root/usr/bin/gcc -gdwarf-4  -L/public/software/compiler/dtk/dtk-22.10.1/llvm/lib/clang/14.0.0/lib/linux -fuse-ld=lld  CMakeFiles/cmTC_6d332.dir/testCCompiler.c.o -o cmTC_6d332
+    gmake[1]: *** [CMakeFiles/cmTC_6d332.dir/build.make:102: cmTC_6d332] Error 1
+    gmake[1]: Leaving directory '[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work_fix10_20261023/cuda-fluids/h419-fix10-r1/CMakeFiles/CMakeScratch/TryCompile-Tf4l7q'
+    gmake: *** [Makefile:134: cmTC_6d332/fast] Error 2
+    
+    
+
+
+
+  CMake will not be able to correctly generate this project.
+Call Stack (most recent call first):
+  [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/012_AndrewBlackwell_cuda-fluids/work_fix10_20261023/_h419_deps/glfw-3.3.9/CMakeLists.txt:3 (project)
+
+
+-- Configuring incomplete, errors occurred!

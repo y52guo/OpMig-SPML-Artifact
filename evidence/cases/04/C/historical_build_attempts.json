@@ -1,0 +1,16 @@
+[
+  {
+    "target": "euler_bench",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot04-smoke-01.04_cuda-euler-solver.rag-repair.euler_bench.b1-3b47adb4dc95",
+    "command": "hipcc -x hip -O2 -o euler_bench euler_bench.cu",
+    "returncode": 0,
+    "elapsed_ms": 5177,
+    "at": "2026-10-12T04:09:52+00:00"
+  }
+]

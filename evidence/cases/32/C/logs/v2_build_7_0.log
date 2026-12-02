@@ -1,0 +1,128 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60
+command=["bash", "-x", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/boundx-build.sh"]
++ set -euo pipefail
++++ dirname -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/boundx-build.sh
+++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60
+++ pwd
++ BOUNDX_ROOT=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60
++ HIPCC=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/hipcc-h419
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/Fat-Clouds
++ rm -f -- run_fluid
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/hipcc-h419 -x hip fluid.cu -std=c++11 -o run_fluid --rocm-path=/public/software/compiler/dtk/dtk-25.04.3 --offload-arch=gfx906
+fluid.cufluid.cu::7070::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+fluid.cufluid.cu::464464::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+In file included from In file included from fluid.cufluid.cu::1010:
+:
+./double_buffer.cpp./double_buffer.cpp::4343::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+fluid.cufluid.cu::389389::2121::  note: note: in instantiation of member function 'DoubleBuffer<HIP_vector_type<float, 3>>::swap' requested herein instantiation of member function 'DoubleBuffer<HIP_vector_type<float, 3>>::swap' requested here
+
+    state.velocity->swap();    state.velocity->swap();
+
+                    ^                    ^
+
+In file included from fluid.cu:10:
+./double_buffer.cpp:43In file included from :fluid.cu1::10 :
+warning: ./double_buffer.cppvoid function is missing a return statement [-Wreturn-type]:
+43}:
+1^:
+ warning: fluid.cuvoid function is missing a return statement [-Wreturn-type]:
+396}:
+24^:
+ fluid.cunote: :in instantiation of member function 'DoubleBuffer<float>::swap' requested here396
+:    state.temperature->swap();24
+:                       ^ 
+note: in instantiation of member function 'DoubleBuffer<float>::swap' requested here
+    state.temperature->swap();
+                       ^
+fluid.cu:162:1: warning: void function is missing a return statement [-Wreturn-type]fluid.cu
+:}162
+:^1
+: warning: void function is missing a return statement [-Wreturn-type]fluid.cu
+:}209
+:^5
+: note: fluid.cuin instantiation of function template specialization 'load_shared<HIP_vector_type<float, 3>>' requested here:
+209    load_shared(:
+5    ^:
+ fluid.cunote: :in instantiation of function template specialization 'load_shared<HIP_vector_type<float, 3>>' requested here429
+:    load_shared(5
+:    ^ 
+note: fluid.cuin instantiation of function template specialization 'divergence<HIP_vector_type<float, 3>, float>' requested here:
+429    divergence<<<grid,block>>>(:
+5    ^:
+ note: in instantiation of function template specialization 'divergence<HIP_vector_type<float, 3>, float>' requested here
+    divergence<<<grid,block>>>(
+    ^
+fluid.cu:162:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+fluid.cufluid.cu::162177::15::  warning: note: void function is missing a return statement [-Wreturn-type]in instantiation of function template specialization 'load_shared<float>' requested here
+
+}    load_shared(
+
+^    ^
+
+fluid.cufluid.cu::177441::59::  note: note: in instantiation of function template specialization 'load_shared<float>' requested herein instantiation of function template specialization 'pressure_solve<float>' requested here
+
+    load_shared(
+        pressure_solve<<<grid,block>>>(     ^
+
+        ^fluid.cu
+:441:9: note: in instantiation of function template specialization 'pressure_solve<float>' requested here
+        pressure_solve<<<grid,block>>>( 
+        ^
+6 warning6s warning generateds when compiling for  generatedgfx926 when compiling for .
+gfx906.
+fluid.cu:70:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+fluid.cu:464:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+In file included from fluid.cu:10:
+./double_buffer.cpp:43:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+fluid.cu:389:21: note: in instantiation of member function 'DoubleBuffer<HIP_vector_type<float, 3>>::swap' requested here
+    state.velocity->swap();
+                    ^
+In file included from fluid.cu:10:
+./double_buffer.cpp:43:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+fluid.cu:396:24: note: in instantiation of member function 'DoubleBuffer<float>::swap' requested here
+    state.temperature->swap();
+                       ^
+fluid.cu:162:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+fluid.cu:209:5: note: in instantiation of function template specialization 'load_shared<HIP_vector_type<float, 3>>' requested here
+    load_shared(
+    ^
+fluid.cu:429:5: note: in instantiation of function template specialization 'divergence<HIP_vector_type<float, 3>, float>' requested here
+    divergence<<<grid,block>>>(
+    ^
+fluid.cu:162:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+fluid.cu:177:5: note: in instantiation of function template specialization 'load_shared<float>' requested here
+    load_shared(
+    ^
+fluid.cu:441:9: note: in instantiation of function template specialization 'pressure_solve<float>' requested here
+        pressure_solve<<<grid,block>>>( 
+        ^
+6 warnings generated when compiling for host.

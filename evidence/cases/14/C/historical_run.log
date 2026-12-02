@@ -1,0 +1,9 @@
+===== finite_gpu_heat (cuda_3Dheat) =====
+cmd: ./bin/cuda_3Dheat.bin .boundx_paper/out/finite_gpu_heat.out
+ran: True exit: 0 elapsed_ms: 1754
+----- stdout -----
+Temperature update loop took: -669240.000000
+ microsecondsBOUNDX_FINITE_GPU_PASS values=131072 cooling=203043.955
+
+----- stderr -----
+

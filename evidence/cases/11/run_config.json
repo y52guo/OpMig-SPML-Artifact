@@ -1,0 +1,235 @@
+{
+  "run_id": "pilot11-unbounded-01",
+  "created_at": "2026-10-21T07:55:55+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 5,
+    "max_pair_attempts": 3,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 5
+  },
+  "repository": {
+    "repo_id": "11_kNN-CUDA",
+    "zip_sha256": "5255b6acb187c57daaa320e70b8aa893bb9525f67c5cf71ff003b90f37300d93",
+    "manifest_sha256": "f7d0176586d95f93d9d3d163ac38b141e85cfd0e5fbb8260add724e7a37e0fb7",
+    "inventory_sha256": "1f1b39d5bbbb4379b45d06de1ce2b07dbeaed06e9818be556da0499a381f62c9",
+    "file_count": 20,
+    "cuda_files": [
+      "code/knncuda.cu",
+      "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.cu",
+      "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.cu",
+      "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.cu",
+      "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu"
+    ],
+    "build_plan": {
+      "build_file": "code/Makefile",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "test",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "code/test.cpp",
+            "code/knncuda.cu"
+          ],
+          "executable": "code/test",
+          "cuda_argv": [
+            "nvcc",
+            "-o",
+            "code/test",
+            "code/test.cpp",
+            "code/knncuda.cu",
+            "-lcuda",
+            "-lcublas",
+            "-lcudart",
+            "-Wno-deprecated-gpu-targets"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-o",
+            "code/test",
+            "code/test.cpp",
+            "code/knncuda.cu",
+            "-lhipblas"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: code/Makefile target 'test' (also 'all'): the 2018 program, test.cpp + knncuda.cu, linking cuBLAS. The program the repository's README tells a user to build and run."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "knn_cuda_with_indexes",
+          "mandatory": false,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.cu"
+          ],
+          "executable": "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.exe",
+          "cuda_argv": [
+            "nvcc",
+            "-o",
+            "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.exe",
+            "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.cu",
+            "-lcuda",
+            "-D_CRT_SECURE_NO_DEPRECATE"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-o",
+            "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.exe",
+            "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.cu",
+            "-D_CRT_SECURE_NO_DEPRECATE"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: 2008 legacy program (MATLAB_CODE is #defined 0, so main() is compiled). Built by no build file; legacy/README.md gives its C compile command, 'nvcc -o knn_cuda_with_indexes.exe knn_cuda_with_indexes.cu -lcuda -D_CRT_SECURE_NO_DEPRECATE', run inside the folder. Declared with that command from the archive root, folder prefixed, same output name. Optional and build-only: it does not decide the build verdict, and its main() times 100 runs on random data and prints no correctness check, so there is nothing for a smoke test to accept. HIP command: hipcc -x hip with the same arguments under the production flag policy (-lcuda dropped: rule cuda_runtime_link; -lcublas -> -lhipblas). Not buildable with the local CUDA 13.3 from the unmodified source (see _cuda_files_note)."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "knn_cuda_without_indexes",
+          "mandatory": false,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu"
+          ],
+          "executable": "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.exe",
+          "cuda_argv": [
+            "nvcc",
+            "-o",
+            "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.exe",
+            "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu",
+            "-lcuda",
+            "-D_CRT_SECURE_NO_DEPRECATE"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-o",
+            "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.exe",
+            "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu",
+            "-D_CRT_SECURE_NO_DEPRECATE"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: 2008 legacy program (MATLAB_CODE is #defined 0, so main() is compiled). Built by no build file; legacy/README.md gives its C compile command, 'nvcc -o knn_cuda_with_indexes.exe knn_cuda_with_indexes.cu -lcuda -D_CRT_SECURE_NO_DEPRECATE', run inside the folder. Declared with that command from the archive root, folder prefixed, same output name. Optional and build-only: it does not decide the build verdict, and its main() times 100 runs on random data and prints no correctness check, so there is nothing for a smoke test to accept. HIP command: hipcc -x hip with the same arguments under the production flag policy (-lcuda dropped: rule cuda_runtime_link; -lcublas -> -lhipblas). Not buildable with the local CUDA 13.3 from the unmodified source (see _cuda_files_note)."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "knn_cublas_with_indexes",
+          "mandatory": false,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.cu"
+          ],
+          "executable": "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.exe",
+          "cuda_argv": [
+            "nvcc",
+            "-o",
+            "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.exe",
+            "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.cu",
+            "-lcuda",
+            "-lcublas",
+            "-D_CRT_SECURE_NO_DEPRECATE"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-o",
+            "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.exe",
+            "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.cu",
+            "-lhipblas",
+            "-D_CRT_SECURE_NO_DEPRECATE"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: 2008 legacy program (MATLAB_CODE is #defined 0, so main() is compiled). Built by no build file; legacy/README.md gives its C compile command, 'nvcc -o knn_cuda_with_indexes.exe knn_cuda_with_indexes.cu -lcuda -D_CRT_SECURE_NO_DEPRECATE', run inside the folder. Declared with that command from the archive root, folder prefixed, same output name. The README's example names the CUDA variant only; this cuBLAS variant includes \"cublas.h\" and calls cublasSgemm, so -lcublas is added (HIP: -lhipblas). Optional and build-only: it does not decide the build verdict, and its main() times 100 runs on random data and prints no correctness check, so there is nothing for a smoke test to accept. HIP command: hipcc -x hip with the same arguments under the production flag policy (-lcuda dropped: rule cuda_runtime_link; -lcublas -> -lhipblas). Not buildable with the local CUDA 13.3 from the unmodified source (see _cuda_files_note)."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "knn_cublas_without_indexes",
+          "mandatory": false,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.cu"
+          ],
+          "executable": "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.exe",
+          "cuda_argv": [
+            "nvcc",
+            "-o",
+            "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.exe",
+            "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.cu",
+            "-lcuda",
+            "-lcublas",
+            "-D_CRT_SECURE_NO_DEPRECATE"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-o",
+            "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.exe",
+            "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.cu",
+            "-lhipblas",
+            "-D_CRT_SECURE_NO_DEPRECATE"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: 2008 legacy program (MATLAB_CODE is #defined 0, so main() is compiled). Built by no build file; legacy/README.md gives its C compile command, 'nvcc -o knn_cuda_with_indexes.exe knn_cuda_with_indexes.cu -lcuda -D_CRT_SECURE_NO_DEPRECATE', run inside the folder. Declared with that command from the archive root, folder prefixed, same output name. The README's example names the CUDA variant only; this cuBLAS variant includes \"cublas.h\" and calls cublasSgemm, so -lcublas is added (HIP: -lhipblas). Optional and build-only: it does not decide the build verdict, and its main() times 100 runs on random data and prints no correctness check, so there is nothing for a smoke test to accept. HIP command: hipcc -x hip with the same arguments under the production flag policy (-lcuda dropped: rule cuda_runtime_link; -lcublas -> -lhipblas). Not buildable with the local CUDA 13.3 from the unmodified source (see _cuda_files_note)."
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [],
+      "sha256": "ad644f0ddb9e52c1d2303e44972cc85f164582a64eb44cd464eae55564f32e4f"
+    },
+    "tests": [
+      {
+        "name": "test_default",
+        "target": "test",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "69dff265988c50d197ba3952e4906aba58ef41a64c823ea4966a999f1e07b926"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

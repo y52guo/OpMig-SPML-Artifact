@@ -1,0 +1,931 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/SMFFT/SMFFT_Stockham_R2C_C2R
+command=["make", "-j1", "-B", "HIPCC=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/hipcc-h419", "HIP_TOOLCHAIN_ROOT=/public/software/compiler/dtk/dtk-25.04.3"]
+rm -f *.o *.~ FFT.exe
+g++ -c FFT.c -O3 -Wall -Wextra -D__HIP_PLATFORM_AMD__ 
+FFT.c: In function 'int main(int, char**)':
+FFT.c:323:23: warning: ignoring returned value of type 'hipError_t', declared with attribute 'nodiscard' [-Wunused-result]
+  323 | [source excerpt withheld]
+      | [source excerpt withheld]
+In file included from /public/software/compiler/dtk/dtk-25.04.3/include/hip/hip_runtime.h:113,
+                 from FFT.c:12:
+/public/software/compiler/dtk/dtk-25.04.3/include/hip/hip_runtime_api.h:1456:12: note: in call to 'hipError_t hipDeviceReset()', declared here
+ 1456 | [source excerpt withheld]
+      |            ^~~~~~~~~~~~~~
+In file included from /public/software/compiler/dtk/dtk-25.04.3/include/hip/hip_runtime_api.h:38,
+                 from /public/software/compiler/dtk/dtk-25.04.3/include/hip/hip_runtime.h:113,
+                 from FFT.c:12:
+/public/software/compiler/dtk/dtk-25.04.3/include/hip/hip_runtime_defines.h:477:3: note: 'hipError_t' declared here
+  477 | [source excerpt withheld]
+      |   ^~~~~~~~~~
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/hipcc-h419 -x hip -c FFT-GPU-32bit-Stockham.cu -O3 -ffast-math -Wall -Wextra --rocm-path=/public/software/compiler/dtk/dtk-25.04.3 --offload-arch=gfx906
+dcc: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/usr/lib64: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/lib64: 'linker' input unused [-Wunused-command-line-argument]
+In file included from FFT-GPU-32bit-Stockham.cu:5In file included from :
+FFT-GPU-32bit-Stockham.cu./timer.h::513:
+:./timer.h5::13 :warning: 5ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+ warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventCreate(&start);
+    hipEventCreate(&start);    ^~~~~~~~~~~~~~ ~~~~~~
+
+    ^~~~~~~~~~~~~~ ~~~~~~
+./timer.h./timer.h::1414::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventCreate(&stop);    hipEventCreate(&stop);
+
+    ^~~~~~~~~~~~~~ ~~~~~    ^~~~~~~~~~~~~~ ~~~~~
+
+./timer.h./timer.h::1919::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventDestroy(start);    hipEventDestroy(start);
+
+    ^~~~~~~~~~~~~~~ ~~~~~    ^~~~~~~~~~~~~~~ ~~~~~
+
+./timer.h./timer.h::2020::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventDestroy(stop);    hipEventDestroy(stop);
+
+    ^~~~~~~~~~~~~~~ ~~~~    ^~~~~~~~~~~~~~~ ~~~~
+
+./timer.h./timer.h::2525::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventRecord(start, 0);    hipEventRecord(start, 0);
+
+    ^~~~~~~~~~~~~~ ~~~~~~~~    ^~~~~~~~~~~~~~ ~~~~~~~~
+
+./timer.h./timer.h::2626::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+./timer.h./timer.h::3030::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventRecord(stop, 0);    hipEventRecord(stop, 0);
+
+    ^~~~~~~~~~~~~~ ~~~~~~~    ^~~~~~~~~~~~~~ ~~~~~~~
+
+./timer.h./timer.h::3131::33::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+  }  }
+
+  ^  ^
+
+./timer.h./timer.h::3636::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventSynchronize(stop);    hipEventSynchronize(stop);
+
+    ^~~~~~~~~~~~~~~~~~~ ~~~~    ^~~~~~~~~~~~~~~~~~~ ~~~~
+
+./timer.h./timer.h::3737::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventElapsedTime(&elapsed, start, stop);    hipEventElapsedTime(&elapsed, start, stop);
+
+    ^~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~    ^~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~
+
+FFT-GPU-32bit-Stockham.cu:404:2:FFT-GPU-32bit-Stockham.cu :warning: 404ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+2: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]        hipDeviceSetCacheConfig(hipFuncCachePreferShared);
+
+        ^~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~
+        hipDeviceSetCacheConfig(hipFuncCachePreferShared);
+        ^~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cu:405:FFT-GPU-32bit-Stockham.cu2::405 :warning: 2ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+ warning:         hipDeviceSetSharedMemConfig(hipSharedMemBankSizeEightByte);ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+        hipDeviceSetSharedMemConfig(hipSharedMemBankSizeEightByte);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~FFT-GPU-32bit-Stockham.cu
+:406:FFT-GPU-32bit-Stockham.cu1::406 :warning: 1void function is missing a return statement [-Wreturn-type]:
+ }warning: 
+void function is missing a return statement [-Wreturn-type]^
+
+}
+^
+FFT-GPU-32bit-Stockham.cu:FFT-GPU-32bit-Stockham.cu446::4461::1 :warning:  void function is missing a return statement [-Wreturn-type]warning: 
+void function is missing a return statement [-Wreturn-type]}
+
+}^
+
+^
+FFT-GPU-32bit-Stockham.cu:FFT-GPU-32bit-Stockham.cu481::4811::1 :warning:  void function is missing a return statement [-Wreturn-type]warning: 
+void function is missing a return statement [-Wreturn-type]}
+
+}^
+
+^
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::488488::22::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipMemGetInfo(&free_memory,&total_memory);        hipMemGetInfo(&free_memory,&total_memory);
+
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+FFT-GPU-32bit-Stockham.cu:FFT-GPU-32bit-Stockham.cu537::5372::2 :warning:  ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMemGetInfo(&free_memory,&total_memory);
+        hipMemGetInfo(&free_memory,&total_memory);        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::589589::22::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipMemGetInfo(&free_memory,&total_memory);        hipMemGetInfo(&free_memory,&total_memory);
+
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+FFT-GPU-32bit-Stockham.cu:FFT-GPU-32bit-Stockham.cu648::6482::2 :warning:  ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMemset(d_output, 0, output_size_bytes);
+        hipMemset(d_output, 0, output_size_bytes);        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::669669::22::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipMemGetInfo(&free_memory,&total_memory);        hipMemGetInfo(&free_memory,&total_memory);
+
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+FFT-GPU-32bit-Stockham.cu:FFT-GPU-32bit-Stockham.cu379::3791::1 :warning:  void function is missing a return statement [-Wreturn-type]warning: 
+void function is missing a return statement [-Wreturn-type]
+}}
+
+^^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::420420::1919::  note: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_forward>' requested herein instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_forward>' requested here
+
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_256,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_256,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+
+                                       ^                                       ^
+
+FFT-GPU-32bit-Stockham.cu:358:1: FFT-GPU-32bit-Stockham.cuwarning: :void function is missing a return statement [-Wreturn-type]358
+:}1
+:^ 
+warning: void function is missing a return statement [-Wreturn-type]FFT-GPU-32bit-Stockham.cu
+:}372
+:^2
+:FFT-GPU-32bit-Stockham.cu :note: 372in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_256, FFT_forward>' requested here:
+2:        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input); 
+note:         ^in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_256, FFT_forward>' requested here
+
+FFT-GPU-32bit-Stockham.cu:        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);420
+:        ^19
+:FFT-GPU-32bit-Stockham.cu :note: 420in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_forward>' requested here:
+19: note:                         if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_256,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_forward>' requested here
+
+                                       ^
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_256,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:280:1:FFT-GPU-32bit-Stockham.cu :warning: 280void function is missing a return statement [-Wreturn-type]:
+1}:
+ ^warning: 
+void function is missing a return statement [-Wreturn-type]FFT-GPU-32bit-Stockham.cu
+:}289
+:^3
+:FFT-GPU-32bit-Stockham.cu :note: 289in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_256, FFT_forward>' requested here:
+3:                do_FFT_Stockham_C2C<const_params,FFT_forward>(s_input); 
+note:                 ^in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_256, FFT_forward>' requested here
+
+FFT-GPU-32bit-Stockham.cu:                do_FFT_Stockham_C2C<const_params,FFT_forward>(s_input);372
+:                ^2
+:FFT-GPU-32bit-Stockham.cu :note: 372in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_256, FFT_forward>' requested here:
+2:        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input); 
+note:         ^in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_256, FFT_forward>' requested here
+
+FFT-GPU-32bit-Stockham.cu:        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);420
+:        ^19
+:FFT-GPU-32bit-Stockham.cu :note: 420in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_forward>' requested here:
+19:                         if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_256,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);note: 
+in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_forward>' requested here                                       ^
+
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_256,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::280280::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::356356::33::  note: note: in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_256, FFT_inverse>' requested herein instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_256, FFT_inverse>' requested here
+
+                do_FFT_Stockham_C2C<const_params,FFT_inverse>(s_input);                do_FFT_Stockham_C2C<const_params,FFT_inverse>(s_input);
+
+                ^                ^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::372372::22::  note: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_256, FFT_forward>' requested herein instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_256, FFT_forward>' requested here
+
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+
+        ^        ^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::420420::1919::  note: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_forward>' requested herein instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_forward>' requested here
+
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_256,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_256,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+
+                                       ^                                       ^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::379379::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::421421::99::  note: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_inverse>' requested here
+in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_inverse>' requested here                        else FFT_GPU_R2C_C2R_external<FFT_256,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+
+                             ^
+                        else FFT_GPU_R2C_C2R_external<FFT_256,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                             ^
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::358358::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::372372::22::  note: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_256, FFT_inverse>' requested herein instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_256, FFT_inverse>' requested here
+
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+
+FFT-GPU-32bit-Stockham.cu        ^:
+421FFT-GPU-32bit-Stockham.cu::9421:: 9note: :in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_inverse>' requested here 
+note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_inverse>' requested here
+                        else FFT_GPU_R2C_C2R_external<FFT_256,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                             ^                        else FFT_GPU_R2C_C2R_external<FFT_256,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+
+                             ^
+FFT-GPU-32bit-Stockham.cu:379FFT-GPU-32bit-Stockham.cu::1379:: 1warning: :void function is missing a return statement [-Wreturn-type] 
+warning: }void function is missing a return statement [-Wreturn-type]
+
+^}
+
+FFT-GPU-32bit-Stockham.cu^:
+425FFT-GPU-32bit-Stockham.cu::19425:: 19note: :in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_forward>' requested here 
+note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_512,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_512,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+
+                                       ^
+FFT-GPU-32bit-Stockham.cu:358:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:FFT-GPU-32bit-Stockham.cu372::3582::1 :note:  in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_512, FFT_forward>' requested herewarning: 
+void function is missing a return statement [-Wreturn-type]
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);}
+
+        ^^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::425372::192::  note: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_forward>' requested herein instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_512, FFT_forward>' requested here
+
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_512,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+
+        ^                                       ^
+
+FFT-GPU-32bit-Stockham.cu:425:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_512,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:280:1:FFT-GPU-32bit-Stockham.cu :warning: 280void function is missing a return statement [-Wreturn-type]:
+1}:
+ ^warning: 
+void function is missing a return statement [-Wreturn-type]FFT-GPU-32bit-Stockham.cu
+:}289
+:^3
+:FFT-GPU-32bit-Stockham.cu :note: 289in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_512, FFT_forward>' requested here:
+3:                do_FFT_Stockham_C2C<const_params,FFT_forward>(s_input); 
+note:                 ^in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_512, FFT_forward>' requested here
+
+FFT-GPU-32bit-Stockham.cu:                do_FFT_Stockham_C2C<const_params,FFT_forward>(s_input);372
+:                ^2
+:FFT-GPU-32bit-Stockham.cu :note: 372in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_512, FFT_forward>' requested here:
+2:        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input); 
+note:         ^in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_512, FFT_forward>' requested here
+
+FFT-GPU-32bit-Stockham.cu:        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);425
+:        ^19
+:FFT-GPU-32bit-Stockham.cu :note: 425in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_forward>' requested here:
+19: note:                         if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_512,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_forward>' requested here
+
+                                       ^
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_512,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:280:1FFT-GPU-32bit-Stockham.cu:: 280warning: :void function is missing a return statement [-Wreturn-type]1
+:} 
+warning: ^void function is missing a return statement [-Wreturn-type]
+
+FFT-GPU-32bit-Stockham.cu}:
+356^:
+3FFT-GPU-32bit-Stockham.cu:: 356note: :in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_512, FFT_inverse>' requested here3
+:                 do_FFT_Stockham_C2C<const_params,FFT_inverse>(s_input);note: 
+in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_512, FFT_inverse>' requested here                ^
+
+                do_FFT_Stockham_C2C<const_params,FFT_inverse>(s_input);FFT-GPU-32bit-Stockham.cu
+:                ^372
+:FFT-GPU-32bit-Stockham.cu2::372 :note: 2in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_512, FFT_forward>' requested here:
+ note:         do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_512, FFT_forward>' requested here
+
+        ^
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);FFT-GPU-32bit-Stockham.cu
+:        ^425
+:FFT-GPU-32bit-Stockham.cu19::425 :note: 19in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_forward>' requested here:
+ note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_forward>' requested here                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_512,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+
+                                       ^
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_512,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:379:FFT-GPU-32bit-Stockham.cu1::379 :warning: 1void function is missing a return statement [-Wreturn-type]:
+ }warning: 
+void function is missing a return statement [-Wreturn-type]^
+
+}FFT-GPU-32bit-Stockham.cu
+:^426
+:FFT-GPU-32bit-Stockham.cu9::426 :note: 9in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_inverse>' requested here:
+ note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_inverse>' requested here                        else FFT_GPU_R2C_C2R_external<FFT_512,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+
+                             ^
+                        else FFT_GPU_R2C_C2R_external<FFT_512,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                             ^
+FFT-GPU-32bit-Stockham.cu:FFT-GPU-32bit-Stockham.cu358::3581::1 :warning:  void function is missing a return statement [-Wreturn-type]warning: 
+void function is missing a return statement [-Wreturn-type]}
+
+}^
+
+^FFT-GPU-32bit-Stockham.cu
+:FFT-GPU-32bit-Stockham.cu372::3722::2 :note:  in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_512, FFT_inverse>' requested herenote: 
+in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_512, FFT_inverse>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);        ^
+
+        ^FFT-GPU-32bit-Stockham.cu
+:FFT-GPU-32bit-Stockham.cu426::4269::9 :note:  in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_inverse>' requested herenote: 
+in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_inverse>' requested here
+                        else FFT_GPU_R2C_C2R_external<FFT_512,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                        else FFT_GPU_R2C_C2R_external<FFT_512,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);                             ^
+
+                             ^
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::379379::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::430430::1919::  note: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_forward>' requested herein instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_forward>' requested here
+
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_1024,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_1024,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+
+                                       ^                                       ^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::358358::11::  warning: warning: void function is missing a return statement [-Wreturn-type]void function is missing a return statement [-Wreturn-type]
+
+}}
+
+^^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::372372::22::  note: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_1024, FFT_forward>' requested herein instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_1024, FFT_forward>' requested here
+
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+
+        ^        ^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::430430::1919::  note: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_forward>' requested herein instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_forward>' requested here
+
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_1024,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_1024,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+
+                                       ^                                       ^
+
+FFT-GPU-32bit-Stockham.cu:280FFT-GPU-32bit-Stockham.cu::1280:: 1warning: :void function is missing a return statement [-Wreturn-type] 
+warning: }void function is missing a return statement [-Wreturn-type]
+
+^}
+
+FFT-GPU-32bit-Stockham.cu^:
+289FFT-GPU-32bit-Stockham.cu::3289:: 3note: :in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_1024, FFT_forward>' requested here 
+note: in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_1024, FFT_forward>' requested here                do_FFT_Stockham_C2C<const_params,FFT_forward>(s_input);
+
+                ^                do_FFT_Stockham_C2C<const_params,FFT_forward>(s_input);
+
+FFT-GPU-32bit-Stockham.cu                ^:
+372FFT-GPU-32bit-Stockham.cu::2372:: 2note: :in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_1024, FFT_forward>' requested here 
+note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_1024, FFT_forward>' requested here        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+
+        ^        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+
+FFT-GPU-32bit-Stockham.cu        ^:
+430FFT-GPU-32bit-Stockham.cu::19430:: 19note: :in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_forward>' requested here 
+note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_1024,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_1024,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+
+                                       ^
+FFT-GPU-32bit-Stockham.cu:280:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^FFT-GPU-32bit-Stockham.cu
+:FFT-GPU-32bit-Stockham.cu280::3561::3 :warning:  void function is missing a return statement [-Wreturn-type]note: 
+in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_1024, FFT_inverse>' requested here}
+
+^                do_FFT_Stockham_C2C<const_params,FFT_inverse>(s_input);
+
+FFT-GPU-32bit-Stockham.cu                ^:
+356FFT-GPU-32bit-Stockham.cu::3372:: 2note: :in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_1024, FFT_inverse>' requested here 
+note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_1024, FFT_forward>' requested here                do_FFT_Stockham_C2C<const_params,FFT_inverse>(s_input);
+
+                ^        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+
+FFT-GPU-32bit-Stockham.cu        ^:
+372FFT-GPU-32bit-Stockham.cu::2430:: 19note: :in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_1024, FFT_forward>' requested here 
+note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_forward>' requested here        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+
+        ^
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_1024,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);FFT-GPU-32bit-Stockham.cu
+:                                       ^430
+:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_1024,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:379:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::379431::19::  warning: note: void function is missing a return statement [-Wreturn-type]in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_inverse>' requested here
+
+}
+^                        else FFT_GPU_R2C_C2R_external<FFT_1024,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+
+FFT-GPU-32bit-Stockham.cu                             ^:
+431:9: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_inverse>' requested here
+                        else FFT_GPU_R2C_C2R_external<FFT_1024,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                             ^
+FFT-GPU-32bit-Stockham.cu:358:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::372358::21::  note: warning: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_1024, FFT_inverse>' requested herevoid function is missing a return statement [-Wreturn-type]
+
+}        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+
+^        ^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::372431::29::  note: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_1024, FFT_inverse>' requested herein instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_inverse>' requested here
+
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+                        else FFT_GPU_R2C_C2R_external<FFT_1024,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);        ^
+
+                             ^FFT-GPU-32bit-Stockham.cu
+:431:9: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_inverse>' requested here
+                        else FFT_GPU_R2C_C2R_external<FFT_1024,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                             ^
+FFT-GPU-32bit-Stockham.cu:379:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^FFT-GPU-32bit-Stockham.cu
+:FFT-GPU-32bit-Stockham.cu379::4351::19 :warning:  void function is missing a return statement [-Wreturn-type]note: 
+in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_forward>' requested here}
+
+^
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_2048,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);FFT-GPU-32bit-Stockham.cu
+:                                       ^435
+:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_2048,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:358:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::358372::12::  warning: note: void function is missing a return statement [-Wreturn-type]in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_2048, FFT_forward>' requested here
+
+}
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);^
+
+        ^FFT-GPU-32bit-Stockham.cu
+:FFT-GPU-32bit-Stockham.cu372::4352::19 :note:  in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_2048, FFT_forward>' requested herenote: 
+in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_forward>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_2048,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);FFT-GPU-32bit-Stockham.cu
+:                                       ^435
+:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_2048,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:280:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::280289::13::  warning: note: void function is missing a return statement [-Wreturn-type]in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_2048, FFT_forward>' requested here
+
+}                do_FFT_Stockham_C2C<const_params,FFT_forward>(s_input);
+
+^                ^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::289372::32::  note: note: in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_2048, FFT_forward>' requested herein instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_2048, FFT_forward>' requested here
+
+                do_FFT_Stockham_C2C<const_params,FFT_forward>(s_input);        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+
+                ^        ^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::372435::219::  note: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_2048, FFT_forward>' requested herein instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_forward>' requested here
+
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_2048,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+
+FFT-GPU-32bit-Stockham.cu                                       ^:
+435:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_2048,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:280:1: warning: void function is missing a return statement [-Wreturn-type]
+FFT-GPU-32bit-Stockham.cu}:
+280^:
+1FFT-GPU-32bit-Stockham.cu:: 356warning: void function is missing a return statement [-Wreturn-type]
+}:
+3^:
+ FFT-GPU-32bit-Stockham.cunote: :in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_2048, FFT_inverse>' requested here356
+:3                do_FFT_Stockham_C2C<const_params,FFT_inverse>(s_input);:
+                 ^note: 
+in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_2048, FFT_inverse>' requested hereFFT-GPU-32bit-Stockham.cu
+:372                do_FFT_Stockham_C2C<const_params,FFT_inverse>(s_input);:
+2                ^:
+ FFT-GPU-32bit-Stockham.cunote: :in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_2048, FFT_forward>' requested here372
+:2        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);:
+         ^note: 
+in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_2048, FFT_forward>' requested hereFFT-GPU-32bit-Stockham.cu
+:435        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);:
+19        ^:
+ FFT-GPU-32bit-Stockham.cunote: :in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_forward>' requested here435
+:19:                         if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_2048,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);note: 
+in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_forward>' requested here                                       ^
+
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_2048,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:379:1FFT-GPU-32bit-Stockham.cu:: 379warning: :void function is missing a return statement [-Wreturn-type]1
+:} 
+warning: ^void function is missing a return statement [-Wreturn-type]
+
+FFT-GPU-32bit-Stockham.cu}:
+436^:
+9FFT-GPU-32bit-Stockham.cu:: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_inverse>' requested here
+436:9                        else FFT_GPU_R2C_C2R_external<FFT_2048,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);:
+                              ^note: 
+in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_inverse>' requested here
+                        else FFT_GPU_R2C_C2R_external<FFT_2048,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                             ^
+FFT-GPU-32bit-Stockham.cu:358:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::372358::21::  note: warning: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_2048, FFT_inverse>' requested herevoid function is missing a return statement [-Wreturn-type]
+
+}        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+
+^        ^
+
+FFT-GPU-32bit-Stockham.cuFFT-GPU-32bit-Stockham.cu::372436:9: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_inverse>' requested here
+:2:                        else FFT_GPU_R2C_C2R_external<FFT_2048,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output); 
+note:                              ^in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_2048, FFT_inverse>' requested here
+
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:436:9: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_inverse>' requested here
+                        else FFT_GPU_R2C_C2R_external<FFT_2048,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                             ^
+FFT-GPU-32bit-Stockham.cu:398:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:459:4: FFT-GPU-32bit-Stockham.cunote: :in instantiation of function template specialization 'FFT_GPU_R2C_C2R_multiple<FFT_256, FFT_forward>' requested here398
+:1:                        FFT_GPU_R2C_C2R_multiple<FFT_256,FFT_forward><<<gridSize_multiple, blockSize, ((FFT_size>>1)+1)*8>>>((float2 *)d_input, (float2 *)d_output); 
+warning:                         ^void function is missing a return statement [-Wreturn-type]
+
+}
+^
+FFT-GPU-32bit-Stockham.cu:459:4: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_multiple<FFT_256, FFT_forward>' requested here
+                        FFT_GPU_R2C_C2R_multiple<FFT_256,FFT_forward><<<gridSize_multiple, blockSize, ((FFT_size>>1)+1)*8>>>((float2 *)d_input, (float2 *)d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:398:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:463:4: FFT-GPU-32bit-Stockham.cunote: :in instantiation of function template specialization 'FFT_GPU_R2C_C2R_multiple<FFT_512, FFT_forward>' requested here398
+:1:                         FFT_GPU_R2C_C2R_multiple<FFT_512,FFT_forward><<<gridSize_multiple, blockSize, ((FFT_size>>1)+1)*8>>>((float2 *)d_input, (float2 *)d_output);warning: 
+void function is missing a return statement [-Wreturn-type]                        ^
+
+}
+^
+FFT-GPU-32bit-Stockham.cu:463:4: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_multiple<FFT_512, FFT_forward>' requested here
+                        FFT_GPU_R2C_C2R_multiple<FFT_512,FFT_forward><<<gridSize_multiple, blockSize, ((FFT_size>>1)+1)*8>>>((float2 *)d_input, (float2 *)d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:398:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:467:4: FFT-GPU-32bit-Stockham.cunote: :in instantiation of function template specialization 'FFT_GPU_R2C_C2R_multiple<FFT_1024, FFT_forward>' requested here398
+:1:                         FFT_GPU_R2C_C2R_multiple<FFT_1024,FFT_forward><<<gridSize_multiple, blockSize, ((FFT_size>>1)+1)*8>>>((float2 *)d_input, (float2 *)d_output);warning: 
+void function is missing a return statement [-Wreturn-type]                        ^
+
+}
+^
+FFT-GPU-32bit-Stockham.cu:467:4: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_multiple<FFT_1024, FFT_forward>' requested here
+                        FFT_GPU_R2C_C2R_multiple<FFT_1024,FFT_forward><<<gridSize_multiple, blockSize, ((FFT_size>>1)+1)*8>>>((float2 *)d_input, (float2 *)d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:398:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:471:4FFT-GPU-32bit-Stockham.cu:: 398note: :in instantiation of function template specialization 'FFT_GPU_R2C_C2R_multiple<FFT_2048, FFT_forward>' requested here1
+: warning: void function is missing a return statement [-Wreturn-type]                        FFT_GPU_R2C_C2R_multiple<FFT_2048,FFT_forward><<<gridSize_multiple, blockSize, ((FFT_size>>1)+1)*8>>>((float2 *)d_input, (float2 *)d_output);
+
+}                        ^
+
+^
+FFT-GPU-32bit-Stockham.cu:471:4: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_multiple<FFT_2048, FFT_forward>' requested here
+                        FFT_GPU_R2C_C2R_multiple<FFT_2048,FFT_forward><<<gridSize_multiple, blockSize, ((FFT_size>>1)+1)*8>>>((float2 *)d_input, (float2 *)d_output);
+                        ^
+48 warnings generated when compiling for gfx906.
+48 warnings generated when compiling for gfx926.
+In file included from FFT-GPU-32bit-Stockham.cu:5:
+./timer.h:13:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventCreate(&start);
+    ^~~~~~~~~~~~~~ ~~~~~~
+./timer.h:14:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventCreate(&stop);
+    ^~~~~~~~~~~~~~ ~~~~~
+./timer.h:19:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventDestroy(start);
+    ^~~~~~~~~~~~~~~ ~~~~~
+./timer.h:20:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventDestroy(stop);
+    ^~~~~~~~~~~~~~~ ~~~~
+./timer.h:25:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventRecord(start, 0);
+    ^~~~~~~~~~~~~~ ~~~~~~~~
+./timer.h:26:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+./timer.h:30:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventRecord(stop, 0);
+    ^~~~~~~~~~~~~~ ~~~~~~~
+./timer.h:31:3: warning: void function is missing a return statement [-Wreturn-type]
+  }
+  ^
+./timer.h:36:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventSynchronize(stop);
+    ^~~~~~~~~~~~~~~~~~~ ~~~~
+./timer.h:37:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipEventElapsedTime(&elapsed, start, stop);
+    ^~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cu:404:2: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSetCacheConfig(hipFuncCachePreferShared);
+        ^~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cu:405:2: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSetSharedMemConfig(hipSharedMemBankSizeEightByte);
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cu:406:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:446:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:481:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:488:2: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMemGetInfo(&free_memory,&total_memory);
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cu:537:2: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMemGetInfo(&free_memory,&total_memory);
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cu:589:2: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMemGetInfo(&free_memory,&total_memory);
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cu:648:2: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMemset(d_output, 0, output_size_bytes);
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cu:669:2: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMemGetInfo(&free_memory,&total_memory);
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit-Stockham.cu:379:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:420:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_256,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:358:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:372:2: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_256, FFT_forward>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:420:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_256,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:280:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:289:3: note: in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_256, FFT_forward>' requested here
+                do_FFT_Stockham_C2C<const_params,FFT_forward>(s_input);
+                ^
+FFT-GPU-32bit-Stockham.cu:372:2: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_256, FFT_forward>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:420:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_256,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:280:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:356:3: note: in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_256, FFT_inverse>' requested here
+                do_FFT_Stockham_C2C<const_params,FFT_inverse>(s_input);
+                ^
+FFT-GPU-32bit-Stockham.cu:372:2: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_256, FFT_forward>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:420:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_256,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:379:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:421:9: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_inverse>' requested here
+                        else FFT_GPU_R2C_C2R_external<FFT_256,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                             ^
+FFT-GPU-32bit-Stockham.cu:358:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:372:2: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_256, FFT_inverse>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:421:9: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_256, FFT_inverse>' requested here
+                        else FFT_GPU_R2C_C2R_external<FFT_256,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                             ^
+FFT-GPU-32bit-Stockham.cu:379:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:425:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_512,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:358:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:372:2: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_512, FFT_forward>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:425:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_512,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:280:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:289:3: note: in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_512, FFT_forward>' requested here
+                do_FFT_Stockham_C2C<const_params,FFT_forward>(s_input);
+                ^
+FFT-GPU-32bit-Stockham.cu:372:2: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_512, FFT_forward>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:425:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_512,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:280:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:356:3: note: in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_512, FFT_inverse>' requested here
+                do_FFT_Stockham_C2C<const_params,FFT_inverse>(s_input);
+                ^
+FFT-GPU-32bit-Stockham.cu:372:2: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_512, FFT_forward>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:425:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_512,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:379:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:426:9: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_inverse>' requested here
+                        else FFT_GPU_R2C_C2R_external<FFT_512,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                             ^
+FFT-GPU-32bit-Stockham.cu:358:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:372:2: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_512, FFT_inverse>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:426:9: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_512, FFT_inverse>' requested here
+                        else FFT_GPU_R2C_C2R_external<FFT_512,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                             ^
+FFT-GPU-32bit-Stockham.cu:379:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:430:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_1024,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:358:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:372:2: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_1024, FFT_forward>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:430:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_1024,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:280:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:289:3: note: in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_1024, FFT_forward>' requested here
+                do_FFT_Stockham_C2C<const_params,FFT_forward>(s_input);
+                ^
+FFT-GPU-32bit-Stockham.cu:372:2: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_1024, FFT_forward>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:430:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_1024,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:280:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:356:3: note: in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_1024, FFT_inverse>' requested here
+                do_FFT_Stockham_C2C<const_params,FFT_inverse>(s_input);
+                ^
+FFT-GPU-32bit-Stockham.cu:372:2: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_1024, FFT_forward>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:430:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_1024,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:379:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:431:9: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_inverse>' requested here
+                        else FFT_GPU_R2C_C2R_external<FFT_1024,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                             ^
+FFT-GPU-32bit-Stockham.cu:358:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:372:2: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_1024, FFT_inverse>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:431:9: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_1024, FFT_inverse>' requested here
+                        else FFT_GPU_R2C_C2R_external<FFT_1024,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                             ^
+FFT-GPU-32bit-Stockham.cu:379:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:435:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_2048,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:358:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:372:2: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_2048, FFT_forward>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:435:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_2048,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:280:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:289:3: note: in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_2048, FFT_forward>' requested here
+                do_FFT_Stockham_C2C<const_params,FFT_forward>(s_input);
+                ^
+FFT-GPU-32bit-Stockham.cu:372:2: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_2048, FFT_forward>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:435:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_2048,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:280:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:356:3: note: in instantiation of function template specialization 'do_FFT_Stockham_C2C<FFT_2048, FFT_inverse>' requested here
+                do_FFT_Stockham_C2C<const_params,FFT_inverse>(s_input);
+                ^
+FFT-GPU-32bit-Stockham.cu:372:2: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_2048, FFT_forward>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:435:19: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_forward>' requested here
+                        if(inverse==0) FFT_GPU_R2C_C2R_external<FFT_2048,FFT_forward><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                                       ^
+FFT-GPU-32bit-Stockham.cu:379:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:436:9: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_inverse>' requested here
+                        else FFT_GPU_R2C_C2R_external<FFT_2048,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                             ^
+FFT-GPU-32bit-Stockham.cu:358:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:372:2: note: in instantiation of function template specialization 'do_FFT_Stockham_R2C_C2R<FFT_2048, FFT_inverse>' requested here
+        do_FFT_Stockham_R2C_C2R<const_params, const_direction>(s_input);
+        ^
+FFT-GPU-32bit-Stockham.cu:436:9: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_external<FFT_2048, FFT_inverse>' requested here
+                        else FFT_GPU_R2C_C2R_external<FFT_2048,FFT_inverse><<<gridSize, blockSize>>>((float2 *) d_input, (float2 *) d_output);
+                             ^
+FFT-GPU-32bit-Stockham.cu:398:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:459:4: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_multiple<FFT_256, FFT_forward>' requested here
+                        FFT_GPU_R2C_C2R_multiple<FFT_256,FFT_forward><<<gridSize_multiple, blockSize, ((FFT_size>>1)+1)*8>>>((float2 *)d_input, (float2 *)d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:398:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:463:4: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_multiple<FFT_512, FFT_forward>' requested here
+                        FFT_GPU_R2C_C2R_multiple<FFT_512,FFT_forward><<<gridSize_multiple, blockSize, ((FFT_size>>1)+1)*8>>>((float2 *)d_input, (float2 *)d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:398:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:467:4: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_multiple<FFT_1024, FFT_forward>' requested here
+                        FFT_GPU_R2C_C2R_multiple<FFT_1024,FFT_forward><<<gridSize_multiple, blockSize, ((FFT_size>>1)+1)*8>>>((float2 *)d_input, (float2 *)d_output);
+                        ^
+FFT-GPU-32bit-Stockham.cu:398:1: warning: void function is missing a return statement [-Wreturn-type]
+}
+^
+FFT-GPU-32bit-Stockham.cu:471:4: note: in instantiation of function template specialization 'FFT_GPU_R2C_C2R_multiple<FFT_2048, FFT_forward>' requested here
+                        FFT_GPU_R2C_C2R_multiple<FFT_2048,FFT_forward><<<gridSize_multiple, blockSize, ((FFT_size>>1)+1)*8>>>((float2 *)d_input, (float2 *)d_output);
+                        ^
+48 warnings generated when compiling for host.
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/hipcc-h419 -o FFT.exe FFT-GPU-32bit-Stockham.o FFT.o -lhipfft --rocm-path=/public/software/compiler/dtk/dtk-25.04.3 --offload-arch=gfx906
+dcc: warning: argument unused during compilation: '-nostdinc++' [-Wunused-command-line-argument]

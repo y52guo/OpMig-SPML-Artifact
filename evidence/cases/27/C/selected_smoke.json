@@ -1,0 +1,15 @@
+{
+  "BUILD": "PASS",
+  "LINK": "PASS",
+  "GPU_SMOKE": "PASS",
+  "job": "22522720",
+  "cmd": [
+    "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/006_mshadkhah_CLIP/work_fix10_20261023/CLIP/h419-fix10-r1/clip"
+  ],
+  "checks": {
+    "two_timesteps": true,
+    "vts_files": 3,
+    "finite_fields": true
+  },
+  "exit_code": 0
+}

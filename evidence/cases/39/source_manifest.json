@@ -1,0 +1,51 @@
+{
+  "github_url": "https://github.com/Hsin-Hung/N-body-simulation",
+  "commit": "34a212cfa5040107833c3548803c0403105bdc8c",
+  "repo_id": "reuse040_Hsin_Hung_Nbody",
+  "zip": "reuse040_original_cuda.zip",
+  "zip_sha256": "64fe6ca20f0f062b1a8b6e65c167e988f94e9be06c9051580468df5ddeb1b476",
+  "tests": [
+    {
+      "name": "both_GPU_Nbody_programs",
+      "target": "original_Nbody_project",
+      "arguments": [],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "BOUNDX_BOTH_HSIN_NBODY_GPU_PASS"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/nbody_smoke.py",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse040_v4_20261026T203326/assets/nbody_smoke.py",
+      "sha256": "b0501e70543fe5522fcfc322393f93292d1b4a3724e4bdfc036fffd93de9e601"
+    },
+    {
+      "path": ".boundx_paper/harness/nbody_launcher.cpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse040_v4_20261026T203326/assets/nbody_launcher.cpp",
+      "sha256": "21859f231d3f11f78a88cd7026c6b30dfa42aabeefa479370024a1ad4c8b9254"
+    }
+  ],
+  "source_adaptations": [
+    {
+      "path": "src/gpu/BH/main.cu",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse040_v4_20261026T203326/assets/BH_main.cu",
+      "sha256": "b440f8ae3d5f8973a60e282450781b6f43a2b9f4957077c8cd557802d2984463",
+      "original_sha256": "b4d0e758b1a0a314c956ca4accf729b3480a51bf51aea8d6ef556b131e8373b2",
+      "reason": "Test-only saved initial positions and finite/changed GPU device-to-host position oracle, same existing C256 bodies/spiral scenario0/two steps. Original GPU kernels and integration algorithm remain unchanged. Narrow OpenCV umbrella to used core/imgproc/videoio public headers; preserve original video recording calls."
+    },
+    {
+      "path": "src/gpu/DS/directSum_kernel.cu",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse040_v4_20261026T203326/assets/DS_directSum_kernel.cu",
+      "sha256": "e73e57c13f3f8f17e7e9013fff8646c7de1c4162ddd5602ff523d00ed53f3a56",
+      "original_sha256": "5b01caffdc3215dde9cc30907e51c8f8d0351a9b32dc561470fcddd00f051954",
+      "reason": "Test-only saved initial positions and finite/changed GPU device-to-host position oracle, same existing C256 bodies/spiral scenario0/two steps. Original GPU kernels and integration algorithm remain unchanged. Narrow OpenCV umbrella to used core/imgproc/videoio public headers; preserve original video recording calls."
+    }
+  ],
+  "adaptations": [
+    "Full original project; no GPU solver removed or replaced.",
+    "Same existing C256 bodies/spiral setup0/two GPU steps in both programs, preserve video path and finite/changed readbacks.",
+    "Genuine official user-private Ubuntu OpenCV and GLFW/OpenGL dependencies; no system installation.",
+    "Add standard memory/cmath declarations uniformly at compiler input; no CUDA kernel edits or manual generated HIP fixes."
+  ]
+}

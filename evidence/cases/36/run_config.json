@@ -1,0 +1,131 @@
+{
+  "run_id": "reuse063-ab-stream-resume-v2-20261026T194659-927e67",
+  "created_at": "2026-10-26T11:47:00+00:00",
+  "conditions": [
+    "hipify",
+    "direct"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "reuse063_MCGPU",
+    "zip_sha256": "45dec88cd3542c3eb5c1cbb109123251175d17738b50aa89869cc17a4048676e",
+    "manifest_sha256": "146fe15aa984d23c6c3942a0b0475a2b1956555a42c08f391a61478a705b57ae",
+    "inventory_sha256": "5c3e446e4cc3d174b2a9db7ab9e62910208de9559dc02e98235f8cc960690682",
+    "file_count": 127,
+    "cuda_files": [
+      "MC-GPU_kernel_v1.3.cu",
+      "MC-GPU_v1.3.cu",
+      "MC-GPU_v1.3.h",
+      "paper_deps/cuda_samples_v12_5/helper_cuda.h"
+    ],
+    "build_plan": {
+      "build_file": "Makefile",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "MC-GPU_v1.3",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "MC-GPU_v1.3.cu",
+            ".boundx_paper/harness/mcgpu_launcher.cpp"
+          ],
+          "executable": "build/MCGPU_smoke",
+          "cuda_argv": [
+            "g++",
+            "-std=c++14",
+            "-O2",
+            ".boundx_paper/harness/mcgpu_launcher.cpp",
+            "-o",
+            "build/MCGPU_smoke"
+          ],
+          "hip_argv": [
+            "g++",
+            "-std=c++14",
+            "-O2",
+            ".boundx_paper/harness/mcgpu_launcher.cpp",
+            "-o",
+            "build/MCGPU_smoke"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Complete original single-process CUDA photon-transport executable; MPI is an optional upstream build mode. GPU macro remains enabled in both arms."
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [
+        {
+          "name": "MPI distributed execution",
+          "reason": "Optional upstream multi-GPU mode; the full documented single-process GPU algorithm is evaluated."
+        }
+      ],
+      "unbuilt_cuda_files": [
+        "MC-GPU_kernel_v1.3.cu",
+        "MC-GPU_v1.3.h",
+        "paper_deps/cuda_samples_v12_5/helper_cuda.h"
+      ],
+      "sha256": "9f8891c4d5e7f06236254685b7440158ef695288c506acaa328a100c65749509"
+    },
+    "tests": [
+      {
+        "name": "finite_GPU_photon_transport",
+        "target": "MC-GPU_v1.3",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "96d69a034ff7f9e55f22cc626226dbafd8b25adf8d41d9b6549dc29fdec2e3bd",
+    "paper_files": [
+      {
+        "path": ".boundx_paper/harness/smoke.in",
+        "sha256": "bbe50e873202a875c910e4f3f5aa7afe30f433daef44ec703944952491cbf524"
+      },
+      {
+        "path": ".boundx_paper/harness/smoke.vox",
+        "sha256": "cbadde1d72c74b132ca2ad2c1a6788e505e157e5355f7976d808bba5a64d270b"
+      },
+      {
+        "path": ".boundx_paper/harness/smoke_spectrum.spc",
+        "sha256": "192da662be6a7751adbf1a4acd2ab716a8b4420222e9d720dfabbde6d9e9ee24"
+      },
+      {
+        "path": ".boundx_paper/harness/mcgpu_smoke.py",
+        "sha256": "174d7dc2e1d28a724f6777956c8608a30c67355a05975d2ce610485a67df8a08"
+      },
+      {
+        "path": ".boundx_paper/harness/mcgpu_launcher.cpp",
+        "sha256": "e74052aef85c36308ef28b50a1e264cc897dbed985af2e3ca2969637cac8a368"
+      }
+    ]
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

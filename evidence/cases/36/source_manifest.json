@@ -1,0 +1,49 @@
+{
+  "github_url": "https://github.com/DIDSR/MCGPU",
+  "commit": "cb16a5f52661ea5342d6f8291c78b7584dfba60c",
+  "repo_id": "reuse063_MCGPU",
+  "zip": "reuse063_cuda_with_sdk_20261026T181823.zip",
+  "zip_sha256": "45dec88cd3542c3eb5c1cbb109123251175d17738b50aa89869cc17a4048676e",
+  "tests": [
+    {
+      "name": "finite_GPU_photon_transport",
+      "target": "MC-GPU_v1.3",
+      "arguments": [],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "BOUNDX_MCGPU_GPU_PASS"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/smoke.in",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse063_stream_v2_20261026T194659/assets/smoke.in",
+      "sha256": "bbe50e873202a875c910e4f3f5aa7afe30f433daef44ec703944952491cbf524"
+    },
+    {
+      "path": ".boundx_paper/harness/smoke.vox",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse063_stream_v2_20261026T194659/assets/smoke.vox",
+      "sha256": "cbadde1d72c74b132ca2ad2c1a6788e505e157e5355f7976d808bba5a64d270b"
+    },
+    {
+      "path": ".boundx_paper/harness/smoke_spectrum.spc",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse063_stream_v2_20261026T194659/assets/smoke_spectrum.spc",
+      "sha256": "192da662be6a7751adbf1a4acd2ab716a8b4420222e9d720dfabbde6d9e9ee24"
+    },
+    {
+      "path": ".boundx_paper/harness/mcgpu_smoke.py",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse063_stream_v2_20261026T194659/assets/mcgpu_smoke.py",
+      "sha256": "174d7dc2e1d28a724f6777956c8608a30c67355a05975d2ce610485a67df8a08"
+    },
+    {
+      "path": ".boundx_paper/harness/mcgpu_launcher.cpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse063_stream_v2_20261026T194659/assets/mcgpu_launcher.cpp",
+      "sha256": "e74052aef85c36308ef28b50a1e264cc897dbed985af2e3ca2969637cac8a368"
+    }
+  ],
+  "adaptations": [
+    "Supply genuine NVIDIA CUDA Samples v12.5 helper headers with hashes and license; frozen original source remains byte-identical.",
+    "Same existing C 100000 histories,4x4x4 polyethylene geometry,one16x16 detector projection.",
+    "Both CUDA and HIP compile with -DUSING_CUDA, no CPU fallback. Actual GPU banner, kernel-launch output and finite nonzero five-plane image required."
+  ]
+}

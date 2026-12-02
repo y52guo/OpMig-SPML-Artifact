@@ -1,0 +1,25 @@
+{
+  "GPU_SMOKE": "PASS",
+  "job": "22523771",
+  "reason": "16x16, two-step existing cylinder case; explicit output path, GPU backend, normal exit and finite field output required.",
+  "cmd": [
+    "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419-fix10-r5/cfd",
+    "--case",
+    "cylinder_main",
+    "--nx",
+    "16",
+    "--ny",
+    "16",
+    "--steps",
+    "2",
+    "--re",
+    "100",
+    "--name",
+    "h419_smoke",
+    "--output",
+    "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/002_shamekhing_cfd-sim/work_fix10_20261023/cfd-sim/h419_smoke_output_r5"
+  ],
+  "exit_code": 0,
+  "output_files": 5,
+  "finite_output": true
+}

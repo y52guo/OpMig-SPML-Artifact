@@ -1,0 +1,99 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "pilot02-smoke-01",
+  "sample_id": "02_CUDA_FDTD_2D_acoustic_wave_propagation",
+  "repo_id": "02_CUDA_FDTD_2D_acoustic_wave_propagation",
+  "condition": "direct",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "e230c89fb56643e76f5f6938cd899736bd7818701a878c33714624a11fca90a2",
+  "manifest_sha256": "0ce474b95bdc39f30cd0d9699e45bdf5db3ee2c07c57907a6794e16221e9003f",
+  "inventory_sha256": "d8957a65043c8b0edcf8a870a73115f0b3aa1ef70927c888d102fa2e0d945a1d",
+  "plan_sha256": "c777f6dd06dc7e09acf204a88acc9c7c5e12e240101204f2f057ae618b0d397a",
+  "tests_sha256": "1b83f1d744e3ed7222976eeb0d24708558fc6289a6980aad9addddb8027fabc9",
+  "git_commit": "fd0265325dfaa0fae000ad2de9f39c57209debba",
+  "model": "deepseek-v4-pro-0813",
+  "temperature": 0.1,
+  "max_tokens": 16000,
+  "prompt_template_sha256": "e137f1eb0f7fb72cfece3ee8be6aa02ffdad00f9e169b0da863cd77a8d05cd87",
+  "hipify_methods": [],
+  "cuda_files": [
+    "cuwaveprop2d.cu"
+  ],
+  "targets": [
+    {
+      "target": "cuwaveprop2d",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot02-smoke-01.02_CUDA_FDTD_2D_acoustic_wave_propagation.direct.cuwaveprop2d.b1-719e400dd57b",
+      "command": "hipcc -x hip -O3 -ffast-math cuwaveprop2d.cu -o cuwaveprop2d",
+      "returncode": 0,
+      "elapsed_ms": 3435,
+      "at": "2026-10-12T02:02:00+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "cuwaveprop2d.cu"
+      ],
+      "executable": "cuwaveprop2d",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-O3",
+        "-ffast-math",
+        "cuwaveprop2d.cu",
+        "-o",
+        "cuwaveprop2d"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_PASS",
+  "mandatory_targets": [
+    "cuwaveprop2d"
+  ],
+  "tests": [
+    {
+      "name": "run_default",
+      "target": "cuwaveprop2d",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_stdout",
+      "detail": "exit code 0; printed 1515 bytes including 'Clean memory...OK'; values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 269,
+      "stdout_sha256": "ea801818d86ee5942c415dfc336f6764fd9ae0717493f981956fc4236ea96e3d",
+      "stdout_bytes": 1515
+    }
+  ],
+  "functional_verdict": "SMOKE_PASS",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": null,
+  "failure_class": null,
+  "failure_detail": null,
+  "started_at": "2026-10-12T02:00:55+00:00",
+  "finished_at": "2026-10-12T02:02:04+00:00",
+  "duration_seconds": 69.356,
+  "candidate_zip_sha256": "3d64428338c4f6646555d8cdbccd2a5a5b80a34cad0c7fc0f707f2df73f95a78",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 1,
+  "optional_targets_built": 0
+}

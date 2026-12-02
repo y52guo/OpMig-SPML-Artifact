@@ -1,0 +1,72 @@
+[
+  {
+    "target": "main",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot14-unbounded-01.14_VRPIC.rag-repair.main.b1-df83582ade72",
+    "command": "hipcc -x hip -O3 -DNDEBUG -std=c++17 -DFLOAT_TYPE=double -Isrc -Isrc/Depositors -o bin/main src/main.cpp src/Constants/constants.cpp src/Diagnostics/gpu_memory_tracker.cpp src/Containers/particle_container.cu src/Solvers/solver.cu src/Depositors/moments.cu src/Models/vlasov_poisson.cu src/Sorters/sorting.cu src/IOs/IO.cpp src/IOs/MaximumWeightRecorder.cu src/VRs/MxE.cu src/Depositors/BruteDepositor.cu src/Depositors/TiledDepositor.cu src/Depositors/SortedDepositor.cu -lhipfft",
+    "returncode": 1,
+    "elapsed_ms": 14258,
+    "at": "2026-10-21T22:22:18+00:00"
+  },
+  {
+    "target": "poisson_solver",
+    "mandatory": false,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot14-unbounded-01.14_VRPIC.rag-repair.poisson_solver.b1-1664a270db78",
+    "command": "hipcc -x hip -O3 test_cuda_kernels/poisson_fft_solver.cu -lhipfft -o test_cuda_kernels/poisson_solver",
+    "returncode": 0,
+    "elapsed_ms": 3303,
+    "at": "2026-10-21T22:22:33+00:00"
+  },
+  {
+    "target": "main",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 2,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot14-unbounded-01.14_VRPIC.rag-repair.main.b2-c26df387efd2",
+    "command": "hipcc -x hip -O3 -DNDEBUG -std=c++17 -DFLOAT_TYPE=double -Isrc -Isrc/Depositors -o bin/main src/main.cpp src/Constants/constants.cpp src/Diagnostics/gpu_memory_tracker.cpp src/Containers/particle_container.cu src/Solvers/solver.cu src/Depositors/moments.cu src/Models/vlasov_poisson.cu src/Sorters/sorting.cu src/IOs/IO.cpp src/IOs/MaximumWeightRecorder.cu src/VRs/MxE.cu src/Depositors/BruteDepositor.cu src/Depositors/TiledDepositor.cu src/Depositors/SortedDepositor.cu -lhipfft",
+    "returncode": 1,
+    "elapsed_ms": 17433,
+    "at": "2026-10-21T22:24:04+00:00"
+  },
+  {
+    "target": "main",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 3,
+    "error_class": "MISSING_HEADER",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot14-unbounded-01.14_VRPIC.rag-repair.main.b3-c45d5c5c58aa",
+    "command": "hipcc -x hip -O3 -DNDEBUG -std=c++17 -DFLOAT_TYPE=double -Isrc -Isrc/Depositors -o bin/main src/main.cpp src/Constants/constants.cpp src/Diagnostics/gpu_memory_tracker.cpp src/Containers/particle_container.cu src/Solvers/solver.cu src/Depositors/moments.cu src/Models/vlasov_poisson.cu src/Sorters/sorting.cu src/IOs/IO.cpp src/IOs/MaximumWeightRecorder.cu src/VRs/MxE.cu src/Depositors/BruteDepositor.cu src/Depositors/TiledDepositor.cu src/Depositors/SortedDepositor.cu -lhipfft",
+    "returncode": 1,
+    "elapsed_ms": 16704,
+    "at": "2026-10-21T22:28:08+00:00"
+  },
+  {
+    "target": "main",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 4,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot14-unbounded-01.14_VRPIC.rag-repair.main.b4-531459694a37",
+    "command": "hipcc -x hip -O3 -DNDEBUG -std=c++17 -DFLOAT_TYPE=double -Isrc -Isrc/Depositors -o bin/main src/main.cpp src/Constants/constants.cpp src/Diagnostics/gpu_memory_tracker.cpp src/Containers/particle_container.cu src/Solvers/solver.cu src/Depositors/moments.cu src/Models/vlasov_poisson.cu src/Sorters/sorting.cu src/IOs/IO.cpp src/IOs/MaximumWeightRecorder.cu src/VRs/MxE.cu src/Depositors/BruteDepositor.cu src/Depositors/TiledDepositor.cu src/Depositors/SortedDepositor.cu -lhipfft",
+    "returncode": 1,
+    "elapsed_ms": 16996,
+    "at": "2026-10-21T22:30:40+00:00"
+  }
+]

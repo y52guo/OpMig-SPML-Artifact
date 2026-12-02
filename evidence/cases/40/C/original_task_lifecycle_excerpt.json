@@ -1,0 +1,107 @@
+{
+  "scope": "different project lifecycle; statuses not interchangeable with selected H419 mandatory-target build",
+  "task_id": "b54bc477fd4f",
+  "events": [
+    {
+      "original_log_index": 54,
+      "event": "repair-attempt-started",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 57,
+      "event": "repair-candidate-validated",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 60,
+      "event": "repair-candidate-adopted",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 63,
+      "event": "project-revision-compiled",
+      "observed": {
+        "attempted": false,
+        "verdict": "FAIL",
+        "status": "FAIL",
+        "compile_number": 1
+      }
+    },
+    {
+      "original_log_index": 69,
+      "event": "repair-attempt-started",
+      "observed": {
+        "attempt": 2
+      }
+    },
+    {
+      "original_log_index": 72,
+      "event": "repair-candidate-validated",
+      "observed": {
+        "attempt": 2
+      }
+    },
+    {
+      "original_log_index": 75,
+      "event": "repair-candidate-adopted",
+      "observed": {
+        "attempt": 2
+      }
+    },
+    {
+      "original_log_index": 78,
+      "event": "project-revision-compiled",
+      "observed": {
+        "attempted": false,
+        "verdict": "FAIL",
+        "status": "FAIL",
+        "compile_number": 2
+      }
+    },
+    {
+      "original_log_index": 84,
+      "event": "repair-attempt-started",
+      "observed": {
+        "attempt": 3
+      }
+    },
+    {
+      "original_log_index": 87,
+      "event": "repair-candidate-validated",
+      "observed": {
+        "attempt": 3
+      }
+    },
+    {
+      "original_log_index": 90,
+      "event": "repair-candidate-adopted",
+      "observed": {
+        "attempt": 3
+      }
+    },
+    {
+      "original_log_index": 93,
+      "event": "project-revision-compiled",
+      "observed": {
+        "attempted": false,
+        "verdict": "FAIL",
+        "status": "FAIL",
+        "compile_number": 3
+      }
+    },
+    {
+      "original_log_index": 119,
+      "event": "integration-build-result",
+      "observed": {
+        "status": "BLOCKED",
+        "conclusive": false
+      }
+    }
+  ]
+}

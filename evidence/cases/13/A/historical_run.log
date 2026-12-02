@@ -1,0 +1,8 @@
+===== poisson_solver_default (poisson_solver) =====
+cmd: ./test_cuda_kernels/poisson_solver
+ran: True exit: 0 elapsed_ms: 3883
+----- stdout -----
+Residual L2 norm = 2.570405e-02
+
+----- stderr -----
+

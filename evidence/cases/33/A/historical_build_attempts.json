@@ -1,0 +1,30 @@
+[
+  {
+    "target": "mma",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "MISSING_HEADER",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse034-ab-eval-gnu-host-20261026T194107-20eb52.reuse034_mma.hipify.mma.b1-541e322f5519",
+    "command": "hipcc -D__HIP_PLATFORM_AMD__ --gpu-max-threads-per-block=1024 -nostdinc++ -isystem /usr/include/c++/11 -isystem /usr/include/x86_64-linux-gnu/c++/11 -isystem /usr/include/c++/11/backward -std=c++17 -O2 -fPIC -D_EXPORT_MMAOPT -ICommon -I[RESEARCH_HOME]/boundx-paper-ab-deps26/sources/eigen-3.4.0 -I. -shared -x none build/paper_mma_host.o -x hip mmaOpt.cu lib.cu -lhipsolver -lamdhip64 -lhiprand -o build/libmma.so",
+    "returncode": 1,
+    "elapsed_ms": 1875,
+    "at": "2026-10-26T11:41:08+00:00"
+  },
+  {
+    "target": "test_mma",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "MISSING_HEADER",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse034-ab-eval-gnu-host-20261026T194107-20eb52.reuse034_mma.hipify.test_mma.b1-e53a635e9bc3",
+    "command": "hipcc -D__HIP_PLATFORM_AMD__ --gpu-max-threads-per-block=1024 -nostdinc++ -isystem /usr/include/c++/11 -isystem /usr/include/x86_64-linux-gnu/c++/11 -isystem /usr/include/c++/11/backward -std=c++17 -O2 -fPIC -D_EXPORT_MMAOPT -ICommon -I[RESEARCH_HOME]/boundx-paper-ab-deps26/sources/eigen-3.4.0 -I. -shared -x none build/paper_mma_host.o -x hip mmaOpt.cu lib.cu -lhipsolver -lamdhip64 -lhiprand -o build/libmma.so",
+    "returncode": 1,
+    "elapsed_ms": 1598,
+    "at": "2026-10-26T11:41:21+00:00"
+  }
+]

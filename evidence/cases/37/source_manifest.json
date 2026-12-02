@@ -1,0 +1,57 @@
+{
+  "github_url": "https://github.com/simonschoelly/Poisson-Solver",
+  "commit": "dc7bd0407313719739fbe26017154815e93641c4",
+  "repo_id": "reuse068_Poisson_Solver",
+  "zip": "27_Poisson-Solver.zip",
+  "zip_sha256": "38b178a474302457294f016aff401a0dab3438e67c2f53c685f4a18963d49f58",
+  "tests": [
+    {
+      "name": "four_original_solver_gpu_residuals",
+      "target": "poisson_test",
+      "arguments": [
+        "--boundx-smoke"
+      ],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "BOUNDX_POISSON_FOUR_ORIGINAL_GPU_SOLVERS_CHECKED",
+      "output_file": ".boundx_paper/out/poisson_checked.txt",
+      "columns": 3,
+      "id_columns": [
+        0,
+        1
+      ],
+      "atol": 1e-05,
+      "rtol": 0.0001
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/legacy_gtsv2_nopivot.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/assets/27_legacy_gtsv2_nopivot.hpp",
+      "sha256": "f4b853fc48ea66e1da90193eca96d466291190ead047b651730af5fb691d6599"
+    },
+    {
+      "path": ".boundx_paper/harness/poisson_checked.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/assets/27_poisson_checked.hpp",
+      "sha256": "56c4f46a46549da37b7334afd1b29a306047893d62cd816c9ae82209fd9dbb00"
+    }
+  ],
+  "source_adaptations": [
+    {
+      "path": "test.cu",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/recovery28_29_20261023T122324/assets/27_test.finite_bounds_v1.cu",
+      "sha256": "74af07043375ca332bc87aba2ef2bbf7da9eed0b7ac5b6143ddf9cd776547532",
+      "original_sha256": "8aa7e884ef5f957a4174db346e08daf482adfea6f576c3020ba79bc2e94d55e7",
+      "reason": "Fix confirmed original3D initialization OOB; finite CLI64x64/16x16x16; preserve four original solver paths/iterations/tolerance and default inputs."
+    }
+  ],
+  "adaptations": [
+    "Same source bytes, mutable-file surface and smoke definition for CUDA and A/B/C.",
+    "Explicit Linux compiler/source graph expansion; CUDA architecture flags do not pass to HIP.",
+    "CUDA libraries map to corresponding HIP libraries, never stubs or CPU algorithm replacements.",
+    "Obsolete sm_35 selection omitted; original 2048^2 and 128^3 test problems unchanged. Native run errors remain original-input blockers, never migration verdicts.",
+    "Real gtsv2_nopivot adapter with queried device workspace, original column-major RHS and float/double precision; no pivoting or CPU solver substituted. Official docs: [REDACTED_URL] and [REDACTED_URL]",
+    "Confirmed original test initializes2048^2 elements in128^3 allocation: correct countm_3d^3 uniformly. Four original CG/preconditioner calls unchanged; finite test sizes64^2/16^3 are input adaptation only.",
+    "Protected checker reads actual GPU solutions, independently evaluates original five/seven-point stencil residual on host and requires RMS<=1e-5. All computed values retained for CUDA/HIP comparison; proposed tolerance awaits repeated native GPU verification. Compiler-only prep is not a GPU success."
+  ]
+}

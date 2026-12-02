@@ -1,0 +1,17 @@
+[
+  {
+    "file": "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu",
+    "attempt_for_file": 1,
+    "error_type": "MISSING_HEADER",
+    "error_message": "[compile] cmd=hipcc -x hip -o legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.exe legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu -D_CRT_SECURE_NO_DEPRECATE rc=1 elapsed=1379ms\n[COMPLETE COMPILER ERROR SET]\n1 unique error(s) from this compile in 1 file(s): legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu.\nEvery unique error is listed. Several may share one root cause; a repair may address several groups and several files at once.\nLikely causal groups:\n- G1 MISSING_DEPENDENCY: missing header(s) hip/hip_texture.h -- E1 (legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu)\nErrors:\nE1 [G1] legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu:40:10: fatal error: 'hip/hip_texture.h' file not found",
+    "diagnosis_summary": "报告： G1 `MISSING_DEPENDENCY`：目标 HIP 平台未提供 `hip/hip_texture.h` 头文件，而所需纹理声明已包含在 `hip/hip_runtime.h` 中。",
+    "repair_strategy": "删除无效头文件包含，依赖 HIP runtime 主头文件提供的纹理接口；不改变原 CUDA/HIP 迁移中的函数行为和 GPU 执行限定符。",
+    "modification_summary": "仅修改一行：删除 `#include <hip/hip_texture.h>`。其余源码保持原样。",
+    "result": "SUCCESS",
+    "next_compiler_result": "",
+    "code_before_sha256": "7f5db5d29c4a62481e52a12271967c4f100d00a3cb9e7ca0a1cd0ffd2ececb2e",
+    "code_after_sha256": "bbf2c9653c3d08af2d1572bba33e9067b41a9344817666eb67da50b8a7300e0d",
+    "started_at": "2026-10-21T09:09:44+00:00",
+    "finished_at": "2026-10-21T09:11:24+00:00"
+  }
+]

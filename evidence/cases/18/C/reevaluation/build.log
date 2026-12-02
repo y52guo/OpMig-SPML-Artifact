@@ -1,0 +1,331 @@
+cmd: gcc -O1 -o build/boundx_paper_emit .boundx_paper/emit.c
+returncode: 0
+stdout:
+
+stderr:
+
+cmd: hipcc -x hip -std=c++20 -Iinclude -I.boundx_paper/harness/deps/raylib/include -fgpu-rdc -o build/SPH_CUDA src/kernels.cu src/main.cu src/renderer.cu -x none .boundx_paper/harness/deps/raylib/lib/libraylib.a -ldl -lpthread -lm -lrt -L/usr/lib/x86_64-linux-gnu -L.boundx_paper/harness/deps/raylib/lib -l:libGL.so.1 -l:libX11.so.6
+returncode: 0
+stdout:
+
+stderr:
+src/main.cu:43:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocManaged(&particles, N * sizeof(Particle));
+    ^~~~~~~~~~~~~~~~
+src/main.cu:47:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocManaged(&gridCounters, GRID_CELL_COUNT * sizeof(int));
+    ^~~~~~~~~~~~~~~~
+src/main.cu:49:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocManaged(&gridCells, GRID_CELL_COUNT * MAX_PARTICLES_PER_CELL * sizeof(int));
+    ^~~~~~~~~~~~~~~~
+src/main.cu:84:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:88:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:92:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:96:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:99:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemset(gridCounters, 0, GRID_CELL_COUNT * sizeof(int));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/main.cu:102:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:106:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:110:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:114:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:118:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:122:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:129:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipDeviceSynchronize();
+                ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:134:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipDeviceSynchronize();
+                ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:139:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:143:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:189:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipFree(particles);
+    ^~~~~~~ ~~~~~~~~~
+src/main.cu:190:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipFree(gridCounters);
+    ^~~~~~~ ~~~~~~~~~~~~
+src/main.cu:191:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipFree(gridCells);
+    ^~~~~~~ ~~~~~~~~~
+21 warnings generated when compiling for host.
+src/main.cu:43:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocManaged(&particles, N * sizeof(Particle));
+    ^~~~~~~~~~~~~~~~
+src/main.cu:47:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocManaged(&gridCounters, GRID_CELL_COUNT * sizeof(int));
+    ^~~~~~~~~~~~~~~~
+src/main.cu:49:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocManaged(&gridCells, GRID_CELL_COUNT * MAX_PARTICLES_PER_CELL * sizeof(int));
+    ^~~~~~~~~~~~~~~~
+src/main.cu:84:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:88:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:92:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:96:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:99:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemset(gridCounters, 0, GRID_CELL_COUNT * sizeof(int));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/main.cu:102:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:106:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:110:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:114:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:118:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:122:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:129:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipDeviceSynchronize();
+                ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:134:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipDeviceSynchronize();
+                ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:139:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:143:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:189:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipFree(particles);
+    ^~~~~~~ ~~~~~~~~~
+src/main.cu:190:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipFree(gridCounters);
+    ^~~~~~~ ~~~~~~~~~~~~
+src/main.cu:191:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipFree(gridCells);
+    ^~~~~~~ ~~~~~~~~~
+21 warnings generated when compiling for gfx906.
+src/main.cu:43:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocManaged(&particles, N * sizeof(Particle));
+    ^~~~~~~~~~~~~~~~
+src/main.cu:47:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocManaged(&gridCounters, GRID_CELL_COUNT * sizeof(int));
+    ^~~~~~~~~~~~~~~~
+src/main.cu:49:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocManaged(&gridCells, GRID_CELL_COUNT * MAX_PARTICLES_PER_CELL * sizeof(int));
+    ^~~~~~~~~~~~~~~~
+src/main.cu:84:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:88:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:92:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:96:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:99:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemset(gridCounters, 0, GRID_CELL_COUNT * sizeof(int));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/main.cu:102:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:106:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:110:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:114:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:118:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:122:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:129:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipDeviceSynchronize();
+                ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:134:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipDeviceSynchronize();
+                ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:139:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:143:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:189:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipFree(particles);
+    ^~~~~~~ ~~~~~~~~~
+src/main.cu:190:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipFree(gridCounters);
+    ^~~~~~~ ~~~~~~~~~~~~
+src/main.cu:191:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipFree(gridCells);
+    ^~~~~~~ ~~~~~~~~~
+21 warnings generated when compiling for gfx926.
+src/main.cu:43:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocManaged(&particles, N * sizeof(Particle));
+    ^~~~~~~~~~~~~~~~
+src/main.cu:47:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocManaged(&gridCounters, GRID_CELL_COUNT * sizeof(int));
+    ^~~~~~~~~~~~~~~~
+src/main.cu:49:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocManaged(&gridCells, GRID_CELL_COUNT * MAX_PARTICLES_PER_CELL * sizeof(int));
+    ^~~~~~~~~~~~~~~~
+src/main.cu:84:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:88:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:92:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:96:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:99:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemset(gridCounters, 0, GRID_CELL_COUNT * sizeof(int));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/main.cu:102:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:106:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:110:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:114:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:118:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:122:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:129:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipDeviceSynchronize();
+                ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:134:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipDeviceSynchronize();
+                ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:139:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:143:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:189:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipFree(particles);
+    ^~~~~~~ ~~~~~~~~~
+src/main.cu:190:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipFree(gridCounters);
+    ^~~~~~~ ~~~~~~~~~~~~
+src/main.cu:191:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipFree(gridCells);
+    ^~~~~~~ ~~~~~~~~~
+21 warnings generated when compiling for gfx928.
+src/main.cu:43:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocManaged(&particles, N * sizeof(Particle));
+    ^~~~~~~~~~~~~~~~
+src/main.cu:47:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocManaged(&gridCounters, GRID_CELL_COUNT * sizeof(int));
+    ^~~~~~~~~~~~~~~~
+src/main.cu:49:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipMallocManaged(&gridCells, GRID_CELL_COUNT * MAX_PARTICLES_PER_CELL * sizeof(int));
+    ^~~~~~~~~~~~~~~~
+src/main.cu:84:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:88:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:92:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:96:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:99:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipMemset(gridCounters, 0, GRID_CELL_COUNT * sizeof(int));
+            ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/main.cu:102:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:106:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:110:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:114:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:118:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:122:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:129:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipDeviceSynchronize();
+                ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:134:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipDeviceSynchronize();
+                ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:139:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:143:13: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+            hipDeviceSynchronize();
+            ^~~~~~~~~~~~~~~~~~~~
+src/main.cu:189:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipFree(particles);
+    ^~~~~~~ ~~~~~~~~~
+src/main.cu:190:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipFree(gridCounters);
+    ^~~~~~~ ~~~~~~~~~~~~
+src/main.cu:191:5: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+    hipFree(gridCells);
+    ^~~~~~~ ~~~~~~~~~
+21 warnings generated when compiling for gfx936.

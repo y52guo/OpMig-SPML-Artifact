@@ -1,0 +1,156 @@
+{
+  "BUILD": "PASS",
+  "LINK": "PASS",
+  "GPU_SMOKE": "PASS",
+  "stage": "SMOKE",
+  "validation_flow_version": "h419-repair-v2",
+  "reason": "",
+  "coverage": {
+    "expected": [
+      "SMFFT/SMFFT_CooleyTukey_C2C/FFT-GPU-32bit.cu",
+      "SMFFT/SMFFT_Stockham_C2C/FFT-GPU-32bit-Stockham.cu",
+      "SMFFT/SMFFT_Stockham_R2C_C2R/FFT-GPU-32bit-Stockham.cu"
+    ],
+    "compiled": [
+      "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/SMFFT/SMFFT_CooleyTukey_C2C/FFT-GPU-32bit.cu",
+      "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/SMFFT/SMFFT_Stockham_C2C/FFT-GPU-32bit-Stockham.cu",
+      "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/SMFFT/SMFFT_Stockham_R2C_C2R/FFT-GPU-32bit-Stockham.cu"
+    ],
+    "missing": []
+  },
+  "attempts": [
+    {
+      "cmd": [
+        "make",
+        "-j1",
+        "-B",
+        "HIPCC=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/hipcc-h419",
+        "HIP_TOOLCHAIN_ROOT=/public/software/compiler/dtk/dtk-25.04.3"
+      ],
+      "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/SMFFT",
+      "exit_code": 0,
+      "seconds": 31.72,
+      "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/v2_build_8_0.log"
+    }
+  ],
+  "repair_attempts": 5,
+  "repair_types": [
+    "ENV_FIX",
+    "BUILD_FIX",
+    "CONVERSION_FIX",
+    "BUILD_FIX / UPSTREAM_FIX",
+    "HARNESS_FIX"
+  ],
+  "smoke": {
+    "rank": 45,
+    "job": "22600979",
+    "GPU_SMOKE": "PASS",
+    "reason": "Build/link did not pass.",
+    "cmd": [
+      "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/SMFFT/h419_fft_smoke"
+    ],
+    "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/SMFFT",
+    "exit_code": 0,
+    "seconds": 2.87,
+    "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/smoke.log",
+    "checks": {
+      "required_patterns": [
+        "H419_ALL_THREE_FFT_PASS"
+      ],
+      "profile": {
+        "executables": [
+          "h419_fft_smoke"
+        ],
+        "args": [],
+        "cwd": ".",
+        "required_patterns": [
+          "H419_ALL_THREE_FFT_PASS"
+        ],
+        "description": "Both C2C algorithms atFFT256 and the R2C/C2R algorithm at its minimum FFT512;100transforms;original hipFFT comparisons and tolerances."
+      }
+    }
+  },
+  "metadata": {
+    "job": "22600979",
+    "host": "g11r4n02",
+    "allocation": "JobId=22600979 JobName=b60-45-realinput3\n   UserId=wangludi(4677) GroupId=wangludi(11497) MCS_label=N/A\n   Priority=1149 Nice=0 Account=wangludi QOS=user_wangludi\n   JobState=RUNNING Reason=None Dependency=(null)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   DerivedExitCode=0:0\n   RunTime=00:00:00 TimeLimit=00:30:00 TimeMin=00:15:00\n   SubmitTime=2026-10-26T15:26:02 EligibleTime=2026-10-26T15:26:02\n   AccrueTime=2026-10-26T15:26:02\n   StartTime=2026-10-26T15:26:04 EndTime=2026-10-26T15:41:04 Deadline=N/A\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-10-26T15:26:04 Scheduler=Main\n   Partition=aibasepro AllocNode:Sid=g11r4n02:26773\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList=g11r4n02\n   BatchHost=g11r4n02\n   NumNodes=1 NumCPUs=2 NumTasks=1 CPUs/Task=2 ReqB:S:C:T=0:0:*:*\n   TRES=cpu=2,mem=8G,node=1,billing=2,gres/dcu=1\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   JOB_GRES=dcu:Hygon:1\n     Nodes=g11r4n02 CPU_IDs=8-9 Mem=8192 GRES=dcu:Hygon:1(IDX:1)\n   MinCPUsNode=3 MinMemoryNode=8G MinTmpDiskNode=0\n   Features=(null) DelayBoot=00:00:00\n   OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null)\n   Command=(null)\n   WorkDir=[RESEARCH_HOME]\n   StdErr=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/review14_45_realinput3_22600979.log\n   StdIn=/dev/null\n   StdOut=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/review14_45_realinput3_22600979.log\n   Power=\n   GresEnforceBind=Yes\n   TresPerNode=gres:dcu:1\n   \n\n",
+    "hipflags": "-nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib",
+    "environment": {
+      "PATH": "/public/software/compiler/dtk/dtk-25.04.3/bin:/public/software/compiler/gcc-11.2.0/bin:[RESEARCH_HOME]/bin:/opt/hpc/software/mpi/pmix/bin:/opt/hpc/software/mpi/pmix/sbin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/bin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/sbin:/opt/hpc/nodequal/bin:/opt/gridview/slurm/bin:/opt/gridview/slurm/sbin:/opt/gridview/munge/bin:/opt/gridview/munge/sbin:/opt/clusconf/sbin:/opt/clusconf/bin:/public/software/apps/conda-2023.09/bin:/public/software/apps/conda-2023.09/condabin:[RESEARCH_HOME]/bin:/public/software/mpi/intelmpi/2017.4.239/intel64/bin:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/bin/intel64:/public/software/compiler/dtk/dtk-22.10.1/bin:/public/software/compiler/dtk/dtk-22.10.1/llvm/bin:/public/software/compiler/dtk/dtk-22.10.1/hip/bin:/public/software/compiler/dtk/dtk-22.10.1/miopen/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/gcc-7.3.1/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/hcoll/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/ucx_without_rocm/bin:/opt/rh/devtoolset-7/root/usr/bin:/usr/lib64/qt-3.3/bin:/opt/hpc/software/mpi/pmix/bin:/opt/hpc/software/mpi/pmix/sbin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/bin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/sbin:[RESEARCH_HOME]/perl5/bin:/opt/hpc/nodequal/bin:/opt/gridview/slurm/bin:/opt/gridview/slurm/sbin:/opt/gridview/munge/bin:/opt/gridview/munge/sbin:/opt/clusconf/sbin:/opt/clusconf/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:[RESEARCH_HOME]/.local/bin:[RESEARCH_HOME]/bin:[RESEARCH_HOME]/.local/bin:[RESEARCH_HOME]/bin",
+      "HIP_PLATFORM": "amd",
+      "HIP_PATH": "/public/software/compiler/dtk/dtk-25.04.3/hip",
+      "ROCM_PATH": "/public/software/compiler/dtk/dtk-25.04.3",
+      "LD_LIBRARY_PATH": "/public/software/compiler/gcc-11.2.0/lib:/public/software/compiler/dtk/dtk-25.04.3/lib:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/compiler/lib/intel64_lin/:/opt/hpc/software/mpi/pmix/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib/ucx:/opt/hpc/software/mathlib/blas/hygon/0831/lib/:/opt/gridview/slurm/lib:/opt/gridview/slurm/lib64:/opt/gridview/munge/lib:/public/software/mpi/intelmpi/2017.4.239/intel64/lib:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/compiler/lib/intel64_lin:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/mkl/lib/intel64_lin:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/tbb/lib/intel64_lin:/public/software/compiler/dtk/dtk-22.10.1/lib:/public/software/compiler/dtk/dtk-22.10.1/lib64:/public/software/compiler/dtk/dtk-22.10.1/hip/lib:/public/software/compiler/dtk/dtk-22.10.1/llvm/lib:/public/software/compiler/dtk/dtk-22.10.1/miopen/lib:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/compiler/lib/intel64_lin/:/opt/hpc/software/mpi/hpcx/v2.11.0/gcc-7.3.1/lib:/opt/hpc/software/mpi/hpcx/v2.11.0/sharp/lib:/opt/hpc/software/mpi/hpcx/v2.11.0/hcoll/lib:/opt/hpc/software/mpi/hpcx/v2.11.0/ucx_without_rocm/lib:/opt/rh/devtoolset-7/root/usr/lib64:/opt/rh/devtoolset-7/root/usr/lib:/opt/hpc/software/mpi/pmix/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib/ucx:/opt/hpc/software/mathlib/blas/hygon/0831/lib/:/opt/gridview/slurm/lib:/opt/gridview/slurm/lib64:/opt/gridview/munge/lib:",
+      "ROCR_VISIBLE_DEVICES": null,
+      "HIP_VISIBLE_DEVICES": "0"
+    },
+    "hip_version": "dcc version: 25.08.0-0\nclang version 17.0.0 ([REDACTED_URL] d21995155f60c427e7df118689262a073369149a)\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: /public/software/compiler/dtk/dtk-25.04.3/llvm/bin\n",
+    "architectures": "gfx000\ngfx906\ngfx926\ngfx928\ngfx936\n",
+    "gxx_version": "g++ (conda-forge gcc 11.2.0-16) 11.2.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+    "cmake_path": "/public/software/compiler/cmake/3.24.1/bin/cmake",
+    "validation_flow_version": "h419-repair-v2"
+  },
+  "spec": {
+    "rank": 45,
+    "folder": "045_KAdamek_SMFFT",
+    "repository": "KAdamek/SMFFT",
+    "commit": "7ffca641b111e55fdbe44baea83d045ac5ff5e64",
+    "task": "e6b98d5007cb",
+    "sha256": "82ef20ca66f004154e04c289052d729c3e149bac074232129b3378251180b1c6",
+    "upload_name": "new_45_e6b98d5007cb.zip",
+    "cuda_targets": [
+      "SMFFT/SMFFT_CooleyTukey_C2C/FFT-GPU-32bit.cu",
+      "SMFFT/SMFFT_Stockham_C2C/FFT-GPU-32bit-Stockham.cu",
+      "SMFFT/SMFFT_Stockham_R2C_C2R/FFT-GPU-32bit-Stockham.cu"
+    ],
+    "output_unavailable": false,
+    "original_status": "succeeded",
+    "evidence_path": "projects\\045_KAdamek_SMFFT\\current\\e6b98d5007cb",
+    "smoke_profiles_name": "smoke_profile_45_73971a00b703afe7.json",
+    "extra_inputs": [
+      {
+        "name": "eigen-3.4.0.zip",
+        "sha256": "eba3f3d414d2f8cba2919c78ec6daab08fc71ba2ba4ae502b7e5d4d99fc02cda"
+      },
+      {
+        "name": "h419_repair_engine_v2.py",
+        "sha256": "8321c8b218f67125bbffd1bf89406c900f58bba3e743c87c845cff89272aeda2"
+      },
+      {
+        "name": "h419_source_repair.py",
+        "sha256": "c630cbd9bc80d86bfa91d2cb5ae362d86588ae6f84e4f06927526b5582cdedef"
+      },
+      {
+        "name": "collection_v3.py",
+        "sha256": "a042687f7a8071cd313bbbca098215f208dbe07952e15cd3b6d8a5445eb522f8"
+      },
+      {
+        "name": "hipify-perl",
+        "sha256": "3205165f9d6cef8ce19d05ab923d9f3f7e9bf67946ecf0eac6858c567ce65993"
+      },
+      {
+        "name": "hipify-perl.provenance.json",
+        "sha256": "33b75f0f2f834bf41d7e9468e7f63513b4043f977e6357f1b752ac21883e2d6a"
+      },
+      {
+        "name": "smoke_profile_45_73971a00b703afe7.json",
+        "sha256": "73971a00b703afe72552ccb965f274d711bbf45a1c676a4f212a933157b9cd67"
+      }
+    ],
+    "validation_environment": "[RESEARCH_HOST]/wangludi",
+    "repair_policy": {
+      "max_rounds": null,
+      "budget_minutes": 30,
+      "minimum_rounds_when_feasible": 2,
+      "code_repair": true,
+      "complete_round": true,
+      "old_vm_repairs": false
+    },
+    "validation_flow_version": "h419-repair-v2",
+    "validator_sha256": "e30a1a7516ebac6c880b34c525e53554283c0573d11debaf73bac9e8b6857368"
+  },
+  "stop_reason": "",
+  "final_status": "TARGET_SMOKE_PASS",
+  "terminal": true,
+  "failure_class": ""
+}

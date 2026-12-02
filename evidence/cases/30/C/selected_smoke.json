@@ -1,0 +1,10 @@
+{
+  "GPU_SMOKE": "PASS",
+  "job": "22523479",
+  "reason": "Existing minimum 1-source/1-receiver RIR; require finite nonzero output.",
+  "cmd": [
+    "/public/software/apps/conda-2023.09/bin/python3",
+    "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/018_DavidDiazGuerra_gpuRIR/work_fix10_20261023/gpuRIR/h419_smoke_fix10.py"
+  ],
+  "exit_code": 0
+}

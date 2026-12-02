@@ -1,0 +1,10 @@
+===== lbvh_finite (lbvh) =====
+cmd: ./build/lbvh
+ran: True exit: 0 elapsed_ms: 246
+----- stdout -----
+testing query_device:overlap ...
+testing query_device:nearest_neighbor ...
+testing query_host:overlap ...
+
+----- stderr -----
+

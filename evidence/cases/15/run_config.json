@@ -1,0 +1,109 @@
+{
+  "run_id": "pilot18-unbounded-01",
+  "created_at": "2026-10-21T22:31:00+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 5,
+    "max_pair_attempts": 3,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 5
+  },
+  "repository": {
+    "repo_id": "18_FNELEM-GPU",
+    "zip_sha256": "b35f255bfc9f5e9991104ac31312bdad11733faa76536a056023d5d50dbb61c3",
+    "manifest_sha256": "a90803d909f91e629446362daa3b2140b3101b032b95bd400fbee257cc0fefb7",
+    "inventory_sha256": "34c3516956e42b0c119036fe8448e44cbc8d6a8becd20ed8d7181ab3cc1281cd",
+    "file_count": 81,
+    "cuda_files": [
+      "fnelem/math/matrix_inversion_cuda.cu",
+      "main.cu"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "FNELEM-GPU",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "main.cu",
+            ".boundx_paper/harness/18_matrix_inverse.cpp"
+          ],
+          "executable": "FNELEM-GPU",
+          "cuda_argv": [
+            "nvcc",
+            "-x",
+            "cu",
+            "-o",
+            "FNELEM-GPU",
+            ".boundx_paper/harness/18_matrix_inverse.cpp"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-o",
+            "FNELEM-GPU",
+            ".boundx_paper/harness/18_matrix_inverse.cpp"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: FNELEM-GPU.vcxproj (the repository's Visual Studio build, solution FNELEM-GPU.sln): ConfigurationType Application, one CudaCompile item main.cu, linked with cudart_static, output FNELEM-GPU.exe. main.cu #includes the CUDA inversion (fnelem/math/matrix_inversion_cuda.cu) and the whole C++ library. Declared with the Linux equivalent of that build from the archive root, 'nvcc -o FNELEM-GPU main.cu' (static cudart is nvcc's default). HIP command: hipcc -x hip with the same arguments; no flag to translate. Build-only: see _tests_note. Paper smoke-v1: the original main is included unchanged under a renamed symbol; a separate entry point calls the real finite GPU operation and validates its output before exit 0."
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "fnelem/math/matrix_inversion_cuda.cu"
+      ],
+      "sha256": "bc4af169019c2a849e892f4d675b6b6debd01969aa3889ca59f8205e90d88222"
+    },
+    "tests": [
+      {
+        "name": "finite_gpu_inverse",
+        "target": "FNELEM-GPU",
+        "arguments": [
+          ".boundx_paper/out/finite_gpu_inverse.out"
+        ],
+        "atol": 1e-08,
+        "rtol": 1e-08,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "c7577f717f1d79c7f777df3aa1e5d024c2947262637a56ce066dfcfb829b70c4",
+    "paper_files": [
+      {
+        "path": ".boundx_paper/harness/18_matrix_inverse.cpp",
+        "sha256": "2ad10610c893f529c8e88d42d7f31b8c4b6b458dc725e3877218aa2c9d1322d6"
+      }
+    ]
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

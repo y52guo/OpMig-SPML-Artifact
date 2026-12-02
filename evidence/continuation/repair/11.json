@@ -1,0 +1,22 @@
+{
+  "stage": "controlled first mandatory build attempts and historical terminal result",
+  "archive_id": 11,
+  "mandatory_targets": [
+    "test"
+  ],
+  "first_attempts": {
+    "test": [
+      {
+        "target": "test",
+        "attempt": 1,
+        "ok": true,
+        "returncode": 0,
+        "mandatory": true
+      }
+    ]
+  },
+  "optional_first_attempts_failed": [
+    "knn_cuda_without_indexes"
+  ],
+  "historical_terminal_build": "PASS"
+}

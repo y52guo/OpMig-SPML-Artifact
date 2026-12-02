@@ -1,0 +1,50 @@
+{
+  "github_url": "https://github.com/Keyuan-Wang/CUDA-optimization",
+  "commit": "484819550cc47be88b7a0429c186f7718a652123",
+  "repo_id": "reuse008_CUDA_optimization",
+  "zip": "reuse008_original_cuda.zip",
+  "zip_sha256": "38392cfe9a8d41890fdba16a650e206bd305ff63b62de9f442597f089af54829",
+  "tests": [
+    {
+      "name": "finite_gpu_fields",
+      "target": "GPU_FORCE_SharedFlux_Euler",
+      "arguments": [
+        ".boundx_paper/harness/smoke.yaml",
+        "--h419-smoke-check"
+      ],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "BOUNDX_FIELD_GPU_PASS"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/deps/libyaml-cpp.a",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse008_eval_20261026T182151/assets/libyaml-cpp.a",
+      "sha256": "a24f5be3b37d6ba72e8b905bfe3a9cdd17567e7141ebfb612c10790f28b26869"
+    },
+    {
+      "path": ".boundx_paper/harness/smoke.yaml",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse008_eval_20261026T182151/assets/smoke.yaml",
+      "sha256": "ffff003ff024fe55fcb829e81ab51e287c080262974b60963e7d2aa1f6188a73"
+    }
+  ],
+  "source_adaptations": [
+    {
+      "path": "GPU.cu",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse008_eval_20261026T182151/assets/GPU.checked_before_migration.cu",
+      "sha256": "c47c471bd72bf4a232958b02cc75f7afd478cc68feef376b52d10042486955fd",
+      "original_sha256": "c4655429b3535c93d47361b6f8e61f256604adabce8f2e14706291347c12f0b9",
+      "reason": "Use the same existing C finite pitched-grid GPU readback/finite-positive-field oracle, added to the CUDA source before migration uniformly; original kernels and iteration sequence unchanged."
+    }
+  ],
+  "evaluation_reuse": {
+    "run_id": "reuse008-abonly-20261026T175959-7a7bea",
+    "reason": "DCC15 crashed while parsing unchanged YAML iterator templates with auto-selected GCC12 standard-library headers. The isolated include-only probe reproduced this without any migration code. Selecting compatible existing GCC11 headers passes that probe. Only compiler header selection changes; all generated A/B candidate files, model responses and original provider tokens are reused unchanged."
+  },
+  "adaptations": [
+    "Build both upstream CPU/GPU programs and the genuine vendored YAML dependency.",
+    "Same16x16 initial condition,Tmax1e-5,finite-positive GPU readback as existing C.",
+    "Only the output directory is changed to this isolated test workspace. No algorithm or kernel replacements."
+  ]
+}

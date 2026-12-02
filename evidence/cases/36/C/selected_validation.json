@@ -1,0 +1,22 @@
+{
+  "BUILD": "PASS",
+  "LINK": "PASS",
+  "GPU_SMOKE": "PASS",
+  "job_id": "22505654",
+  "hip_version": "HIP version: 5.2.23066-47359852",
+  "checks": {
+    "histories_requested": 100000,
+    "voxels": 64,
+    "finite_output_numbers": 1024,
+    "image_files": [
+      "smoke_image.dat.raw",
+      "smoke_image.dat"
+    ]
+  },
+  "command": [
+    "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/063_DIDSR_MCGPU/build_01/MCGPU/MC-GPU_v1.3.x",
+    "smoke.in"
+  ],
+  "gpu_arch": "gfx000\ngfx906\ngfx926",
+  "exit_code": 0
+}

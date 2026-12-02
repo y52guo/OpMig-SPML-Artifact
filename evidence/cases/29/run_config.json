@@ -1,0 +1,425 @@
+{
+  "run_id": "reuse012-ab-eval-gnu-host-20261026T192703-ad3cf3",
+  "created_at": "2026-10-26T11:27:04+00:00",
+  "conditions": [
+    "hipify",
+    "direct"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "reuse012_cuda_fluids",
+    "zip_sha256": "abc5fca073f3d0d880df48a3e4143001c13a3b186f9309bf317a6619fa563053",
+    "manifest_sha256": "4b520057d542c35550387cf711642c1472baea14abdf756fe1ac03f9a0e81fdd",
+    "inventory_sha256": "ffcd75a1a5ebeb02fc7d74f1b5f34b41443d2e159fe5d85347ecc78de04fd100",
+    "file_count": 15,
+    "cuda_files": [
+      "src/fluid.cu",
+      "src/main.cpp"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "imgui_lib",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            ".boundx_paper/harness/vendor/imgui/imgui.cpp",
+            ".boundx_paper/harness/vendor/imgui/imgui_draw.cpp",
+            ".boundx_paper/harness/vendor/imgui/imgui_tables.cpp",
+            ".boundx_paper/harness/vendor/imgui/imgui_widgets.cpp",
+            ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_glfw.cpp",
+            ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_opengl3.cpp"
+          ],
+          "executable": "build/libimgui_lib.a",
+          "cuda_argv": [
+            "nvcc",
+            "--lib",
+            "-std=c++17",
+            "-O2",
+            "-Xcompiler",
+            "-fPIC",
+            "-I[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/include",
+            "-I.boundx_paper/harness/vendor/imgui",
+            "-I.boundx_paper/harness/vendor/imgui/backends",
+            "-Isrc",
+            ".boundx_paper/harness/vendor/imgui/imgui.cpp",
+            ".boundx_paper/harness/vendor/imgui/imgui_draw.cpp",
+            ".boundx_paper/harness/vendor/imgui/imgui_tables.cpp",
+            ".boundx_paper/harness/vendor/imgui/imgui_widgets.cpp",
+            ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_glfw.cpp",
+            ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_opengl3.cpp",
+            "-o",
+            "build/libimgui_lib.a"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "--emit-static-lib",
+            "-x",
+            "c++",
+            "-std=c++17",
+            "-O2",
+            "-fPIC",
+            "-I[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/include",
+            "-I.boundx_paper/harness/vendor/imgui",
+            "-I.boundx_paper/harness/vendor/imgui/backends",
+            "-Isrc",
+            ".boundx_paper/harness/vendor/imgui/imgui.cpp",
+            ".boundx_paper/harness/vendor/imgui/imgui_draw.cpp",
+            ".boundx_paper/harness/vendor/imgui/imgui_tables.cpp",
+            ".boundx_paper/harness/vendor/imgui/imgui_widgets.cpp",
+            ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_glfw.cpp",
+            ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_opengl3.cpp",
+            "-o",
+            "build/libimgui_lib.a"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Original ImGui static library target, all six original vendor C++ sources"
+          ],
+          "staged": {}
+        },
+        {
+          "name": "fluid",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/main.cpp",
+            "src/fluid.cu"
+          ],
+          "executable": "build/fluid",
+          "cuda_argv": [
+            "nvcc",
+            "-arch=sm_80",
+            "-std=c++17",
+            "-O2",
+            "-include",
+            "cstddef",
+            "-I[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/include",
+            "-I.boundx_paper/harness/vendor/imgui",
+            "-I.boundx_paper/harness/vendor/imgui/backends",
+            "-Isrc",
+            "src/main.cpp",
+            "src/fluid.cu",
+            "build/libimgui_lib.a",
+            "-L[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/lib/x86_64-linux-gnu",
+            "-lglfw",
+            "-lGLEW",
+            "-lGL",
+            "-ldl",
+            "-lpthread",
+            "-Xlinker",
+            "-rpath=[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/lib/x86_64-linux-gnu",
+            "-o",
+            "build/fluid"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-D__HIP_PLATFORM_AMD__",
+            "--gpu-max-threads-per-block=1024",
+            "-nostdinc++",
+            "-isystem",
+            "/usr/include/c++/11",
+            "-isystem",
+            "/usr/include/x86_64-linux-gnu/c++/11",
+            "-isystem",
+            "/usr/include/c++/11/backward",
+            "-std=c++17",
+            "-O2",
+            "-include",
+            "cstddef",
+            "-I[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/include",
+            "-I.boundx_paper/harness/vendor/imgui",
+            "-I.boundx_paper/harness/vendor/imgui/backends",
+            "-Isrc",
+            "-x",
+            "none",
+            "build/paper_main_host.o",
+            "-x",
+            "hip",
+            "src/fluid.cu",
+            "-x",
+            "none",
+            "build/libimgui_lib.a",
+            "-L[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/lib/x86_64-linux-gnu",
+            "-lglfw",
+            "-lGLEW",
+            "-lGL",
+            "-ldl",
+            "-lpthread",
+            "-Wl,-rpath,[RESEARCH_HOME]/boundx-paper-ab-deps26/graphics/usr/lib/x86_64-linux-gnu",
+            "-o",
+            "build/fluid"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: Original complete GUI plus GPU fluid simulation executable; finite GPU smoke selected at runtime before GUI initialization"
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [],
+      "sha256": "738468317955bc14703f5877436b45fc09225659aaa62eae7e0264d667d5f5cc"
+    },
+    "tests": [
+      {
+        "name": "finite_GPU_dye_readback",
+        "target": "fluid",
+        "arguments": [
+          "--h419-smoke"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "e12b2cfc3a255d92af61ad885c831218efb3297e4dec2d02ac660bc144148e61",
+    "paper_files": [
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/imstb_rectpack.h",
+        "sha256": "2efa3d5f7d003c19743b15155dad9f46d9f9fc783a18893d703b431d3c990972"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/imgui_tables.cpp",
+        "sha256": "505f4924db8bb8ba0d12d1d82f4e2341c86d1408ceed94270eeb9739cc08cd66"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/imgui.cpp",
+        "sha256": "85164b3d825ceda43ad402305efd900998c897758c43523fcbad23b803d8e1c1"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/imgui_internal.h",
+        "sha256": "e41168846f5ccb3d8b29720a07d056a5c6cc9dbaba12f7762747d47cb81a6077"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/imconfig.h",
+        "sha256": "a253e82c1960f8aa7594a51a8ac606a6235738c923f12d67a7742e88bf07ed63"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/.gitignore",
+        "sha256": "010cafd3618dfcab911a66ec5a99c6571cca9db5115b1d4cc6555b9d9ac7c358"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/imstb_textedit.h",
+        "sha256": "99d5970b305c9865e7a1fcdeed0ee71cc3701bbc66bec45cf8b0c460e16d9cdd"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/imgui_widgets.cpp",
+        "sha256": "a02d157864656a515eb47556e85fd89f9a43561574c04e1603f073984affc894"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/.editorconfig",
+        "sha256": "6da5b9a182522f84c23fa2c7af67f9cba7dfc31e2d16255733a090f360df5a26"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/imgui.h",
+        "sha256": "506b9f9e8069f6b3ed066661a9929448cfb26557caa64e0a5c1ff79f53624239"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/LICENSE.txt",
+        "sha256": "0ebf8feb061536bdebd7c6a365b64808ae3479048b1c44113e19037680c5f2be"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/imstb_truetype.h",
+        "sha256": "87f08919ae8e7223451d0e9d06b62829075d3e920c9e6ad436db9d7e7427ffce"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/.gitattributes",
+        "sha256": "14e7aafb0cfe8cc44ee59c6b0aa8ce72f8735b478b0adc2f45f14db77d78d3c0"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/imgui_draw.cpp",
+        "sha256": "5cafb7a4996fa07b76accfd68eb27e54fb1606bedb4e1102fc8cb0c8239118d5"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/imgui_demo.cpp",
+        "sha256": "d94c385682922f52fa9da82ad0f1afacb997c156ebe58820aa944b2fbf2154d9"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_dx11.h",
+        "sha256": "f9d3d41f7db6d9e8f380fdd05b62c6ddaec6c5813ffa879e541816f49a50c1b8"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_android.h",
+        "sha256": "75764e2566567ec53d54794aea0bb5c7416dbb7476ea7046030bb6401504d1f2"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_sdl3.h",
+        "sha256": "81e15fe1d518cf7d71625d85ca0f7c4b8464a51934a2d64865afa621717c76a9"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_sdl3.cpp",
+        "sha256": "9d14abc0078dba9e69cfcfd28cfa3a58b8111fe183de7aa1bdf7bd4bbeb2face"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_metal.h",
+        "sha256": "78f7e5bf6afa9ffb8c5c53ae249f085ec5c1847cd2c748469e62a9227eafa331"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_glfw.h",
+        "sha256": "8d2de69476f844b01a9a64eb188fdd1cf1f93b7499e16d7afcadacab72f40bf1"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_wgpu.cpp",
+        "sha256": "1b3e4d52929737277167e388fadd933126056c859774c3fe1e13bf0e749c220f"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_osx.h",
+        "sha256": "a72667e27c5f54380e2c9d64414b64f562a36c1b44c06890e85179adbecd4664"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_glfw.cpp",
+        "sha256": "19da5b5411ea4e4452397a5a3ef14d6095feecb416f56c1e80083348a4b9a146"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_win32.cpp",
+        "sha256": "f4ff94102a53e2a0fc2e3188ddbaf50aba69b0cacf781ef8c2183b0c801d0533"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_wgpu.h",
+        "sha256": "46e53b01c7ec2f5e4abd54a1f14257c6c8691968b1a084e52a453e8f17b8b0dc"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_metal.mm",
+        "sha256": "bfbcd4250364cd0ed54ab97e40c7580a8903fc38e146538bc908290b6db2ca97"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_dx11.cpp",
+        "sha256": "90ac17849898848cf85e28d9a408160c1e7d7abfc201d052c494ca3937c84a89"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_osx.mm",
+        "sha256": "63ef9152c4752abb51f8baf02ab26ee93e07622ebc1f431c0ecaee1805fa1f2b"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_dx9.cpp",
+        "sha256": "c5d2b39270ad53ecd63727a3af42f0e724ce0562e276058074f1bedd23014b8a"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_sdlrenderer3.cpp",
+        "sha256": "0803d442db5574b1575ea2d94b297dbf6141c912d4b637076c6a6aa38c94de81"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_glut.h",
+        "sha256": "d721ab685c0de77597a24d73c00ceefe439e21e1cb3ee38324026f5a2f0509f9"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_sdlrenderer2.h",
+        "sha256": "4091c4d3ccc06c6866656ac61c7f37d8a0e0a257fe7963122dad8d9a46f9fb51"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_vulkan.cpp",
+        "sha256": "526d4bb10685fd88a044b22d05941d60ea1779874fa088f703bc893a73948bbe"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_glut.cpp",
+        "sha256": "d4881d82aeb6958a7bcced031ddd968018c1a2786acceb6fa143e5e4ec02f057"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_sdlrenderer2.cpp",
+        "sha256": "8d62d4912f23ac099dafdda35e79e89e12a3c00da1270fffe574420e26d175e7"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_dx10.cpp",
+        "sha256": "6d834e95c2ffd739ab8cda891dbda7ad57dcb65bf9ecdb49c1b71c5095a9d4ec"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_dx9.h",
+        "sha256": "b494bd91c3aec6d7972f29c16abe992c2008e15c168b48cba0bcbced882c7260"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_opengl2.cpp",
+        "sha256": "dc75ec59b69d3f63e6322e4547a64641f4ab7f88ce48275a0f5e4a8c9e958685"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_allegro5.cpp",
+        "sha256": "75734925d794764f9a04e5594658bb724abf7e8da6270b902f0f423d3173a4fc"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_vulkan.h",
+        "sha256": "c53b602cf69da520eebec5047e03190d66ffc4abcd491326a61fd5897205b1ae"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_dx12.h",
+        "sha256": "c02485b45e081fcf5e54e2d6f05bb772ecfcb3a419e3284c55e8a2c328a9308d"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_dx10.h",
+        "sha256": "772eb8c229058a00f986252c54bd4e798adf213b93a03683d09a9daabefd61ae"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_sdl2.cpp",
+        "sha256": "3d9c29a438468ee17bb1cda508e0d62e9a41d4c761e99e95295d562c29f05014"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_opengl2.h",
+        "sha256": "4526a01543e8d3cc618dd20ae15ac46dc6898e42f419b8fab32b038e5405f540"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_android.cpp",
+        "sha256": "a94f5244764e76946fbece4a01f00db560bae620176d1e699de7a81e38e98f24"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_sdl2.h",
+        "sha256": "d1112a7f62a7b27a297689175100e21dc5203ee0fa5919059faf80b2a9f6e208"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_opengl3_loader.h",
+        "sha256": "b4db6823cd8e3c998266adb1304ea4f1fb4ee526490879ded4e4752ba516079f"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_dx12.cpp",
+        "sha256": "d624979f7f132a4e5bfe647360e8ec7af9a276814e3edbee2d6ddd1c1274b2c5"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_opengl3.cpp",
+        "sha256": "166b4526fb5e133d5ef75894d5e8a8e3b010bb0b0ce6a4330e649c45928219ee"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_allegro5.h",
+        "sha256": "8f826681e5343b1e2addef34c3bea92770ff196b1b58816aecf66a2c6c9bc65a"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_win32.h",
+        "sha256": "02e1762148172d480cfdef1dab08ee7255ffade2a445379fdd005a301bf28214"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_opengl3.h",
+        "sha256": "b296402bdcc77324008254a5cb883d2882d57c0eef3e490d4bed5e87c05465da"
+      },
+      {
+        "path": ".boundx_paper/harness/vendor/imgui/backends/imgui_impl_sdlrenderer3.h",
+        "sha256": "4651cbd29be1f5a290d609371e3ba5582e82d5fc5e92354571e41652dae45d65"
+      }
+    ]
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

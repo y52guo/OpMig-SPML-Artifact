@@ -1,0 +1,33 @@
+{
+  "GPU_SMOKE": "PASS",
+  "tests": [
+    {
+      "cmd": [
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/022_gregora_Wave-Equation/work_b60/Wave-Equation/main.out",
+        "--h419-smoke"
+      ],
+      "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/022_gregora_Wave-Equation/work_b60/Wave-Equation",
+      "exit_code": 0,
+      "seconds": 0.07,
+      "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/022_gregora_Wave-Equation/validation_b60_r2/main.out_smoke.log",
+      "values": [
+        0.9995498657,
+        9.999498434e-05
+      ]
+    },
+    {
+      "cmd": [
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/022_gregora_Wave-Equation/work_b60/Wave-Equation/mainCUDA.out",
+        "--h419-smoke"
+      ],
+      "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/022_gregora_Wave-Equation/work_b60/Wave-Equation",
+      "exit_code": 0,
+      "seconds": 0.27,
+      "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/022_gregora_Wave-Equation/validation_b60_r2/mainCUDA.out_smoke.log",
+      "values": [
+        0.9995498657,
+        9.999498434e-05
+      ]
+    }
+  ]
+}

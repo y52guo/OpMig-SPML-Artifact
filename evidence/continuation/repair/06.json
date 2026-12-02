@@ -1,0 +1,40 @@
+{
+  "stage": "controlled first mandatory build attempts and historical terminal result",
+  "archive_id": 6,
+  "mandatory_targets": [
+    "pCUDA",
+    "df",
+    "break"
+  ],
+  "first_attempts": {
+    "pCUDA": [
+      {
+        "target": "pCUDA",
+        "attempt": 1,
+        "ok": true,
+        "returncode": 0,
+        "mandatory": true
+      }
+    ],
+    "df": [
+      {
+        "target": "df",
+        "attempt": 1,
+        "ok": true,
+        "returncode": 0,
+        "mandatory": true
+      }
+    ],
+    "break": [
+      {
+        "target": "break",
+        "attempt": 1,
+        "ok": true,
+        "returncode": 0,
+        "mandatory": true
+      }
+    ]
+  },
+  "optional_first_attempts_failed": [],
+  "historical_terminal_build": "PASS"
+}

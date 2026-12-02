@@ -1,0 +1,32 @@
+{
+  "stage": "controlled first mandatory build attempts and historical terminal result",
+  "archive_id": 8,
+  "mandatory_targets": [
+    "barneshut_cuda",
+    "exhaustive_cuda"
+  ],
+  "first_attempts": {
+    "barneshut_cuda": [
+      {
+        "target": "barneshut_cuda",
+        "attempt": 1,
+        "ok": false,
+        "returncode": 1,
+        "mandatory": true
+      }
+    ],
+    "exhaustive_cuda": [
+      {
+        "target": "exhaustive_cuda",
+        "attempt": 1,
+        "ok": true,
+        "returncode": 0,
+        "mandatory": true
+      }
+    ]
+  },
+  "optional_first_attempts_failed": [
+    "get_devices"
+  ],
+  "historical_terminal_build": "PASS"
+}

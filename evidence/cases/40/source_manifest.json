@@ -1,0 +1,64 @@
+{
+  "github_url": "https://github.com/vlvovch/lennard-jones-cuda",
+  "commit": "1a418547ca99c18d40460ade91f5042e3c69c347",
+  "repo_id": "reuse038_lennard_jones_cuda",
+  "zip": "reuse038_original_plus_NVIDIA_v125_20261026T203101.zip",
+  "zip_sha256": "5f5702a4b35c1a86d869c0aee435f8ea3f0c47b5a86035f6207f9f7a2ad31701",
+  "tests": [
+    {
+      "name": "finite_original_GPU_MD",
+      "target": "original_LennardJones_project",
+      "arguments": [],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "BOUNDX_LJ_GPU_PASS"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/h419_smoke.in",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse038_harness_20261026T203424/assets/h419_smoke.in",
+      "sha256": "baf8894194e30b5d540c2a3c30f098db6834b15312efe3f113019b96c26277fa"
+    },
+    {
+      "path": ".boundx_paper/harness/paper_deps/qt_moc/moc_glwidget.cpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse038_harness_20261026T203424/assets/paper_deps_qt_moc_moc_glwidget.cpp",
+      "sha256": "6d53a56a600d6fadbdd00ea0f60921b513e065b2618da3f63dc37380fc2f069a"
+    },
+    {
+      "path": ".boundx_paper/harness/paper_deps/qt_moc/moc_mainwindow.cpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse038_harness_20261026T203424/assets/paper_deps_qt_moc_moc_mainwindow.cpp",
+      "sha256": "d0ef5f54b6bbc72f91f3589f1202a2b36c701a9b0167cb0ecc5958c23b3e08f4"
+    },
+    {
+      "path": ".boundx_paper/harness/paper_deps/qt_moc/moc_qcustomplot.cpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse038_harness_20261026T203424/assets/paper_deps_qt_moc_moc_qcustomplot.cpp",
+      "sha256": "a4ad609fda476cbc5b69ebe6539839f1475e750a8b56d8b5794878b3daecb9b4"
+    },
+    {
+      "path": ".boundx_paper/harness/lj_smoke.py",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse038_harness_20261026T203424/assets/.boundx_paper_harness_lj_smoke.py",
+      "sha256": "2b65d6dcc831e8b857a19c90d663350f3b849c1538604c4cbd3cab0e2a9b98e0"
+    },
+    {
+      "path": ".boundx_paper/harness/lj_launcher.cpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse038_harness_20261026T203424/assets/.boundx_paper_harness_lj_launcher.cpp",
+      "sha256": "56bb45650c3acfaae539fb5e5138bfa724443485342c52942c8a74543888da30"
+    }
+  ],
+  "source_adaptations": [
+    {
+      "path": "src/tasks/run-fluctuations/run-fluctuations.cpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse038_20261026T203101/assets/run-fluctuations.cpp",
+      "sha256": "588eb1e471c562efde3496bfc0982186e7e7d324971093ab8fb82b1dddb84cd0",
+      "original_sha256": "ca02c087a181fccc44b1e9a3b5ae35a601e2274adcb38ba2d642b6f3239f1af4",
+      "reason": "Same existing C finite400-particle canonical GPU experiment, require GPU selection, actual integration steps, synchronization and finite U/T/P with positive T. No MDSystem kernels or numerical algorithm edits."
+    }
+  ],
+  "adaptations": [
+    "Two genuine NVIDIA CUDA Samples v12.5 helper headers included; original frozen ZIP unchanged.",
+    "GNU host C++ compilation separated from HIP GPU compilation; all original targets required.",
+    "Common existing C finite400-particle GPU smoke input/oracle; no CPU fallback or manual generated HIP repair.",
+    "Qt GUI compiled and linked; visual rendering outside finite GPU smoke coverage."
+  ]
+}

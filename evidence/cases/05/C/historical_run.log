@@ -1,0 +1,35 @@
+===== nbody-orig_1024 (nbody-orig) =====
+cmd: ./cuda/nbody-orig 1024
+ran: True exit: 0 elapsed_ms: 211
+----- stdout -----
+1024, 5.744
+
+----- stderr -----
+
+
+===== nbody-soa_1024 (nbody-soa) =====
+cmd: ./cuda/nbody-soa 1024
+ran: True exit: 0 elapsed_ms: 229
+----- stdout -----
+1024, 6.346
+
+----- stderr -----
+
+
+===== nbody-block_1024 (nbody-block) =====
+cmd: ./cuda/nbody-block 1024
+ran: True exit: 0 elapsed_ms: 207
+----- stdout -----
+1024, 7.629
+
+----- stderr -----
+
+
+===== nbody-unroll_1024 (nbody-unroll) =====
+cmd: ./cuda/nbody-unroll 1024
+ran: True exit: 0 elapsed_ms: 191
+----- stdout -----
+1024, 5.884
+
+----- stderr -----
+

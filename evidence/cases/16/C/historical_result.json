@@ -1,0 +1,117 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "pilot19-unbounded-01",
+  "sample_id": "19_SimpleGPUHashTable",
+  "repo_id": "19_SimpleGPUHashTable",
+  "condition": "rag-repair",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "9cdb4857b090ce46b858886cd0c0e468e2f7f6afc2d085cbbb0f39f179a36687",
+  "manifest_sha256": "fbc5f670788d0177c0416d011d7db360941c3e5977e20028cd22bbc85b00ea61",
+  "inventory_sha256": "4fb56b95ed1568558198e468c191adfc81447a8380d93cd55241fb6f8fb5c1db",
+  "plan_sha256": "da3abc6b9b435d90e812e13ecff42eb0dad2d23f73ade79b189a442b206d70c4",
+  "tests_sha256": "ba0ea58d417469c6a99eaf4aac86667a1f94b69f20208c4d1c970a35437f9c39",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": "deepseek-v4-pro-0813",
+  "temperature": 0.1,
+  "max_tokens": 65536,
+  "prompt_template_sha256": "e137f1eb0f7fb72cfece3ee8be6aa02ffdad00f9e169b0da863cd77a8d05cd87",
+  "hipify_methods": [],
+  "cuda_files": [
+    "src/linearprobing.cu"
+  ],
+  "targets": [
+    {
+      "target": "test",
+      "mandatory": true,
+      "ok": true,
+      "attempt": 1,
+      "error_class": null,
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot19-unbounded-01.19_SimpleGPUHashTable.rag-repair.test.b1-03d093b16140",
+      "command": "hipcc -x hip -I src -o build/test .boundx_paper/harness/19_hashtable.cpp src/test.cpp src/linearprobing.cu",
+      "returncode": 0,
+      "elapsed_ms": 7695,
+      "at": "2026-10-21T22:42:17+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "src/main.cpp",
+        "src/test.cpp",
+        "src/linearprobing.cu",
+        ".boundx_paper/harness/19_hashtable.cpp"
+      ],
+      "executable": "build/test",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-I",
+        "src",
+        "-o",
+        "build/test",
+        ".boundx_paper/harness/19_hashtable.cpp",
+        "src/test.cpp",
+        "src/linearprobing.cu"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_PASS",
+  "mandatory_targets": [
+    "test"
+  ],
+  "tests": [
+    {
+      "name": "finite_gpu_hashtable",
+      "target": "test",
+      "mandatory_target": true,
+      "arguments": [
+        ".boundx_paper/out/finite_gpu_hashtable.out"
+      ],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "SMOKE_PASS",
+      "evidence": "exit_code_and_output_file",
+      "detail": "exit code 0; output file .boundx_paper/out/finite_gpu_hashtable.out has 2730 rows (42264 bytes); values were not compared",
+      "exit_code": 0,
+      "elapsed_ms": 199,
+      "run_limit_requested": null,
+      "run_limit_applied": null,
+      "output_files_checked": [
+        {
+          "path": ".boundx_paper/out/finite_gpu_hashtable.out",
+          "status": "OK",
+          "rows": 2730
+        }
+      ],
+      "output_file": ".boundx_paper/out/finite_gpu_hashtable.out",
+      "output_sha256": "eed8c8bec4143fab99489b74830ff2969a7a57853fb5cb9440d8d8a21e0c47ee",
+      "output_bytes": 42264,
+      "output_rows": 2730
+    }
+  ],
+  "functional_verdict": "SMOKE_PASS",
+  "repair_enabled": true,
+  "max_repair_rounds": 3,
+  "repair_trigger": "hip_compile_failure",
+  "repair_rounds": 0,
+  "repair_stop_reason": "COMPILED",
+  "post_compile_repair_rounds": 0,
+  "failure_stage": null,
+  "failure_class": null,
+  "failure_detail": null,
+  "started_at": "2026-10-21T22:40:49+00:00",
+  "finished_at": "2026-10-21T22:42:26+00:00",
+  "duration_seconds": 96.801,
+  "candidate_zip_sha256": "2391456d3085a00a90b2f93fe5db7a29111cfead45a728784a2825a301037aa0",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 1,
+  "optional_targets_built": 0
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "target": "lbvh",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "MISSING_HEADER",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench29-throughput-v1-20261023T170227-e36ea7.29_lbvh.rag-repair.lbvh.b1-7acb9d2928fd",
+    "command": "hipcc -include thrust/unique.h -x hip -std=c++14 -O2 -o build/lbvh main.cu",
+    "returncode": 1,
+    "elapsed_ms": 3144,
+    "at": "2026-10-23T09:21:09+00:00"
+  },
+  {
+    "target": "lbvh",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 2,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "bench29-throughput-v1-20261023T170227-e36ea7.29_lbvh.rag-repair.lbvh.b2-21670420cb44",
+    "command": "hipcc -include thrust/unique.h -x hip -std=c++14 -O2 -o build/lbvh main.cu",
+    "returncode": 0,
+    "elapsed_ms": 42748,
+    "at": "2026-10-23T09:22:44+00:00"
+  }
+]

@@ -1,0 +1,269 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/SMFFT/SMFFT_CooleyTukey_C2C
+command=["make", "-j1", "-B", "HIPCC=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/hipcc-h419", "HIP_TOOLCHAIN_ROOT=/public/software/compiler/dtk/dtk-25.04.3"]
+rm -f *.o *.~ FFT.exe
+g++ -c FFT.c -O3 -Wall -Wextra 
+FFT.c:7:10: fatal error: hip/hip_runtime.h: No such file or directory
+    7 | [source excerpt withheld]
+      |          ^~~~~~~~~~~~~~~~~~~
+compilation terminated.
+make: *** [Makefile:25: FFT.o] Error 1
+[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/hipcc-h419 -x hip -c FFT-GPU-32bit.cu -O3 -Wall -Wextra -ffast-math -g --rocm-path=/public/software/compiler/dtk/dtk-25.04.3 --offload-arch=gfx906
+dcc: warning: -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/usr/lib64: 'linker' input unused [-Wunused-command-line-argument]
+dcc: warning: -Wl,-rpath-link,/lib64: 'linker' input unused [-Wunused-command-line-argument]
+In file included from In file included from FFT-GPU-32bit.cuFFT-GPU-32bit.cu::66:
+:
+./timer.h./timer.h::1313::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventCreate(&start);    hipEventCreate(&start);
+
+    ^~~~~~~~~~~~~~ ~~~~~~    ^~~~~~~~~~~~~~ ~~~~~~
+
+./timer.h./timer.h::1414::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventCreate(&stop);
+    hipEventCreate(&stop);    ^~~~~~~~~~~~~~ ~~~~~
+
+    ^~~~~~~~~~~~~~ ~~~~~
+./timer.h./timer.h::1919::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventDestroy(start);    hipEventDestroy(start);
+
+    ^~~~~~~~~~~~~~~ ~~~~~    ^~~~~~~~~~~~~~~ ~~~~~
+
+./timer.h./timer.h::2020::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventDestroy(stop);    hipEventDestroy(stop);
+
+    ^~~~~~~~~~~~~~~ ~~~~    ^~~~~~~~~~~~~~~ ~~~~
+
+./timer.h./timer.h::2525::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventRecord(start, 0);    hipEventRecord(start, 0);
+
+    ^~~~~~~~~~~~~~ ~~~~~~~~    ^~~~~~~~~~~~~~ ~~~~~~~~
+
+./timer.h:26./timer.h::326:: 3warning: :void function is missing a return statement [-Wreturn-type] 
+warning:   }void function is missing a return statement [-Wreturn-type]
+
+  ^  }
+
+  ^
+./timer.h:30./timer.h::530:: 5warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result] 
+warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]    hipEventRecord(stop, 0);
+
+    ^~~~~~~~~~~~~~ ~~~~~~~    hipEventRecord(stop, 0);
+
+    ^~~~~~~~~~~~~~ ~~~~~~~
+./timer.h:./timer.h31::313::3 :warning:  void function is missing a return statement [-Wreturn-type]warning: 
+void function is missing a return statement [-Wreturn-type]  }
+
+  }  ^
+
+  ^
+./timer.h./timer.h::3636::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventSynchronize(stop);    hipEventSynchronize(stop);
+
+    ^~~~~~~~~~~~~~~~~~~ ~~~~    ^~~~~~~~~~~~~~~~~~~ ~~~~
+
+./timer.h./timer.h::3737::55::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+    hipEventElapsedTime(&elapsed, start, stop);
+    hipEventElapsedTime(&elapsed, start, stop);    ^~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~
+
+    ^~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit.cu:30:9:FFT-GPU-32bit.cu :warning: 30'checkCudaErrors' macro redefined [-Wmacro-redefined]:
+9: #define checkCudaErrors(expr) boundx_hip_check((expr), #expr, __FILE__, __LINE__)warning: 
+'checkCudaErrors' macro redefined [-Wmacro-redefined]        ^
+
+#define checkCudaErrors(expr) boundx_hip_check((expr), #expr, __FILE__, __LINE__)./utils_cuda.h
+:        ^11
+:9./utils_cuda.h:: 11note: :previous definition is here9
+: #define checkCudaErrors(val) check( (val), #val, __FILE__, __LINE__)note: 
+previous definition is here        ^
+
+#define checkCudaErrors(val) check( (val), #val, __FILE__, __LINE__)
+        ^
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::8686::22::  error: error: use of undeclared identifier '__syncwarp'; did you mean '__sync_swap'?use of undeclared identifier '__syncwarp'; did you mean '__sync_swap'?
+
+        __syncwarp();        __syncwarp();
+
+        ^~~~~~~~~~        ^~~~~~~~~~
+
+        __sync_swap        __sync_swap
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::8686::22::  note: note: '__sync_swap' declared here'__sync_swap' declared here
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::8686::1313::  error: error: too few arguments to function call, expected at least 1, have 0too few arguments to function call, expected at least 1, have 0
+
+        __syncwarp();        __syncwarp();
+
+        ~~~~~~~~~~ ^        ~~~~~~~~~~ ^
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::104104::22::  error: error: use of undeclared identifier '__syncwarp'; did you mean '__sync_swap'?use of undeclared identifier '__syncwarp'; did you mean '__sync_swap'?
+
+        __syncwarp();        __syncwarp();
+
+        ^~~~~~~~~~        ^~~~~~~~~~
+
+        __sync_swap        __sync_swap
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::8686::22::  note: note: '__sync_swap' declared here'__sync_swap' declared here
+
+        __syncwarp();        __syncwarp();
+
+        ^        ^
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::104104::1313::  error: error: too few arguments to function call, expected at least 1, have 0too few arguments to function call, expected at least 1, have 0
+
+        __syncwarp();        __syncwarp();
+
+        ~~~~~~~~~~ ^        ~~~~~~~~~~ ^
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::122122::22::  error: error: use of undeclared identifier '__syncwarp'; did you mean '__sync_swap'?use of undeclared identifier '__syncwarp'; did you mean '__sync_swap'?
+
+        __syncwarp();
+        __syncwarp();        ^~~~~~~~~~
+
+        ^~~~~~~~~~        __sync_swap
+
+        __sync_swapFFT-GPU-32bit.cu
+:FFT-GPU-32bit.cu86::862::2 :note:  '__sync_swap' declared herenote: 
+'__sync_swap' declared here        __syncwarp();
+
+        __syncwarp();        ^
+
+        ^
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::122122::1313::  error: error: too few arguments to function call, expected at least 1, have 0too few arguments to function call, expected at least 1, have 0
+
+        __syncwarp();        __syncwarp();
+
+        ~~~~~~~~~~ ^        ~~~~~~~~~~ ^
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::140140::22::  error: error: use of undeclared identifier '__syncwarp'; did you mean '__sync_swap'?use of undeclared identifier '__syncwarp'; did you mean '__sync_swap'?
+
+        __syncwarp();        __syncwarp();
+
+        ^~~~~~~~~~        ^~~~~~~~~~
+
+        __sync_swap        __sync_swap
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::8686::22::  note: note: '__sync_swap' declared here'__sync_swap' declared here
+
+        __syncwarp();        __syncwarp();
+
+        ^        ^
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::140140::1313::  error: error: too few arguments to function call, expected at least 1, have 0too few arguments to function call, expected at least 1, have 0
+
+        __syncwarp();        __syncwarp();
+
+        ~~~~~~~~~~ ^        ~~~~~~~~~~ ^
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::148148::4747::  warning: warning: unused parameter 's_input' [-Wunused-parameter]unused parameter 's_input' [-Wunused-parameter]
+
+__device__ __inline__ void reorder_32(float2 *s_input, float2 *A_DFT_value, float2 *B_DFT_value, float2 *C_DFT_value, float2 *D_DFT_value){__device__ __inline__ void reorder_32(float2 *s_input, float2 *A_DFT_value, float2 *B_DFT_value, float2 *C_DFT_value, float2 *D_DFT_value){
+
+                                              ^                                              ^
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::187187::22::  error: error: use of undeclared identifier '__syncwarp'; did you mean '__sync_swap'?use of undeclared identifier '__syncwarp'; did you mean '__sync_swap'?
+
+        __syncwarp();        __syncwarp();
+
+        ^~~~~~~~~~        ^~~~~~~~~~
+
+        __sync_swap        __sync_swap
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::8686::22::  note: note: '__sync_swap' declared here'__sync_swap' declared here
+
+        __syncwarp();        __syncwarp();
+
+        ^        ^
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::187187::1313::  error: error: too few arguments to function call, expected at least 1, have 0too few arguments to function call, expected at least 1, have 0
+
+        __syncwarp();        __syncwarp();
+
+        ~~~~~~~~~~ ^        ~~~~~~~~~~ ^
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::195195::22::  error: error: use of undeclared identifier '__syncwarp'; did you mean '__sync_swap'?use of undeclared identifier '__syncwarp'; did you mean '__sync_swap'?
+
+        __syncwarp();        __syncwarp();
+
+        ^~~~~~~~~~        ^~~~~~~~~~
+
+        __sync_swap        __sync_swap
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::8686::22::  note: note: '__sync_swap' declared here'__sync_swap' declared here
+
+        __syncwarp();        __syncwarp();
+
+        ^        ^
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::195195::1313::  error: error: too few arguments to function call, expected at least 1, have 0too few arguments to function call, expected at least 1, have 0
+
+        __syncwarp();        __syncwarp();
+
+        ~~~~~~~~~~ ^        ~~~~~~~~~~ ^
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::202202::22::  error: error: use of undeclared identifier '__syncwarp'; did you mean '__sync_swap'?use of undeclared identifier '__syncwarp'; did you mean '__sync_swap'?
+
+        __syncwarp();        __syncwarp();
+
+        ^~~~~~~~~~        ^~~~~~~~~~
+
+        __sync_swap        __sync_swap
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::8686::22::  note: note: '__sync_swap' declared here'__sync_swap' declared here
+
+        __syncwarp();        __syncwarp();
+
+        ^        ^
+
+FFT-GPU-32bit.cuFFT-GPU-32bit.cu::202202::1313::  error: error: too few arguments to function call, expected at least 1, have 0too few arguments to function call, expected at least 1, have 0
+
+        __syncwarp();        __syncwarp();
+
+        ~~~~~~~~~~ ^        ~~~~~~~~~~ ^
+
+FFT-GPU-32bit.cu:600:FFT-GPU-32bit.cu2::600 :warning: 2ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+ warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]        hipDeviceSetCacheConfig(hipFuncCachePreferShared);
+
+        ^~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~
+        hipDeviceSetCacheConfig(hipFuncCachePreferShared);
+        ^~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit.cu:FFT-GPU-32bit.cu601::6012::2 :warning:  ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSetSharedMemConfig(hipSharedMemBankSizeEightByte);
+        hipDeviceSetSharedMemConfig(hipSharedMemBankSizeEightByte);        ^~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+        ^~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit.cu:787:2: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]FFT-GPU-32bit.cu
+:787        hipMemGetInfo(&free_mem,&total_mem);:
+2        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~:
+ warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMemGetInfo(&free_mem,&total_mem);
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit.cu:833:2: FFT-GPU-32bit.cuwarning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]833
+:2        hipDeviceSynchronize();:
+         ^~~~~~~~~~~~~~~~~~~~warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipDeviceSynchronize();
+        ^~~~~~~~~~~~~~~~~~~~
+FFT-GPU-32bit.cu:779:93: warning: FFT-GPU-32bit.cuunused parameter 'nRuns' [-Wunused-parameter]:
+779:93int GPU_cuFFT(float2 *h_input, float2 *h_output, int FFT_size, int nFFTs, bool inverse, int nRuns, double *single_ex_time){:
+                                                                                             ^warning: 
+unused parameter 'nRuns' [-Wunused-parameter]
+int GPU_cuFFT(float2 *h_input, float2 *h_output, int FFT_size, int nFFTs, bool inverse, int nRuns, double *single_ex_time){
+                                                                                            ^
+FFT-GPU-32bit.cu:860:2: warning: FFT-GPU-32bit.cuignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+860:        hipMemGetInfo(&free_mem,&total_mem);2
+:        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~ 
+warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMemGetInfo(&free_mem,&total_mem);
+        ^~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~
+18 warnings and 14 errors generated when compiling for gfx906.
+18 warnings and 14 errors generated when compiling for gfx926.
+make: *** [Makefile:22: FFT-GPU-32bit.o] Error 1
+make: Target 'all' not remade because of errors.

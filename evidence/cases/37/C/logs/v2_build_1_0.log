@@ -1,0 +1,1203 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/068_simonschoelly_Poisson-Solver/work_b60
+command=["bash", "-x", "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/068_simonschoelly_Poisson-Solver/work_b60/boundx-build.sh"]
++ set -euo pipefail
++++ dirname -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/068_simonschoelly_Poisson-Solver/work_b60/boundx-build.sh
+++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/068_simonschoelly_Poisson-Solver/work_b60
+++ pwd
++ BOUNDX_ROOT=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/068_simonschoelly_Poisson-Solver/work_b60
++ HIPCC=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/068_simonschoelly_Poisson-Solver/work_b60/hipcc-h419
++ cd -- [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/068_simonschoelly_Poisson-Solver/work_b60/Poisson-Solver
++ mkdir -p -- bin
++ rm -f -- bin/test
++ [RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/068_simonschoelly_Poisson-Solver/work_b60/hipcc-h419 -x hip -o bin/test test.cu -lhipblas -lhipsparse --rocm-path=/public/software/compiler/dtk/dtk-25.04.3 --offload-arch=gfx906
+In file included from test.cu:12:
+./preconditioner.h:105:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_prime, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:110:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b_trans, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:212:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_prime, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from test.cu:12:
+./preconditioner.h./preconditioner.h::105217::1717::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+                hipMalloc((void **) &b_trans, m*m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                hipMalloc((void **) &c_prime, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:110:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b_trans, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:212:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_prime, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:217:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b_trans, m*m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:454:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &left_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:455:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &A_left_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:456:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &right_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:457:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &A_right_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:459:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_prime, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:454./preconditioner.h::17522:: 17warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result] 
+warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]                hipMalloc((void **) &left_spike, block_size*sizeof(FT));
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                hipMalloc((void **) &l1, (nLU-1)*sizeof(FT));
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:./preconditioner.h455::52317::17 :warning:  ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &A_left_spike, block_size*sizeof(FT));
+                hipMalloc((void **) &l2, (nLU-2)*sizeof(FT));                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:456:17:./preconditioner.h :warning: 527ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+17:                 hipMalloc((void **) &right_spike, block_size*sizeof(FT));warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+                hipMalloc((void **) &u0,  nLU*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:457:./preconditioner.h17::528 :warning: 17ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+ warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]                hipMalloc((void **) &A_right_spike, block_size*sizeof(FT));
+
+                hipMalloc((void **) &u1, (nLU-1)*sizeof(FT));                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:./preconditioner.h459::52917::17 :warning:  ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_prime, block_size*sizeof(FT));
+                hipMalloc((void **) &u2, (nLU-2)*sizeof(FT));                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:541:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b2, m*nLU *sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:542:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &Ux2, m*nLU * sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:543:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &x2, m*nLU * sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:545:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:522:17:./preconditioner.h :warning: 546ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+17:                 hipMalloc((void **) &l1, (nLU-1)*sizeof(FT));warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+                hipMalloc((void **) &c_trans, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:523:./preconditioner.h17::548 :warning: 17ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+ warning:                 hipMalloc((void **) &l2, (nLU-2)*sizeof(FT));ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                hipMalloc((void **) &y, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h./preconditioner.h::527550::1717::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+                hipMalloc((void **) &u0,  nLU*sizeof(FT));                hipMalloc((void **) &b_trans, m*m*sizeof(FT));
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+./preconditioner.h:528:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &u1, (nLU-1)*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:529:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &u2, (nLU-2)*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:541:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b2, m*nLU *sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:542:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &Ux2, m*nLU * sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:543:17./preconditioner.h:: 639warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]17
+:                 hipMalloc((void **) &x2, m*nLU * sizeof(FT));warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+                hipMalloc((void **) &dl, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:545./preconditioner.h::17640:: 17warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result] 
+warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]                hipMalloc((void **) &c, m*m*sizeof(FT));
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~                hipMalloc((void **) &d, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+./preconditioner.h:641:./preconditioner.h17::546 :warning: 17ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+ warning:                 hipMalloc((void **) &du, m*sizeof(FT));ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                hipMalloc((void **) &c_trans, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:548:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+./preconditioner.h                hipMalloc((void **) &y, m*m*sizeof(FT));:
+651                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~:
+17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+./preconditioner.h                hipMalloc((void **) &d_x_trans, m*m * sizeof(FT)); :
+550                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~:
+17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b_trans, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:639:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &dl, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from test.cu:./preconditioner.h13::
+640./solver.h::17141:: 9warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result] 
+warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]                hipMalloc((void **) &d, m*sizeof(FT));
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~        hipMalloc((void **) &Ax, n * sizeof(FT));
+
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:./solver.h641::14217::9 :warning:  ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &du, m*sizeof(FT));
+        hipMalloc((void **) &Ax2, n * sizeof(FT));                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:143:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &r, n * sizeof(FT));
+./preconditioner.h        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~:
+651:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+./solver.h                hipMalloc((void **) &d_x_trans, m*m * sizeof(FT)); :
+144                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~:
+9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &z, n * sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:145:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &p, n * sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:245:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &p, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:246:In file included from 9test.cu:: 13warning: :
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]./solver.h
+:141        hipMalloc((void **) &r, n*sizeof(FT));:
+9        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~:
+ warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &Ax, n * sizeof(FT));
+./solver.h        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~:
+247:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+./solver.h        hipMalloc((void **) &h, n*sizeof(FT));:
+142        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~:
+9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &Ax2, n * sizeof(FT));./solver.h
+:        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~248
+:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+./solver.h        hipMalloc((void **) &Ax, n*sizeof(FT));:
+143        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~:
+9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+./solver.h        hipMalloc((void **) &r, n * sizeof(FT));:
+249        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~:
+9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+./solver.h        hipMalloc((void **) &q, n*sizeof(FT)); :
+144        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~:
+9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &z, n * sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:145:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &p, n * sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:381:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &p, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h./solver.h::245382::99::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipMalloc((void **) &p, n*sizeof(FT));        hipMalloc((void **) &r, n*sizeof(FT));
+
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+./solver.h./solver.h::246383::99::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipMalloc((void **) &r, n*sizeof(FT));
+        hipMalloc((void **) &h, n*sizeof(FT));        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h./solver.h::247384::99::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipMalloc((void **) &h, n*sizeof(FT));        hipMalloc((void **) &Ax, n*sizeof(FT));
+
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:385:9./solver.h:: 248warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]9
+:         hipMalloc((void **) &q, n*sizeof(FT)); warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+        hipMalloc((void **) &Ax, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:249:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &q, n*sizeof(FT)); 
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:381:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &p, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:382:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &r, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:383:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &h, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.htest.cu::38450::99::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipMalloc((void **) &Ax, n*sizeof(FT));
+        hipMalloc((void **) &b, (m*m)*sizeof(double));        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:385:9test.cu:: 51warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]9
+:         hipMalloc((void **) &q, n*sizeof(FT)); warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+        hipMalloc((void **) &x, (m*m)*sizeof(double));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:50:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &b, (m*m)*sizeof(double));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:51:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &x, (m*m)*sizeof(double));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:69:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &b_3d, (m_3d*m_3d*m_3d)*sizeof(double));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:70:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &x_3d, (m_3d*m_3d*m_3d)*sizeof(double));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:69:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &b_3d, (m_3d*m_3d*m_3d)*sizeof(double));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:70:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &x_3d, (m_3d*m_3d*m_3d)*sizeof(double));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from test.cu:13:
+./solver.h:245:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &p, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:54:24: note: in instantiation of function template specialization 'solve_with_conjugate_gradient<double>' requested here
+        int num_iter = solve_with_conjugate_gradient<double>(cublas_handle, cusparse_handle, m, alpha, b, x, max_iter, tolerance, NULL );
+                       ^
+In file included from test.cu:13:
+./solver.h:246:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &r, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:247:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &h, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:248:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &Ax, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:249:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &q, n*sizeof(FT)); 
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:336:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(p);
+        ^~~~~~~ ~
+./solver.h:337:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(r);
+        ^~~~~~~ ~
+./solver.h:338:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(h);
+        ^~~~~~~ ~
+./solver.h:339:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(Ax);
+        ^~~~~~~ ~~
+In file included from ./solver.htest.cu::34013::
+9./solver.h:: 245warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]9
+:        hipFree(q); 
+warning:         ^~~~~~~ ~ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipMalloc((void **) &p, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:54:24: note: in instantiation of function template specialization 'solve_with_conjugate_gradient<double>' requested here
+        int num_iter = solve_with_conjugate_gradient<double>(cublas_handle, cusparse_handle, m, alpha, b, x, max_iter, tolerance, NULL );
+                       ^
+In file included from test.cu:13:
+./solver.h:246:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &r, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:247:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &h, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from test.cu:./solver.h12::
+248./preconditioner.h::9454:: 17warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result] 
+warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]        hipMalloc((void **) &Ax, n*sizeof(FT));
+
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                hipMalloc((void **) &left_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h./preconditioner.h::249436::99::  warning: note: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]in instantiation of member function 'SpikeThomasPreconditioner<double>::init' requested here
+
+        hipMalloc((void **) &q, n*sizeof(FT));         SpikeThomasPreconditioner(int num_blocks) {
+
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~        ^
+
+test.cu:57:43: note: in instantiation of member function 'SpikeThomasPreconditioner<double>::SpikeThomasPreconditioner' requested here
+        SpikeThomasPreconditioner<double> preconditioner(8);
+                                          ^
+In file included from test.cu:12:
+./preconditioner.h:455:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &A_left_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:456:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &right_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:457:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &A_right_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:459:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_prime, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:336:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(p);
+        ^~~~~~~ ~
+./preconditioner.h:./solver.h467::33717::9 :warning:  ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(c_prime, host_c_prime, block_size*sizeof(FT), hipMemcpyHostToDevice);        hipFree(r);
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~        ^~~~~~~ ~
+
+./solver.h:338:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(h);
+        ^~~~~~~ ~
+./solver.h:339:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(Ax);
+        ^~~~~~~ ~~
+./solver.h:340:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(q);
+        ^~~~~~~ ~
+./preconditioner.h:484:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(&v1, &right_spike[0], sizeof(FT), hipMemcpyDeviceToHost);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:485:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(&v2, &right_spike[block_size-1], sizeof(FT), hipMemcpyDeviceToHost);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:486:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(&w1, &left_spike[0], sizeof(FT), hipMemcpyDeviceToHost);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from test.cu./preconditioner.h::12487:
+:./preconditioner.h17::454 :warning: 17ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+ warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]                hipMemcpy(&w2, &left_spike[block_size-1], sizeof(FT), hipMemcpyDeviceToHost);
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                hipMalloc((void **) &left_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:436:9: note: in instantiation of member function 'SpikeThomasPreconditioner<double>::init' requested here
+        SpikeThomasPreconditioner(int num_blocks) {
+        ^
+test.cu:57:43: note: in instantiation of member function 'SpikeThomasPreconditioner<double>::SpikeThomasPreconditioner' requested here
+        SpikeThomasPreconditioner<double> preconditioner(8);
+                                          ^
+In file included from test.cu:12:
+./preconditioner.h:455:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &A_left_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h./preconditioner.h::456522::1717::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+                hipMalloc((void **) &right_spike, block_size*sizeof(FT));                hipMalloc((void **) &l1, (nLU-1)*sizeof(FT));
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+./preconditioner.h./preconditioner.h::457523::1717::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+                hipMalloc((void **) &A_right_spike, block_size*sizeof(FT));                hipMalloc((void **) &l2, (nLU-2)*sizeof(FT));
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+./preconditioner.h./preconditioner.h::459524::1717::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+                hipMalloc((void **) &c_prime, block_size*sizeof(FT));
+                hipMemcpy(l1, host_l1, (nLU-1)*sizeof(FT), hipMemcpyHostToDevice);                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:525:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(l2, host_l2, (nLU-2)*sizeof(FT), hipMemcpyHostToDevice);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:467:17./preconditioner.h:: 527warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]17
+: warning:                 hipMemcpy(c_prime, host_c_prime, block_size*sizeof(FT), hipMemcpyHostToDevice);ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                hipMalloc((void **) &u0,  nLU*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:528:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &u1, (nLU-1)*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:529:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &u2, (nLU-2)*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:531:17: warning: ./preconditioner.hignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+484:17                hipMemcpy(u0, host_u0, nLU*sizeof(FT), hipMemcpyHostToDevice);:
+                 ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(&v1, &right_spike[0], sizeof(FT), hipMemcpyDeviceToHost);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~./preconditioner.h
+:532:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+./preconditioner.h                hipMemcpy(u1, host_u1, (nLU-1)*sizeof(FT), hipMemcpyHostToDevice);:
+485                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~:
+17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+./preconditioner.h                hipMemcpy(&v2, &right_spike[block_size-1], sizeof(FT), hipMemcpyDeviceToHost);:
+533                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~:
+17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+./preconditioner.h                hipMemcpy(u2, host_u2, (nLU-2)*sizeof(FT), hipMemcpyHostToDevice);:
+486                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~:
+17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(&w1, &left_spike[0], sizeof(FT), hipMemcpyDeviceToHost);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:541:17: ./preconditioner.hwarning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]487
+:17                hipMalloc((void **) &b2, m*nLU *sizeof(FT));:
+                 ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(&w2, &left_spike[block_size-1], sizeof(FT), hipMemcpyDeviceToHost);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~./preconditioner.h
+:542:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &Ux2, m*nLU * sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:543:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &x2, m*nLU * sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:545:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:546:17: ./preconditioner.hwarning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]522
+:17                hipMalloc((void **) &c_trans, m*m*sizeof(FT));:
+                 ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &l1, (nLU-1)*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~./preconditioner.h
+:548:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]./preconditioner.h
+:523                hipMalloc((void **) &y, m*m*sizeof(FT));:
+17                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~:
+ warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &l2, (nLU-2)*sizeof(FT));
+./preconditioner.h                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~:
+550:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+./preconditioner.h                hipMalloc((void **) &b_trans, m*m*sizeof(FT));:
+524                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~:
+17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(l1, host_l1, (nLU-1)*sizeof(FT), hipMemcpyHostToDevice);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:525:17:./preconditioner.h :warning: 554ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+17:                 hipMemcpy(l2, host_l2, (nLU-2)*sizeof(FT), hipMemcpyHostToDevice);warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &thomas_kernel_block_size,
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:527:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &u0,  nLU*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:557./preconditioner.h::17528:: 17warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result] 
+warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &ST_block_borders_kernel_block_size,
+                hipMalloc((void **) &u1, (nLU-1)*sizeof(FT));                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:529:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &u2, (nLU-2)*sizeof(FT));
+./preconditioner.h                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~:
+560:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+./preconditioner.h                hipOccupancyMaxPotentialBlockSize(&minGridSize, &ST_lu_forwards_kernel_block_size, :
+531                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~:
+17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(u0, host_u0, nLU*sizeof(FT), hipMemcpyHostToDevice);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:./preconditioner.h532::56317::17 :warning:  ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]warning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(u1, host_u1, (nLU-1)*sizeof(FT), hipMemcpyHostToDevice);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                hipOccupancyMaxPotentialBlockSize(&minGridSize, &ST_lu_backwards_kernel_block_size, 
+
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:533:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(u2, host_u2, (nLU-2)*sizeof(FT), hipMemcpyHostToDevice);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:566:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+./preconditioner.h                hipOccupancyMaxPotentialBlockSize(&minGridSize, &ST_backsubstitution_kernel_block_size, :
+541                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~:
+17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b2, m*nLU *sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:542:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &Ux2, m*nLU * sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:543:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &x2, m*nLU * sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:545:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:546:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_trans, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:548:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &y, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:550:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b_trans, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:554:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &thomas_kernel_block_size,
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:557:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &ST_block_borders_kernel_block_size,
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:560:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &ST_lu_forwards_kernel_block_size, 
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:563:17: warning: ./preconditioner.hignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+603:9                hipOccupancyMaxPotentialBlockSize(&minGridSize, &ST_lu_backwards_kernel_block_size, :
+                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~warning: 
+void function is missing a return statement [-Wreturn-type]
+        }
+        ^
+./preconditioner.h:573:17: note: in instantiation of member function 'SpikeThomasPreconditioner<double>::run2' requested here
+                run2(b_trans, c_trans);
+                ^
+./preconditioner.h:436./preconditioner.h::9566:: 17note: :in instantiation of member function 'SpikeThomasPreconditioner<double>::run' requested here 
+warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]        SpikeThomasPreconditioner(int num_blocks) {
+
+        ^
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &ST_backsubstitution_kernel_block_size, test.cu
+:                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~57
+:43: note: in instantiation of member function 'SpikeThomasPreconditioner<double>::SpikeThomasPreconditioner' requested here
+        SpikeThomasPreconditioner<double> preconditioner(8);
+                                          ^
+In file included from test.cu:12:
+./preconditioner.h:607:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(c_prime);
+                ^~~~~~~ ~~~~~~~
+test.cu:57:43: note: in instantiation of member function 'SpikeThomasPreconditioner<double>::~SpikeThomasPreconditioner' requested here
+        SpikeThomasPreconditioner<double> preconditioner(8);
+                                          ^
+In file included from test.cu:12:
+./preconditioner.h:608:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(l1);
+                ^~~~~~~ ~~
+./preconditioner.h:609:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(l2);
+                ^~~~~~~ ~~
+./preconditioner.h:610:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(u0);
+                ^~~~~~~ ~~
+./preconditioner.h:611:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(u1);
+                ^~~~~~~ ~~
+./preconditioner.h:612:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(u2);
+                ^~~~~~~ ~~
+./preconditioner.h:131:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(b_trans);
+                ^~~~~~~ ~~~~~~~
+test.cu:61:38: note: in instantiation of member function 'ThomasPreconditioner<double>::~ThomasPreconditioner' requested here
+        ThomasPreconditioner<double> preconditioner2;
+                                     ^
+In file included from test.cu:12:
+./preconditioner.h:132:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(c_prime);
+                ^~~~~~~ ~~~~~~~
+./preconditioner.h:251:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(c_prime);
+                ^~~~~~~ ~~~~~~~
+test.cu:73:40: note: in instantiation of member function 'ThomasPreconditioner3D<double>::~ThomasPreconditioner3D' requested here
+        ThomasPreconditioner3D<double> preconditioner_3d;
+                                       ^
+In file included from test.cu:12:
+./preconditioner.h:252:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(b_trans);
+                ^~~~~~~ ~~~~~~~
+In file included from test.cu:13:
+./solver.h:381./preconditioner.h::9603:: 9warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result] 
+warning: void function is missing a return statement [-Wreturn-type]        hipMalloc((void **) &p, n*sizeof(FT));
+
+        }        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+        ^test.cu
+:./preconditioner.h74::57320::17 :note:  in instantiation of function template specialization 'solve_with_conjugate_gradient3D<double>' requested herenote: 
+in instantiation of member function 'SpikeThomasPreconditioner<double>::run2' requested here
+        num_iter = solve_with_conjugate_gradient3D<double>(cublas_handle, cusparse_handle, m_3d, alpha, b_3d, x_3d, max_iter, tolerance, &preconditioner_3d);                run2(b_trans, c_trans);
+
+                   ^                ^
+
+./preconditioner.h:436:9In file included from :test.cu :note: 13in instantiation of member function 'SpikeThomasPreconditioner<double>::run' requested here:
+
+./solver.h:        SpikeThomasPreconditioner(int num_blocks) {382
+:        ^9
+:test.cu :warning: 57ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+43:        hipMalloc((void **) &r, n*sizeof(FT)); 
+note:         ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~in instantiation of member function 'SpikeThomasPreconditioner<double>::SpikeThomasPreconditioner' requested here
+
+        SpikeThomasPreconditioner<double> preconditioner(8);
+                                          ^
+./solver.h:383:9In file included from :test.cu :warning: 12ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+
+./preconditioner.h:        hipMalloc((void **) &h, n*sizeof(FT));607
+:        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~17
+: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+./solver.h                hipFree(c_prime);:
+384                ^~~~~~~ ~~~~~~~:
+9test.cu:: 57warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]43
+:         hipMalloc((void **) &Ax, n*sizeof(FT));note: 
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+in instantiation of member function 'SpikeThomasPreconditioner<double>::~SpikeThomasPreconditioner' requested here
+        SpikeThomasPreconditioner<double> preconditioner(8);./solver.h
+:                                          ^385
+:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]In file included from 
+test.cu:        hipMalloc((void **) &q, n*sizeof(FT)); 12
+:
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~./preconditioner.h
+:608:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(l1);
+                ^~~~~~~ ~~
+./preconditioner.h:609:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(l2);
+                ^~~~~~~ ~~
+./preconditioner.h:610:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(u0);
+                ^~~~~~~ ~~
+./preconditioner.h:611:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(u1);
+                ^~~~~~~ ~~
+./preconditioner.h:612:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(u2);
+                ^~~~~~~ ~~
+./preconditioner.h:131:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(b_trans);
+                ^~~~~~~ ~~~~~~~
+test.cu:./solver.h61::47238::9 :note:  in instantiation of member function 'ThomasPreconditioner<double>::~ThomasPreconditioner' requested herewarning: 
+ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        ThomasPreconditioner<double> preconditioner2;
+        hipFree(p);                                     ^
+
+        ^~~~~~~ ~
+In file included from ./solver.htest.cu::47312::
+9./preconditioner.h:: 132warning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]17
+:        hipFree(r); 
+warning:         ^~~~~~~ ~ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+                hipFree(c_prime);./solver.h
+:                ^~~~~~~ ~~~~~~~474
+:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+./preconditioner.h        hipFree(h);:
+251        ^~~~~~~ ~:
+17: warning: ./solver.hignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+475                hipFree(c_prime);:
+9                ^~~~~~~ ~~~~~~~:
+ test.cuwarning: :ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]73
+:        hipFree(Ax);40
+:        ^~~~~~~ ~~ 
+note: in instantiation of member function 'ThomasPreconditioner3D<double>::~ThomasPreconditioner3D' requested here
+./solver.h        ThomasPreconditioner3D<double> preconditioner_3d;:
+476                                       ^:
+9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]In file included from 
+test.cu        hipFree(q);:
+12        ^~~~~~~ ~:
+
+./preconditioner.h:252:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(b_trans);
+                ^~~~~~~ ~~~~~~~
+In file included from test.cu:13:
+./solver.h:381:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &p, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:74:20: note: in instantiation of function template specialization 'solve_with_conjugate_gradient3D<double>' requested here
+        num_iter = solve_with_conjugate_gradient3D<double>(cublas_handle, cusparse_handle, m_3d, alpha, b_3d, x_3d, max_iter, tolerance, &preconditioner_3d);
+                   ^
+In file included from test.cu:13:
+./solver.hIn file included from :test.cu382::129:
+:./preconditioner.h :warning: 105ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+17:        hipMalloc((void **) &r, n*sizeof(FT)); 
+warning:         ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+                hipMalloc((void **) &c_prime, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.htest.cu::38361::938::  warning: note: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]in instantiation of member function 'ThomasPreconditioner<double>::init' requested here
+
+        hipMalloc((void **) &h, n*sizeof(FT));        ThomasPreconditioner<double> preconditioner2;
+
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~                                     ^
+
+./solver.hIn file included from :test.cu384::129:
+:./preconditioner.h :warning: 106ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+17:        hipMalloc((void **) &Ax, n*sizeof(FT)); 
+warning:         ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+                hipMemcpy(c_prime, host_c_prime, m*sizeof(FT), hipMemcpyHostToDevice);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~./solver.h
+:385:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+./preconditioner.h        hipMalloc((void **) &q, n*sizeof(FT)); :
+110        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~:
+17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b_trans, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:113:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &thomas_kernel_block_size, thomas_kernel<FT>, 0, m); 
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:472:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(p);
+        ^~~~~~~ ~
+./solver.h:473:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]./preconditioner.h
+:        hipFree(r);212
+:        ^~~~~~~ ~17
+: warning: ./solver.hignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+474:                hipMalloc((void **) &c_prime, m*sizeof(FT));9
+:                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 
+warning: test.cuignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]:
+73        hipFree(h);:
+40        ^~~~~~~ ~:
+ note: in instantiation of member function 'ThomasPreconditioner3D<double>::init' requested here./solver.h
+:475        ThomasPreconditioner3D<double> preconditioner_3d;:
+9                                       ^:
+ warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(Ax);
+        ^~~~~~~ ~~In file included from 
+test.cu:12:
+./solver.h./preconditioner.h::476213::917::  warning: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+
+        hipFree(q);
+        ^~~~~~~ ~                hipMemcpy(c_prime, host_c_prime, m*sizeof(FT), hipMemcpyHostToDevice);
+
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:217:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b_trans, m*m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:220:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &thomas_kernel_block_size, thomas_kernel3D<FT>, 0, m*m); 
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from test.cu:12:
+./preconditioner.h:105:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_prime, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:61:38: note: in instantiation of member function 'ThomasPreconditioner<double>::init' requested here
+        ThomasPreconditioner<double> preconditioner2;
+                                     ^
+In file included from test.cu:12:
+./preconditioner.h:106:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(c_prime, host_c_prime, m*sizeof(FT), hipMemcpyHostToDevice);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:110:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b_trans, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:113:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &thomas_kernel_block_size, thomas_kernel<FT>, 0, m); 
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:212:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_prime, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:73:40: note: in instantiation of member function 'ThomasPreconditioner3D<double>::init' requested here
+        ThomasPreconditioner3D<double> preconditioner_3d;
+                                       ^
+In file included from test.cu:12:
+./preconditioner.h:213:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(c_prime, host_c_prime, m*sizeof(FT), hipMemcpyHostToDevice);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:217:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b_trans, m*m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:220:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &thomas_kernel_block_size, thomas_kernel3D<FT>, 0, m*m); 
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+115 warnings generated when compiling for gfx906.
+115 warnings generated when compiling for gfx926.
+In file included from test.cu:12:
+./preconditioner.h:105:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_prime, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:110:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b_trans, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:212:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_prime, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:217:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b_trans, m*m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:454:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &left_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:455:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &A_left_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:456:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &right_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:457:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &A_right_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:459:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_prime, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:522:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &l1, (nLU-1)*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:523:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &l2, (nLU-2)*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:527:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &u0,  nLU*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:528:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &u1, (nLU-1)*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:529:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &u2, (nLU-2)*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:541:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b2, m*nLU *sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:542:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &Ux2, m*nLU * sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:543:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &x2, m*nLU * sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:545:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:546:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_trans, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:548:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &y, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:550:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b_trans, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:639:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &dl, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:640:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &d, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:641:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &du, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:651:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &d_x_trans, m*m * sizeof(FT)); 
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from test.cu:13:
+./solver.h:141:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &Ax, n * sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:142:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &Ax2, n * sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:143:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &r, n * sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:144:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &z, n * sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:145:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &p, n * sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:245:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &p, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:246:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &r, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:247:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &h, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:248:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &Ax, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:249:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &q, n*sizeof(FT)); 
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:381:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &p, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:382:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &r, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:383:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &h, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:384:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &Ax, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:385:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &q, n*sizeof(FT)); 
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:50:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &b, (m*m)*sizeof(double));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:51:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &x, (m*m)*sizeof(double));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:69:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &b_3d, (m_3d*m_3d*m_3d)*sizeof(double));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:70:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &x_3d, (m_3d*m_3d*m_3d)*sizeof(double));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from test.cu:13:
+./solver.h:245:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &p, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:54:24: note: in instantiation of function template specialization 'solve_with_conjugate_gradient<double>' requested here
+        int num_iter = solve_with_conjugate_gradient<double>(cublas_handle, cusparse_handle, m, alpha, b, x, max_iter, tolerance, NULL );
+                       ^
+In file included from test.cu:13:
+./solver.h:246:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &r, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:247:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &h, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:248:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &Ax, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:249:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &q, n*sizeof(FT)); 
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:336:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(p);
+        ^~~~~~~ ~
+./solver.h:337:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(r);
+        ^~~~~~~ ~
+./solver.h:338:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(h);
+        ^~~~~~~ ~
+./solver.h:339:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(Ax);
+        ^~~~~~~ ~~
+./solver.h:340:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(q);
+        ^~~~~~~ ~
+In file included from test.cu:12:
+./preconditioner.h:454:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &left_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:436:9: note: in instantiation of member function 'SpikeThomasPreconditioner<double>::init' requested here
+        SpikeThomasPreconditioner(int num_blocks) {
+        ^
+test.cu:57:43: note: in instantiation of member function 'SpikeThomasPreconditioner<double>::SpikeThomasPreconditioner' requested here
+        SpikeThomasPreconditioner<double> preconditioner(8);
+                                          ^
+In file included from test.cu:12:
+./preconditioner.h:455:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &A_left_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:456:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &right_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:457:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &A_right_spike, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:459:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_prime, block_size*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:467:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(c_prime, host_c_prime, block_size*sizeof(FT), hipMemcpyHostToDevice);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:484:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(&v1, &right_spike[0], sizeof(FT), hipMemcpyDeviceToHost);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:485:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(&v2, &right_spike[block_size-1], sizeof(FT), hipMemcpyDeviceToHost);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:486:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(&w1, &left_spike[0], sizeof(FT), hipMemcpyDeviceToHost);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:487:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(&w2, &left_spike[block_size-1], sizeof(FT), hipMemcpyDeviceToHost);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:522:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &l1, (nLU-1)*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:523:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &l2, (nLU-2)*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:524:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(l1, host_l1, (nLU-1)*sizeof(FT), hipMemcpyHostToDevice);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:525:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(l2, host_l2, (nLU-2)*sizeof(FT), hipMemcpyHostToDevice);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:527:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &u0,  nLU*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:528:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &u1, (nLU-1)*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:529:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &u2, (nLU-2)*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:531:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(u0, host_u0, nLU*sizeof(FT), hipMemcpyHostToDevice);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:532:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(u1, host_u1, (nLU-1)*sizeof(FT), hipMemcpyHostToDevice);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:533:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(u2, host_u2, (nLU-2)*sizeof(FT), hipMemcpyHostToDevice);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:541:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b2, m*nLU *sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:542:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &Ux2, m*nLU * sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:543:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &x2, m*nLU * sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:545:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:546:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_trans, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:548:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &y, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:550:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b_trans, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:554:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &thomas_kernel_block_size,
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:557:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &ST_block_borders_kernel_block_size,
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:560:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &ST_lu_forwards_kernel_block_size, 
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:563:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &ST_lu_backwards_kernel_block_size, 
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:566:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &ST_backsubstitution_kernel_block_size, 
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:603:9: warning: void function is missing a return statement [-Wreturn-type]
+        }
+        ^
+./preconditioner.h:573:17: note: in instantiation of member function 'SpikeThomasPreconditioner<double>::run2' requested here
+                run2(b_trans, c_trans);
+                ^
+./preconditioner.h:436:9: note: in instantiation of member function 'SpikeThomasPreconditioner<double>::run' requested here
+        SpikeThomasPreconditioner(int num_blocks) {
+        ^
+test.cu:57:43: note: in instantiation of member function 'SpikeThomasPreconditioner<double>::SpikeThomasPreconditioner' requested here
+        SpikeThomasPreconditioner<double> preconditioner(8);
+                                          ^
+In file included from test.cu:12:
+./preconditioner.h:607:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(c_prime);
+                ^~~~~~~ ~~~~~~~
+test.cu:57:43: note: in instantiation of member function 'SpikeThomasPreconditioner<double>::~SpikeThomasPreconditioner' requested here
+        SpikeThomasPreconditioner<double> preconditioner(8);
+                                          ^
+In file included from test.cu:12:
+./preconditioner.h:608:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(l1);
+                ^~~~~~~ ~~
+./preconditioner.h:609:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(l2);
+                ^~~~~~~ ~~
+./preconditioner.h:610:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(u0);
+                ^~~~~~~ ~~
+./preconditioner.h:611:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(u1);
+                ^~~~~~~ ~~
+./preconditioner.h:612:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(u2);
+                ^~~~~~~ ~~
+./preconditioner.h:131:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(b_trans);
+                ^~~~~~~ ~~~~~~~
+test.cu:61:38: note: in instantiation of member function 'ThomasPreconditioner<double>::~ThomasPreconditioner' requested here
+        ThomasPreconditioner<double> preconditioner2;
+                                     ^
+In file included from test.cu:12:
+./preconditioner.h:132:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(c_prime);
+                ^~~~~~~ ~~~~~~~
+./preconditioner.h:251:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(c_prime);
+                ^~~~~~~ ~~~~~~~
+test.cu:73:40: note: in instantiation of member function 'ThomasPreconditioner3D<double>::~ThomasPreconditioner3D' requested here
+        ThomasPreconditioner3D<double> preconditioner_3d;
+                                       ^
+In file included from test.cu:12:
+./preconditioner.h:252:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipFree(b_trans);
+                ^~~~~~~ ~~~~~~~
+In file included from test.cu:13:
+./solver.h:381:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &p, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:74:20: note: in instantiation of function template specialization 'solve_with_conjugate_gradient3D<double>' requested here
+        num_iter = solve_with_conjugate_gradient3D<double>(cublas_handle, cusparse_handle, m_3d, alpha, b_3d, x_3d, max_iter, tolerance, &preconditioner_3d);
+                   ^
+In file included from test.cu:13:
+./solver.h:382:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &r, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:383:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &h, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:384:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &Ax, n*sizeof(FT));
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:385:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipMalloc((void **) &q, n*sizeof(FT)); 
+        ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+./solver.h:472:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(p);
+        ^~~~~~~ ~
+./solver.h:473:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(r);
+        ^~~~~~~ ~
+./solver.h:474:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(h);
+        ^~~~~~~ ~
+./solver.h:475:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(Ax);
+        ^~~~~~~ ~~
+./solver.h:476:9: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+        hipFree(q);
+        ^~~~~~~ ~
+In file included from test.cu:12:
+./preconditioner.h:105:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_prime, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:61:38: note: in instantiation of member function 'ThomasPreconditioner<double>::init' requested here
+        ThomasPreconditioner<double> preconditioner2;
+                                     ^
+In file included from test.cu:12:
+./preconditioner.h:106:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(c_prime, host_c_prime, m*sizeof(FT), hipMemcpyHostToDevice);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:110:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b_trans, m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:113:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &thomas_kernel_block_size, thomas_kernel<FT>, 0, m); 
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:212:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &c_prime, m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+test.cu:73:40: note: in instantiation of member function 'ThomasPreconditioner3D<double>::init' requested here
+        ThomasPreconditioner3D<double> preconditioner_3d;
+                                       ^
+In file included from test.cu:12:
+./preconditioner.h:213:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMemcpy(c_prime, host_c_prime, m*sizeof(FT), hipMemcpyHostToDevice);
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:217:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipMalloc((void **) &b_trans, m*m*m*sizeof(FT));
+                ^~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./preconditioner.h:220:17: warning: ignoring return value of function declared with 'nodiscard' attribute [-Wunused-result]
+                hipOccupancyMaxPotentialBlockSize(&minGridSize, &thomas_kernel_block_size, thomas_kernel3D<FT>, 0, m*m); 
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+115 warnings generated when compiling for host.

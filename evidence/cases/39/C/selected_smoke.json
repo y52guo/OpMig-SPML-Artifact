@@ -1,0 +1,9 @@
+{
+  "GPU_SMOKE": "FAIL",
+  "job": "22601300",
+  "reason": "Nonzero program exit 2",
+  "cmd": [
+    "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/h419_nbody_smoke"
+  ],
+  "exit_code": 2
+}

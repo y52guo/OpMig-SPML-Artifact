@@ -1,0 +1,20 @@
+{
+  "stage": "controlled first mandatory build attempts and historical terminal result",
+  "archive_id": 17,
+  "mandatory_targets": [
+    "gpu"
+  ],
+  "first_attempts": {
+    "gpu": [
+      {
+        "target": "gpu",
+        "attempt": 1,
+        "ok": false,
+        "returncode": 1,
+        "mandatory": true
+      }
+    ]
+  },
+  "optional_first_attempts_failed": [],
+  "historical_terminal_build": "FAIL"
+}

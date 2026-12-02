@@ -1,0 +1,36 @@
+===== finite_original_GPU_MD (original_LennardJones_project) =====
+cmd: ./build/lj_smoke
+ran: True exit: 0 elapsed_ms: 270
+----- stdout -----
+Reading parameters from file [RESEARCH_HOME]/boundx-paper-hiprunner-work/projects/reuse038-abonly-20261026T203424-f04ba3.reuse038_lennard_jones_cuda.direct.original_LennardJones_project.b1-df8e510b507a/project/.boundx_paper/harness/h419_smoke.in
+Reading input parameters from file [RESEARCH_HOME]/boundx-paper-hiprunner-work/projects/reuse038-abonly-20261026T203424-f04ba3.reuse038_lennard_jones_cuda.direct.original_LennardJones_project.b1-df8e510b507a/project/.boundx_paper/harness/h419_smoke.in
+Reading input parameter N = 400
+Reading input parameter T* = 1.4
+Reading input parameter rho* = 0.05
+Reading input parameter teq = 0.004
+Reading input parameter tfin = 0.024
+Reading input parameter dt* = 0.004
+Reading input parameter canonical = 1
+Reading input parameter subvolume_spacing = 0.25
+Reading input parameter useCUDA = 1
+Lennard-Jones Molecular Dynamics fluctuations run parameter list:
+                        N = 400
+                       T* = 1.4
+                canonical = 1
+                      dt* = 0.004
+                     rho* = 0.05
+        subvolume_spacing = 0.25
+                      teq = 0.004
+                     tfin = 0.024
+                       u* = 1.708
+                  useCUDA = 1
+            output_prefix = run.26-10-2026-T20-41-02.N400.Tst1.4.rhost0.05
+
+             t*              u*              T*               Z            <u*>            <T*>             <Z>       <w>/(1-x) 
+BOUNDX_LJ_GPU_PASS steps=5 U=814.809 T=1.4 P=0.0637222
+
+BOUNDX_LJ_GPU_PASS
+
+----- stderr -----
+
+

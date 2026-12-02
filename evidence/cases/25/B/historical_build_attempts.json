@@ -1,0 +1,16 @@
+[
+  {
+    "target": "original_CFD_project",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "reuse002-abonly-inventory-20261026T194338-fe6cfc.reuse002_cfd_sim.direct.original_CFD_project.b1-f61057d85473",
+    "command": "hipcc --gpu-max-threads-per-block=1024 -std=c++17 -O0 -g -fopenmp -fPIC -D__HIP_PLATFORM_AMD__ -DTHRUST_DEVICE_SYSTEM=THRUST_DEVICE_SYSTEM_HIP -DCFD_BACKEND=1 -DCFD_BACKEND_CUDA=1 -DCFD_ENABLE_CUDA=1 -DCFD_SCALAR_FLOAT=0 -nostdinc++ -isystem /usr/include/c++/11 -isystem /usr/include/x86_64-linux-gnu/c++/11 -isystem /usr/include/c++/11/backward -I. -Iinclude -Ibackend -Ibackend/cuda/include -Icases/examples -Itests/validation -I[RESEARCH_HOME]/boundx-paper-ab-deps26/eigen/include/eigen3 -Isrc/include --emit-static-lib -x hip src/linear/Vector.cpp src/linear/Matrix.cpp src/linear/Solver.cpp src/linear/BiCGSTAB.cpp src/linear/CG.cpp src/linear/LU.cpp src/linear/AdaptiveSolver.cpp backend/cuda/src/CudaBackend.cu -o build/src/linear/liblinear.a",
+    "returncode": 1,
+    "elapsed_ms": 3827,
+    "at": "2026-10-26T11:46:06+00:00"
+  }
+]

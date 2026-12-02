@@ -1,0 +1,86 @@
+cwd=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda
+command=["[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-11/src/tasks/run-fluctuations/run-fluctuations", "h419_smoke.in"]
+Reading parameters from file h419_smoke.in
+Reading input parameters from file h419_smoke.in
+Reading input parameter N = 400
+Reading input parameter T* = 1.4
+Reading input parameter rho* = 0.05
+Reading input parameter teq = 0.004
+Reading input parameter tfin = 0.024
+Reading input parameter dt* = 0.004
+Reading input parameter canonical = 1
+Reading input parameter subvolume_spacing = 0.25
+Reading input parameter useCUDA = 1
+Lennard-Jones Molecular Dynamics fluctuations run parameter list:
+                        N = 400
+                       T* = 1.4
+                canonical = 1
+                      dt* = 0.004
+                     rho* = 0.05
+        subvolume_spacing = 0.25
+                      teq = 0.004
+                     tfin = 0.024
+                       u* = 1.708
+                  useCUDA = 1
+            output_prefix = run.26-10-2026-T15-47-23.N400.Tst1.4.rhost0.05
+
+Invalid address access: 0x2ac6a7092000, Error code: 1.
+
+>>>>>>>> KERNEL VMFault !!!! <<<<<<
+
+>>>>>>>> PID: 28027, SIGNAL: 0 !!!! <<<<<<
+
+===========================================================================================
+=========> HOSTQUEUE <0x889c40>: VMFault HSA QUEUE ANALYSIS <=========
+HOSTQUEUE <0x889c40>: get hsa queue W/R ptr: write index: 17, read index: 15
+
+HOSTQUEUE <0x889c40>: >>>>>>>> DUMP AQL 0x2ac49bf87000 PACKET WITH INDEX 15 <<<<<<<<<
+HOSTQUEUE <0x889c40>: >>>>>>>> MATCH KERNEL COMMAND <<<<<<<<<
+HOSTQUEUE <0x889c40>: header: 0xb02
+HOSTQUEUE <0x889c40>: setup: 3
+HOSTQUEUE <0x889c40>: workgroup: x:256, y:1, z:1
+HOSTQUEUE <0x889c40>: grid: x:512, y:1, z:1
+HOSTQUEUE <0x889c40>: group_segment_size: 4096
+HOSTQUEUE <0x889c40>: private_segment_size: 17552
+HOSTQUEUE <0x889c40>: completion_signal: 0x0
+HOSTQUEUE <0x889c40>: kernel_object: 0x2ac49c8a0d00
+HOSTQUEUE <0x889c40>: device id: 0
+
+HOSTQUEUE <0x889c40>: >>>>>>>> FIND MATCH KERNEL DETAILS <<<<<<<<<
+HOSTQUEUE <0x889c40>: kernel name: _Z15calculateForcesP15HIP_vector_typeIfLj4EES1_iiPi
+HOSTQUEUE <0x889c40>: >>>>>>>> DUMP KERNEL ARGS: size: 88 <<<<<<<<<
+
+00 00 60 9f c5 2a 00 00 00 40 60 9f c5 2a 00 00 
+90 01 00 00 90 00 00 00 00 60 60 9f c5 2a 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 e0 a6 c5 2a 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 
+
+HOSTQUEUE <0x889c40>: >>>>>>>> DUMP KERNEL ARGS PTR INFO <<<<<<<<<
+HOSTQUEUE <0x889c40>: ptr arg index: 0, ptr: 0x2ac59f600000
+HOSTQUEUE <0x889c40>: origin ptr: 0x2ac59f600000, size byte: 6400
+HOSTQUEUE <0x889c40>: ptr arg index: 1, ptr: 0x2ac59f604000
+HOSTQUEUE <0x889c40>: origin ptr: 0x2ac59f604000, size byte: 6400
+HOSTQUEUE <0x889c40>: ptr arg index: 3, ptr: 0x2ac59f606000
+HOSTQUEUE <0x889c40>: origin ptr: 0x2ac59f606000, size byte: 2048
+HOSTQUEUE <0x889c40>: ptr arg index: 7, ptr: 0x2ac5a6e00000
+HOSTQUEUE <0x889c40>: origin ptr: 0x2ac5a6e00000, size byte: 10547256
+
+HOSTQUEUE <0x889c40>: >>>>>>>> DUMP AQL 0x2ac49bf87000 PACKET WITH INDEX 16 <<<<<<<<<
+HOSTQUEUE <0x889c40>: >>>>>>>> MATCH BARRIER AND COMMAND <<<<<<<<<
+HOSTQUEUE <0x889c40>: header: 0x1503
+HOSTQUEUE <0x889c40>: dep_signal[0]: 0x0
+HOSTQUEUE <0x889c40>: dep_signal[1]: 0x0
+HOSTQUEUE <0x889c40>: dep_signal[2]: 0x0
+HOSTQUEUE <0x889c40>: dep_signal[3]: 0x0
+HOSTQUEUE <0x889c40>: dep_signal[4]: 0x0
+HOSTQUEUE <0x889c40>: completion_signal: 0x2ac49c67f280
+
+
+
+>>>>>>>> KERNEL VMFault Analysis END !!!! <<<<<<
+
+
+>>>>>>>> KERNEL VMFault Analysis END !!!! <<<<<<
+

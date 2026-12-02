@@ -1,0 +1,598 @@
+{
+  "github_url": "https://github.com/gregora/Wave-Equation",
+  "commit": "cd7f28b8ab9b621aa8ab22836e9c2f4c9ffc5031",
+  "repo_id": "reuse022_Wave_Equation",
+  "zip": "reuse022_original_cuda.zip",
+  "zip_sha256": "8be5908bf4b8cda27c822821c23067f3f64868f60ab92a2df1648a0749f9eba3",
+  "tests": [
+    {
+      "name": "physics_cpu",
+      "target": "physics_cpu",
+      "arguments": [],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "WAVE_ORIGINAL_CPU_STEP_PASS"
+    },
+    {
+      "name": "physics_gpu",
+      "target": "physics_gpu",
+      "arguments": [],
+      "timeout_seconds": null,
+      "expected_exit_code": 0,
+      "stdout_contains": "WAVE_ORIGINAL_GPU_STEP_PASS"
+    }
+  ],
+  "paper_files": [
+    {
+      "path": ".boundx_paper/harness/wave_verify.cu",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/wave_verify.cu",
+      "sha256": "e14fa3299bd6c98b7fb6a2ad4a31d538bc4192f3a61f2582d9f39093e99fc54a"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio/AlResource.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio/AlResource.hpp",
+      "sha256": "8c0dd48808023e93a81fb05cb9fbaa3767c21e63ddcd181b3a727ad5512838e9"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio/Export.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio/Export.hpp",
+      "sha256": "7085515b6e7bef9e5a12904c13943197c463b56b8005ca4d92d5b2918cdd4ec9"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio/InputSoundFile.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio/InputSoundFile.hpp",
+      "sha256": "b44cbcce053945f847cc974c23efaa0ca27f459614be3c3dba0e3c73fd8dede2"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio/Listener.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio/Listener.hpp",
+      "sha256": "7f7aacea3dca86b9d5bcd398f2e53fb6d614fc847a3f1e156c06379db0c7ba24"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio/Music.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio/Music.hpp",
+      "sha256": "b400e95de37aeedbc83e317dee0eafef5ea8335d327d6bedfa21a1756b343ce8"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio/OutputSoundFile.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio/OutputSoundFile.hpp",
+      "sha256": "9f857c9b44f980afb91941977bf408d8ceb8c86a3466358f5ca5e6f04a038c81"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio/Sound.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio/Sound.hpp",
+      "sha256": "70b04437cee74ced1468036f07c394f8b6451fd82216f237be406e8894b86efb"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio/SoundBuffer.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio/SoundBuffer.hpp",
+      "sha256": "06f1673a871f488456cb93fd6a46d798251c7f1c86a8aa39b98d7568ece298ee"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio/SoundBufferRecorder.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio/SoundBufferRecorder.hpp",
+      "sha256": "83e7b72f22639733f721f7e781e4557a938fadccf439f9440a376995de4f1cd4"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio/SoundFileFactory.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio/SoundFileFactory.hpp",
+      "sha256": "3d1d3babc45983945d6f9f3be648daac3adefa2d6bd4eadbcf3de1251f421976"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio/SoundFileFactory.inl",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio/SoundFileFactory.inl",
+      "sha256": "723c07bc6c0a84144ec505c506967515e295cffae69abc43c4911db29f13edb8"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio/SoundFileReader.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio/SoundFileReader.hpp",
+      "sha256": "d56fe1ab7ea8ba8a9bff604a0e7b8f4a29e32b0fd966b6616a86d19a3772cd0c"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio/SoundFileWriter.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio/SoundFileWriter.hpp",
+      "sha256": "4637b2683687543121be1536f349ab844e89b34c336bbd356f40ba48ff6db967"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio/SoundRecorder.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio/SoundRecorder.hpp",
+      "sha256": "54b213cf76b1408e1b68f4b1d715fedfc0d9feaf5742c44a77f56e5987f6301f"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio/SoundSource.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio/SoundSource.hpp",
+      "sha256": "b211f8aa89787c463f4153c5e662b806fbf55a2fe95af741c1243b424e23436a"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio/SoundStream.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio/SoundStream.hpp",
+      "sha256": "c5be81aaa2909ab11c21d241f454f6c5874310e6b8b90896cc4e7b61e33c9fb6"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Audio.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Audio.hpp",
+      "sha256": "f226dcbcd18e03ed4ea7f2d7f0a838bd3af7f31c7d886e405785d9f2cea4fae6"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Config.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Config.hpp",
+      "sha256": "3d4da82061d1f3341b4dd1102fd45e247435e52c3bd45c010779ee60d32e234b"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/GpuPreference.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/GpuPreference.hpp",
+      "sha256": "a2ab9381adee61935b0edecc114dfb2307856cc7aa3b19681964edee6ee5819c"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/BlendMode.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/BlendMode.hpp",
+      "sha256": "75f234bafdfec276b47f7da78261d65589d02a31f6ce0ddf6b844d6dc42f2cf2"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/CircleShape.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/CircleShape.hpp",
+      "sha256": "a82c368d7547a3a8244f7fc0d3807bc590dd47a78c0dd717fb9213ba931be3de"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Color.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Color.hpp",
+      "sha256": "67dd0d6c7948848cf371b542bff7d32f882dbfa055ffd14635441c2d1587bc3f"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/ConvexShape.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/ConvexShape.hpp",
+      "sha256": "6c733e6bc37816d1244154598a5ad3a49b4e529341e882faf6ee96b064877782"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Drawable.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Drawable.hpp",
+      "sha256": "bff6082e49cc7018f3818193166d8c488e5dcd61cce1ac78432375b6edc3af91"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Export.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Export.hpp",
+      "sha256": "e83796cd71dda9f8a86ab538350dc5cb92550537b180a4d6a972cbf96d75033e"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Font.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Font.hpp",
+      "sha256": "7382f00c68c8b73ee305bf8e6a3e83445df68cb481b91918fe91a570b38c48cf"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Glsl.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Glsl.hpp",
+      "sha256": "b136e3825900c2504187cef955d846710d5967e995ef21d9dbe39cac31af9f83"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Glsl.inl",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Glsl.inl",
+      "sha256": "91e7960435ab7b9eeedd4cd31151a5f84c24e1ff3a0b8e2759f87f474a083a3a"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Glyph.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Glyph.hpp",
+      "sha256": "a478398abcff2424007007f253dc8f0a7e1821dd1dc8da67617571e676f653c2"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Image.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Image.hpp",
+      "sha256": "e10d8694fc7a2061f1749400bf6f4d753fdfbb2863d4c2ec760eeb232a4430f7"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/PrimitiveType.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/PrimitiveType.hpp",
+      "sha256": "9f036a2cfa194645cb51e7752ed324d749fa3c5254b096c1a51981b0d142fe05"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Rect.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Rect.hpp",
+      "sha256": "14da874c46ae2ffb97b367eee5b044ffd28f5f220304855a7bf50d70837c81d4"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Rect.inl",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Rect.inl",
+      "sha256": "44e4087b4adb38db3b9cce03138c3614f38cf38ae9e1fe9a7dfb89d277f948cb"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/RectangleShape.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/RectangleShape.hpp",
+      "sha256": "aae32de8899011a3f0d0ffa0c1949e64a2c89d6a8b2aef1b8ab4d814566693f3"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/RenderStates.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/RenderStates.hpp",
+      "sha256": "3d46c253c04e0726dd8782011f89486c8637b30f6dc564d3064408e2168055e5"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/RenderTarget.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/RenderTarget.hpp",
+      "sha256": "b218d0527e5bf87c0fbb257583ceb78958f0b8708c6a59730c933db9554af83a"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/RenderTexture.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/RenderTexture.hpp",
+      "sha256": "9f1707b696f90f977b0c2ee1f7e07eade3caef33ce6cda9d64c9a2de720b374b"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/RenderWindow.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/RenderWindow.hpp",
+      "sha256": "91fa0f87b6fdd191ec487494f9c4478c386a1345fbb5e65b491ab3e0d99e5197"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Shader.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Shader.hpp",
+      "sha256": "17b43711e1c1e86bab79ee930bf46a5ea2dd886c58b2eb12a36ec66a78a7a00f"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Shape.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Shape.hpp",
+      "sha256": "0a9d173fc51227adc5356d5c8c05a3d54e267f27bbcb5e77486040c77dd6da1d"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Sprite.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Sprite.hpp",
+      "sha256": "441256c062dffe707f05cfb32fb098d9f00955816c10e5fd7b75e044bd967bec"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Text.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Text.hpp",
+      "sha256": "17ccdade1df21f0f54bad004e3fe0e3e17ad0cc1b1c4e8d9f66f75c3a33cd27c"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Texture.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Texture.hpp",
+      "sha256": "6e3c70021acf741dffdf168a3396a98e2a24faa602e6eeadfc97813857ecbccf"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Transform.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Transform.hpp",
+      "sha256": "49def6ed9e5f6b831d6aab3a9c3d1fd5e6a5408166177855af0fac9dcc3c4507"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Transformable.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Transformable.hpp",
+      "sha256": "9579b222e2f54c567d6718c10ddcda61c0bce4fbfcb1ae80df91cc026ee7d787"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/Vertex.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/Vertex.hpp",
+      "sha256": "9311ff50c28dadcd88567ee73233fee8d6f903c007ae692f79d18c2031ccee77"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/VertexArray.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/VertexArray.hpp",
+      "sha256": "0883fad5da96200ac9ef27c0e7dc6612947aebd69ddea95b0404596add9a399b"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/VertexBuffer.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/VertexBuffer.hpp",
+      "sha256": "2392c9bb605a5b570554b75654c74b37dc9352dcdbc0a4bc9848d7a46608d12c"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics/View.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics/View.hpp",
+      "sha256": "cdf16bd4d387c00890b91c88a8201e22827c247eac1c6b68e175d4f6258db9b1"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Graphics.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Graphics.hpp",
+      "sha256": "6a5831bcfe5bc4bdd62786d2768bcdced4b3230ffcdfdab4849976bdbfa3b1eb"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Main.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Main.hpp",
+      "sha256": "f7438211a8c57ac5f026fb2d0c9556768c31ade0606efcddf36d167aad5f14b0"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Network/Export.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Network/Export.hpp",
+      "sha256": "2bef980c994f41ca599d93b23ed617945c31d3d9c90bbe2d3749d418ff9d9545"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Network/Ftp.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Network/Ftp.hpp",
+      "sha256": "9509100cd2f9c701d11df8c2113410f1db4f7adeea28f9ef8e8968ccfc25bb61"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Network/Http.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Network/Http.hpp",
+      "sha256": "e2d8ac219e7886833289d38da2ac0f4b5b39fd2be3ecfe91a94af3af418b9be5"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Network/IpAddress.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Network/IpAddress.hpp",
+      "sha256": "6886bcea6aa55020de512562eb2604e17acec3c16ddbe3e693cf0a1c3bb7e518"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Network/Packet.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Network/Packet.hpp",
+      "sha256": "d168bed3d4858310337ef3d9f2b99401a79f59e2d59653f5a1ae1195dbb31e99"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Network/Socket.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Network/Socket.hpp",
+      "sha256": "41a69b06e075e48b1d9214075df56a51b834c683a0df8b30fcc4c9ed9c62c416"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Network/SocketHandle.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Network/SocketHandle.hpp",
+      "sha256": "83a014f4174e3dd28c482c6ef7058bfbb719c92dc2067dfd6eaa1f6b555c776e"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Network/SocketSelector.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Network/SocketSelector.hpp",
+      "sha256": "30af6661fab158b4473420a89f42587c2c95bcc8d967e8333e88d98882c568a9"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Network/TcpListener.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Network/TcpListener.hpp",
+      "sha256": "6377c74a5a56b9fd191f66ef73668abb77517e063c95d37601a054b8981e9ae7"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Network/TcpSocket.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Network/TcpSocket.hpp",
+      "sha256": "5fc174e76e79bdbd9e5f00ec06111fed4d77f8b9b4f0da3faedaa72fc74b5739"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Network/UdpSocket.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Network/UdpSocket.hpp",
+      "sha256": "7c3f8650d3739ed675ef3c97fded01069b483608c8c2da3aa0eeb30d3b26e736"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Network.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Network.hpp",
+      "sha256": "e9edfe07d67df91feeef95440921693eedeffe98f875daf27743fbe9905e92e3"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/OpenGL.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/OpenGL.hpp",
+      "sha256": "e56a9cbb481d9348ded3a2fbdbb0138fcd59bd137b399a26c88ddeb99db4de22"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/Clock.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/Clock.hpp",
+      "sha256": "abc79599d3723af2fd8c60023fe066fa2bbd3263bf801b0fb5f2b345c3adb4e1"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/Err.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/Err.hpp",
+      "sha256": "d1a867501781a36e3a58c89bb9aae6ab98f0a17a733f90827054fe886563a7fe"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/Export.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/Export.hpp",
+      "sha256": "ae00bbdb837d29dca4d82d897fd57300e7542b19ac7d94b33e842aad64c5e07a"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/FileInputStream.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/FileInputStream.hpp",
+      "sha256": "d0a5b82d07437e357ec4942937abeca5089df446dfa2c24378982aba6ac22088"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/InputStream.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/InputStream.hpp",
+      "sha256": "262325203eb98a90eb9ccef604034eae7db71bc9647392ac508b43da1a028220"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/Lock.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/Lock.hpp",
+      "sha256": "53344c87f4b2e23dac2e18724edeff4d57aa15504bc2b16886f2f3655209629b"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/MemoryInputStream.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/MemoryInputStream.hpp",
+      "sha256": "65523608563a536bbc4bb267812974784082ccab6a2e6f095a63d60210e78976"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/Mutex.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/Mutex.hpp",
+      "sha256": "2402729f5756b7c9ea0616cec03862e0e7689b7cc8c33894a574466a9a0c4825"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/NativeActivity.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/NativeActivity.hpp",
+      "sha256": "e95c33da8dc063a7f42220268cb1fa293c657ac1daf6f9a9d03a792e21a61be2"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/NonCopyable.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/NonCopyable.hpp",
+      "sha256": "d08bbf1f7018134c2784bc95e133f68d0646d3bce194046bb0db9e02c97b357c"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/Sleep.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/Sleep.hpp",
+      "sha256": "f983a0269b5cfa423a9c4434025fd01caa6d793dffaf780a598ed2fa469b7672"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/String.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/String.hpp",
+      "sha256": "5ef3415df60dafd46ddfa5ba57a0b6d7331a643986b6875761d9846437dca2c9"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/String.inl",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/String.inl",
+      "sha256": "7c1349a61ced7e8bf3d1ed5cd8583709e93d6277608f5f8f3a602a291d02d836"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/Thread.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/Thread.hpp",
+      "sha256": "82e34053cfba9d4e606f46fab89a4cc02a5770490f8054aac6c2a71aca4831cf"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/Thread.inl",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/Thread.inl",
+      "sha256": "7abbcc73bb4635e3e9953aec5718e9b3570bdaba61788aa8522615c7e440f2e8"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/ThreadLocal.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/ThreadLocal.hpp",
+      "sha256": "b0f772c1c1678e14617d91178137d68c57fbcd2c2dc6e56a366aaf254451cf6e"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/ThreadLocalPtr.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/ThreadLocalPtr.hpp",
+      "sha256": "68b25d6f888ec2e69a1a19b426eb9f633e32ab2d41b7e17bebfa5d2d2b1a6c6a"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/ThreadLocalPtr.inl",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/ThreadLocalPtr.inl",
+      "sha256": "cd25f6d487246ff7fdb2df5401ccc951bc632b639c02c744cd42550751e5055a"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/Time.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/Time.hpp",
+      "sha256": "b3705be72704b27b90ced1425d8555a1088ee51ba017d1588a7d57099d2953e6"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/Utf.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/Utf.hpp",
+      "sha256": "63c11bca4545fd490b2788421623ac87c1cda76d2f40726e495efce89db4332d"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/Utf.inl",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/Utf.inl",
+      "sha256": "577ed3b6eea533f1d2fd767cf8b52ca49f9fd04b2f4e2c10123789011f4dd7e5"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/Vector2.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/Vector2.hpp",
+      "sha256": "3271f8eaac3f1d262878fbb14cdd4dbeb1cd329b80577515513f4f7c45c05fb2"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/Vector2.inl",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/Vector2.inl",
+      "sha256": "70d8e5ca6dc3aa99b92533bc231e3d556c953b4fba2c0ae064b5b8454ff838d9"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/Vector3.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/Vector3.hpp",
+      "sha256": "1d12bd3444004080569b91293923848c8ce8feb8f31cf16f81ba9067cff023de"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System/Vector3.inl",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System/Vector3.inl",
+      "sha256": "7b9be1d5967cce700b29d1a61905e2493a1b3b126bf7b8c7f88c5391059bc052"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/System.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/System.hpp",
+      "sha256": "09bc2b32d9221b5b416725603a01a655299d568ed8e524ad0cdd501d6f70d7ba"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/Clipboard.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/Clipboard.hpp",
+      "sha256": "5f9e63354233d6333b2b60ae1ed6f582cd29b7f2623c4b05ccb0fc2e9f93eb20"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/Context.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/Context.hpp",
+      "sha256": "0c0cbb81ffe73de559d26bb4e368fd9cb5311b8b195214566f5057bb7a388580"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/ContextSettings.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/ContextSettings.hpp",
+      "sha256": "82a21bdd5e7d549c4c6450f5757ae829bf004eb4ee1cbb50288ed0d35d1cf1ec"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/Cursor.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/Cursor.hpp",
+      "sha256": "816c93682afab8faef09339ebb46c24030e9f649771cfcb6070fb4f331203471"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/Event.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/Event.hpp",
+      "sha256": "58403363c6b4b5dd3fe311faf724615eb3522cbb2eeff9ee0c777a159d117e25"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/Export.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/Export.hpp",
+      "sha256": "997ad366b5a6cc230839a9cfc3aa6a3c6dccb9df4e38a7eccc26a0924f1f92b8"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/GlResource.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/GlResource.hpp",
+      "sha256": "435ab868713d09b67db6da23064c29ae5727181161ad27402b93ac5408d82f39"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/Joystick.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/Joystick.hpp",
+      "sha256": "279ccdebf62993376575ecba9b8d7475cd8b0b4d9b5cf19a12f062a27a0f7c06"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/Keyboard.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/Keyboard.hpp",
+      "sha256": "f31958d337b37b5abfb10974b96c026ecc87878ffdb70a9ff58b3282d0009718"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/Mouse.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/Mouse.hpp",
+      "sha256": "335614237fa450e2b37172cc0eb23a2b934b36bc8f0030605316de86c567c48c"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/Sensor.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/Sensor.hpp",
+      "sha256": "fc5f7cb31e6c0b8433de6ab75eb4099e01bc5e3d7821f55e7a41b538da18547c"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/Touch.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/Touch.hpp",
+      "sha256": "432e3b73186f9dde01f3e8fedef81f07b5c662c3569cfc36aa1a4e4173b05561"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/VideoMode.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/VideoMode.hpp",
+      "sha256": "b6e3498a8293cbfdee3d26062a463d21b90b635d0bd55763760ba7f9e3da15cf"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/Vulkan.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/Vulkan.hpp",
+      "sha256": "10050b1f484dc4962523ac614883ed00863a18d98cdeb096bbf465d318389fa2"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/Window.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/Window.hpp",
+      "sha256": "5be09caed9f4a112626dc8cf38bd3e50efc32d294deb6bfae53d9cdc54e25b67"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/WindowBase.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/WindowBase.hpp",
+      "sha256": "55fb0dfc3e3c6317c6ae03af8940a0d05af70e74734db71186d94e0972d359fb"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/WindowHandle.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/WindowHandle.hpp",
+      "sha256": "71221fd76c9a7fd0eee2eb8c1030ef725b1f9bdb9c4960982ee671d137790701"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window/WindowStyle.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window/WindowStyle.hpp",
+      "sha256": "1ebb3b7e8d4570238826dafde15da8ddc4a282db644c9c1d06e6be35cca460ab"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/include/SFML/Window.hpp",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/include/SFML/Window.hpp",
+      "sha256": "85e34acd4c99810728b933bbc9a9f86ce4c14fa560fef9afd5482ac5d0452995"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/lib64/libsfml-graphics.so.2.6",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/lib64/libsfml-graphics.so.2.6",
+      "sha256": "f8dc6a2832d2b78ebc18ed598472f647dbfdc411847cc005ec90d4d2628fb08a"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/lib64/libsfml-system.so.2.6",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/lib64/libsfml-system.so.2.6",
+      "sha256": "97220deb32877435a0d0b030cae70365e4ae6616b99f343c8d84c00f87534fac"
+    },
+    {
+      "path": ".boundx_paper/harness/deps/sfml/lib64/libsfml-window.so.2.6",
+      "source": "[RESEARCH_HOME]/boundx-paper-results/ab_reuse022_20261026T155236/assets/sfml/lib64/libsfml-window.so.2.6",
+      "sha256": "f1220e8f075eed75613c6d859976fa14d9fcec72dfe32ab72423b05bd3584a01"
+    }
+  ],
+  "adaptations": [
+    "Original source and both upstream CPU/GPU programs preserved and fully compiled.",
+    "Existing one-step 8x8 finite GPU physics case and analytic oracle; no GUI success claim.",
+    "Reuse genuine SFML2.6.2 dependency bytes preserved with the C artifact, project-local only.",
+    "Native NVCC receives linker rpath through its required -Xlinker flag; HIP/g++ use -Wl. No source changes."
+  ]
+}

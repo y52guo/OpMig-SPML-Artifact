@@ -1,0 +1,128 @@
+{
+  "run_id": "reuse040-abonly-20261026T203346-fe441b",
+  "created_at": "2026-10-26T12:33:48+00:00",
+  "conditions": [
+    "hipify",
+    "direct"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 1,
+    "max_pair_attempts": 1,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 0
+  },
+  "repository": {
+    "repo_id": "reuse040_Hsin_Hung_Nbody",
+    "zip_sha256": "64fe6ca20f0f062b1a8b6e65c167e988f94e9be06c9051580468df5ddeb1b476",
+    "manifest_sha256": "b968b0bd5d908b567ba054a13e5330a6771687ed2317168a2972af40cdeed335",
+    "inventory_sha256": "c9e7cf34204c87ef92931e41a8eaf863ad79d6d86bafcc3003efcc2ac4adb5ae",
+    "file_count": 37,
+    "cuda_files": [
+      "src/gpu/BH/barnesHutCuda.cu",
+      "src/gpu/BH/barnesHut_kernel.cu",
+      "src/gpu/BH/barnesHut_kernel.cuh",
+      "src/gpu/BH/err.h",
+      "src/gpu/BH/main.cu",
+      "src/gpu/DS/directSum_kernel.cu",
+      "src/gpu/DS/err.h"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "original_Nbody_project",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/cpu/algorithm.cpp",
+            "src/cpu/barnesHut.cpp",
+            "src/cpu/body.cpp",
+            "src/cpu/directSum.cpp",
+            "src/cpu/main.cpp",
+            "src/cpu/nBody.cpp",
+            "src/cpu/quadtree.cpp",
+            "src/cpu/vector.cpp",
+            "src/gpu/BH/barnesHutCuda.cu",
+            "src/gpu/BH/barnesHut_kernel.cu",
+            "src/gpu/BH/main.cu",
+            "src/gpu/DS/directSum_kernel.cu",
+            ".boundx_paper/harness/nbody_launcher.cpp"
+          ],
+          "executable": "build/nbody_smoke",
+          "cuda_argv": [
+            "g++",
+            "-std=c++17",
+            "-O2",
+            ".boundx_paper/harness/nbody_launcher.cpp",
+            "-o",
+            "build/nbody_smoke"
+          ],
+          "hip_argv": [
+            "g++",
+            "-std=c++17",
+            "-O2",
+            ".boundx_paper/harness/nbody_launcher.cpp",
+            "-o",
+            "build/nbody_smoke"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: All three original CPU/BarnesHut/DirectSum programs compile and link. Both original GPU programs must pass their finite GPU position tests; CPU is not GPU evidence."
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "src/gpu/BH/barnesHut_kernel.cuh",
+        "src/gpu/BH/err.h",
+        "src/gpu/DS/err.h"
+      ],
+      "sha256": "ccf6b2c023e4a81cee8b5c0d2f9de2cd80f5343670b47f4d4febc67945ce60fc"
+    },
+    "tests": [
+      {
+        "name": "both_GPU_Nbody_programs",
+        "target": "original_Nbody_project",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "a511b5007d858e9712031f7910ffd8a4ece581b459cef296abad4191a169a8bd",
+    "paper_files": [
+      {
+        "path": ".boundx_paper/harness/nbody_smoke.py",
+        "sha256": "b0501e70543fe5522fcfc322393f93292d1b4a3724e4bdfc036fffd93de9e601"
+      },
+      {
+        "path": ".boundx_paper/harness/nbody_launcher.cpp",
+        "sha256": "21859f231d3f11f78a88cd7026c6b30dfa42aabeefa479370024a1ad4c8b9254"
+      }
+    ]
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

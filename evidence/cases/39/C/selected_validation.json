@@ -1,0 +1,175 @@
+{
+  "BUILD": "PASS",
+  "LINK": "PASS",
+  "GPU_SMOKE": "FAIL",
+  "stage": "SMOKE",
+  "validation_flow_version": "h419-repair-v2",
+  "reason": "All CPU, BarnesHut and DirectSum targets compile and link on h419 after actual dependency, source-header and linker repairs. The allocated GPU smoke still faults in ConstructQuadTreeKernel. Explicit1024-thread launch bounds and relocation of shared scratch arrays from the recursive device helper into the actual kernel were implemented and revalidated. A further strict-floating-point -O2 device build was also tested to rule out the unoptimized debug profile; the same invalid-address fault remains. No core algorithm or target was removed, no CPU fallback was accepted, and the two-program GPU check was not weakened. Further recursive-kernel/SDK investigation exceeds a quick safe repair. Retain the complete final attempted project, patches, original conversion ZIP and all real fault logs; do not claim GPU PASS. The exact underlying source-versus-SDK cause is not proven by the available logs.",
+  "coverage": {
+    "expected": [
+      "N-body-simulation/src/gpu/BH/barnesHutCuda.cu",
+      "N-body-simulation/src/gpu/BH/barnesHut_kernel.cu",
+      "N-body-simulation/src/gpu/BH/main.cu",
+      "N-body-simulation/src/gpu/DS/directSum_kernel.cu"
+    ],
+    "compiled": [
+      "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHutCuda.cu",
+      "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/barnesHut_kernel.cu",
+      "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/BH/main.cu",
+      "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/src/gpu/DS/directSum_kernel.cu"
+    ],
+    "missing": []
+  },
+  "attempts": [
+    {
+      "cmd": [
+        "/public/software/compiler/cmake/3.24.1/bin/cmake",
+        "-S",
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation",
+        "-B",
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9",
+        "-DCMAKE_CXX_COMPILER=/public/software/compiler/gcc-11.2.0/bin/g++",
+        "-DCMAKE_C_COMPILER=/public/software/compiler/gcc-11.2.0/bin/gcc",
+        "-DCMAKE_HIP_COMPILER=/public/software/compiler/dtk/dtk-25.04.3/llvm/bin/clang++",
+        "-DCMAKE_HIP_COMPILER_ROCM_ROOT=/public/software/compiler/dtk/dtk-25.04.3",
+        "-DCMAKE_PREFIX_PATH=/public/software/compiler/dtk/dtk-25.04.3;/public/software/compiler/dtk/dtk-25.04.3/lib64/cmake/amd_comgr",
+        "-DCMAKE_HIP_ARCHITECTURES=gfx906;gfx926",
+        "-DCMAKE_HIP_FLAGS=-nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib",
+        "-DCMAKE_EXE_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux",
+        "-DCMAKE_SHARED_LINKER_FLAGS=-L/public/software/compiler/dtk/dtk-25.04.3/llvm/lib/clang/17.0.0/lib/linux",
+        "-DCMAKE_BUILD_TYPE=Debug",
+        "-DCMAKE_CXX_FLAGS_DEBUG=-O0 -gdwarf-4",
+        "-DCMAKE_HIP_FLAGS_DEBUG=-O0 -gdwarf-4",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_FIND_USE_PACKAGE_REGISTRY=FALSE",
+        "-DCMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY=TRUE"
+      ],
+      "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60",
+      "exit_code": 0,
+      "seconds": 5.57,
+      "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/v2_build_9_0.log"
+    },
+    {
+      "cmd": [
+        "/public/software/compiler/cmake/3.24.1/bin/cmake",
+        "--build",
+        "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9",
+        "--parallel",
+        "1",
+        "--verbose"
+      ],
+      "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60",
+      "exit_code": 0,
+      "seconds": 26.86,
+      "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/v2_build_9_1.log"
+    }
+  ],
+  "repair_attempts": 7,
+  "repair_types": [
+    "BUILD_FIX / ENV_FIX",
+    "ENV_FIX",
+    "UPSTREAM_FIX",
+    "CONVERSION_FIX / UPSTREAM_FIX",
+    "HARNESS_FIX",
+    "ENV_FIX / BUILD_FIX",
+    "CONVERSION_FIX",
+    "BUILD_FIX"
+  ],
+  "smoke": {
+    "rank": 40,
+    "job": "22601300",
+    "GPU_SMOKE": "FAIL",
+    "reason": "Nonzero program exit 2",
+    "cmd": [
+      "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation/h419-build-v2-9/h419_nbody_smoke"
+    ],
+    "cwd": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/work_b60/N-body-simulation",
+    "exit_code": 2,
+    "seconds": 0.92,
+    "log": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/040_Hsin-Hung_N-body-simulation/smoke.log"
+  },
+  "metadata": {
+    "job": "22601300",
+    "host": "g11r4n03",
+    "allocation": "JobId=22601300 JobName=b60-40-optimized7\n   UserId=wangludi(4677) GroupId=wangludi(11497) MCS_label=N/A\n   Priority=1153 Nice=0 Account=wangludi QOS=user_wangludi\n   JobState=RUNNING Reason=None Dependency=(null)\n   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0\n   DerivedExitCode=0:0\n   RunTime=00:00:02 TimeLimit=00:30:00 TimeMin=00:15:00\n   SubmitTime=2026-10-26T16:16:38 EligibleTime=2026-10-26T16:16:38\n   AccrueTime=2026-10-26T16:16:38\n   StartTime=2026-10-26T16:16:39 EndTime=2026-10-26T16:31:39 Deadline=N/A\n   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-10-26T16:16:39 Scheduler=Main\n   Partition=aibasepro AllocNode:Sid=g11r4n02:26773\n   ReqNodeList=(null) ExcNodeList=(null)\n   NodeList=g11r4n03\n   BatchHost=g11r4n03\n   NumNodes=1 NumCPUs=2 NumTasks=1 CPUs/Task=2 ReqB:S:C:T=0:0:*:*\n   TRES=cpu=2,mem=8G,node=1,billing=2,gres/dcu=1\n   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*\n   JOB_GRES=dcu:Hygon:1\n     Nodes=g11r4n03 CPU_IDs=0-1 Mem=8192 GRES=dcu:Hygon:1(IDX:0)\n   MinCPUsNode=3 MinMemoryNode=8G MinTmpDiskNode=0\n   Features=(null) DelayBoot=00:00:00\n   OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null)\n   Command=(null)\n   WorkDir=[RESEARCH_HOME]\n   StdErr=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/review14_40_optimized7_22601300.log\n   StdIn=/dev/null\n   StdOut=[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/review14_40_optimized7_22601300.log\n   Power=\n   GresEnforceBind=Yes\n   TresPerNode=gres:dcu:1\n   \n\n",
+    "hipflags": "-nostdinc++ -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0 -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/x86_64-conda-linux-gnu -isystem /public/software/compiler/gcc-11.2.0/x86_64-conda-linux-gnu/include/c++/11.2.0/backward -L/public/software/compiler/gcc-11.2.0/lib -Wl,-rpath,/public/software/compiler/gcc-11.2.0/lib",
+    "environment": {
+      "PATH": "/public/software/compiler/dtk/dtk-25.04.3/bin:/public/software/compiler/gcc-11.2.0/bin:[RESEARCH_HOME]/bin:/opt/hpc/software/mpi/pmix/bin:/opt/hpc/software/mpi/pmix/sbin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/bin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/sbin:/opt/hpc/nodequal/bin:/opt/gridview/slurm/bin:/opt/gridview/slurm/sbin:/opt/gridview/munge/bin:/opt/gridview/munge/sbin:/opt/clusconf/sbin:/opt/clusconf/bin:/public/software/apps/conda-2023.09/bin:/public/software/apps/conda-2023.09/condabin:[RESEARCH_HOME]/bin:/public/software/mpi/intelmpi/2017.4.239/intel64/bin:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/bin/intel64:/public/software/compiler/dtk/dtk-22.10.1/bin:/public/software/compiler/dtk/dtk-22.10.1/llvm/bin:/public/software/compiler/dtk/dtk-22.10.1/hip/bin:/public/software/compiler/dtk/dtk-22.10.1/miopen/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/gcc-7.3.1/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/hcoll/bin:/opt/hpc/software/mpi/hpcx/v2.11.0/ucx_without_rocm/bin:/opt/rh/devtoolset-7/root/usr/bin:/usr/lib64/qt-3.3/bin:/opt/hpc/software/mpi/pmix/bin:/opt/hpc/software/mpi/pmix/sbin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/bin:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/sbin:[RESEARCH_HOME]/perl5/bin:/opt/hpc/nodequal/bin:/opt/gridview/slurm/bin:/opt/gridview/slurm/sbin:/opt/gridview/munge/bin:/opt/gridview/munge/sbin:/opt/clusconf/sbin:/opt/clusconf/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:[RESEARCH_HOME]/.local/bin:[RESEARCH_HOME]/bin:[RESEARCH_HOME]/.local/bin:[RESEARCH_HOME]/bin",
+      "HIP_PLATFORM": "amd",
+      "HIP_PATH": "/public/software/compiler/dtk/dtk-25.04.3/hip",
+      "ROCM_PATH": "/public/software/compiler/dtk/dtk-25.04.3",
+      "LD_LIBRARY_PATH": "/public/software/compiler/gcc-11.2.0/lib:/public/software/compiler/dtk/dtk-25.04.3/lib:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/compiler/lib/intel64_lin/:/opt/hpc/software/mpi/pmix/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib/ucx:/opt/hpc/software/mathlib/blas/hygon/0831/lib/:/opt/gridview/slurm/lib:/opt/gridview/slurm/lib64:/opt/gridview/munge/lib:/public/software/mpi/intelmpi/2017.4.239/intel64/lib:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/compiler/lib/intel64_lin:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/mkl/lib/intel64_lin:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/tbb/lib/intel64_lin:/public/software/compiler/dtk/dtk-22.10.1/lib:/public/software/compiler/dtk/dtk-22.10.1/lib64:/public/software/compiler/dtk/dtk-22.10.1/hip/lib:/public/software/compiler/dtk/dtk-22.10.1/llvm/lib:/public/software/compiler/dtk/dtk-22.10.1/miopen/lib:/opt/hpc/software/compiler/intel/intel-compiler-2017.5.239/compiler/lib/intel64_lin/:/opt/hpc/software/mpi/hpcx/v2.11.0/gcc-7.3.1/lib:/opt/hpc/software/mpi/hpcx/v2.11.0/sharp/lib:/opt/hpc/software/mpi/hpcx/v2.11.0/hcoll/lib:/opt/hpc/software/mpi/hpcx/v2.11.0/ucx_without_rocm/lib:/opt/rh/devtoolset-7/root/usr/lib64:/opt/rh/devtoolset-7/root/usr/lib:/opt/hpc/software/mpi/pmix/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib:/opt/hpc/software/mpi/hpcx/v2.7.4/ucx_without_rocm/lib/ucx:/opt/hpc/software/mathlib/blas/hygon/0831/lib/:/opt/gridview/slurm/lib:/opt/gridview/slurm/lib64:/opt/gridview/munge/lib:",
+      "ROCR_VISIBLE_DEVICES": null,
+      "HIP_VISIBLE_DEVICES": "0"
+    },
+    "hip_version": "dcc version: 25.08.0-0\nclang version 17.0.0 ([REDACTED_URL] d21995155f60c427e7df118689262a073369149a)\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: /public/software/compiler/dtk/dtk-25.04.3/llvm/bin\n",
+    "architectures": "gfx000\ngfx906\ngfx926\ngfx928\ngfx936\n",
+    "gxx_version": "g++ (conda-forge gcc 11.2.0-16) 11.2.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+    "cmake_path": "/public/software/compiler/cmake/3.24.1/bin/cmake",
+    "validation_flow_version": "h419-repair-v2"
+  },
+  "spec": {
+    "rank": 40,
+    "folder": "040_Hsin-Hung_N-body-simulation",
+    "repository": "Hsin-Hung/N-body-simulation",
+    "commit": "34a212cfa5040107833c3548803c0403105bdc8c",
+    "task": "c8b277d3fe70",
+    "sha256": "155a8cf56cf4e350ed348fa492e1c908ac36175afabc35e9a9469406af0b1793",
+    "upload_name": "new_40_c8b277d3fe70.zip",
+    "cuda_targets": [
+      "N-body-simulation/src/gpu/BH/barnesHutCuda.cu",
+      "N-body-simulation/src/gpu/BH/barnesHut_kernel.cu",
+      "N-body-simulation/src/gpu/BH/main.cu",
+      "N-body-simulation/src/gpu/DS/directSum_kernel.cu"
+    ],
+    "output_unavailable": false,
+    "original_status": "historical_export",
+    "evidence_path": "projects/040_Hsin-Hung_N-body-simulation/historical",
+    "smoke_profiles_name": "smoke_profile_40_756478e10c843120.json",
+    "extra_inputs": [
+      {
+        "name": "eigen-3.4.0.zip",
+        "sha256": "eba3f3d414d2f8cba2919c78ec6daab08fc71ba2ba4ae502b7e5d4d99fc02cda"
+      },
+      {
+        "name": "h419_repair_engine_v2.py",
+        "sha256": "8321c8b218f67125bbffd1bf89406c900f58bba3e743c87c845cff89272aeda2"
+      },
+      {
+        "name": "h419_source_repair.py",
+        "sha256": "c630cbd9bc80d86bfa91d2cb5ae362d86588ae6f84e4f06927526b5582cdedef"
+      },
+      {
+        "name": "collection_v3.py",
+        "sha256": "a042687f7a8071cd313bbbca098215f208dbe07952e15cd3b6d8a5445eb522f8"
+      },
+      {
+        "name": "hipify-perl",
+        "sha256": "3205165f9d6cef8ce19d05ab923d9f3f7e9bf67946ecf0eac6858c567ce65993"
+      },
+      {
+        "name": "hipify-perl.provenance.json",
+        "sha256": "33b75f0f2f834bf41d7e9468e7f63513b4043f977e6357f1b752ac21883e2d6a"
+      },
+      {
+        "name": "smoke_profile_40_756478e10c843120.json",
+        "sha256": "756478e10c84312052b82c8f52a84e5595dded79cfe6da97d888c789c478c4b6"
+      }
+    ],
+    "validation_environment": "[RESEARCH_HOST]/wangludi",
+    "repair_policy": {
+      "max_rounds": null,
+      "budget_minutes": 30,
+      "minimum_rounds_when_feasible": 2,
+      "code_repair": true,
+      "complete_round": true,
+      "old_vm_repairs": false
+    },
+    "validation_flow_version": "h419-repair-v2",
+    "validator_sha256": "fe29e2ba5ef22454559b2a5fcdccde65f146fc99f11b77c102f446c5fa4e7653"
+  },
+  "stop_reason": "All CPU, BarnesHut and DirectSum targets compile and link on h419 after actual dependency, source-header and linker repairs. The allocated GPU smoke still faults in ConstructQuadTreeKernel. Explicit1024-thread launch bounds and relocation of shared scratch arrays from the recursive device helper into the actual kernel were implemented and revalidated. A further strict-floating-point -O2 device build was also tested to rule out the unoptimized debug profile; the same invalid-address fault remains. No core algorithm or target was removed, no CPU fallback was accepted, and the two-program GPU check was not weakened. Further recursive-kernel/SDK investigation exceeds a quick safe repair. Retain the complete final attempted project, patches, original conversion ZIP and all real fault logs; do not claim GPU PASS. The exact underlying source-versus-SDK cause is not proven by the available logs.",
+  "final_status": "FAIL_REPAIR_ATTEMPTED",
+  "terminal": true,
+  "failure_class": "GPU_RUNTIME"
+}

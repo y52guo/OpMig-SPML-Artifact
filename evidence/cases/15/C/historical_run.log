@@ -1,0 +1,10 @@
+===== finite_gpu_inverse (FNELEM-GPU) =====
+cmd: ./FNELEM-GPU .boundx_paper/out/finite_gpu_inverse.out
+ran: True exit: 0 elapsed_ms: 206
+----- stdout -----
+[HIP] Matrix inversion time: 0.792643ms
+
+BOUNDX_FINITE_GPU_PASS inverse_residual=1.1102230246251565e-16
+
+----- stderr -----
+

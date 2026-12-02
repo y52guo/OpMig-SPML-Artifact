@@ -1,0 +1,78 @@
+{
+  "scope": "different project lifecycle; statuses not interchangeable with selected H419 mandatory-target build",
+  "task_id": "c8b277d3fe70",
+  "events": [
+    {
+      "original_log_index": 36,
+      "event": "project-precompile-gate",
+      "observed": {
+        "compile_allowed": true
+      }
+    },
+    {
+      "original_log_index": 39,
+      "event": "project-revision-compiled",
+      "observed": {
+        "attempted": false,
+        "verdict": "FAIL",
+        "status": "FAIL",
+        "compile_number": 0
+      }
+    },
+    {
+      "original_log_index": 40,
+      "event": "project-compile",
+      "observed": {
+        "attempted": false,
+        "verdict": "FAIL",
+        "compile_number": 0
+      }
+    },
+    {
+      "original_log_index": 104,
+      "event": "repair-attempt-started",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 108,
+      "event": "repair-candidate-validated",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 111,
+      "event": "repair-candidate-adopted",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 114,
+      "event": "project-revision-compiled",
+      "observed": {
+        "attempted": false,
+        "verdict": "FAIL",
+        "status": "FAIL",
+        "compile_number": 1
+      }
+    },
+    {
+      "original_log_index": 118,
+      "event": "repair-revalidation-inconclusive",
+      "observed": {
+        "attempt": 1
+      }
+    },
+    {
+      "original_log_index": 130,
+      "event": "integration-build-result",
+      "observed": {
+        "status": "BLOCKED",
+        "conclusive": false
+      }
+    }
+  ]
+}

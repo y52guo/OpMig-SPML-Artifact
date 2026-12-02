@@ -1,0 +1,101 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "reuse025-abonly-20261026T183314-e074ba",
+  "sample_id": "reuse025_Fat_Clouds",
+  "repo_id": "reuse025_Fat_Clouds",
+  "condition": "direct",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "fc7431c0fd61a4ccb1d25db39ac69ca2866644229f3f3223373720bdf71d6a1f",
+  "manifest_sha256": "f84348cfb97c77af4d0bb677f3a88251e2cd718bd9d769d6d28b598c01c787f9",
+  "inventory_sha256": "331f2003ce9581a73e9650367879c8328e50fc10e86a3d0999bbed3330dca39f",
+  "plan_sha256": "0a77e4e80fdba40d3ef5bb5283a0cf079b688d4846d8ce9cb62507df6c7e78a3",
+  "tests_sha256": "28a688af73adec616bb73358faf99b065125aebea97c2b5dde29ce43835f48c4",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": "deepseek-v4-pro-0813",
+  "temperature": 0.1,
+  "max_tokens": 65536,
+  "prompt_template_sha256": "e137f1eb0f7fb72cfece3ee8be6aa02ffdad00f9e169b0da863cd77a8d05cd87",
+  "hipify_methods": [],
+  "cuda_files": [
+    "cutil_math.h",
+    "double_buffer.cpp",
+    "double_buffer.h",
+    "fluid.cu"
+  ],
+  "targets": [
+    {
+      "target": "run_fluid",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "reuse025-abonly-20261026T183314-e074ba.reuse025_Fat_Clouds.direct.run_fluid.b1-40545206f0f0",
+      "command": "hipcc --gpu-max-threads-per-block=1024 -x hip -std=c++11 -O2 fluid.cu -o build/run_fluid",
+      "returncode": 1,
+      "elapsed_ms": 1304,
+      "at": "2026-10-26T10:49:59+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "fluid.cu"
+      ],
+      "executable": "build/run_fluid",
+      "hip_command": [
+        "hipcc",
+        "--gpu-max-threads-per-block=1024",
+        "-x",
+        "hip",
+        "-std=c++11",
+        "-O2",
+        "fluid.cu",
+        "-o",
+        "build/run_fluid"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_FAIL",
+  "mandatory_targets": [
+    "run_fluid"
+  ],
+  "tests": [
+    {
+      "name": "finite_GPU_fluid_and_render",
+      "target": "run_fluid",
+      "mandatory_target": true,
+      "arguments": [
+        "--h419-smoke"
+      ],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    }
+  ],
+  "functional_verdict": "NOT_RUN",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": "compile",
+  "failure_class": "COMPILE_ERROR",
+  "failure_detail": "mandatory target run_fluid did not build",
+  "started_at": "2026-10-26T10:45:06+00:00",
+  "finished_at": "2026-10-26T10:50:00+00:00",
+  "duration_seconds": 294.374,
+  "candidate_zip_sha256": "6a9ee0c09521b00b1bdbe21790f25a759c64249996fef6d69e17f7a24773c74b",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 0,
+  "optional_targets_built": 0
+}

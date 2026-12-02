@@ -1,0 +1,220 @@
+{
+  "kind": "repository",
+  "schema_version": 2,
+  "run_id": "pilot11-unbounded-01",
+  "sample_id": "11_kNN-CUDA",
+  "repo_id": "11_kNN-CUDA",
+  "condition": "hipify",
+  "status": "COMPLETED",
+  "attempt_number": 1,
+  "verification_mode": "smoke",
+  "method_definition": "controlled experimental composition of existing BoundX components; not identical to either BoundX production conversion pipeline",
+  "zip_sha256": "5255b6acb187c57daaa320e70b8aa893bb9525f67c5cf71ff003b90f37300d93",
+  "manifest_sha256": "f7d0176586d95f93d9d3d163ac38b141e85cfd0e5fbb8260add724e7a37e0fb7",
+  "inventory_sha256": "1f1b39d5bbbb4379b45d06de1ce2b07dbeaed06e9818be556da0499a381f62c9",
+  "plan_sha256": "ad644f0ddb9e52c1d2303e44972cc85f164582a64eb44cd464eae55564f32e4f",
+  "tests_sha256": "69dff265988c50d197ba3952e4906aba58ef41a64c823ea4966a999f1e07b926",
+  "git_commit": "eacf86f6628d21d52bbcc7285218433ff33364b3",
+  "model": null,
+  "temperature": null,
+  "max_tokens": null,
+  "prompt_template_sha256": null,
+  "hipify_methods": [
+    "hipify-remote"
+  ],
+  "cuda_files": [
+    "code/knncuda.cu",
+    "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.cu",
+    "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.cu",
+    "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.cu",
+    "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu"
+  ],
+  "targets": [
+    {
+      "target": "test",
+      "mandatory": true,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot11-unbounded-01.11_kNN-CUDA.hipify.test.b1-546f5cf1797e",
+      "command": "hipcc -x hip -o code/test code/test.cpp code/knncuda.cu -lhipblas",
+      "returncode": 1,
+      "elapsed_ms": 3526,
+      "at": "2026-10-21T07:57:16+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "code/test.cpp",
+        "code/knncuda.cu"
+      ],
+      "executable": "code/test",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "code/test",
+        "code/test.cpp",
+        "code/knncuda.cu",
+        "-lhipblas"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "knn_cuda_with_indexes",
+      "mandatory": false,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot11-unbounded-01.11_kNN-CUDA.hipify.knn_cuda_with_indexes.b1-1f4a1c527994",
+      "command": "hipcc -x hip -o legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.exe legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.cu -D_CRT_SECURE_NO_DEPRECATE",
+      "returncode": 1,
+      "elapsed_ms": 1393,
+      "at": "2026-10-21T07:57:20+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.cu"
+      ],
+      "executable": "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.exe",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.exe",
+        "legacy/KNN.CUDA.with.indexes/knn_cuda_with_indexes.cu",
+        "-D_CRT_SECURE_NO_DEPRECATE"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "knn_cuda_without_indexes",
+      "mandatory": false,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot11-unbounded-01.11_kNN-CUDA.hipify.knn_cuda_without_indexes.b1-571a59f004aa",
+      "command": "hipcc -x hip -o legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.exe legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu -D_CRT_SECURE_NO_DEPRECATE",
+      "returncode": 1,
+      "elapsed_ms": 1390,
+      "at": "2026-10-21T07:57:21+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu"
+      ],
+      "executable": "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.exe",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.exe",
+        "legacy/KNN.CUDA.without.indexes/knn_cuda_without_indexes.cu",
+        "-D_CRT_SECURE_NO_DEPRECATE"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "knn_cublas_with_indexes",
+      "mandatory": false,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot11-unbounded-01.11_kNN-CUDA.hipify.knn_cublas_with_indexes.b1-dceeee16dc39",
+      "command": "hipcc -x hip -o legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.exe legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.cu -lhipblas -D_CRT_SECURE_NO_DEPRECATE",
+      "returncode": 1,
+      "elapsed_ms": 1517,
+      "at": "2026-10-21T07:57:23+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.cu"
+      ],
+      "executable": "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.exe",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.exe",
+        "legacy/KNN.CUBLAS.with.indexes/knn_cublas_with_indexes.cu",
+        "-lhipblas",
+        "-D_CRT_SECURE_NO_DEPRECATE"
+      ],
+      "build_attempts": 1
+    },
+    {
+      "target": "knn_cublas_without_indexes",
+      "mandatory": false,
+      "ok": false,
+      "attempt": 1,
+      "error_class": "COMPILE_ERROR",
+      "infrastructure": false,
+      "timed_out": false,
+      "remote_project_id": "pilot11-unbounded-01.11_kNN-CUDA.hipify.knn_cublas_without_indexes.b1-b077227cc25c",
+      "command": "hipcc -x hip -o legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.exe legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.cu -lhipblas -D_CRT_SECURE_NO_DEPRECATE",
+      "returncode": 1,
+      "elapsed_ms": 1530,
+      "at": "2026-10-21T07:57:25+00:00",
+      "origin": "declared in the manifest (the build file has no such target)",
+      "sources": [
+        "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.cu"
+      ],
+      "executable": "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.exe",
+      "hip_command": [
+        "hipcc",
+        "-x",
+        "hip",
+        "-o",
+        "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.exe",
+        "legacy/KNN.CUBLAS.without.indexes/knn_cublas_without_indexes.cu",
+        "-lhipblas",
+        "-D_CRT_SECURE_NO_DEPRECATE"
+      ],
+      "build_attempts": 1
+    }
+  ],
+  "build_verdict": "BUILD_FAIL",
+  "mandatory_targets": [
+    "test"
+  ],
+  "tests": [
+    {
+      "name": "test_default",
+      "target": "test",
+      "mandatory_target": true,
+      "arguments": [],
+      "atol": 0.0,
+      "rtol": 0.0,
+      "verdict": "NOT_RUN",
+      "evidence": "none",
+      "detail": "target did not build"
+    }
+  ],
+  "functional_verdict": "NOT_RUN",
+  "repair_enabled": false,
+  "max_repair_rounds": 0,
+  "repair_trigger": null,
+  "repair_rounds": null,
+  "repair_stop_reason": null,
+  "post_compile_repair_rounds": 0,
+  "failure_stage": "compile",
+  "failure_class": "COMPILE_ERROR",
+  "failure_detail": "mandatory target test did not build",
+  "started_at": "2026-10-21T07:55:55+00:00",
+  "finished_at": "2026-10-21T07:57:26+00:00",
+  "duration_seconds": 90.87,
+  "candidate_zip_sha256": "612cbf7529041fcb1d59e0b4f5cd191b9e5e9ce55d6f9020e4d19fad3813e210",
+  "reference": {
+    "used": false,
+    "reason": "smoke-only: no CUDA reference is used"
+  },
+  "mandatory_targets_built": 0,
+  "optional_targets_built": 0
+}

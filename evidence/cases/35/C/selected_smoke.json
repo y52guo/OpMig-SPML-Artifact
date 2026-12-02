@@ -1,0 +1,25 @@
+{
+  "GPU_SMOKE": "PASS",
+  "job": "22600979",
+  "reason": "Build/link did not pass.",
+  "cmd": [
+    "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/045_KAdamek_SMFFT/work_b60/SMFFT/h419_fft_smoke"
+  ],
+  "checks": {
+    "required_patterns": [
+      "H419_ALL_THREE_FFT_PASS"
+    ],
+    "profile": {
+      "executables": [
+        "h419_fft_smoke"
+      ],
+      "args": [],
+      "cwd": ".",
+      "required_patterns": [
+        "H419_ALL_THREE_FFT_PASS"
+      ],
+      "description": "Both C2C algorithms atFFT256 and the R2C/C2R algorithm at its minimum FFT512;100transforms;original hipFFT comparisons and tolerances."
+    }
+  },
+  "exit_code": 0
+}

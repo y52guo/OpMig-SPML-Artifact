@@ -1,0 +1,16 @@
+{
+  "BUILD": "PASS",
+  "LINK": "PASS",
+  "GPU_SMOKE": "PASS",
+  "job": "22524171",
+  "case": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/004_ENV_20261023T034306Z_22524171",
+  "sdk": "/public/software/compiler/dtk/dtk-22.10.1",
+  "reason": "Both targets from original upstream CMake built/linked with all 30 listed sources; existing finite hydrodynamic GPU smoke executed. Archived jail sources are preserved outside the upstream build graph and are not claimed to be migrated.",
+  "smoke": {
+    "exit_code": 0,
+    "output_files": 17,
+    "finite_output": true,
+    "grid": "5x5x1",
+    "executable": "gpu-vh"
+  }
+}

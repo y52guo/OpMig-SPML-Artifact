@@ -1,0 +1,42 @@
+{
+  "GPU_SMOKE": "PASS",
+  "job": "22600220",
+  "reason": "Build/link did not pass.",
+  "cmd": [
+    "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/041_codeplaysoftware_cuda-to-sycl-nbody/work_b60/cuda-to-sycl-nbody/nbody_hip",
+    "1",
+    "1",
+    "0.999998",
+    "0.005",
+    "0.01",
+    "2.0",
+    "3",
+    "256"
+  ],
+  "checks": {
+    "required_patterns": [
+      "H419_NBODY_DEVICE_STATE_PASS"
+    ],
+    "profile": {
+      "executables": [
+        "nbody_hip"
+      ],
+      "args": [
+        "1",
+        "1",
+        "0.999998",
+        "0.005",
+        "0.01",
+        "2.0",
+        "3",
+        "256"
+      ],
+      "cwd": ".",
+      "required_patterns": [
+        "H419_NBODY_DEVICE_STATE_PASS"
+      ],
+      "description": "Upstream RENDER=OFF, full HIP simulator. Three 256-body GPU steps with synchronized finite evolving device results. Optional GUI not tested."
+    }
+  },
+  "exit_code": 0
+}

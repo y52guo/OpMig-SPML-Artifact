@@ -1,0 +1,226 @@
+{
+  "run_id": "pilot05-smoke-01",
+  "created_at": "2026-10-12T06:09:02+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 16000,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 2,
+    "max_pair_attempts": 3
+  },
+  "repository": {
+    "repo_id": "05_mini-nbody",
+    "zip_sha256": "4fd0174324e8c0cb56d7259d59de009ef0eba4825508d87480a2c1f08d8255b5",
+    "manifest_sha256": "bf116998c81b194b396e01bc05731914909ebe8527dbeed3499504f79ccb59ff",
+    "inventory_sha256": "16bc9ab8996feb659484fe824af2b441cbcf6857e2ae57266eba35088633c958",
+    "file_count": 23,
+    "cuda_files": [
+      "cuda/nbody-block.cu",
+      "cuda/nbody-orig.cu",
+      "cuda/nbody-soa.cu",
+      "cuda/nbody-unroll.cu"
+    ],
+    "build_plan": {
+      "build_file": "cuda/shmoo-cuda-nbody-block.sh",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "nbody-orig",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "cuda/nbody-orig.cu"
+          ],
+          "executable": "cuda/nbody-orig",
+          "cuda_argv": [
+            "nvcc",
+            "-I.",
+            "-DSHMOO",
+            "-o",
+            "cuda/nbody-orig",
+            "cuda/nbody-orig.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-I.",
+            "-DSHMOO",
+            "-o",
+            "cuda/nbody-orig",
+            "cuda/nbody-orig.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: cuda/shmoo-cuda-nbody-orig.sh builds it, from inside cuda/, with 'nvcc -arch=sm_35 -I../ -DSHMOO -o nbody-orig nbody-orig.cu'. Restated from the archive root: '-I../' becomes '-I.' (timer.h is in the root) and the source and output carry the 'cuda/' prefix. '-arch=sm_35' is dropped for both toolchains (CUDA 12 no longer supports sm_35). -DSHMOO is kept: it is the script's own flag and without it the file does not compile (the non-SHMOO branch prints an undeclared variable 'rate')."
+          ]
+        },
+        {
+          "name": "nbody-soa",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "cuda/nbody-soa.cu"
+          ],
+          "executable": "cuda/nbody-soa",
+          "cuda_argv": [
+            "nvcc",
+            "-I.",
+            "-DSHMOO",
+            "-o",
+            "cuda/nbody-soa",
+            "cuda/nbody-soa.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-I.",
+            "-DSHMOO",
+            "-o",
+            "cuda/nbody-soa",
+            "cuda/nbody-soa.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: cuda/shmoo-cuda-nbody-soa.sh builds it, from inside cuda/, with 'nvcc -arch=sm_35 -I../ -DSHMOO -o nbody-soa nbody-soa.cu'. Restated from the archive root: '-I../' becomes '-I.' (timer.h is in the root) and the source and output carry the 'cuda/' prefix. '-arch=sm_35' is dropped for both toolchains (CUDA 12 no longer supports sm_35). -DSHMOO is kept: it is the script's own flag and without it the file does not compile (the non-SHMOO branch prints an undeclared variable 'rate')."
+          ]
+        },
+        {
+          "name": "nbody-block",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "cuda/nbody-block.cu"
+          ],
+          "executable": "cuda/nbody-block",
+          "cuda_argv": [
+            "nvcc",
+            "-ftz=true",
+            "-I.",
+            "-DSHMOO",
+            "-o",
+            "cuda/nbody-block",
+            "cuda/nbody-block.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-I.",
+            "-DSHMOO",
+            "-o",
+            "cuda/nbody-block",
+            "cuda/nbody-block.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: cuda/shmoo-cuda-nbody-block.sh builds it, from inside cuda/, with 'nvcc -arch=sm_35 -ftz=true -I../ -o nbody-block nbody-block.cu -DSHMOO'. Restated from the archive root: '-I../' becomes '-I.' (timer.h is in the root) and the source and output carry the 'cuda/' prefix. '-arch=sm_35' is dropped for both toolchains (CUDA 12 no longer supports sm_35). '-ftz=true' (flush denormals to zero) is kept for nvcc and left out of the HIP command: it is an nvcc option with no hipcc spelling used here. -DSHMOO is kept: it is the script's own flag and without it the file does not compile (the non-SHMOO branch prints an undeclared variable 'rate')."
+          ]
+        },
+        {
+          "name": "nbody-unroll",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "cuda/nbody-unroll.cu"
+          ],
+          "executable": "cuda/nbody-unroll",
+          "cuda_argv": [
+            "nvcc",
+            "-ftz=true",
+            "-I.",
+            "-DSHMOO",
+            "-o",
+            "cuda/nbody-unroll",
+            "cuda/nbody-unroll.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-I.",
+            "-DSHMOO",
+            "-o",
+            "cuda/nbody-unroll",
+            "cuda/nbody-unroll.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: cuda/shmoo-cuda-nbody-unroll.sh builds it, from inside cuda/, with 'nvcc -arch=sm_35 -ftz=true -I../ -o nbody-unroll nbody-unroll.cu -DSHMOO'. Restated from the archive root: '-I../' becomes '-I.' (timer.h is in the root) and the source and output carry the 'cuda/' prefix. '-arch=sm_35' is dropped for both toolchains (CUDA 12 no longer supports sm_35). '-ftz=true' (flush denormals to zero) is kept for nvcc and left out of the HIP command: it is an nvcc option with no hipcc spelling used here. -DSHMOO is kept: it is the script's own flag and without it the file does not compile (the non-SHMOO branch prints an undeclared variable 'rate')."
+          ]
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [],
+      "sha256": "0bc97b3a4d207e64a468634ef8f2495d455c81aff6fe316727afbca1c94bf429"
+    },
+    "tests": [
+      {
+        "name": "nbody-orig_1024",
+        "target": "nbody-orig",
+        "arguments": [
+          "1024"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": 120
+      },
+      {
+        "name": "nbody-soa_1024",
+        "target": "nbody-soa",
+        "arguments": [
+          "1024"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": 120
+      },
+      {
+        "name": "nbody-block_1024",
+        "target": "nbody-block",
+        "arguments": [
+          "1024"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": 120
+      },
+      {
+        "name": "nbody-unroll_1024",
+        "target": "nbody-unroll",
+        "arguments": [
+          "1024"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": 120
+      }
+    ],
+    "tests_sha256": "6b57b9bd441fd9a9144df090dada83a8b916044aaa5790438f243e9d36b490df"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

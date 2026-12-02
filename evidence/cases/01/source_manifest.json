@@ -1,0 +1,16 @@
+{
+  "github_url": "https://github.com/tileb1/CG-CUDA",
+  "commit": "339b35da3e2e56b1ac08fdd0cd0b980d5250cdfa",
+  "repo_id": "01_CG-CUDA",
+  "zip": "01_CG-CUDA.zip",
+  "zip_sha256": "65ff0d56ddd4dbb3680cd00aa0a839f0048b04e035e15043d940642c324de828",
+  "tests": [
+    {
+      "name": "run_default",
+      "target": "run",
+      "arguments": [],
+      "stdout_contains": "Assertion passed!",
+      "timeout_seconds": 120
+    }
+  ]
+}

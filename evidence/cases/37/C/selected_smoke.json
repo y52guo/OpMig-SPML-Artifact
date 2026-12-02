@@ -1,0 +1,28 @@
+{
+  "GPU_SMOKE": "PASS",
+  "job": "22600922",
+  "reason": "Build/link did not pass.",
+  "cmd": [
+    "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/068_simonschoelly_Poisson-Solver/work_b60/Poisson-Solver/bin/test",
+    "--h419-smoke"
+  ],
+  "checks": {
+    "required_patterns": [
+      "H419_POISSON_ALL_FOUR_GPU_PASS"
+    ],
+    "profile": {
+      "executables": [
+        "test"
+      ],
+      "args": [
+        "--h419-smoke"
+      ],
+      "cwd": ".",
+      "required_patterns": [
+        "H419_POISSON_ALL_FOUR_GPU_PASS"
+      ],
+      "description": "All four existing 2D/3D GPU solver variants, small grids, independent CPU residual <= original 1e-7 tolerance."
+    }
+  },
+  "exit_code": 0
+}

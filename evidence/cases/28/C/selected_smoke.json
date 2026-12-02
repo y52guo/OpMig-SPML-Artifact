@@ -1,0 +1,9 @@
+{
+  "BUILD": "PASS",
+  "LINK": "PASS",
+  "GPU_SMOKE": "PASS",
+  "job": "22524109",
+  "case": "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/recovery_v2/008_ENV_20261023T033617Z_22524109",
+  "sdk": "/public/software/compiler/dtk/dtk-25.04.3",
+  "reason": "Installed SDK25 full build plus unchanged 16x16 final GPU readback, requiring HIP success, finite values and positive density/pressure."
+}

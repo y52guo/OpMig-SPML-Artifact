@@ -1,0 +1,43 @@
+===== fft_stockham_c2c_checked (fft_stockham_c2c) =====
+cmd: ./build/fft_stockham_c2c 256 100 1
+ran: True exit: 0 elapsed_ms: 293
+----- stdout -----
+FFT size: 256; Number of FFTs: 100; input size: 25600 elements = 0.195 MB; output size: 25600 elements = 0.195
+
+Host memory allocation...	done.
+Host memory memset...		done.
+Random data set...		done.
+  Device has 32752.000 MB of total memory, which 32493.809 MB is available.
+  FFT size: 256; cuFFT time = 0.038 ms;
+
+  Device has 32752.000 MB of total memory, which 32351.520 MB is available.
+  Running shared memory FFT 100 (Stockham) times per GPU kernel (eliminates device memory)... done in 1.36112 ms.
+  Running shared memory FFT (Stockham)... done in 0.04864 ms.
+  SH FFT normal = 0.049 ms; SM FFT multiple times = 1.361 ms
+  FFT test:[1;32mPASSED[0m
+BOUNDX_FFT_NUMERICAL_CHECK_PASS
+
+----- stderr -----
+
+
+===== fft_stockham_r2c_c2r_checked (fft_stockham_r2c_c2r) =====
+cmd: ./build/fft_stockham_r2c_c2r 512 100 1
+ran: True exit: 0 elapsed_ms: 276
+----- stdout -----
+FFT size: 512; Number of FFTs: 100; input size = 0.195 MB; output size = 0.196 MB
+
+Host memory allocation...	done.
+Host memory memset...		done.
+Random data set...		done.
+  cuFFT R2C time: 0.030 ms
+  smFFT R2C time: ex: 0.048 ms; mul: 1.344 ms
+  FFT test:[1;32mPASSED[0m
+  cuFFT C2R time: 0.028 ms
+  smFFT C2R time: ex: 0.060 ms;
+  FFT test:[1;32mPASSED[0m
+
+Finished!
+BOUNDX_FFT_NUMERICAL_CHECK_PASS
+
+----- stderr -----
+

@@ -1,0 +1,64 @@
+===== run_default (cuwaveprop2d) =====
+cmd: ./cuwaveprop2d
+ran: True exit: 0 elapsed_ms: 269
+----- stdout -----
+MODEL:
+	512 x 512	:ny x nx
+	10.000000	:dx
+	3300.000000	:h_vp[0]
+TIME STEPPING:
+	1.500000e+00	:t_total
+	1.515151e-03	:dt
+	990	:nt
+SOURCE:
+	10.000000	:f0
+	0.120000	:t0
+	256	:isrc - ox
+	256	:jsrc - oy
+	2.295684e-08	:dt2dx2
+	165.000000	:min wavelength [m]
+	16.500000	:ppw
+Allocate and copy memory on the device...
+	4.003777 MB
+OK
+GPU0:	Z100L	9.0:
+	32 GB:	 total Global memory (gmem)
+	2097151 MB:	 total Constant memory (cmem)
+	64 MB:	 total Shared memory per block (smem)
+	1024:	 total threads per block
+	65536:	 total registers per block
+	64:	 warp size
+	1024 x 1024 x 1024:	 max dims of block
+	2147483647 x 2147483647 x 2147483647:	 max dims of grid
+HIP:
+	32 x 32	:block dim
+	40 x 40	:shared dim
+CFL:
+	0.500000
+Time loop...
+1/990
+	Save...snap/snap_u3_0_512_512: nx = 512 ny = 512 it = 0 tag = u3
+100/990
+	Save...snap/snap_u3_99_512_512: nx = 512 ny = 512 it = 99 tag = u3
+199/990
+	Save...snap/snap_u3_198_512_512: nx = 512 ny = 512 it = 198 tag = u3
+298/990
+	Save...snap/snap_u3_297_512_512: nx = 512 ny = 512 it = 297 tag = u3
+397/990
+	Save...snap/snap_u3_396_512_512: nx = 512 ny = 512 it = 396 tag = u3
+496/990
+	Save...snap/snap_u3_495_512_512: nx = 512 ny = 512 it = 495 tag = u3
+595/990
+	Save...snap/snap_u3_594_512_512: nx = 512 ny = 512 it = 594 tag = u3
+694/990
+	Save...snap/snap_u3_693_512_512: nx = 512 ny = 512 it = 693 tag = u3
+793/990
+	Save...snap/snap_u3_792_512_512: nx = 512 ny = 512 it = 792 tag = u3
+892/990
+	Save...snap/snap_u3_891_512_512: nx = 512 ny = 512 it = 891 tag = u3
+OK
+Clean memory...OK
+
+----- stderr -----
+Launch params (32, 32, 1) are larger than launch bounds (256) for kernel _Z18kernel_add_waveletPfS_i please add __launch_bounds__ to kernel define or use --gpu-max-threads-per-block recompile program ! 
+

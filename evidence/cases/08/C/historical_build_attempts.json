@@ -1,0 +1,72 @@
+[
+  {
+    "target": "barneshut_cuda",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot08-smoke-01.08_N-Body-simulation.rag-repair.barneshut_cuda.b1-56549e62b631",
+    "command": "hipcc -x hip -o build/barnes-hut-cuda cuda/barnes-hut.cu -lm",
+    "returncode": 1,
+    "elapsed_ms": 1061,
+    "at": "2026-10-10T08:54:59+00:00"
+  },
+  {
+    "target": "exhaustive_cuda",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot08-smoke-01.08_N-Body-simulation.rag-repair.exhaustive_cuda.b1-086054debd62",
+    "command": "hipcc -DRESULTS -x hip -o build/exhaustive-cuda cuda/exhaustive.cu -lm",
+    "returncode": 0,
+    "elapsed_ms": 3265,
+    "at": "2026-10-10T08:55:04+00:00"
+  },
+  {
+    "target": "get_devices",
+    "mandatory": false,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot08-smoke-01.08_N-Body-simulation.rag-repair.get_devices.b1-955cb4342f32",
+    "command": "hipcc -x hip -o build/get_devices common/get_devices.cu",
+    "returncode": 1,
+    "elapsed_ms": 984,
+    "at": "2026-10-10T08:55:11+00:00"
+  },
+  {
+    "target": "barneshut_cuda",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 2,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot08-smoke-01.08_N-Body-simulation.rag-repair.barneshut_cuda.b2-a4c042660810",
+    "command": "hipcc -x hip -o build/barnes-hut-cuda cuda/barnes-hut.cu -lm",
+    "returncode": 0,
+    "elapsed_ms": 3866,
+    "at": "2026-10-10T08:59:49+00:00"
+  },
+  {
+    "target": "get_devices",
+    "mandatory": false,
+    "ok": true,
+    "attempt": 2,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot08-smoke-01.08_N-Body-simulation.rag-repair.get_devices.b2-082e5761deb0",
+    "command": "hipcc -x hip -o build/get_devices common/get_devices.cu",
+    "returncode": 0,
+    "elapsed_ms": 3029,
+    "at": "2026-10-10T08:59:57+00:00"
+  }
+]

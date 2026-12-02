@@ -1,0 +1,58 @@
+[
+  {
+    "target": "BarnzNhutt_optimal",
+    "mandatory": true,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot10-unbounded-01.10_N-Body-Simulations-CUDA.hipify.BarnzNhutt_optimal.b1-5814fe3dd65b",
+    "command": "hipcc -x hip AllPairs_N2/BarnzNhutt_optimal.cu -std=c++11 -o AllPairs_N2/BarnzNhutt_optimal",
+    "returncode": 0,
+    "elapsed_ms": 9048,
+    "at": "2026-10-20T10:09:16+00:00"
+  },
+  {
+    "target": "cudanlogn",
+    "mandatory": true,
+    "ok": false,
+    "attempt": 1,
+    "error_class": "COMPILE_ERROR",
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot10-unbounded-01.10_N-Body-Simulations-CUDA.hipify.cudanlogn.b1-94f0537ae079",
+    "command": "hipcc -x hip -std=c++11 -fgpu-rdc -o DynamicPar_NlogN/cudanlogn DynamicPar_NlogN/cudanlogn.cu",
+    "returncode": 1,
+    "elapsed_ms": 1137,
+    "at": "2026-10-20T10:09:25+00:00"
+  },
+  {
+    "target": "BarnzNhutt_tiled",
+    "mandatory": false,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot10-unbounded-01.10_N-Body-Simulations-CUDA.hipify.BarnzNhutt_tiled.b1-583350dec8ea",
+    "command": "hipcc -x hip AllPairs_N2/BarnzNhutt_tiled.cu -std=c++11 -o AllPairs_N2/BarnzNhutt_tiled",
+    "returncode": 0,
+    "elapsed_ms": 4362,
+    "at": "2026-10-20T10:09:27+00:00"
+  },
+  {
+    "target": "BarnzNhutt_n2threads",
+    "mandatory": false,
+    "ok": true,
+    "attempt": 1,
+    "error_class": null,
+    "infrastructure": false,
+    "timed_out": false,
+    "remote_project_id": "pilot10-unbounded-01.10_N-Body-Simulations-CUDA.hipify.BarnzNhutt_n2threads.b1-55ed1b351459",
+    "command": "hipcc -x hip AllPairs_N2/BarnzNhutt_n2threads.cu -std=c++11 -o AllPairs_N2/BarnzNhutt_n2threads",
+    "returncode": 0,
+    "elapsed_ms": 4814,
+    "at": "2026-10-20T10:09:31+00:00"
+  }
+]

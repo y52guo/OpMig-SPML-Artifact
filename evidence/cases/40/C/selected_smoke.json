@@ -1,0 +1,10 @@
+{
+  "GPU_SMOKE": "FAIL",
+  "job": "22601154",
+  "reason": "Nonzero program exit -6",
+  "cmd": [
+    "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/038_vlvovch_lennard-jones-cuda/work_b60/lennard-jones-cuda/h419-build-v2-11/src/tasks/run-fluctuations/run-fluctuations",
+    "h419_smoke.in"
+  ],
+  "exit_code": -6
+}

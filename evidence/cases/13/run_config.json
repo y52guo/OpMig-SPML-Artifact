@@ -1,0 +1,246 @@
+{
+  "run_id": "pilot14-unbounded-01",
+  "created_at": "2026-10-21T21:11:50+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 5,
+    "max_pair_attempts": 3,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 5
+  },
+  "repository": {
+    "repo_id": "14_VRPIC",
+    "zip_sha256": "bc6565cff2f2e9f2a56712f03306eef1272e0fc8719352ded17c55ef83d7d2b9",
+    "manifest_sha256": "f1ef438b1940fdf3112534ffb39284b2a952f689f0a06a23f4a0940c0dcbef9c",
+    "inventory_sha256": "86023776e6e0aced4c7c93200b567c1406e581e6db30075d891b12cdf54b3e56",
+    "file_count": 52,
+    "cuda_files": [
+      "src/Containers/field_container.cuh",
+      "src/Containers/particle_container.cu",
+      "src/Containers/particle_container.cuh",
+      "src/Depositors/BruteDepositor.cu",
+      "src/Depositors/BruteDepositor.h",
+      "src/Depositors/DepositorBase.h",
+      "src/Depositors/SortedDepositor.cu",
+      "src/Depositors/SortedDepositor.h",
+      "src/Depositors/TiledDepositor.cu",
+      "src/Depositors/TiledDepositor.h",
+      "src/Depositors/moments.cu",
+      "src/Diagnostics/gpu_memory_tracker.cpp",
+      "src/Diagnostics/gpu_memory_tracker.hpp",
+      "src/Distributions/pdf_templates.cuh",
+      "src/Distributions/pdfs.cuh",
+      "src/IOs/IO.cpp",
+      "src/IOs/MaximumWeightRecorder.cu",
+      "src/Initializations/initialization.cuh",
+      "src/Models/vlasov_poisson.cu",
+      "src/Solvers/solver.cu",
+      "src/Solvers/solver.cuh",
+      "src/Sorters/sorting.cu",
+      "src/Sorters/sorting.cuh",
+      "src/VRs/MxE.cu",
+      "src/VRs/MxE.cuh",
+      "src/main.cpp",
+      "test_cuda_kernels/poisson_fft_solver.cu"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "main",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/main.cpp",
+            "src/Constants/constants.cpp",
+            "src/Diagnostics/gpu_memory_tracker.cpp",
+            "src/Containers/particle_container.cu",
+            "src/Solvers/solver.cu",
+            "src/Depositors/moments.cu",
+            "src/Models/vlasov_poisson.cu",
+            "src/Sorters/sorting.cu",
+            "src/IOs/IO.cpp",
+            "src/IOs/MaximumWeightRecorder.cu",
+            "src/VRs/MxE.cu",
+            "src/Depositors/BruteDepositor.cu",
+            "src/Depositors/TiledDepositor.cu",
+            "src/Depositors/SortedDepositor.cu"
+          ],
+          "executable": "bin/main",
+          "cuda_argv": [
+            "nvcc",
+            "-O3",
+            "-DNDEBUG",
+            "-std=c++17",
+            "--extended-lambda",
+            "-arch=sm_80",
+            "-DFLOAT_TYPE=double",
+            "-Isrc",
+            "-Isrc/Depositors",
+            "-o",
+            "bin/main",
+            "src/main.cpp",
+            "src/Constants/constants.cpp",
+            "src/Diagnostics/gpu_memory_tracker.cpp",
+            "src/Containers/particle_container.cu",
+            "src/Solvers/solver.cu",
+            "src/Depositors/moments.cu",
+            "src/Models/vlasov_poisson.cu",
+            "src/Sorters/sorting.cu",
+            "src/IOs/IO.cpp",
+            "src/IOs/MaximumWeightRecorder.cu",
+            "src/VRs/MxE.cu",
+            "src/Depositors/BruteDepositor.cu",
+            "src/Depositors/TiledDepositor.cu",
+            "src/Depositors/SortedDepositor.cu",
+            "-lcufft"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-O3",
+            "-DNDEBUG",
+            "-std=c++17",
+            "-DFLOAT_TYPE=double",
+            "-Isrc",
+            "-Isrc/Depositors",
+            "-o",
+            "bin/main",
+            "src/main.cpp",
+            "src/Constants/constants.cpp",
+            "src/Diagnostics/gpu_memory_tracker.cpp",
+            "src/Containers/particle_container.cu",
+            "src/Solvers/solver.cu",
+            "src/Depositors/moments.cu",
+            "src/Models/vlasov_poisson.cu",
+            "src/Sorters/sorting.cu",
+            "src/IOs/IO.cpp",
+            "src/IOs/MaximumWeightRecorder.cu",
+            "src/VRs/MxE.cu",
+            "src/Depositors/BruteDepositor.cu",
+            "src/Depositors/TiledDepositor.cu",
+            "src/Depositors/SortedDepositor.cu",
+            "-lhipfft"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: CMakeLists.txt add_executable(main ${SOURCES}), output ${CMAKE_SOURCE_DIR}/bin/main. This is the VRPIC Vlasov-Poisson PIC program that the README builds and runs, and the only executable of the build file. The 14 sources are in CMake's order, restated as one nvcc command with CMake's effective Release settings (see _targets_note). HIP command under the production flag policy: -arch=sm_80 dropped (cuda_arch); --extended-lambda dropped (nvcc_extended_lambda); -lcufft -> -lhipfft."
+          ],
+          "staged": {}
+        },
+        {
+          "name": "poisson_solver",
+          "mandatory": false,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "test_cuda_kernels/poisson_fft_solver.cu"
+          ],
+          "executable": "test_cuda_kernels/poisson_solver",
+          "cuda_argv": [
+            "nvcc",
+            "-O3",
+            "-arch=sm_70",
+            "test_cuda_kernels/poisson_fft_solver.cu",
+            "-lcufft",
+            "-o",
+            "test_cuda_kernels/poisson_solver"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-O3",
+            "test_cuda_kernels/poisson_fft_solver.cu",
+            "-lhipfft",
+            "-o",
+            "test_cuda_kernels/poisson_solver"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: test_cuda_kernels/poisson_fft_solver.cu is a self-contained cuFFT Poisson solver test with its own main() and four kernels. No build file builds it; its header comment gives 'nvcc -O3 -arch=sm_70 poisson_fft_solver.cu -lcufft -o poisson_solver', run in its folder. It is declared with that command from the archive root, with the folder prefixed and the same output name. It is optional and does not decide the build verdict. HIP command under the production flag policy: -arch=sm_70 dropped (cuda_arch); -lcufft -> -lhipfft. CUDA 13 no longer accepts sm_70 ('Unsupported gpu architecture'), so a CUDA 13 reference build of this exact command fails: that is toolkit obsolescence, not a source defect."
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [
+        "src/Containers/field_container.cuh",
+        "src/Containers/particle_container.cuh",
+        "src/Depositors/BruteDepositor.h",
+        "src/Depositors/DepositorBase.h",
+        "src/Depositors/SortedDepositor.h",
+        "src/Depositors/TiledDepositor.h",
+        "src/Diagnostics/gpu_memory_tracker.hpp",
+        "src/Distributions/pdf_templates.cuh",
+        "src/Distributions/pdfs.cuh",
+        "src/Initializations/initialization.cuh",
+        "src/Solvers/solver.cuh",
+        "src/Sorters/sorting.cuh",
+        "src/VRs/MxE.cuh"
+      ],
+      "sha256": "a502eaad5a3e7e72020ac01f7846075e192d650a3ac08420cb045c576a7cba3c"
+    },
+    "tests": [
+      {
+        "name": "main_readme_landau_sorting_mxe_vr",
+        "target": "main",
+        "arguments": [
+          "100",
+          "100",
+          "1000000",
+          "0.1",
+          "200",
+          "12.5663706144",
+          "12.5663706144",
+          "256",
+          "sorting",
+          "mxe",
+          "vr",
+          "cosine",
+          "0.05",
+          "0.5"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      },
+      {
+        "name": "poisson_solver_default",
+        "target": "poisson_solver",
+        "arguments": [],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "1081023a39a1d5f2b27cf0ecf9c1c5226849157087556f5d6a3e1011efe0eddc"
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

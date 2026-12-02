@@ -1,0 +1,116 @@
+{
+  "run_id": "pilot19-unbounded-01",
+  "created_at": "2026-10-21T22:39:16+00:00",
+  "conditions": [
+    "hipify",
+    "direct",
+    "rag-repair"
+  ],
+  "verification_mode": "smoke",
+  "kind": "repository",
+  "settings": {
+    "temperature": 0.1,
+    "max_tokens": 65536,
+    "allow_regex_fallback": false,
+    "execute": true,
+    "differential": true,
+    "knowledge_chars": 4000,
+    "kg_lines": 25,
+    "knowledge_version": "",
+    "require_all_services": true,
+    "llm_timeout_retries": 5,
+    "max_pair_attempts": 3,
+    "limits_policy": "unbounded-v1",
+    "hip_transport_retries": 5
+  },
+  "repository": {
+    "repo_id": "19_SimpleGPUHashTable",
+    "zip_sha256": "9cdb4857b090ce46b858886cd0c0e468e2f7f6afc2d085cbbb0f39f179a36687",
+    "manifest_sha256": "fbc5f670788d0177c0416d011d7db360941c3e5977e20028cd22bbc85b00ea61",
+    "inventory_sha256": "4fb56b95ed1568558198e468c191adfc81447a8380d93cd55241fb6f8fb5c1db",
+    "file_count": 9,
+    "cuda_files": [
+      "src/linearprobing.cu"
+    ],
+    "build_plan": {
+      "build_file": "",
+      "parser": "backend.agent.native_build.discover_tree (deterministic; no model)",
+      "targets": [
+        {
+          "name": "test",
+          "mandatory": true,
+          "origin": "declared in the manifest (the build file has no such target)",
+          "sources": [
+            "src/main.cpp",
+            "src/test.cpp",
+            "src/linearprobing.cu",
+            ".boundx_paper/harness/19_hashtable.cpp"
+          ],
+          "executable": "build/test",
+          "cuda_argv": [
+            "nvcc",
+            "-x",
+            "cu",
+            "-I",
+            "src",
+            "-o",
+            "build/test",
+            ".boundx_paper/harness/19_hashtable.cpp",
+            "src/test.cpp",
+            "src/linearprobing.cu"
+          ],
+          "hip_argv": [
+            "hipcc",
+            "-x",
+            "hip",
+            "-I",
+            "src",
+            "-o",
+            "build/test",
+            ".boundx_paper/harness/19_hashtable.cpp",
+            "src/test.cpp",
+            "src/linearprobing.cu"
+          ],
+          "cwd": ".",
+          "adaptations": [
+            "not a target of the repository's build file: CMakeLists.txt add_executable(test ...): the repository's one program (main.cpp + test.cpp + linearprobing.cu), the executable the README tells a user to build and run. Declared because the build-file parser does not resolve this CMakeLists.txt. Paper smoke-v1: the original main is included unchanged under a renamed symbol; a separate entry point calls the real finite GPU operation and validates its output before exit 0."
+          ],
+          "staged": {}
+        }
+      ],
+      "adaptations": [
+        {
+          "kind": "harness",
+          "detail": "added .boundx_paper/emit.c (prints an output file to stdout; the runner returns no files) and .boundx_paper/out/ (where tests write their output); identical in the reference and every arm"
+        },
+        {
+          "kind": "output_directory",
+          "detail": "the build file writes into build/ but never creates it; the output directory is created before each compile (by the runner for HIP, by the harness for CUDA)"
+        }
+      ],
+      "excluded_targets": [],
+      "unbuilt_cuda_files": [],
+      "sha256": "da3abc6b9b435d90e812e13ecff42eb0dad2d23f73ade79b189a442b206d70c4"
+    },
+    "tests": [
+      {
+        "name": "finite_gpu_hashtable",
+        "target": "test",
+        "arguments": [
+          ".boundx_paper/out/finite_gpu_hashtable.out"
+        ],
+        "atol": 0.0,
+        "rtol": 0.0,
+        "timeout_seconds": null
+      }
+    ],
+    "tests_sha256": "ba0ea58d417469c6a99eaf4aac86667a1f94b69f20208c4d1c970a35437f9c39",
+    "paper_files": [
+      {
+        "path": ".boundx_paper/harness/19_hashtable.cpp",
+        "sha256": "a38a4ae5e25a22ad054903afd7885c56d5b802077442fde0377119171f4f3892"
+      }
+    ]
+  },
+  "repair_trigger": "source-repairable HIP compile failure only; <= 3 rounds per repository"
+}

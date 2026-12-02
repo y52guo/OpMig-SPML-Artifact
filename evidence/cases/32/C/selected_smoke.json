@@ -1,0 +1,28 @@
+{
+  "GPU_SMOKE": "PASS",
+  "job": "22600848",
+  "reason": "Build/link did not pass.",
+  "cmd": [
+    "[RESEARCH_HOME]/boundx-batch60-compilecheck-20261022/b14/025_PWhiddy_Fat-Clouds/work_b60/Fat-Clouds/run_fluid",
+    "--h419-smoke"
+  ],
+  "checks": {
+    "required_patterns": [
+      "H419_FLUID_KERNELS_PASS"
+    ],
+    "profile": {
+      "executables": [
+        "run_fluid"
+      ],
+      "args": [
+        "--h419-smoke"
+      ],
+      "cwd": ".",
+      "required_patterns": [
+        "H419_FLUID_KERNELS_PASS"
+      ],
+      "description": "Original simulation and renderer on 32^3 volume, 16x16 image, one frame. Validate device-to-host density and velocity with HIP synchronization."
+    }
+  },
+  "exit_code": 0
+}

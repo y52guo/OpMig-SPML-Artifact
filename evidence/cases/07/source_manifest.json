@@ -1,0 +1,44 @@
+{
+  "github_url": "https://github.com/tengjiang/CUDA-3D-poisson-solver",
+  "commit": "b148bffdeb837ddd2c99cca0ed1746cf58a8b372",
+  "repo_id": "07_CUDA-3D-poisson-solver",
+  "zip": "07_CUDA-3D-poisson-solver.zip",
+  "zip_sha256": "b2dd4a4c70072c2f261c23864fbf304479ec740387421a771dedc68755f167bb",
+  "tests": [
+    {
+      "name": "cuda_jacobi_default",
+      "target": "cuda_jacobi_exec",
+      "arguments": [],
+      "stdout_contains": "relative error:",
+      "timeout_seconds": 600
+    },
+    {
+      "name": "cuda_gs_rb_default",
+      "target": "cuda_gs_rb_exec",
+      "arguments": [],
+      "stdout_contains": "relative error:",
+      "timeout_seconds": 600
+    },
+    {
+      "name": "cuda_jacobi_float_default",
+      "target": "cuda_jacobi_float_exec",
+      "arguments": [],
+      "stdout_contains": "relative error:",
+      "timeout_seconds": 600
+    },
+    {
+      "name": "cuda_gs_rb_float_default",
+      "target": "cuda_gs_rb_float_exec",
+      "arguments": [],
+      "stdout_contains": "relative error:",
+      "timeout_seconds": 600
+    },
+    {
+      "name": "cuda_jacobi_share_default",
+      "target": "cuda_jacobi_share_exec",
+      "arguments": [],
+      "stdout_contains": "relative error:",
+      "timeout_seconds": 600
+    }
+  ]
+}

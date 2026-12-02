@@ -1,0 +1,50 @@
+{
+  "stage": "controlled first mandatory build attempts and historical terminal result",
+  "archive_id": 5,
+  "mandatory_targets": [
+    "nbody-orig",
+    "nbody-soa",
+    "nbody-block",
+    "nbody-unroll"
+  ],
+  "first_attempts": {
+    "nbody-orig": [
+      {
+        "target": "nbody-orig",
+        "attempt": 1,
+        "ok": true,
+        "returncode": 0,
+        "mandatory": true
+      }
+    ],
+    "nbody-soa": [
+      {
+        "target": "nbody-soa",
+        "attempt": 1,
+        "ok": true,
+        "returncode": 0,
+        "mandatory": true
+      }
+    ],
+    "nbody-block": [
+      {
+        "target": "nbody-block",
+        "attempt": 1,
+        "ok": true,
+        "returncode": 0,
+        "mandatory": true
+      }
+    ],
+    "nbody-unroll": [
+      {
+        "target": "nbody-unroll",
+        "attempt": 1,
+        "ok": true,
+        "returncode": 0,
+        "mandatory": true
+      }
+    ]
+  },
+  "optional_first_attempts_failed": [],
+  "historical_terminal_build": "PASS"
+}
