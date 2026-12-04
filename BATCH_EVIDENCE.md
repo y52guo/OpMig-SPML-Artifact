@@ -1,6 +1,6 @@
 # Toolchain evidence by experimental batch
 
-The 117 selected outcomes have three levels of compiler evidence.
+The authors report that all 39 repositories and all three methods used the shared Hygon Z100L (gfx906) HIP compilation environment with `hipcc`. The [repository table](Table_S1_Repository_Toolchains.xlsx) lists that environment for every case. A job-specific version requires a record tied to the selected build. Seventeen of the 117 results have that level of detail, and those jobs identify two DCU Toolkit releases. The counts below measure compiler-version evidence coverage across the shared environment.
 
 | Selected evidence | Rows | What the records establish |
 |---|---:|---|

@@ -1,6 +1,8 @@
 # Supplementary Table S1 Repository-level experiment evidence
 
-The table lists the 39 frozen repositories. Archive IDs retain the gap at 09. Build and Smoke use the paper result view after the pre-existing November 2 harness reevaluation. The method ledger also preserves the original results. Evidence links resolve inside the extracted archive.
+Table 2 uses paper IDs 01–39. Original experiment 09 (`edo01/NMCH`) was excluded. **Paper ID 09 is original experiment 10, `themathgeek13/N-Body-Simulations-CUDA`.** All 39 included repositories contribute three method results each. Build and GPU Smoke below use the paper-selected outcome, including the November 2 harness reevaluations.
+
+The authors report a shared Hygon Z100L (gfx906) HIP compilation environment using `hipcc` for all three methods. A compiler-version entry refers to the individual selected build. “Unresolved” means its log does not identify the exact version. The [Excel workbook](Table_S1_Repository_Toolchains.xlsx) lists the common platform for every repository and links the compiler evidence for each method. The [batch mapping](toolchain_by_batch.csv) gives the recorded batch and job identifiers. Evidence links resolve inside the extracted archive.
 
 | Archive ID | Paper ID | Repository | Original Git URL | Full commit SHA | CUDA LOC | Size category | HIPIFY Build/Smoke | Direct LLM Build/Smoke | OpMig Build/Smoke | HIPIFY toolchain | Direct LLM toolchain | OpMig toolchain | Evidence |
 |---:|---:|---|---|---|---:|---|---|---|---|---|---|---|---|

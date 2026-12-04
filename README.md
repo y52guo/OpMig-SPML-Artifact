@@ -1,6 +1,10 @@
 # OpMig replication archive
 
-This fixed release accompanies SPML_HK_0104. It contains the frozen results for the 39 valid repositories and all three migration methods.
+This archive accompanies SPML_HK_0104 and contains the results for 39 repositories and three migration methods. The authors used a shared Hygon Z100L (gfx906) HIP compilation environment for the repository experiments. Individual job logs vary in how much compiler-version information they retain.
+
+**Table 2 numbering.** Original experiment 09 (`edo01/NMCH`) was excluded before the analysis. Table 2 uses the paper IDs assigned to the 39 included repositories. Its row 9 is original experiment 10, `themathgeek13/N-Body-Simulations-CUDA`.
+
+**Look up a build.** Open the [repository toolchain workbook](Table_S1_Repository_Toolchains.xlsx) or [browse Table S1](Supplementary_Table_S1.md). In the workbook, select a repository name to see its three method records, compiler-version evidence and linked Build / GPU Smoke results.
 
 | Evidence | File |
 |---|---|
